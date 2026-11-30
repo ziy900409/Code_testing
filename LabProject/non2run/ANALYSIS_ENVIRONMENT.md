@@ -83,3 +83,22 @@ $selection = Join-Path $dataRoot '6.Reproducibility/<先前階段目錄>/selecti
 trigger 生產參數、完整時間欄的量化／缺失成因與處理策略仍未決；正式分析窗稍後確認。
 後續須在新科學驅動程式接上已驗證的校正、濾波、MVC、峰值與彙整單元，才可提供完整 12 人重跑。
 不要直接在候選主程式修幾個路徑後執行；其中仍有資料補零、雙重截取、固定倍率與尚未驗證的彙整。
+
+## HPF／CSV 匯出證據入口
+
+`tools/clock_export_probe.py` 唯讀核對舊 timing selection 中同一 Cortex CSV 與同檔幹 HPF，保存來源 hash、原 XML、逐通道 payload／精度／缺失診斷及 trigger 來源鏈。
+這是同一試次的完整儲存資料對照，不截取新的正式任務窗；不改既有 2 秒同步診斷，也不產生修復時間欄。
+reader 僅支援明列的單 group／Float 格式；不支援格式明確失敗。Index/event payload 與 ANB 語意未驗證。
+真實結果現存資料根目錄 `6.Reproducibility/export_clock_20261130_01/`。重跑必須用另一新目錄；不覆寫舊報告。
+
+```powershell
+& $py -B LabProject/non2run/tools/clock_export_probe.py --data-root $dataRoot --baseline '6.Reproducibility/timing_20261130_04' --output $newOutput
+& $py -B LabProject/non2run/verification/clock_export/verify_report.py --data-root $dataRoot --report $newOutput
+& $py -B LabProject/non2run/verification/clock_export/checks.py
+& $py -B LabProject/non2run/verification/clock_export/impact.py
+& $py -B LabProject/non2run/verification/clock_export/write_verification.py --trace-tool '<sci-code-verify 技能目錄>/scripts/trace.py'
+```
+
+`verify_report.py` 只讀，使用另一個 scalar／struct／Decimal 路徑核對原始 bytes 與 CSV；不輸出受試者值或原始例外。
+研究者不確定當年版本與 trigger 設定；廠商文件只支持一般能力，不能代替試次設定。詳見 `verification/clock_export/SOURCES.md`。
+需要重建合成 trace 時，以 `inputs.py`、`hpf_export:compare_export`、`--path LabProject/non2run/tools` 執行技能 trace.py；不要把真實輸入傳入 repo 內的 trace。

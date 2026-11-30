@@ -7,7 +7,7 @@
 | 需求及資料存放規則 | 已確認 | 完整 12 人；真實資料及報告僅存於指定資料根目錄 |
 | 歷史版本定位 | 已定位候選，未證明為原始產出版本 | 本機 `origin/workfeature`：`2ec841e6373529f807b6a1c1b56a57ead5189eef`；整個分支提交日期 2025-10-12，`non2run` 最後修改 2025-06-11 |
 | 階段 A：盤點工具 | 已完成並執行 | `tools/repro_audit.py` |
-| 合成測試 | 22 項通過、1 項跳過 | 盤點＋時間軸／同步／來源選擇測試；Windows 帳號無建立符號連結權限 |
+| 合成測試（原基線） | 22 項通過、1 項跳過 | 盤點＋時間軸／同步／來源選擇測試；Windows 帳號無建立符號連結權限 |
 | 真實資料盤點 | 已完成並驗證 | 正式報告：資料根目錄內 `6.Reproducibility/audit_20261130_02/REPORT.md` |
 | 完整來源與整合表比對 | 已完成第一輪；確認有來源未納入可追溯結果 | 詳細名單、編號差異與候選合併來源均存於正式報告區 |
 | 階段 B：執行環境 | 已恢復獨立驗證環境 | Python 固定、全部依賴含 hash 鎖定；實際匯入與相容性通過；不宣稱還原當年環境 |
@@ -15,6 +15,7 @@
 | 階段 C：兩套儀器小範圍核對 | 已完成時間診斷，實際同步仍未證實 | 正式階段報告：資料根目錄內 6.Reproducibility/timing_20261130_02/REPORT.md |
 | 階段 C：完整科學重跑 | 尚未執行 | MVC／峰值窗／濾波／校正／統計與同步事實仍待驗證 |
 | 階段 D：Cortex 同步入口與逐通道診斷 | 已實作並完成同一來源局部核對 | `verification/timing_cortex`；真實報告 `6.Reproducibility/timing_20261130_04/REPORT.md`；局部通過不代表整段時鐘通過 |
+| 階段 E：HPF／CSV 匯出與 trigger 證據 | 已完成同一試次檔案核對，方法仍未決 | `verification/clock_export`；真實報告 `6.Reproducibility/export_clock_20261130_01/REPORT.md` |
 
 ## 驗證紀錄
 
@@ -48,8 +49,19 @@
 trigger 在保留的歷史規則及明列敏感度組合下有一致的唯一候選；門檻／持續長度與未來多事件選擇規則仍暫定。
 本次合成測試、錯誤注入、來源 hash 與舊 trace 差異見 `verification/timing_cortex/VERIFY.md`、`CHECKS.json`。
 
-1. 先讀 `CORTEX_TIMING_DECISIONS.md`、`verification/timing_cortex/SPEC.md`／`VERIFY.md` 與資料根目錄 `_04/REPORT.md`。
-2. 取得原匯出軟體精度／時間欄規格與必要原始匯出，判別量化與實際時鐘問題；依報告原始列查核缺失，不先選重建、插值或排除方法。
-3. 確認 trigger 的電位／極性、持續時間與多事件處置的紀錄依據；現有入口只允許唯一且基線無明顯問題的歷史候選作條件式診斷。
+後續已找到同一 CSV 的 HPF 原始候選，並按每通道名稱／DataIndex／payload 原始 index 核對完整儲存值；在字串捨入精度內一致。
+各通道 fs 已有 native PerChannelSampleRate 字段依據；不再只依 CSV 端點估計，也沒有用手冊約數替代。
+float64 nominal 時間與部分字串有差異；四種浮點運算假設全數保留，其中 float32 列號／float32 fs 除法與各通道有效時間字串相容。
+這是同批資料探索後的表示法重現，不證明匯出軟體版本或硬體均勻取樣；沒有改寫時間欄或升格為完整時鐘通過。
+內部與尾端空白時間欄、native 儲存零值、前後原始列均已另存；不能以零值判斷結束或自行裁短。
+HPF trigger 字段、C3D analog 單位／縮放與 CAP 的 analog 來源鏈已保存；本次搜尋範圍內未取得足以確定接線／偵測參數的設定紀錄。
+研究者回覆不確定當年軟體版本與 trigger 設備／接線／設定；保留未決，不新增方法核可。
+本階段 49 項合成測試：48 項通過、1 項權限跳過；13 類新增錯誤注入均被 assertion 揭露。原 19 類證據保留。
+獨立 scalar 重讀核對 HPF payload、CSV 原 token、binary32 假設、XML bytes 與來源／輸出 hash 通過；入口見 `verification/clock_export/verify_report.py`。
+舊 timing_cortex VERIFY 的自動產生區塊修復為 UTF-8，僅改呈現；原 CHECKS 與 trace 未改。
+
+1. 先讀 `verification/clock_export/SPEC.md`／`VERIFY.md`／`SOURCES.md` 與資料根目錄 `export_clock_20261130_01/REPORT.md`；同步局部窗仍以 `_04` 為證據。
+2. 取得當年 exporter 版本／選項、可信重新匯出或原採集紀錄，判斷空白時間欄與 native 零值如何產生；不先選重建、插值或排除方法。
+3. 取得 trigger 接線／型號／設定紀錄；HPF 名稱與一般廠商手冊不能證明實際電位、極性或延遲，也不能自行核可門檻與多事件規則。
 4. 等待各任務正式主窗及中頻率窗；診斷窗不可升格。設備延遲與跨時鐘漂移仍未量測。
 5. 分別驗證 MVC、濾波／校正、角微分座標／樣條、峰值窗格及統計，再接入新科學驅動程式。先完成每套完整單試次指標驗證，之後才擴至完整 12 人；原 Excel 保留。

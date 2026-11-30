@@ -47,9 +47,9 @@ KB 只讀本機 origin/main 的 AGENTS、STATUS、learner，未寫入／更新�
 
 ## 自動產生的合成與錯誤注入結果
 
-M0??? 36 ??assertion ?? 0?errors 0??? 1?
+M0：執行 36 項；assertion 失敗 0；errors 0；跳過 1。
 
-| ???? | assertion ?? | errors | ?? |
+| 錯誤副本 | assertion 失敗 | errors | 結果 |
 |---|---:|---:|---|
 | last_frame_linspace | 2 | 0 | detected_assertion |
 | fixed_180_hz | 2 | 0 | detected_assertion |
@@ -71,9 +71,10 @@ M0??? 36 ??assertion ?? 0?errors 0??? 1?
 | cortex_first_of_multiple_triggers | 1 | 0 | detected_assertion |
 | floating_stop_time | 1 | 0 | detected_assertion |
 
-?????19???? assertion ???True?
-?????????True?? timing ????? timing.py ?? ee0981f?
-?? test ID ??? SHA-256?CHECKS.json???????IMPACT.json?
+錯誤類型：19；全部被 assertion 揭露：True。
+驗證期間來源穩定：True；原 timing 驗證與共用 timing.py 保持 ee0981f。
+詳細 test ID 與來源 SHA-256：CHECKS.json；方法敏感度：IMPACT.json。
+本次僅修復呈現編碼；不重寫原始 CHECKS、trace 或驗收結果。
 
 ## 自動產生的新定義追蹤
 

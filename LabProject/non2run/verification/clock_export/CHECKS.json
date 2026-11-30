@@ -1,0 +1,192 @@
+{
+  "baseline": {
+    "run": 49,
+    "failures": [],
+    "errors": [],
+    "skipped": 1,
+    "name": "M0",
+    "exit_code": 0,
+    "status": "pass"
+  },
+  "mutants": [
+    {
+      "run": 49,
+      "failures": [
+        "test_hpf_export.HpfExportTests.test_permuted_data_index_explicit_offsets_blocks_and_zero_tail",
+        "test_hpf_export.HpfExportTests.test_probe_export_hashes_raw_evidence_and_no_overwrite"
+      ],
+      "errors": [],
+      "skipped": 1,
+      "name": "fixed_payload_offset",
+      "exit_code": 1,
+      "status": "detected_assertion"
+    },
+    {
+      "run": 49,
+      "failures": [
+        "test_hpf_export.HpfExportTests.test_permuted_data_index_explicit_offsets_blocks_and_zero_tail",
+        "test_hpf_export.HpfExportTests.test_probe_export_hashes_raw_evidence_and_no_overwrite",
+        "test_hpf_export.HpfExportTests.test_unequal_single_block_does_not_clip_or_equalize_channels"
+      ],
+      "errors": [],
+      "skipped": 1,
+      "name": "ignore_data_index",
+      "exit_code": 1,
+      "status": "detected_assertion"
+    },
+    {
+      "run": 49,
+      "failures": [
+        "test_hpf_export.HpfExportTests.test_sample_gap_and_overlap_rejected (start=1)",
+        "test_hpf_export.HpfExportTests.test_sample_gap_and_overlap_rejected (start=3)"
+      ],
+      "errors": [],
+      "skipped": 1,
+      "name": "ignore_start_index",
+      "exit_code": 1,
+      "status": "detected_assertion"
+    },
+    {
+      "run": 49,
+      "failures": [
+        "test_hpf_export.HpfExportTests.test_probe_export_hashes_raw_evidence_and_no_overwrite",
+        "test_hpf_export.HpfExportTests.test_sample_gap_and_overlap_rejected (start=1)",
+        "test_hpf_export.HpfExportTests.test_unequal_single_block_does_not_clip_or_equalize_channels"
+      ],
+      "errors": [
+        "test_hpf_export.HpfExportTests.test_descriptor_extent_overlap_length_and_index_pointer_fail",
+        "test_hpf_export.HpfExportTests.test_permuted_data_index_explicit_offsets_blocks_and_zero_tail",
+        "test_hpf_export.HpfExportTests.test_unsupported_ambiguous_metadata_and_groups_fail"
+      ],
+      "skipped": 1,
+      "name": "halve_payload_sample_count",
+      "exit_code": 1,
+      "status": "detected_assertion"
+    },
+    {
+      "run": 49,
+      "failures": [
+        "test_hpf_export.HpfExportTests.test_unequal_single_block_does_not_clip_or_equalize_channels"
+      ],
+      "errors": [],
+      "skipped": 1,
+      "name": "equalize_channel_counts",
+      "exit_code": 1,
+      "status": "detected_assertion"
+    },
+    {
+      "run": 49,
+      "failures": [
+        "test_hpf_export.HpfExportTests.test_permuted_data_index_explicit_offsets_blocks_and_zero_tail",
+        "test_hpf_export.HpfExportTests.test_unequal_single_block_does_not_clip_or_equalize_channels"
+      ],
+      "errors": [],
+      "skipped": 1,
+      "name": "trim_zero_tail",
+      "exit_code": 1,
+      "status": "detected_assertion"
+    },
+    {
+      "run": 49,
+      "failures": [
+        "test_hpf_export.HpfExportTests.test_permuted_data_index_explicit_offsets_blocks_and_zero_tail",
+        "test_hpf_export.HpfExportTests.test_probe_export_hashes_raw_evidence_and_no_overwrite"
+      ],
+      "errors": [],
+      "skipped": 1,
+      "name": "nan_to_zero",
+      "exit_code": 1,
+      "status": "detected_assertion"
+    },
+    {
+      "run": 49,
+      "failures": [
+        "test_hpf_export.HpfExportTests.test_nominal_grid_uses_individual_rate_and_original_rows",
+        "test_hpf_export.HpfExportTests.test_rounding_boundaries_and_incompatible_signal"
+      ],
+      "errors": [],
+      "skipped": 1,
+      "name": "shared_nominal_rate",
+      "exit_code": 1,
+      "status": "detected_assertion"
+    },
+    {
+      "run": 49,
+      "failures": [
+        "test_hpf_export.HpfExportTests.test_nominal_grid_uses_individual_rate_and_original_rows"
+      ],
+      "errors": [],
+      "skipped": 1,
+      "name": "compressed_missing_rows",
+      "exit_code": 1,
+      "status": "detected_assertion"
+    },
+    {
+      "run": 49,
+      "failures": [
+        "test_hpf_export.HpfExportTests.test_nonzero_first_timestamp_never_rebased"
+      ],
+      "errors": [],
+      "skipped": 1,
+      "name": "ignore_nonzero_origin",
+      "exit_code": 1,
+      "status": "detected_assertion"
+    },
+    {
+      "run": 49,
+      "failures": [
+        "test_hpf_export.HpfExportTests.test_rounding_boundaries_and_incompatible_signal"
+      ],
+      "errors": [],
+      "skipped": 1,
+      "name": "double_signal_rounding_bound",
+      "exit_code": 1,
+      "status": "detected_assertion"
+    },
+    {
+      "run": 49,
+      "failures": [
+        "test_hpf_export.HpfExportTests.test_known_float32_export_arithmetic_is_separate_from_physical_clock"
+      ],
+      "errors": [],
+      "skipped": 1,
+      "name": "float32_cast_order",
+      "exit_code": 1,
+      "status": "detected_assertion"
+    },
+    {
+      "run": 49,
+      "failures": [
+        "test_hpf_export.HpfExportTests.test_descriptor_extent_overlap_length_and_index_pointer_fail (relative=20, length=8)",
+        "test_hpf_export.HpfExportTests.test_descriptor_extent_overlap_length_and_index_pointer_fail (relative=300, length=8)"
+      ],
+      "errors": [],
+      "skipped": 1,
+      "name": "skip_descriptor_extent_guard",
+      "exit_code": 1,
+      "status": "detected_assertion"
+    }
+  ],
+  "all_discriminated": true,
+  "sources_stable_during_checks": true,
+  "timing_implementations_unchanged_from_dbb7ba8": true,
+  "sources": {
+    "tools\\candidate.py": "a90b683217236b691a847a1687b135a70b09f6953b32167e71d999a94f48781f",
+    "tools\\clock_export_probe.py": "0ffaacc04fd3798436aa9ac2d329ab97a7cb6b69705180b7bf849196ea7a8cf7",
+    "tools\\cortex_timing.py": "bee8b9a630083f2734dd0667eee70133a602123d102c398fb9c1933bdaa59cc0",
+    "tools\\hpf_export.py": "2708bc056e6e7f60083f907dccb134ab03f801c9d4bb8c836a513e9cbfc6a9d9",
+    "tools\\repro_audit.py": "847579df9f511266d5bba5c8c91e57fa77c160bf24e48a438091711bc85d98c6",
+    "tools\\timing.py": "f7fc9a7ade11871e782f8781d0f0f5d664dd12b46b40e046a2cdcbceef9673f2",
+    "tools\\timing_evidence.py": "a2da2d7f968af3250135959f30b02458d70fcfd9991d451bd37ddf4a8e14810d",
+    "tools\\timing_probe.py": "21ed6dedc96854db878cebce0b1b2bb8d66a52d83b24b72e69f8638fd8f30024",
+    "tests\\test_cortex_timing.py": "50e47075ec50c90e7bdf5f707e916f07b6fb111ebd576602f52b0a800ef7e2e1",
+    "tests\\test_hpf_export.py": "0bc1581eef07ac6448e728739a43063a63a0cad6a99a3547c6bcf236509c7f1b",
+    "tests\\test_repro_audit.py": "838bab91f595bd9798caaccad6228bc28b6a2a211c481bca59f74d008d133fe9",
+    "tests\\test_timing.py": "0622d274fb0702bb91ef957781c44a6327a7f917173f03601c2e8b5d7f62b07d",
+    "tests\\test_timing_probe.py": "ce14a92b8203ca8d5b2bdd0990b9b7a4eae0eb3944c1bcf9dc63ea3f8404085e",
+    "verification\\clock_export\\SPEC.md": "b3b2d20cca198e1ffdb65642ef6b6d838256259aecac921aef9add28d2bfee0a",
+    "verification\\clock_export\\inputs.py": "e2537f7b313cd56918b9308b1951b4ef7d66df7e273683824e599c3c3bac6462",
+    "verification\\clock_export\\checks.py": "7c90352a487e5835f3fe8d44cf298e5c40453d11ee0e6f330cace00e28f5a24d"
+  },
+  "note": "Every mutant needs an assertion failure; test errors are separate. Previous 19-mutation evidence retained without rerunning unchanged computations."
+}

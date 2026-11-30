@@ -1,0 +1,1556 @@
+{
+ "targets": [
+  "hpf_export:compare_export"
+ ],
+ "inputs": "LabProject/non2run/verification/clock_export/inputs.py",
+ "cases": [
+  {
+   "name": "blank_time_and_signal_rounding",
+   "steps": [
+    {
+     "func": "compare_export",
+     "file": "../../tools/hpf_export.py",
+     "line": 136,
+     "source": "def compare_export(time_tokens, signal_tokens, native, rate):",
+     "changes": {
+      "time_tokens": [
+       "0.000000",
+       "",
+       "0.002000",
+       "0.003000"
+      ],
+      "signal_tokens": [
+       "1.00",
+       "0.00",
+       "-2.00",
+       "0.00"
+      ],
+      "native": [
+       1.0,
+       0.0,
+       -2.006,
+       0.0
+      ],
+      "rate": 1000.0
+     }
+    },
+    {
+     "func": "compare_export",
+     "file": "../../tools/hpf_export.py",
+     "line": 139,
+     "source": "ts, tq, categories, precision = numeric_tokens(time_tokens)",
+     "changes": {
+      "ts": {
+       "type": "ndarray",
+       "shape": [
+        4
+       ],
+       "dtype": "float64",
+       "nan": 1,
+       "min": 0.0,
+       "max": 0.003,
+       "values": [
+        0.0,
+        NaN,
+        0.002,
+        0.003
+       ]
+      },
+      "tq": {
+       "type": "ndarray",
+       "shape": [
+        4
+       ],
+       "dtype": "float64",
+       "nan": 1,
+       "min": 1e-06,
+       "max": 1e-06,
+       "values": [
+        1e-06,
+        NaN,
+        1e-06,
+        1e-06
+       ]
+      },
+      "categories": [
+       "finite",
+       "blank",
+       "finite",
+       "finite"
+      ],
+      "precision": {
+       "1": 1,
+       "4": 2
+      }
+     }
+    },
+    {
+     "func": "compare_export",
+     "file": "../../tools/hpf_export.py",
+     "line": 140,
+     "source": "y, yq, _, _ = numeric_tokens(signal_tokens)",
+     "changes": {
+      "y": {
+       "type": "ndarray",
+       "shape": [
+        4
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": -2.0,
+       "max": 1.0,
+       "values": [
+        1.0,
+        0.0,
+        -2.0,
+        0.0
+       ]
+      },
+      "yq": {
+       "type": "ndarray",
+       "shape": [
+        4
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 0.01,
+       "max": 0.01,
+       "values": [
+        0.01,
+        0.01,
+        0.01,
+        0.01
+       ]
+      },
+      "_": {
+       "3": 2,
+       "1": 2
+      }
+     }
+    },
+    {
+     "func": "compare_export",
+     "file": "../../tools/hpf_export.py",
+     "line": 141,
+     "source": "n = min(len(ts), len(native))",
+     "changes": {
+      "n": 4
+     }
+    },
+    {
+     "func": "compare_export",
+     "file": "../../tools/hpf_export.py",
+     "line": 142,
+     "source": "rows = np.arange(n)",
+     "changes": {
+      "rows": {
+       "type": "ndarray",
+       "shape": [
+        4
+       ],
+       "dtype": "int32",
+       "nan": 0,
+       "min": 0.0,
+       "max": 3.0,
+       "values": [
+        0,
+        1,
+        2,
+        3
+       ]
+      }
+     }
+    },
+    {
+     "func": "compare_export",
+     "file": "../../tools/hpf_export.py",
+     "line": 143,
+     "source": "native = np.asarray(native, dtype=float)",
+     "changes": {
+      "native": {
+       "type": "ndarray",
+       "shape": [
+        4
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": -2.006,
+       "max": 1.0,
+       "values": [
+        1.0,
+        0.0,
+        -2.006,
+        0.0
+       ]
+      }
+     }
+    },
+    {
+     "func": "compare_export",
+     "file": "../../tools/hpf_export.py",
+     "line": 145,
+     "source": "nominal = rows/rate",
+     "changes": {
+      "nominal": {
+       "type": "ndarray",
+       "shape": [
+        4
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 0.0,
+       "max": 0.003,
+       "values": [
+        0.0,
+        0.001,
+        0.002,
+        0.003
+       ]
+      }
+     }
+    },
+    {
+     "func": "compare_export",
+     "file": "../../tools/hpf_export.py",
+     "line": 146,
+     "source": "finite = np.isfinite(ts[:n])",
+     "changes": {
+      "finite": {
+       "type": "ndarray",
+       "shape": [
+        4
+       ],
+       "dtype": "bool",
+       "nan": 0,
+       "min": 0.0,
+       "max": 1.0,
+       "values": [
+        true,
+        false,
+        true,
+        true
+       ]
+      }
+     }
+    },
+    {
+     "func": "compare_export",
+     "file": "../../tools/hpf_export.py",
+     "line": 147,
+     "source": "eps = 32*np.finfo(float).eps*np.maximum(1., np.abs(nominal))",
+     "changes": {
+      "eps": {
+       "type": "ndarray",
+       "shape": [
+        4
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 7.105427357601002e-15,
+       "max": 7.105427357601002e-15,
+       "values": [
+        7.105427357601002e-15,
+        7.105427357601002e-15,
+        7.105427357601002e-15,
+        7.105427357601002e-15
+       ]
+      }
+     }
+    },
+    {
+     "func": "compare_export",
+     "file": "../../tools/hpf_export.py",
+     "line": 148,
+     "source": "compatible = finite & (np.abs(ts[:n]-nominal) <= tq[:n]/2+eps)",
+     "changes": {
+      "compatible": {
+       "type": "ndarray",
+       "shape": [
+        4
+       ],
+       "dtype": "bool",
+       "nan": 0,
+       "min": 0.0,
+       "max": 1.0,
+       "values": [
+        true,
+        false,
+        true,
+        true
+       ]
+      }
+     }
+    },
+    {
+     "func": "compare_export",
+     "file": "../../tools/hpf_export.py",
+     "line": 149,
+     "source": "hypotheses = [('float64_division', nominal),",
+     "changes": {
+      "hypotheses": [
+       [
+        "float64_division",
+        {
+         "type": "ndarray",
+         "shape": [
+          4
+         ],
+         "dtype": "float64",
+         "nan": 0,
+         "min": 0.0,
+         "max": 0.003,
+         "values": [
+          0.0,
+          0.001,
+          0.002,
+          0.003
+         ]
+        }
+       ],
+       [
+        "float32_final_cast",
+        {
+         "type": "ndarray",
+         "shape": [
+          4
+         ],
+         "dtype": "float64",
+         "nan": 0,
+         "min": 0.0,
+         "max": 0.003000000026077032,
+         "values": [
+          0.0,
+          0.0010000000474974513,
+          0.0020000000949949026,
+          0.003000000026077032
+         ]
+        }
+       ],
+       [
+        "float32_step_multiply",
+        {
+         "type": "ndarray",
+         "shape": [
+          4
+         ],
+         "dtype": "float64",
+         "nan": 0,
+         "min": 0.0,
+         "max": 0.003000000026077032,
+         "values": [
+          0.0,
+          0.0010000000474974513,
+          0.0020000000949949026,
+          0.003000000026077032
+         ]
+        }
+       ],
+       [
+        "float32_division",
+        {
+         "type": "ndarray",
+         "shape": [
+          4
+         ],
+         "dtype": "float64",
+         "nan": 0,
+         "min": 0.0,
+         "max": 0.003000000026077032,
+         "values": [
+          0.0,
+          0.0010000000474974513,
+          0.0020000000949949026,
+          0.003000000026077032
+         ]
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "func": "compare_export",
+     "file": "../../tools/hpf_export.py",
+     "line": 153,
+     "source": "hypothesis_results = []",
+     "changes": {
+      "hypothesis_results": []
+     }
+    },
+    {
+     "func": "compare_export",
+     "file": "../../tools/hpf_export.py",
+     "line": 154,
+     "source": "for name, predicted in hypotheses:",
+     "changes": {
+      "name": "float64_division",
+      "predicted": {
+       "type": "ndarray",
+       "shape": [
+        4
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 0.0,
+       "max": 0.003,
+       "values": [
+        0.0,
+        0.001,
+        0.002,
+        0.003
+       ]
+      }
+     }
+    },
+    {
+     "func": "compare_export",
+     "file": "../../tools/hpf_export.py",
+     "line": 155,
+     "source": "bad = np.flatnonzero(finite & (np.abs(ts[:n]-predicted) > tq[:n]/2+eps))",
+     "changes": {
+      "bad": {
+       "type": "ndarray",
+       "shape": [
+        0
+       ],
+       "dtype": "int64",
+       "nan": 0,
+       "values": []
+      }
+     }
+    },
+    {
+     "func": "compare_export",
+     "file": "../../tools/hpf_export.py",
+     "line": 156,
+     "source": "hypothesis_results.append({'name': name, 'finite_rows_checked': int(np.count_nonzero(finite)),",
+     "changes": {
+      "hypothesis_results": [
+       {
+        "name": "float64_division",
+        "finite_rows_checked": 3,
+        "incompatible_count": 0,
+        "first_100_incompatible_rows": [],
+        "all_finite_compatible": true
+       }
+      ]
+     }
+    },
+    {
+     "func": "compare_export",
+     "file": "../../tools/hpf_export.py",
+     "line": 154,
+     "source": "for name, predicted in hypotheses:",
+     "changes": {
+      "name": "float32_final_cast",
+      "predicted": {
+       "type": "ndarray",
+       "shape": [
+        4
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 0.0,
+       "max": 0.003000000026077032,
+       "values": [
+        0.0,
+        0.0010000000474974513,
+        0.0020000000949949026,
+        0.003000000026077032
+       ]
+      }
+     }
+    },
+    {
+     "func": "compare_export",
+     "file": "../../tools/hpf_export.py",
+     "line": 156,
+     "source": "hypothesis_results.append({'name': name, 'finite_rows_checked': int(np.count_nonzero(finite)),",
+     "changes": {
+      "hypothesis_results": [
+       {
+        "name": "float64_division",
+        "finite_rows_checked": 3,
+        "incompatible_count": 0,
+        "first_100_incompatible_rows": [],
+        "all_finite_compatible": true
+       },
+       {
+        "name": "float32_final_cast",
+        "finite_rows_checked": 3,
+        "incompatible_count": 0,
+        "first_100_incompatible_rows": [],
+        "all_finite_compatible": true
+       }
+      ]
+     }
+    },
+    {
+     "func": "compare_export",
+     "file": "../../tools/hpf_export.py",
+     "line": 154,
+     "source": "for name, predicted in hypotheses:",
+     "changes": {
+      "name": "float32_step_multiply"
+     }
+    },
+    {
+     "func": "compare_export",
+     "file": "../../tools/hpf_export.py",
+     "line": 156,
+     "source": "hypothesis_results.append({'name': name, 'finite_rows_checked': int(np.count_nonzero(finite)),",
+     "changes": {
+      "hypothesis_results": [
+       {
+        "name": "float64_division",
+        "finite_rows_checked": 3,
+        "incompatible_count": 0,
+        "first_100_incompatible_rows": [],
+        "all_finite_compatible": true
+       },
+       {
+        "name": "float32_final_cast",
+        "finite_rows_checked": 3,
+        "incompatible_count": 0,
+        "first_100_incompatible_rows": [],
+        "all_finite_compatible": true
+       },
+       {
+        "name": "float32_step_multiply",
+        "finite_rows_checked": 3,
+        "incompatible_count": 0,
+        "first_100_incompatible_rows": [],
+        "all_finite_compatible": true
+       }
+      ]
+     }
+    },
+    {
+     "func": "compare_export",
+     "file": "../../tools/hpf_export.py",
+     "line": 154,
+     "source": "for name, predicted in hypotheses:",
+     "changes": {
+      "name": "float32_division"
+     }
+    },
+    {
+     "func": "compare_export",
+     "file": "../../tools/hpf_export.py",
+     "line": 156,
+     "source": "hypothesis_results.append({'name': name, 'finite_rows_checked': int(np.count_nonzero(finite)),",
+     "changes": {
+      "hypothesis_results": [
+       {
+        "name": "float64_division",
+        "finite_rows_checked": 3,
+        "incompatible_count": 0,
+        "first_100_incompatible_rows": [],
+        "all_finite_compatible": true
+       },
+       {
+        "name": "float32_final_cast",
+        "finite_rows_checked": 3,
+        "incompatible_count": 0,
+        "first_100_incompatible_rows": [],
+        "all_finite_compatible": true
+       },
+       {
+        "name": "float32_step_multiply",
+        "finite_rows_checked": 3,
+        "incompatible_count": 0,
+        "first_100_incompatible_rows": [],
+        "all_finite_compatible": true
+       },
+       {
+        "name": "float32_division",
+        "finite_rows_checked": 3,
+        "incompatible_count": 0,
+        "first_100_incompatible_rows": [],
+        "all_finite_compatible": true
+       }
+      ]
+     }
+    },
+    {
+     "func": "compare_export",
+     "file": "../../tools/hpf_export.py",
+     "line": 159,
+     "source": "finite_pair = np.isfinite(native[:n]) & np.isfinite(y[:n])",
+     "changes": {
+      "finite_pair": {
+       "type": "ndarray",
+       "shape": [
+        4
+       ],
+       "dtype": "bool",
+       "nan": 0,
+       "min": 1.0,
+       "max": 1.0,
+       "values": [
+        true,
+        true,
+        true,
+        true
+       ]
+      }
+     }
+    },
+    {
+     "func": "compare_export",
+     "file": "../../tools/hpf_export.py",
+     "line": 160,
+     "source": "signal_eps = 32*np.finfo(float).eps*np.maximum(1., np.abs(native[:n]))",
+     "changes": {
+      "signal_eps": {
+       "type": "ndarray",
+       "shape": [
+        4
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 7.105427357601002e-15,
+       "max": 1.4253487279347608e-14,
+       "values": [
+        7.105427357601002e-15,
+        7.105427357601002e-15,
+        1.4253487279347608e-14,
+        7.105427357601002e-15
+       ]
+      }
+     }
+    },
+    {
+     "func": "compare_export",
+     "file": "../../tools/hpf_export.py",
+     "line": 161,
+     "source": "signal_match = finite_pair & (np.abs(y[:n]-native[:n]) <= yq[:n]/2+signal_eps)",
+     "changes": {
+      "signal_match": {
+       "type": "ndarray",
+       "shape": [
+        4
+       ],
+       "dtype": "bool",
+       "nan": 0,
+       "min": 0.0,
+       "max": 1.0,
+       "values": [
+        true,
+        true,
+        false,
+        true
+       ]
+      }
+     }
+    },
+    {
+     "func": "compare_export",
+     "file": "../../tools/hpf_export.py",
+     "line": 162,
+     "source": "both_nonfinite = (~np.isfinite(native[:n])) & (~np.isfinite(y[:n]))",
+     "changes": {
+      "both_nonfinite": {
+       "type": "ndarray",
+       "shape": [
+        4
+       ],
+       "dtype": "bool",
+       "nan": 0,
+       "min": 0.0,
+       "max": 0.0,
+       "values": [
+        false,
+        false,
+        false,
+        false
+       ]
+      }
+     }
+    },
+    {
+     "func": "compare_export",
+     "file": "../../tools/hpf_export.py",
+     "line": 163,
+     "source": "missing = np.flatnonzero(~np.isfinite(ts))",
+     "changes": {
+      "missing": {
+       "type": "ndarray",
+       "shape": [
+        1
+       ],
+       "dtype": "int64",
+       "nan": 0,
+       "min": 1.0,
+       "max": 1.0,
+       "values": [
+        1
+       ]
+      }
+     }
+    },
+    {
+     "func": "compare_export",
+     "file": "../../tools/hpf_export.py",
+     "line": 164,
+     "source": "runs = []",
+     "changes": {
+      "runs": []
+     }
+    },
+    {
+     "func": "compare_export",
+     "file": "../../tools/hpf_export.py",
+     "line": 165,
+     "source": "for chunk in np.split(missing, np.flatnonzero(np.diff(missing) != 1)+1):",
+     "changes": {
+      "chunk": {
+       "type": "ndarray",
+       "shape": [
+        1
+       ],
+       "dtype": "int64",
+       "nan": 0,
+       "min": 1.0,
+       "max": 1.0,
+       "values": [
+        1
+       ]
+      }
+     }
+    },
+    {
+     "func": "compare_export",
+     "file": "../../tools/hpf_export.py",
+     "line": 168,
+     "source": "a, b = int(chunk[0]), int(chunk[-1])+1",
+     "changes": {
+      "a": 1,
+      "b": 2
+     }
+    },
+    {
+     "func": "compare_export",
+     "file": "../../tools/hpf_export.py",
+     "line": 169,
+     "source": "runs.append({'rows': [a, b], 'position': 'leading' if a == 0 else ('trailing' if b == len(ts) else 'internal'),",
+     "changes": {
+      "runs": [
+       {
+        "rows": [
+         1,
+         2
+        ],
+        "position": "internal",
+        "literal_counts": {
+         "": 1
+        },
+        "native_finite_samples": 1,
+        "native_zero_samples": 1,
+        "csv_zero_signal_samples": 1,
+        "csv_finite_signal_samples": 1
+       }
+      ]
+     }
+    },
+    {
+     "func": "compare_export",
+     "file": "../../tools/hpf_export.py",
+     "line": 175,
+     "source": "first = np.flatnonzero(np.isfinite(ts))",
+     "changes": {
+      "first": {
+       "type": "ndarray",
+       "shape": [
+        3
+       ],
+       "dtype": "int64",
+       "nan": 0,
+       "min": 0.0,
+       "max": 3.0,
+       "values": [
+        0,
+        2,
+        3
+       ]
+      }
+     }
+    },
+    {
+     "func": "compare_export",
+     "file": "../../tools/hpf_export.py",
+     "line": 176,
+     "source": "return",
+     "changes": {
+      "<return>": {
+       "type": "dict",
+       "repr": "{'csv_rows': 4, 'native_samples': 4, 'counts_equal': True, 'first_valid_row': 0, 'first_valid_time_s': 0.0, 'native_nominal_rate_hz': 1000.0, 'time_hypothesis': 'original CSV row / HPF PerChannelSa..."
+      }
+     }
+    }
+   ]
+  },
+  {
+   "name": "preserved_nonzero_first_time",
+   "steps": [
+    {
+     "func": "compare_export",
+     "file": "../../tools/hpf_export.py",
+     "line": 136,
+     "source": "def compare_export(time_tokens, signal_tokens, native, rate):",
+     "changes": {
+      "time_tokens": [
+       "0.100000",
+       "0.101000",
+       "0.102000"
+      ],
+      "signal_tokens": [
+       "0",
+       "0",
+       "0"
+      ],
+      "native": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "rate": 1000.0
+     }
+    },
+    {
+     "func": "compare_export",
+     "file": "../../tools/hpf_export.py",
+     "line": 139,
+     "source": "ts, tq, categories, precision = numeric_tokens(time_tokens)",
+     "changes": {
+      "ts": {
+       "type": "ndarray",
+       "shape": [
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 0.1,
+       "max": 0.102,
+       "values": [
+        0.1,
+        0.101,
+        0.102
+       ]
+      },
+      "tq": {
+       "type": "ndarray",
+       "shape": [
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 1e-06,
+       "max": 1e-06,
+       "values": [
+        1e-06,
+        1e-06,
+        1e-06
+       ]
+      },
+      "categories": [
+       "finite",
+       "finite",
+       "finite"
+      ],
+      "precision": {
+       "6": 3
+      }
+     }
+    },
+    {
+     "func": "compare_export",
+     "file": "../../tools/hpf_export.py",
+     "line": 140,
+     "source": "y, yq, _, _ = numeric_tokens(signal_tokens)",
+     "changes": {
+      "y": {
+       "type": "ndarray",
+       "shape": [
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 0.0,
+       "max": 0.0,
+       "values": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      "yq": {
+       "type": "ndarray",
+       "shape": [
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 1.0,
+       "max": 1.0,
+       "values": [
+        1.0,
+        1.0,
+        1.0
+       ]
+      },
+      "_": {
+       "1": 3
+      }
+     }
+    },
+    {
+     "func": "compare_export",
+     "file": "../../tools/hpf_export.py",
+     "line": 141,
+     "source": "n = min(len(ts), len(native))",
+     "changes": {
+      "n": 3
+     }
+    },
+    {
+     "func": "compare_export",
+     "file": "../../tools/hpf_export.py",
+     "line": 142,
+     "source": "rows = np.arange(n)",
+     "changes": {
+      "rows": {
+       "type": "ndarray",
+       "shape": [
+        3
+       ],
+       "dtype": "int32",
+       "nan": 0,
+       "min": 0.0,
+       "max": 2.0,
+       "values": [
+        0,
+        1,
+        2
+       ]
+      }
+     }
+    },
+    {
+     "func": "compare_export",
+     "file": "../../tools/hpf_export.py",
+     "line": 143,
+     "source": "native = np.asarray(native, dtype=float)",
+     "changes": {
+      "native": {
+       "type": "ndarray",
+       "shape": [
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 0.0,
+       "max": 0.0,
+       "values": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      }
+     }
+    },
+    {
+     "func": "compare_export",
+     "file": "../../tools/hpf_export.py",
+     "line": 145,
+     "source": "nominal = rows/rate",
+     "changes": {
+      "nominal": {
+       "type": "ndarray",
+       "shape": [
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 0.0,
+       "max": 0.002,
+       "values": [
+        0.0,
+        0.001,
+        0.002
+       ]
+      }
+     }
+    },
+    {
+     "func": "compare_export",
+     "file": "../../tools/hpf_export.py",
+     "line": 146,
+     "source": "finite = np.isfinite(ts[:n])",
+     "changes": {
+      "finite": {
+       "type": "ndarray",
+       "shape": [
+        3
+       ],
+       "dtype": "bool",
+       "nan": 0,
+       "min": 1.0,
+       "max": 1.0,
+       "values": [
+        true,
+        true,
+        true
+       ]
+      }
+     }
+    },
+    {
+     "func": "compare_export",
+     "file": "../../tools/hpf_export.py",
+     "line": 147,
+     "source": "eps = 32*np.finfo(float).eps*np.maximum(1., np.abs(nominal))",
+     "changes": {
+      "eps": {
+       "type": "ndarray",
+       "shape": [
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 7.105427357601002e-15,
+       "max": 7.105427357601002e-15,
+       "values": [
+        7.105427357601002e-15,
+        7.105427357601002e-15,
+        7.105427357601002e-15
+       ]
+      }
+     }
+    },
+    {
+     "func": "compare_export",
+     "file": "../../tools/hpf_export.py",
+     "line": 148,
+     "source": "compatible = finite & (np.abs(ts[:n]-nominal) <= tq[:n]/2+eps)",
+     "changes": {
+      "compatible": {
+       "type": "ndarray",
+       "shape": [
+        3
+       ],
+       "dtype": "bool",
+       "nan": 0,
+       "min": 0.0,
+       "max": 0.0,
+       "values": [
+        false,
+        false,
+        false
+       ]
+      }
+     }
+    },
+    {
+     "func": "compare_export",
+     "file": "../../tools/hpf_export.py",
+     "line": 149,
+     "source": "hypotheses = [('float64_division', nominal),",
+     "changes": {
+      "hypotheses": [
+       [
+        "float64_division",
+        {
+         "type": "ndarray",
+         "shape": [
+          3
+         ],
+         "dtype": "float64",
+         "nan": 0,
+         "min": 0.0,
+         "max": 0.002,
+         "values": [
+          0.0,
+          0.001,
+          0.002
+         ]
+        }
+       ],
+       [
+        "float32_final_cast",
+        {
+         "type": "ndarray",
+         "shape": [
+          3
+         ],
+         "dtype": "float64",
+         "nan": 0,
+         "min": 0.0,
+         "max": 0.0020000000949949026,
+         "values": [
+          0.0,
+          0.0010000000474974513,
+          0.0020000000949949026
+         ]
+        }
+       ],
+       [
+        "float32_step_multiply",
+        {
+         "type": "ndarray",
+         "shape": [
+          3
+         ],
+         "dtype": "float64",
+         "nan": 0,
+         "min": 0.0,
+         "max": 0.0020000000949949026,
+         "values": [
+          0.0,
+          0.0010000000474974513,
+          0.0020000000949949026
+         ]
+        }
+       ],
+       [
+        "float32_division",
+        {
+         "type": "ndarray",
+         "shape": [
+          3
+         ],
+         "dtype": "float64",
+         "nan": 0,
+         "min": 0.0,
+         "max": 0.0020000000949949026,
+         "values": [
+          0.0,
+          0.0010000000474974513,
+          0.0020000000949949026
+         ]
+        }
+       ]
+      ]
+     }
+    },
+    {
+     "func": "compare_export",
+     "file": "../../tools/hpf_export.py",
+     "line": 153,
+     "source": "hypothesis_results = []",
+     "changes": {
+      "hypothesis_results": []
+     }
+    },
+    {
+     "func": "compare_export",
+     "file": "../../tools/hpf_export.py",
+     "line": 154,
+     "source": "for name, predicted in hypotheses:",
+     "changes": {
+      "name": "float64_division",
+      "predicted": {
+       "type": "ndarray",
+       "shape": [
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 0.0,
+       "max": 0.002,
+       "values": [
+        0.0,
+        0.001,
+        0.002
+       ]
+      }
+     }
+    },
+    {
+     "func": "compare_export",
+     "file": "../../tools/hpf_export.py",
+     "line": 155,
+     "source": "bad = np.flatnonzero(finite & (np.abs(ts[:n]-predicted) > tq[:n]/2+eps))",
+     "changes": {
+      "bad": {
+       "type": "ndarray",
+       "shape": [
+        3
+       ],
+       "dtype": "int64",
+       "nan": 0,
+       "min": 0.0,
+       "max": 2.0,
+       "values": [
+        0,
+        1,
+        2
+       ]
+      }
+     }
+    },
+    {
+     "func": "compare_export",
+     "file": "../../tools/hpf_export.py",
+     "line": 156,
+     "source": "hypothesis_results.append({'name': name, 'finite_rows_checked': int(np.count_nonzero(finite)),",
+     "changes": {
+      "hypothesis_results": [
+       {
+        "name": "float64_division",
+        "finite_rows_checked": 3,
+        "incompatible_count": 3,
+        "first_100_incompatible_rows": [
+         0,
+         1,
+         2
+        ],
+        "all_finite_compatible": false
+       }
+      ]
+     }
+    },
+    {
+     "func": "compare_export",
+     "file": "../../tools/hpf_export.py",
+     "line": 154,
+     "source": "for name, predicted in hypotheses:",
+     "changes": {
+      "name": "float32_final_cast",
+      "predicted": {
+       "type": "ndarray",
+       "shape": [
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 0.0,
+       "max": 0.0020000000949949026,
+       "values": [
+        0.0,
+        0.0010000000474974513,
+        0.0020000000949949026
+       ]
+      }
+     }
+    },
+    {
+     "func": "compare_export",
+     "file": "../../tools/hpf_export.py",
+     "line": 156,
+     "source": "hypothesis_results.append({'name': name, 'finite_rows_checked': int(np.count_nonzero(finite)),",
+     "changes": {
+      "hypothesis_results": [
+       {
+        "name": "float64_division",
+        "finite_rows_checked": 3,
+        "incompatible_count": 3,
+        "first_100_incompatible_rows": [
+         0,
+         1,
+         2
+        ],
+        "all_finite_compatible": false
+       },
+       {
+        "name": "float32_final_cast",
+        "finite_rows_checked": 3,
+        "incompatible_count": 3,
+        "first_100_incompatible_rows": [
+         0,
+         1,
+         2
+        ],
+        "all_finite_compatible": false
+       }
+      ]
+     }
+    },
+    {
+     "func": "compare_export",
+     "file": "../../tools/hpf_export.py",
+     "line": 154,
+     "source": "for name, predicted in hypotheses:",
+     "changes": {
+      "name": "float32_step_multiply"
+     }
+    },
+    {
+     "func": "compare_export",
+     "file": "../../tools/hpf_export.py",
+     "line": 156,
+     "source": "hypothesis_results.append({'name': name, 'finite_rows_checked': int(np.count_nonzero(finite)),",
+     "changes": {
+      "hypothesis_results": [
+       {
+        "name": "float64_division",
+        "finite_rows_checked": 3,
+        "incompatible_count": 3,
+        "first_100_incompatible_rows": [
+         0,
+         1,
+         2
+        ],
+        "all_finite_compatible": false
+       },
+       {
+        "name": "float32_final_cast",
+        "finite_rows_checked": 3,
+        "incompatible_count": 3,
+        "first_100_incompatible_rows": [
+         0,
+         1,
+         2
+        ],
+        "all_finite_compatible": false
+       },
+       {
+        "name": "float32_step_multiply",
+        "finite_rows_checked": 3,
+        "incompatible_count": 3,
+        "first_100_incompatible_rows": [
+         0,
+         1,
+         2
+        ],
+        "all_finite_compatible": false
+       }
+      ]
+     }
+    },
+    {
+     "func": "compare_export",
+     "file": "../../tools/hpf_export.py",
+     "line": 154,
+     "source": "for name, predicted in hypotheses:",
+     "changes": {
+      "name": "float32_division"
+     }
+    },
+    {
+     "func": "compare_export",
+     "file": "../../tools/hpf_export.py",
+     "line": 156,
+     "source": "hypothesis_results.append({'name': name, 'finite_rows_checked': int(np.count_nonzero(finite)),",
+     "changes": {
+      "hypothesis_results": [
+       {
+        "name": "float64_division",
+        "finite_rows_checked": 3,
+        "incompatible_count": 3,
+        "first_100_incompatible_rows": [
+         0,
+         1,
+         2
+        ],
+        "all_finite_compatible": false
+       },
+       {
+        "name": "float32_final_cast",
+        "finite_rows_checked": 3,
+        "incompatible_count": 3,
+        "first_100_incompatible_rows": [
+         0,
+         1,
+         2
+        ],
+        "all_finite_compatible": false
+       },
+       {
+        "name": "float32_step_multiply",
+        "finite_rows_checked": 3,
+        "incompatible_count": 3,
+        "first_100_incompatible_rows": [
+         0,
+         1,
+         2
+        ],
+        "all_finite_compatible": false
+       },
+       {
+        "name": "float32_division",
+        "finite_rows_checked": 3,
+        "incompatible_count": 3,
+        "first_100_incompatible_rows": [
+         0,
+         1,
+         2
+        ],
+        "all_finite_compatible": false
+       }
+      ]
+     }
+    },
+    {
+     "func": "compare_export",
+     "file": "../../tools/hpf_export.py",
+     "line": 159,
+     "source": "finite_pair = np.isfinite(native[:n]) & np.isfinite(y[:n])",
+     "changes": {
+      "finite_pair": {
+       "type": "ndarray",
+       "shape": [
+        3
+       ],
+       "dtype": "bool",
+       "nan": 0,
+       "min": 1.0,
+       "max": 1.0,
+       "values": [
+        true,
+        true,
+        true
+       ]
+      }
+     }
+    },
+    {
+     "func": "compare_export",
+     "file": "../../tools/hpf_export.py",
+     "line": 160,
+     "source": "signal_eps = 32*np.finfo(float).eps*np.maximum(1., np.abs(native[:n]))",
+     "changes": {
+      "signal_eps": {
+       "type": "ndarray",
+       "shape": [
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 7.105427357601002e-15,
+       "max": 7.105427357601002e-15,
+       "values": [
+        7.105427357601002e-15,
+        7.105427357601002e-15,
+        7.105427357601002e-15
+       ]
+      }
+     }
+    },
+    {
+     "func": "compare_export",
+     "file": "../../tools/hpf_export.py",
+     "line": 161,
+     "source": "signal_match = finite_pair & (np.abs(y[:n]-native[:n]) <= yq[:n]/2+signal_eps)",
+     "changes": {
+      "signal_match": {
+       "type": "ndarray",
+       "shape": [
+        3
+       ],
+       "dtype": "bool",
+       "nan": 0,
+       "min": 1.0,
+       "max": 1.0,
+       "values": [
+        true,
+        true,
+        true
+       ]
+      }
+     }
+    },
+    {
+     "func": "compare_export",
+     "file": "../../tools/hpf_export.py",
+     "line": 162,
+     "source": "both_nonfinite = (~np.isfinite(native[:n])) & (~np.isfinite(y[:n]))",
+     "changes": {
+      "both_nonfinite": {
+       "type": "ndarray",
+       "shape": [
+        3
+       ],
+       "dtype": "bool",
+       "nan": 0,
+       "min": 0.0,
+       "max": 0.0,
+       "values": [
+        false,
+        false,
+        false
+       ]
+      }
+     }
+    },
+    {
+     "func": "compare_export",
+     "file": "../../tools/hpf_export.py",
+     "line": 163,
+     "source": "missing = np.flatnonzero(~np.isfinite(ts))",
+     "changes": {
+      "missing": {
+       "type": "ndarray",
+       "shape": [
+        0
+       ],
+       "dtype": "int64",
+       "nan": 0,
+       "values": []
+      }
+     }
+    },
+    {
+     "func": "compare_export",
+     "file": "../../tools/hpf_export.py",
+     "line": 164,
+     "source": "runs = []",
+     "changes": {
+      "runs": []
+     }
+    },
+    {
+     "func": "compare_export",
+     "file": "../../tools/hpf_export.py",
+     "line": 165,
+     "source": "for chunk in np.split(missing, np.flatnonzero(np.diff(missing) != 1)+1):",
+     "changes": {
+      "chunk": {
+       "type": "ndarray",
+       "shape": [
+        0
+       ],
+       "dtype": "int64",
+       "nan": 0,
+       "values": []
+      }
+     }
+    },
+    {
+     "func": "compare_export",
+     "file": "../../tools/hpf_export.py",
+     "line": 175,
+     "source": "first = np.flatnonzero(np.isfinite(ts))",
+     "changes": {
+      "first": {
+       "type": "ndarray",
+       "shape": [
+        3
+       ],
+       "dtype": "int64",
+       "nan": 0,
+       "min": 0.0,
+       "max": 2.0,
+       "values": [
+        0,
+        1,
+        2
+       ]
+      }
+     }
+    },
+    {
+     "func": "compare_export",
+     "file": "../../tools/hpf_export.py",
+     "line": 176,
+     "source": "return",
+     "changes": {
+      "<return>": {
+       "type": "dict",
+       "repr": "{'csv_rows': 3, 'native_samples': 3, 'counts_equal': True, 'first_valid_row': 0, 'first_valid_time_s': 0.1, 'native_nominal_rate_hz': 1000.0, 'time_hypothesis': 'original CSV row / HPF PerChannelSa..."
+      }
+     }
+    }
+   ]
+  }
+ ]
+}
