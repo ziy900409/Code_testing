@@ -1,0 +1,4 @@
+# Inventory only. Historical scientific-analysis dependencies are not locked yet.
+openpyxl==3.1.5
+# Optional: read one C3D header per acquisition directory with --sample-headers.
+# Verified with ezc3d==1.7.0; not required for inventory/workbook checks.
