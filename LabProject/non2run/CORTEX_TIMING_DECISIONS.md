@@ -67,3 +67,15 @@ S = (start - 1) / fm
 HPF StartTrigger／StopTrigger、C3D ANALOG 字段與 CAP 來源鏈已取得；ANB payload 未解碼，沒有據此改變偵測門檻或持續時間。
 研究者不確定軟體版本及 trigger 設備／接線／設定。設定搜尋僅限新報告明列範圍；方法適用性、缺失處理、延遲／漂移與正式窗保持未決。
 新工具與驗收見 `verification/clock_export`；既有同步入口、共用時間函式及原科學驅動程式未改。
+
+## Native 來源追查補充（不改同步計算）
+
+同一 selection 的原始 payload 與 reader 完整位元一致；原 descriptor 與 sample index 連續，異常區段的直接 byte offset／hex 與 CSV 原始實體列已保存。
+因此可排除本次 reader 自行補零或壓縮索引造成已定位儲存零值；不能由此排除採集軟體佔位或實際硬體掉點。
+內部空白段與 HPF data block 邊界關係分列；有效時間下也存在儲存零值，不能由 zero 分類缺失或判定錄製結束。
+CAP 引用的 CAL 原文取得 analog 與採集相關字段、writer 字串；它們是可核對的現存檔案證據，尚非當年凍結設定或接線證據。
+CAL 格式版本、CAL writer、目前安裝軟體版本及當年 HPF/CSV exporter 版本不混用；TriggerOn 原字段不能代替 analog 偵測參數。
+目前官方工具啟動未取得可用匯出介面，沒有官方重新匯出可比較；失敗原因未知。HPF index/event 及 ANB payload 語意仍未驗證。
+現行證據：研究資料根目錄 `6.Reproducibility/native_origin_20261130_02/` 的 REPORT、SUPPLEMENT、cortex_settings_evidence 與 FINAL_HASHES。
+本次沒有改 start-1、analog 相對 index/fs 或 t_EMG=t_C3D-T；不重扣 first_frame，不改正式窗、重取樣或目標頻率。
+trigger 實際接線、極性、門檻、持續時間、多事件規則、延遲與漂移保持未決；新檔案證據沒有新增方法核可。

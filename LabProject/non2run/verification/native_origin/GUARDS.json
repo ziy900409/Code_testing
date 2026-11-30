@@ -1,0 +1,11 @@
+{
+  "utf8_strict": true,
+  "selected_identifiers_absent_from_changed_files": true,
+  "changed_files_under_non2run_only": true,
+  "no_real_data_artifact_extensions": true,
+  "source_hashes_current": true,
+  "final_research_seal_verified": true,
+  "old_units_and_evidence_unchanged": true,
+  "official_reexport_explicitly_not_executed": true,
+  "scope": "Automated selected-name and artifact checks; not a proof against every possible numeric disclosure. Code/docs independently keep real computed values in data root."
+}

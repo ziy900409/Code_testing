@@ -1,0 +1,133 @@
+{
+ "targets": [
+  "native_origin:locate_sample"
+ ],
+ "inputs": "LabProject/non2run/verification/native_origin/inputs.py",
+ "cases": [
+  {
+   "name": "second_block_original_index",
+   "steps": [
+    {
+     "func": "locate_sample",
+     "file": "../../tools/native_origin.py",
+     "line": 98,
+     "source": "def locate_sample(spans, row):",
+     "changes": {
+      "spans": [
+       {
+        "start": 0,
+        "stop": 2,
+        "payload_offset": 96,
+        "chunk_offset": 0,
+        "descriptor_offset": 40
+       },
+       {
+        "start": 2,
+        "stop": 5,
+        "payload_offset": 512,
+        "chunk_offset": 400,
+        "descriptor_offset": 440
+       }
+      ],
+      "row": 3
+     }
+    },
+    {
+     "func": "locate_sample",
+     "file": "../../tools/native_origin.py",
+     "line": 101,
+     "source": "matches = [s for s in spans if s['start'] <= row < s['stop']]",
+     "changes": {
+      "s": {
+       "start": 0,
+       "stop": 2,
+       "payload_offset": 96,
+       "chunk_offset": 0,
+       "descriptor_offset": 40
+      }
+     }
+    },
+    {
+     "func": "locate_sample",
+     "file": "../../tools/native_origin.py",
+     "line": 101,
+     "source": "matches = [s for s in spans if s['start'] <= row < s['stop']]",
+     "changes": {
+      "s": {
+       "start": 2,
+       "stop": 5,
+       "payload_offset": 512,
+       "chunk_offset": 400,
+       "descriptor_offset": 440
+      }
+     }
+    },
+    {
+     "func": "locate_sample",
+     "file": "../../tools/native_origin.py",
+     "line": 101,
+     "source": "matches = [s for s in spans if s['start'] <= row < s['stop']]",
+     "changes": {
+      "matches": [
+       {
+        "start": 2,
+        "stop": 5,
+        "payload_offset": 512,
+        "chunk_offset": 400,
+        "descriptor_offset": 440
+       }
+      ]
+     }
+    },
+    {
+     "func": "locate_sample",
+     "file": "../../tools/native_origin.py",
+     "line": 104,
+     "source": "span = matches[0]",
+     "changes": {
+      "span": {
+       "start": 2,
+       "stop": 5,
+       "payload_offset": 512,
+       "chunk_offset": 400,
+       "descriptor_offset": 440
+      }
+     }
+    },
+    {
+     "func": "locate_sample",
+     "file": "../../tools/native_origin.py",
+     "line": 105,
+     "source": "local = row-span['start']",
+     "changes": {
+      "local": 1
+     }
+    },
+    {
+     "func": "locate_sample",
+     "file": "../../tools/native_origin.py",
+     "line": 106,
+     "source": "offset = span['payload_offset']+4*local",
+     "changes": {
+      "offset": 516
+     }
+    },
+    {
+     "func": "locate_sample",
+     "file": "../../tools/native_origin.py",
+     "line": 107,
+     "source": "return",
+     "changes": {
+      "<return>": {
+       "sample_index": 3,
+       "local_index": 1,
+       "byte_offset": 516,
+       "chunk_offset": 400,
+       "descriptor_offset": 440
+      }
+     }
+    }
+   ]
+  }
+ ]
+}

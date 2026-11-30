@@ -1,0 +1,310 @@
+{
+  "baseline": {
+    "name": "M0",
+    "repo": {
+      "run": 59,
+      "failures": [],
+      "errors": [],
+      "skipped": 1,
+      "exit_code": 0
+    },
+    "known_answers": {
+      "run": 3,
+      "failures": [],
+      "errors": [],
+      "skipped": 0,
+      "exit_code": 0
+    }
+  },
+  "mutants": [
+    {
+      "name": "ignore_DataIndex",
+      "repo": {
+        "run": 59,
+        "failures": [
+          "test_native_origin.NativeOriginTests.test_independent_addresses_permuted_indices_and_block_transition",
+          "test_native_origin.NativeOriginTests.test_unequal_channel_storage_and_empty_payload"
+        ],
+        "errors": [
+          "test_native_origin.NativeOriginTests.test_audit_preserves_bits_missing_runs_support_and_source_lines",
+          "test_native_origin.NativeOriginTests.test_missing_run_crosses_block_and_native_storage_end",
+          "test_native_origin.NativeOriginTests.test_repeated_time_headers_are_positional_and_duplicate_signal_rejected"
+        ],
+        "skipped": 1,
+        "exit_code": 1
+      },
+      "known_answers": {
+        "run": 3,
+        "failures": [
+          "<run_path>.KnownAnswerChecks.test_descriptor_answer"
+        ],
+        "errors": [],
+        "skipped": 0,
+        "exit_code": 1
+      }
+    },
+    {
+      "name": "fixed_payload_offset",
+      "repo": {
+        "run": 59,
+        "failures": [
+          "test_native_origin.NativeOriginTests.test_independent_addresses_permuted_indices_and_block_transition"
+        ],
+        "errors": [
+          "test_native_origin.NativeOriginTests.test_audit_preserves_bits_missing_runs_support_and_source_lines",
+          "test_native_origin.NativeOriginTests.test_missing_run_crosses_block_and_native_storage_end",
+          "test_native_origin.NativeOriginTests.test_repeated_time_headers_are_positional_and_duplicate_signal_rejected"
+        ],
+        "skipped": 1,
+        "exit_code": 1
+      },
+      "known_answers": {
+        "run": 3,
+        "failures": [
+          "<run_path>.KnownAnswerChecks.test_descriptor_answer"
+        ],
+        "errors": [],
+        "skipped": 0,
+        "exit_code": 1
+      }
+    },
+    {
+      "name": "ignore_start_guard",
+      "repo": {
+        "run": 59,
+        "failures": [
+          "test_native_origin.NativeOriginTests.test_gaps_overlap_and_descriptor_corruption_rejected"
+        ],
+        "errors": [],
+        "skipped": 1,
+        "exit_code": 1
+      },
+      "known_answers": {
+        "run": 3,
+        "failures": [],
+        "errors": [],
+        "skipped": 0,
+        "exit_code": 0
+      }
+    },
+    {
+      "name": "compressed_local_index",
+      "repo": {
+        "run": 59,
+        "failures": [
+          "test_native_origin.NativeOriginTests.test_independent_addresses_permuted_indices_and_block_transition"
+        ],
+        "errors": [
+          "test_native_origin.NativeOriginTests.test_audit_preserves_bits_missing_runs_support_and_source_lines",
+          "test_native_origin.NativeOriginTests.test_missing_run_crosses_block_and_native_storage_end"
+        ],
+        "skipped": 1,
+        "exit_code": 1
+      },
+      "known_answers": {
+        "run": 3,
+        "failures": [
+          "<run_path>.KnownAnswerChecks.test_hand_calculated_address"
+        ],
+        "errors": [],
+        "skipped": 0,
+        "exit_code": 1
+      }
+    },
+    {
+      "name": "double_byte_stride",
+      "repo": {
+        "run": 59,
+        "failures": [
+          "test_native_origin.NativeOriginTests.test_independent_addresses_permuted_indices_and_block_transition"
+        ],
+        "errors": [
+          "test_native_origin.NativeOriginTests.test_audit_preserves_bits_missing_runs_support_and_source_lines",
+          "test_native_origin.NativeOriginTests.test_missing_run_crosses_block_and_native_storage_end"
+        ],
+        "skipped": 1,
+        "exit_code": 1
+      },
+      "known_answers": {
+        "run": 3,
+        "failures": [
+          "<run_path>.KnownAnswerChecks.test_hand_calculated_address"
+        ],
+        "errors": [],
+        "skipped": 0,
+        "exit_code": 1
+      }
+    },
+    {
+      "name": "lose_negative_zero",
+      "repo": {
+        "run": 59,
+        "failures": [
+          "test_native_origin.NativeOriginTests.test_audit_preserves_bits_missing_runs_support_and_source_lines"
+        ],
+        "errors": [],
+        "skipped": 1,
+        "exit_code": 1
+      },
+      "known_answers": {
+        "run": 3,
+        "failures": [],
+        "errors": [],
+        "skipped": 0,
+        "exit_code": 0
+      }
+    },
+    {
+      "name": "trim_native_tail",
+      "repo": {
+        "run": 59,
+        "failures": [
+          "test_native_origin.NativeOriginTests.test_audit_preserves_bits_missing_runs_support_and_source_lines",
+          "test_native_origin.NativeOriginTests.test_missing_run_crosses_block_and_native_storage_end"
+        ],
+        "errors": [],
+        "skipped": 1,
+        "exit_code": 1
+      },
+      "known_answers": {
+        "run": 3,
+        "failures": [],
+        "errors": [],
+        "skipped": 0,
+        "exit_code": 0
+      }
+    },
+    {
+      "name": "blank_becomes_finite",
+      "repo": {
+        "run": 59,
+        "failures": [
+          "test_native_origin.NativeOriginTests.test_audit_preserves_bits_missing_runs_support_and_source_lines",
+          "test_native_origin.NativeOriginTests.test_token_categories_do_not_conflate_zero_and_blank"
+        ],
+        "errors": [
+          "test_native_origin.NativeOriginTests.test_missing_run_crosses_block_and_native_storage_end"
+        ],
+        "skipped": 1,
+        "exit_code": 1
+      },
+      "known_answers": {
+        "run": 3,
+        "failures": [
+          "<run_path>.KnownAnswerChecks.test_zero_is_finite_and_blank_is_missing"
+        ],
+        "errors": [],
+        "skipped": 0,
+        "exit_code": 1
+      }
+    },
+    {
+      "name": "compress_missing_rows",
+      "repo": {
+        "run": 59,
+        "failures": [
+          "test_native_origin.NativeOriginTests.test_audit_preserves_bits_missing_runs_support_and_source_lines"
+        ],
+        "errors": [
+          "test_native_origin.NativeOriginTests.test_missing_run_crosses_block_and_native_storage_end"
+        ],
+        "skipped": 1,
+        "exit_code": 1
+      },
+      "known_answers": {
+        "run": 3,
+        "failures": [],
+        "errors": [],
+        "skipped": 0,
+        "exit_code": 0
+      }
+    },
+    {
+      "name": "wrong_csv_line",
+      "repo": {
+        "run": 59,
+        "failures": [
+          "test_native_origin.NativeOriginTests.test_audit_preserves_bits_missing_runs_support_and_source_lines"
+        ],
+        "errors": [],
+        "skipped": 1,
+        "exit_code": 1
+      },
+      "known_answers": {
+        "run": 3,
+        "failures": [],
+        "errors": [],
+        "skipped": 0,
+        "exit_code": 0
+      }
+    },
+    {
+      "name": "skip_extent_guard",
+      "repo": {
+        "run": 59,
+        "failures": [
+          "test_native_origin.NativeOriginTests.test_gaps_overlap_and_descriptor_corruption_rejected (offset=20, length=8)",
+          "test_native_origin.NativeOriginTests.test_gaps_overlap_and_descriptor_corruption_rejected (offset=300, length=8)"
+        ],
+        "errors": [],
+        "skipped": 1,
+        "exit_code": 1
+      },
+      "known_answers": {
+        "run": 3,
+        "failures": [],
+        "errors": [],
+        "skipped": 0,
+        "exit_code": 0
+      }
+    },
+    {
+      "name": "wrong_block_intersection",
+      "repo": {
+        "run": 59,
+        "failures": [
+          "test_native_origin.NativeOriginTests.test_audit_preserves_bits_missing_runs_support_and_source_lines",
+          "test_native_origin.NativeOriginTests.test_missing_run_crosses_block_and_native_storage_end"
+        ],
+        "errors": [],
+        "skipped": 1,
+        "exit_code": 1
+      },
+      "known_answers": {
+        "run": 3,
+        "failures": [],
+        "errors": [],
+        "skipped": 0,
+        "exit_code": 0
+      }
+    }
+  ],
+  "sources": {
+    "tools\\candidate.py": "a90b683217236b691a847a1687b135a70b09f6953b32167e71d999a94f48781f",
+    "tools\\clock_export_probe.py": "0ffaacc04fd3798436aa9ac2d329ab97a7cb6b69705180b7bf849196ea7a8cf7",
+    "tools\\cortex_timing.py": "bee8b9a630083f2734dd0667eee70133a602123d102c398fb9c1933bdaa59cc0",
+    "tools\\hpf_export.py": "2708bc056e6e7f60083f907dccb134ab03f801c9d4bb8c836a513e9cbfc6a9d9",
+    "tools\\native_origin.py": "efd2154d4f6ce3ca299590d38e9cca7fd12ce8268ad85eebe771967a111a16be",
+    "tools\\native_origin_inventory.ps1": "b70c14b73a093bc06275f3457954e5bf772174a17b4480ebcb5ac145972d2d97",
+    "tools\\native_origin_probe.py": "756d97fa03526ef9e716104967fc5ae1bcc03e54dc32d71099d259ab181c7d9c",
+    "tools\\native_origin_records.py": "6c6bf238c823d06ed7803eb1668a3e058cb9808d639485bcbbf52da774f4af49",
+    "tools\\repro_audit.py": "847579df9f511266d5bba5c8c91e57fa77c160bf24e48a438091711bc85d98c6",
+    "tools\\timing.py": "f7fc9a7ade11871e782f8781d0f0f5d664dd12b46b40e046a2cdcbceef9673f2",
+    "tools\\timing_evidence.py": "a2da2d7f968af3250135959f30b02458d70fcfd9991d451bd37ddf4a8e14810d",
+    "tools\\timing_probe.py": "21ed6dedc96854db878cebce0b1b2bb8d66a52d83b24b72e69f8638fd8f30024",
+    "tools\\vendor_api_inspect.cs": "1a2943833a9b82a9afbaa587056d424f7497ffd1701969d2d04faa636776f539",
+    "tools\\vendor_gui_probe.ps1": "63a1436ed9937f0693730295c642160c7890f8c3419a4b8751d071756a60135f",
+    "tests\\test_cortex_timing.py": "50e47075ec50c90e7bdf5f707e916f07b6fb111ebd576602f52b0a800ef7e2e1",
+    "tests\\test_hpf_export.py": "0bc1581eef07ac6448e728739a43063a63a0cad6a99a3547c6bcf236509c7f1b",
+    "tests\\test_native_origin.py": "78389424c04205ed5e4bb057810a50e521a5f0d5bdd9fd54fb90f71fca0e9170",
+    "tests\\test_repro_audit.py": "838bab91f595bd9798caaccad6228bc28b6a2a211c481bca59f74d008d133fe9",
+    "tests\\test_timing.py": "0622d274fb0702bb91ef957781c44a6327a7f917173f03601c2e8b5d7f62b07d",
+    "tests\\test_timing_probe.py": "ce14a92b8203ca8d5b2bdd0990b9b7a4eae0eb3944c1bcf9dc63ea3f8404085e",
+    "verification\\native_origin\\SPEC.md": "893cb0c7221423dd64a085ce63b84a5e30ea65f784ae73f8dc8878166dc1927f",
+    "verification\\native_origin\\checks.py": "51bf4478d78f3526047e50f8a775124915384944eb97584e3ebd33618e6375e9",
+    "verification\\native_origin\\inputs.py": "e2578c81c2becfaed80bbb5c65ff6b6f1d6ffb0417bc037a428cddc92ba078dd"
+  },
+  "sources_stable": true,
+  "old_units_unchanged": true,
+  "all_discriminated": true
+}

@@ -16,6 +16,7 @@
 | 階段 C：完整科學重跑 | 尚未執行 | MVC／峰值窗／濾波／校正／統計與同步事實仍待驗證 |
 | 階段 D：Cortex 同步入口與逐通道診斷 | 已實作並完成同一來源局部核對 | `verification/timing_cortex`；真實報告 `6.Reproducibility/timing_20261130_04/REPORT.md`；局部通過不代表整段時鐘通過 |
 | 階段 E：HPF／CSV 匯出與 trigger 證據 | 已完成同一試次檔案核對，方法仍未決 | `verification/clock_export`；真實報告 `6.Reproducibility/export_clock_20261130_01/REPORT.md` |
+| 階段 F：空白時間與 native 零值來源 | 儲存／reader 層已核對；官方重新匯出未取得，成因未決 | `verification/native_origin`；現行真實報告 `6.Reproducibility/native_origin_20261130_02/REPORT.md` 及 `SUPPLEMENT.md` |
 
 ## 驗證紀錄
 
@@ -65,3 +66,23 @@ HPF trigger 字段、C3D analog 單位／縮放與 CAP 的 analog 來源鏈已�
 3. 取得 trigger 接線／型號／設定紀錄；HPF 名稱與一般廠商手冊不能證明實際電位、極性或延遲，也不能自行核可門檻與多事件規則。
 4. 等待各任務正式主窗及中頻率窗；診斷窗不可升格。設備延遲與跨時鐘漂移仍未量測。
 5. 分別驗證 MVC、濾波／校正、角微分座標／樣條、峰值窗格及統計，再接入新科學驅動程式。先完成每套完整單試次指標驗證，之後才擴至完整 12 人；原 Excel 保留。
+
+## 最新交接：native_origin
+
+- 起始 HEAD 與預期相符，工作目錄乾淨；未切換歷史分支。新實作獨立於同步及正式科學流程。
+- 同一 selection 的完整 HPF payload 與 reader 輸出逐位元一致；新路徑獨立取得 descriptor、原 sample index 與 byte offset，沒有依 reader metadata 定位。
+- 全部 missing 列、前後支撐列與各 data block 邊界均保存原 token、原始 CSV bytes、hex 與 index；內部及尾端範圍和各通道儲存範圍分列。
+- 同一資料中有效時間下亦有 native 零值；零值不能辨識 missing 或錄製結束。沒有補時間、裁短或插值，也沒有從不同 fs 推定異常。
+- CAP 引用的 CAL／marker 檔案取得 writer 字串與 analog／採集設定原文、行號及前後 hash；檔案格式版、writer、目前安裝版與當年 HPF/CSV 匯出版分開。
+- 這是檔案來源鏈，未證明 CAL 是不可變的當年實際設定；trigger 接線、極性、門檻、持續時間、多事件規則與延遲仍未決。
+- 官方工具的登錄、檔案版、hash、簽章及 GUI 嘗試已保存；僅讀到啟動畫面，後續程序不在，原因未知。未取得官方重新匯出，五項新舊匯出比較全部 NOT_RUN。
+- 研究根目錄遞迴設定候選、指定研究文件文字、CAP 引用及 ZIP 名稱盤點已保存；未解析的 PDF 圖像／照片／工作簿／archives payload 不作不存在證據。
+- `_01` 因原始時間欄重名而拒絕，保留 INCOMPLETE；`_02` 改以唯一訊號欄之前一欄定位，沿用同一試次，沒有挑選訊號品質。
+- 新 M0：59 項，58 通過、1 項既有權限跳過；另有 3 項已知答案。12 類新增錯誤均由 assertion 揭露，errors 另列；舊證據保持不動。
+- 獨立重讀核對 byte offsets、bits、原 CSV bytes／token、完整 zero/time 交叉表、missing runs、支撐列及 hash；舊 clock_export 完整 scalar 訊號／時間核對亦通過。
+- 新驗收見 `verification/native_origin/SPEC.md`、`VERIFY.md`、`CHECKS.json`；實作正確性不升格為 exporter 算法、硬體時鐘或研究方法已確認。
+
+下一步先讀本階段 SPEC／VERIFY 及真實報告 SUPPLEMENT／FINAL_HASHES；保留 `_04` 的局部同步適用範圍。
+需要可運行的官方 HPF-to-CSV 入口，或同一 HPF 的既存官方重新匯出，附實際版本、全選項／操作紀錄與來源／輸出 hash。
+再取得採集狀態／封包或裝置計數器／凍結設定及接線證據，分辨 zero／blank 的生成層。不要要求研究者憑記憶猜測。
+一手 HPF index/event 格式及對應版本未取得前不解碼；正式窗、缺失處理、延遲／漂移與後續科學單元仍待確認。

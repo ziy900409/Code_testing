@@ -102,3 +102,25 @@ reader 僅支援明列的單 group／Float 格式；不支援格式明確失敗�
 `verify_report.py` 只讀，使用另一個 scalar／struct／Decimal 路徑核對原始 bytes 與 CSV；不輸出受試者值或原始例外。
 研究者不確定當年版本與 trigger 設定；廠商文件只支持一般能力，不能代替試次設定。詳見 `verification/clock_export/SOURCES.md`。
 需要重建合成 trace 時，以 `inputs.py`、`hpf_export:compare_export`、`--path LabProject/non2run/tools` 執行技能 trace.py；不要把真實輸入傳入 repo 內的 trace。
+
+## Native bytes／設定來源入口
+
+`tools/native_origin_probe.py` 沿用 clock_export selection，獨立計算原 descriptor／sample byte address，與既有 reader 的完整 payload 位元核對。
+輸出包含全部缺失列及支撐列的原始 bytes／token、區塊交集、設定候選與本機工具盤點；不產生修復時鐘或官方匯出。
+現行資料報告在 `6.Reproducibility/native_origin_20261130_02/`；`_01` 是保留的 INCOMPLETE，不能覆寫。
+
+```powershell
+& $py -B LabProject/non2run/tools/native_origin_probe.py --data-root $dataRoot --output $newOutput
+& $py -B LabProject/non2run/verification/native_origin/verify_report.py --data-root $dataRoot --report $newOutput
+& $py -B LabProject/non2run/verification/native_origin/checks.py
+& $py -B LabProject/non2run/verification/native_origin/impact.py
+& $py -B LabProject/non2run/verification/native_origin/write_verification.py --trace-tool '<sci-code-verify 技能目錄>/scripts/trace.py'
+```
+
+真實產物驗證是唯讀；新 probe 目的地必須尚未存在且位於研究資料根目錄。CHECKS／trace 僅寫新 native_origin 單元，不重跑舊 mutation 產物。
+後續文件擷取 `tools/native_origin_records.py` 使用本機已有的另一個 Python／pypdf，該環境／parser 版本保存在真實 record_review/extracted.json；未改科學環境或安裝依賴。
+文件原 XML／文字是來源查找，非科學計算；未作 OCR 或從圖片推定接線。Office 文件版本不當作儀器版本。
+`vendor_gui_probe.ps1` 必須經工具權限機制執行；僅啟動並唯讀檢查本機官方 GUI，不連接設備、不採集、不啟用授權。
+`vendor_api_inspect.cs` 只讀 public metadata，不建立廠商物件、不轉檔；編譯暫存及命令資訊保存在本階段工具紀錄。
+`finalize_report.py` 適用本次已具備文件、GUI 嘗試紀錄的新報告，追加 SUPPLEMENT／來源核對及 FINAL_HASHES，不覆寫任何先前階段產物。
+重新執行需全新階段目錄並重做當次介面證據；不能將舊 GUI 狀態或已封存的補充報告重新當作新執行。
