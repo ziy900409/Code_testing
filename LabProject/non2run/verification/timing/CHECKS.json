@@ -1,0 +1,126 @@
+{
+  "baseline": {
+    "run": 23,
+    "failures": [],
+    "errors": [],
+    "skipped": 1,
+    "name": "M0",
+    "exit_code": 0,
+    "status": "pass"
+  },
+  "mutants": [
+    {
+      "run": 23,
+      "failures": [
+        "test_timing.TimingTests.test_confirm_historical_reader_and_argument_override_defects",
+        "test_timing.TimingTests.test_nonzero_first_frame"
+      ],
+      "errors": [],
+      "skipped": 1,
+      "name": "last_frame_linspace",
+      "exit_code": 1,
+      "status": "detected_assertion"
+    },
+    {
+      "run": 23,
+      "failures": [
+        "test_timing.TimingTests.test_angular_frequency_and_known_rotation",
+        "test_timing.TimingTests.test_angular_short_series_has_exact_time_count"
+      ],
+      "errors": [],
+      "skipped": 1,
+      "name": "fixed_180_hz",
+      "exit_code": 1,
+      "status": "detected_assertion"
+    },
+    {
+      "run": 23,
+      "failures": [
+        "test_timing.TimingTests.test_offset_and_noninteger_rate_ratio"
+      ],
+      "errors": [],
+      "skipped": 1,
+      "name": "fixed_ten_ratio",
+      "exit_code": 1,
+      "status": "detected_assertion"
+    },
+    {
+      "run": 23,
+      "failures": [
+        "test_timing.TimingTests.test_offset_and_noninteger_rate_ratio"
+      ],
+      "errors": [],
+      "skipped": 1,
+      "name": "ignore_event_offset",
+      "exit_code": 1,
+      "status": "detected_assertion"
+    },
+    {
+      "run": 23,
+      "failures": [
+        "test_timing.TimingTests.test_half_open_boundaries_and_independent_mask",
+        "test_timing.TimingTests.test_offset_and_noninteger_rate_ratio"
+      ],
+      "errors": [],
+      "skipped": 1,
+      "name": "include_right_endpoint",
+      "exit_code": 1,
+      "status": "detected_assertion"
+    },
+    {
+      "run": 23,
+      "failures": [
+        "test_timing.TimingTests.test_invalid_inputs_do_not_clip"
+      ],
+      "errors": [],
+      "skipped": 1,
+      "name": "allow_negative_slice",
+      "exit_code": 1,
+      "status": "detected_assertion"
+    },
+    {
+      "run": 23,
+      "failures": [
+        "test_timing.TimingTests.test_resampling_frequency_origin_and_impulse"
+      ],
+      "errors": [],
+      "skipped": 1,
+      "name": "resampling_wrong_clock",
+      "exit_code": 1,
+      "status": "detected_assertion"
+    },
+    {
+      "run": 23,
+      "failures": [
+        "test_timing.TimingTests.test_resampling_frequency_origin_and_impulse"
+      ],
+      "errors": [],
+      "skipped": 1,
+      "name": "resampling_lost_origin",
+      "exit_code": 1,
+      "status": "detected_assertion"
+    },
+    {
+      "run": 23,
+      "failures": [
+        "test_timing.TimingTests.test_angular_short_series_has_exact_time_count"
+      ],
+      "errors": [],
+      "skipped": 1,
+      "name": "floating_stop_time",
+      "exit_code": 1,
+      "status": "detected_assertion"
+    }
+  ],
+  "all_discriminated": true,
+  "note": "Failures and test errors are separate. Error-only rejection is not an assertion pass.",
+  "sources": {
+    "tools\\candidate.py": "a90b683217236b691a847a1687b135a70b09f6953b32167e71d999a94f48781f",
+    "tools\\repro_audit.py": "847579df9f511266d5bba5c8c91e57fa77c160bf24e48a438091711bc85d98c6",
+    "tools\\timing.py": "f7fc9a7ade11871e782f8781d0f0f5d664dd12b46b40e046a2cdcbceef9673f2",
+    "tools\\timing_probe.py": "8a3edd95882849837f12a82acd5d06caff2d7e99ad41da6bc23318aee38b9d7a",
+    "tests\\test_repro_audit.py": "838bab91f595bd9798caaccad6228bc28b6a2a211c481bca59f74d008d133fe9",
+    "tests\\test_timing.py": "0622d274fb0702bb91ef957781c44a6327a7f917173f03601c2e8b5d7f62b07d",
+    "tests\\test_timing_probe.py": "0d44431d0b502c3d54880b9eeb849b9aed58bc571986b6418c0b108190585589"
+  }
+}

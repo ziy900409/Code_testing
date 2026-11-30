@@ -11,6 +11,8 @@
 
 ## 目前入口
 
+階段 B 已建立獨立環境、時間／同步規格及參數化 `tools/timing_probe.py`。完整操作見 [ANALYSIS_ENVIRONMENT.md](ANALYSIS_ENVIRONMENT.md)，實作證據見 [verification/timing/VERIFY.md](verification/timing/VERIFY.md)。它只讀取每套儀器一條來源鏈並輸出時間診斷；返回成功不代表物理同步或整套科學分析已驗證。正式真實診斷在資料根目錄內 `6.Reproducibility/timing_20261130_02/`。
+
 `tools/repro_audit.py` 是獨立盤點工具。它不匯入或執行歷史主程式，也不修改原始檔或既有 Excel。
 
 | 工具產物 | 內容；全部寫在資料根目錄下 |

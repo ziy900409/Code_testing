@@ -1,0 +1,72 @@
+# 階段 B：環境與入口
+
+本階段恢復的是可重建的驗證執行環境；原作者當年的套件環境無鎖定檔，未證明與歷史產出一致。
+工作目錄保留原分支，科學主程式與共用函式均未覆寫。候選固定為 `2ec841e6373529f807b6a1c1b56a57ead5189eef`。
+
+## 已執行的環境恢復
+
+Python **3.12.10**；`requirements-analysis.in` 指定直接依賴，`requirements-analysis.lock` 固定所有間接依賴及發行檔 SHA-256。
+實際安裝清單、候選來源雜湊、匯入關係及函式位置保存於 `verification/timing/ENVIRONMENT.json`。
+`uv pip check` 通過；NumPy、SciPy、pandas、Matplotlib、ezc3d、openpyxl、detecta、tqdm、pingouin、xlsxwriter 均實際匯入成功。
+這些匯入成功不表示統計或濾波方法已驗證；R 流程不在本階段環境範圍。
+
+在程式庫根目錄執行：
+
+```powershell
+uv --no-cache venv --python 3.12.10 LabProject/non2run/.venv-analysis
+uv --no-cache pip sync --python LabProject/non2run/.venv-analysis/Scripts/python.exe --require-hashes LabProject/non2run/requirements-analysis.lock
+uv --no-cache pip check --python LabProject/non2run/.venv-analysis/Scripts/python.exe
+$py = 'LabProject/non2run/.venv-analysis/Scripts/python.exe'
+& $py -B LabProject/non2run/tools/candidate.py
+& $py -B -m unittest discover -s LabProject/non2run/tests -v
+& $py -B LabProject/non2run/verification/timing/checks.py
+& $py -B LabProject/non2run/verification/timing/impact.py
+```
+
+鎖定檔已建立，正常恢復不必再次解析版本。需要更新時才執行：
+
+```powershell
+uv --no-cache pip compile LabProject/non2run/requirements-analysis.in --python-version 3.12 --generate-hashes --output-file LabProject/non2run/requirements-analysis.lock --quiet
+```
+
+## 候選程式實際關係
+
+| 候選位置 | 靜態查核結果 | 新入口處理 |
+|---|---|---|
+| `non3run_LargeFlick.py` | 同時含兩套儀器、多任務；直接匯入 EMG、繪圖、kinematics、`gen_function_001`；後段另匯入 multiprocessing、tqdm | 不整份匯入或執行 |
+| `Kinematic_function.py` | 匯入 `gen_function_001`；角微分鏈為 `Rot2LocalAngularEP → Rot2EulerP → EulerP2Angular` | 從固定 Git blob 只編譯三個白名單函式到記憶體；實際來源即固定 blob，無同名模組解析 |
+| `plotFig_function.py` | 另匯入 `gen_function`；主程式目錄也有同名檔，追加 sys.path 無法保證舊執行時選了哪個 | 本階段不載入繪圖／峰值單元 |
+| `EMG_function.py` | `EMG_processing` 函式內覆蓋傳入路徑；含 Fourier 重取樣與錯誤 linspace 時間標籤 | 新入口直接唯讀原始 C3D／CSV，先驗證時鐘，不執行舊前處理 |
+| Cortex 迴圈 | 讀入選定試次後又以測試來源覆蓋；trigger 偵測結果未作為實際截取錨點 | 新入口由盤點解析來源，每筆明列事件假設 |
+
+原始執行程序的 sys.path、sys.modules 沒有保存，因此不能聲稱已還原當年實際載入的 `gen_function`。
+新入口的載入策略可確定，並以版本及 hash 記錄；歷史驅動程式沒有因匯入而讀檔或產生結果。
+
+## 真實試次入口
+
+`tools/timing_probe.py` 是階段 B 的可重跑入口，驗證一條 Vicon 及一條 Cortex 來源鏈。
+必須明確提供診斷窗長；預設依正式盤點選來源完整且字典序最前的任務，不依訊號品質挑選。
+兩套儀器的選擇保存在資料根目錄內 `selection.json`；可用 `--selection` 指定該檔重跑同一來源。
+來源會再次依盤點完整配對，不信任 selection 內其他欄位，不改寫錄製／分期兩套試次標籤。
+
+```powershell
+$dataRoot = '<使用者指定的研究資料根目錄>'
+$newOutput = Join-Path $dataRoot '6.Reproducibility/<新的階段目錄>'
+& $py -B LabProject/non2run/tools/timing_probe.py --data-root $dataRoot --output $newOutput --window-seconds 2
+# 重跑相同兩筆來源：
+$selection = Join-Path $dataRoot '6.Reproducibility/<先前階段目錄>/selection.json'
+& $py -B LabProject/non2run/tools/timing_probe.py --data-root $dataRoot --output $newOutput --window-seconds 2 --selection $selection
+```
+
+兩條命令需各用不同且尚未存在的 `$newOutput`。診斷 2 秒只為本次小範圍核對，不是正式研究窗。
+返回 0：診斷報告完整寫出；不表示所有 QC 通過或同步已證實。返回 1：輸出內保留 INCOMPLETE／failure.txt。返回 2：未開始（路徑或參數不合法）。
+報告包含原始來源 SHA-256／大小／mtime 的前後比對、候選與目前工具雜湊、環境、事件候選、逐樣本映射及未決條件。
+真實例外只寫於新建的研究資料報告目錄；不在主控台或程式庫留下來源值。
+
+## 後續完整重跑如何接續
+
+`timing.SampleAxis`、`interval`、`synchronize`、`resample_stream` 與 `candidate.angular_adapter` 是後續科學入口可重用的介面。
+動作不自動重取樣；EMG 新介面的 polyphase 重取樣僅完成合成驗證，尚未用於真實科學結果。
+正式同步必須有明確分期編號基準、共同事件與設備延遲依據；本階段只列出假設，沒有替研究者作此決定。
+後續須在新科學驅動程式接上已驗證的校正、濾波、MVC、峰值與彙整單元，才可提供完整 12 人重跑。
+不要直接在候選主程式修幾個路徑後執行；其中仍有資料補零、雙重截取、固定倍率與尚未驗證的彙整。

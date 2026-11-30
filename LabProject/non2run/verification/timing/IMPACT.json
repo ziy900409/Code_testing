@@ -1,0 +1,46 @@
+{
+  "synthetic_angular_comparison": [
+    {
+      "motion_rate_hz": 100,
+      "fixed_180_velocity_ratio": 1.8000000000000045,
+      "fixed_180_acceleration_ratio": 3.2399999999999904,
+      "analytic_velocity_max_error": 6.749297658974196e-05,
+      "analytic_acceleration_max_error": 0.0003949630799024925
+    },
+    {
+      "motion_rate_hz": 120,
+      "fixed_180_velocity_ratio": 1.499999999999998,
+      "fixed_180_acceleration_ratio": 2.250000000000001,
+      "analytic_velocity_max_error": 7.436055659462704e-05,
+      "analytic_acceleration_max_error": 0.000415461611046955
+    },
+    {
+      "motion_rate_hz": 200,
+      "fixed_180_velocity_ratio": 0.9000000000000005,
+      "fixed_180_acceleration_ratio": 0.8100000000000134,
+      "analytic_velocity_max_error": 8.903819444072703e-05,
+      "analytic_acceleration_max_error": 0.000457864490648989
+    }
+  ],
+  "synthetic_stage_interpretations": {
+    "relative_index": 300,
+    "ezc3d_frame": 50,
+    "c3d_label": 49
+  },
+  "stage_one_sample_difference_s": 0.005,
+  "bounds_example": {
+    "motion_slice": [
+      180,
+      240
+    ],
+    "emg_slice": [
+      1300,
+      2300
+    ],
+    "offset_s": -0.85,
+    "max_nearest_error_s": 0.00016666666666696983,
+    "interval_convention": "[start, stop)",
+    "physical_sync_verified": false
+  },
+  "assumptions": "Synthetic quadratic fixed-axis rotation; no quaternion sign transition. Not a validated range for real motion."
+}

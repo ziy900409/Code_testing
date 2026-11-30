@@ -1,0 +1,893 @@
+{
+  "environment": {
+    "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+    "platform": "win32",
+    "packages": {
+      "cloudpickle": "3.1.3",
+      "colorama": "0.4.6",
+      "contourpy": "1.3.3",
+      "cycler": "0.12.1",
+      "detecta": "0.0.5",
+      "et_xmlfile": "2.0.0",
+      "ezc3d": "1.7.0",
+      "fonttools": "4.69.1",
+      "formulaic": "1.2.2",
+      "interface_meta": "2.0.1",
+      "joblib": "1.6.0",
+      "kiwisolver": "1.5.1",
+      "matplotlib": "3.10.8",
+      "narwhals": "2.29.0",
+      "numpy": "1.26.4",
+      "openpyxl": "3.1.5",
+      "packaging": "26.4",
+      "pandas": "2.3.3",
+      "pandas-flavor": "0.8.1",
+      "patsy": "1.0.3",
+      "pillow": "13.0.0",
+      "pingouin": "0.5.5",
+      "pyparsing": "3.3.3",
+      "python-dateutil": "4.0.0",
+      "pytz": "2026.6",
+      "scikit-learn": "1.9.1",
+      "scipy": "1.17.1",
+      "seaborn": "0.13.2",
+      "statsmodels": "0.15.0",
+      "tabulate": "0.10.0",
+      "threadpoolctl": "3.8.0",
+      "tqdm": "4.67.1",
+      "typing_extensions": "4.16.0",
+      "tzdata": "2026.6",
+      "wrapt": "2.5.2",
+      "xarray": "2026.9.0",
+      "xlsxwriter": "3.2.5"
+    },
+    "all_direct_imports_passed": true,
+    "lock_sha256": "a0029cd393bd455981bc9128fd51be64017556808ec1265751f238541e726e0f",
+    "scope": "Recovered execution environment; historical package versions unknown."
+  },
+  "candidate": {
+    "candidate_commit": "2ec841e6373529f807b6a1c1b56a57ead5189eef",
+    "sources": [
+      {
+        "path": "LabProject/non2run/non3run_LargeFlick.py",
+        "sha256": "32f799e3b0ee900d6e9268b8fcade797c5b7d951e90c6e0a7e30dc1558bdabbd",
+        "imports": [
+          {
+            "module": "sys",
+            "alias": null,
+            "line": 8
+          },
+          {
+            "module": "os",
+            "alias": null,
+            "line": 9
+          },
+          {
+            "module": "datetime",
+            "names": [
+              "datetime"
+            ],
+            "line": 12
+          },
+          {
+            "module": "matplotlib.pyplot",
+            "alias": "plt",
+            "line": 13
+          },
+          {
+            "module": "time",
+            "alias": null,
+            "line": 14
+          },
+          {
+            "module": "gc",
+            "alias": null,
+            "line": 15
+          },
+          {
+            "module": "detecta",
+            "names": [
+              "detect_onset"
+            ],
+            "line": 16
+          },
+          {
+            "module": "scipy",
+            "names": [
+              "signal"
+            ],
+            "line": 17
+          },
+          {
+            "module": "pandas",
+            "alias": "pd",
+            "line": 18
+          },
+          {
+            "module": "numpy",
+            "alias": "np",
+            "line": 19
+          },
+          {
+            "module": "os",
+            "alias": null,
+            "line": 20
+          },
+          {
+            "module": "EMG_function",
+            "alias": "emg",
+            "line": 21
+          },
+          {
+            "module": "plotFig_function",
+            "alias": "FigPlot",
+            "line": 22
+          },
+          {
+            "module": "Kinematic_function",
+            "alias": "kincal",
+            "line": 23
+          },
+          {
+            "module": "gen_function_001",
+            "alias": "func",
+            "line": 24
+          },
+          {
+            "module": "multiprocessing",
+            "names": [
+              "Pool",
+              "cpu_count"
+            ],
+            "line": 567
+          },
+          {
+            "module": "tqdm",
+            "names": [
+              "tqdm"
+            ],
+            "line": 568
+          }
+        ],
+        "functions": []
+      },
+      {
+        "path": "LabProject/non2run/non2run_emg_processing.py",
+        "sha256": "d09778abd911be19f39e7041811df81761030b82efbbd34443480cb88a5b0178",
+        "imports": [
+          {
+            "module": "pandas",
+            "alias": "pd",
+            "line": 7
+          },
+          {
+            "module": "numpy",
+            "alias": "np",
+            "line": 8
+          },
+          {
+            "module": "time",
+            "alias": null,
+            "line": 9
+          },
+          {
+            "module": "os",
+            "alias": null,
+            "line": 10
+          },
+          {
+            "module": "sys",
+            "alias": null,
+            "line": 11
+          },
+          {
+            "module": "gen_function",
+            "alias": "func",
+            "line": 15
+          },
+          {
+            "module": "Kinematic_function",
+            "alias": "kincal",
+            "line": 16
+          },
+          {
+            "module": "plotFig_function",
+            "alias": "FigPlot",
+            "line": 17
+          },
+          {
+            "module": "EMG_function",
+            "alias": "emg",
+            "line": 18
+          },
+          {
+            "module": "gc",
+            "alias": null,
+            "line": 20
+          }
+        ],
+        "functions": []
+      },
+      {
+        "path": "LabProject/non2run/Statistic_table.py",
+        "sha256": "c722c59967071a30ceb13846dfa05cce1c05318b2b6c60288bde81a536425c7f",
+        "imports": [
+          {
+            "module": "os",
+            "alias": null,
+            "line": 8
+          },
+          {
+            "module": "numpy",
+            "alias": "np",
+            "line": 9
+          },
+          {
+            "module": "pandas",
+            "alias": "pd",
+            "line": 10
+          },
+          {
+            "module": "itertools",
+            "names": [
+              "product"
+            ],
+            "line": 11
+          },
+          {
+            "module": "openpyxl",
+            "names": [
+              "load_workbook",
+              "Workbook"
+            ],
+            "line": 12
+          },
+          {
+            "module": "datetime",
+            "names": [
+              "datetime"
+            ],
+            "line": 13
+          },
+          {
+            "module": "pandas",
+            "alias": "pd",
+            "line": 157
+          },
+          {
+            "module": "pingouin",
+            "alias": "pg",
+            "line": 158
+          },
+          {
+            "module": "collections",
+            "names": [
+              "defaultdict"
+            ],
+            "line": 160
+          }
+        ],
+        "functions": []
+      },
+      {
+        "path": "LabProject/function/gen_function_001.py",
+        "sha256": "7ae6913ee56ab3fccf84fbd2789a6dac08365c46e745a9b0c5c12a5f8347fbd9",
+        "imports": [
+          {
+            "module": "ezc3d",
+            "alias": null,
+            "line": 2
+          },
+          {
+            "module": "os",
+            "alias": null,
+            "line": 3
+          },
+          {
+            "module": "numpy",
+            "alias": "np",
+            "line": 4
+          },
+          {
+            "module": "pandas",
+            "alias": "pd",
+            "line": 5
+          },
+          {
+            "module": "math",
+            "alias": null,
+            "line": 8
+          },
+          {
+            "module": "logging",
+            "alias": null,
+            "line": 9
+          },
+          {
+            "module": "csv",
+            "alias": null,
+            "line": 10
+          },
+          {
+            "module": "matplotlib.pyplot",
+            "alias": "plt",
+            "line": 12
+          },
+          {
+            "module": "collections",
+            "names": [
+              "Counter"
+            ],
+            "line": 234
+          }
+        ],
+        "functions": [
+          {
+            "name": "read_c3d",
+            "line": 41,
+            "end": 167
+          },
+          {
+            "name": "Read_File",
+            "line": 173,
+            "end": 215
+          },
+          {
+            "name": "open_trc",
+            "line": 220,
+            "end": 250
+          },
+          {
+            "name": "conf95_ellipse",
+            "line": 253,
+            "end": 303
+          }
+        ]
+      },
+      {
+        "path": "LabProject/function/gen_function.py",
+        "sha256": "99f163ec8aa2ccd0db30e06a6f8be09fe4f4e197440ae0ecf73a0f437ab2c74f",
+        "imports": [
+          {
+            "module": "ezc3d",
+            "alias": null,
+            "line": 2
+          },
+          {
+            "module": "os",
+            "alias": null,
+            "line": 3
+          },
+          {
+            "module": "numpy",
+            "alias": "np",
+            "line": 4
+          },
+          {
+            "module": "pandas",
+            "alias": "pd",
+            "line": 5
+          },
+          {
+            "module": "math",
+            "alias": null,
+            "line": 8
+          },
+          {
+            "module": "logging",
+            "alias": null,
+            "line": 9
+          },
+          {
+            "module": "csv",
+            "alias": null,
+            "line": 10
+          },
+          {
+            "module": "matplotlib.pyplot",
+            "alias": "plt",
+            "line": 12
+          },
+          {
+            "module": "collections",
+            "names": [
+              "Counter"
+            ],
+            "line": 233
+          }
+        ],
+        "functions": [
+          {
+            "name": "read_c3d",
+            "line": 40,
+            "end": 166
+          },
+          {
+            "name": "Read_File",
+            "line": 172,
+            "end": 214
+          },
+          {
+            "name": "open_trc",
+            "line": 219,
+            "end": 249
+          },
+          {
+            "name": "conf95_ellipse",
+            "line": 252,
+            "end": 302
+          },
+          {
+            "name": "read_c3d",
+            "line": 305,
+            "end": 420
+          }
+        ]
+      },
+      {
+        "path": "LabProject/function/EMG_function.py",
+        "sha256": "ddbeb2374c45bcf4b3951cee00701bcc4c7ced7354892ff8701efaa0233066e5",
+        "imports": [
+          {
+            "module": "os",
+            "alias": null,
+            "line": 3
+          },
+          {
+            "module": "pandas",
+            "alias": "pd",
+            "line": 4
+          },
+          {
+            "module": "numpy",
+            "alias": "np",
+            "line": 5
+          },
+          {
+            "module": "scipy",
+            "names": [
+              "signal"
+            ],
+            "line": 6
+          },
+          {
+            "module": "ezc3d",
+            "alias": null,
+            "line": 7
+          },
+          {
+            "module": "math",
+            "alias": null,
+            "line": 8
+          },
+          {
+            "module": "logging",
+            "alias": null,
+            "line": 9
+          },
+          {
+            "module": "pandas",
+            "names": [
+              "DataFrame"
+            ],
+            "line": 10
+          },
+          {
+            "module": "matplotlib.pyplot",
+            "alias": "plt",
+            "line": 11
+          },
+          {
+            "module": "scipy.fftpack",
+            "names": [
+              "fft",
+              "fftfreq"
+            ],
+            "line": 12
+          },
+          {
+            "module": "scipy.stats",
+            "names": [
+              "linregress"
+            ],
+            "line": 13
+          },
+          {
+            "module": "matplotlib",
+            "names": [
+              "rcParams"
+            ],
+            "line": 14
+          }
+        ],
+        "functions": [
+          {
+            "name": "EMG_processing",
+            "line": 93,
+            "end": 451
+          },
+          {
+            "name": "Find_MVC_max",
+            "line": 454,
+            "end": 483
+          },
+          {
+            "name": "Fourier_plot",
+            "line": 487,
+            "end": 677
+          },
+          {
+            "name": "median_frquency",
+            "line": 680,
+            "end": 947
+          },
+          {
+            "name": "plot_plot",
+            "line": 951,
+            "end": 974
+          },
+          {
+            "name": "iMVC_plot",
+            "line": 976,
+            "end": 1016
+          }
+        ]
+      },
+      {
+        "path": "LabProject/function/Kinematic_function.py",
+        "sha256": "5a2aff4a93db3496ec4d544fd29c7c8efe024455273b907fafe3bcc7c0a4cdee",
+        "imports": [
+          {
+            "module": "numpy",
+            "alias": "np",
+            "line": 29
+          },
+          {
+            "module": "pandas",
+            "alias": "pd",
+            "line": 30
+          },
+          {
+            "module": "sys",
+            "alias": null,
+            "line": 31
+          },
+          {
+            "module": "gen_function_001",
+            "alias": "gen",
+            "line": 34
+          },
+          {
+            "module": "scipy.interpolate",
+            "names": [
+              "UnivariateSpline"
+            ],
+            "line": 40
+          },
+          {
+            "module": "math",
+            "alias": null,
+            "line": 41
+          },
+          {
+            "module": "scipy",
+            "names": [
+              "signal"
+            ],
+            "line": 42
+          },
+          {
+            "module": "gc",
+            "alias": null,
+            "line": 43
+          },
+          {
+            "module": "scipy.spatial.transform",
+            "names": [
+              "Rotation"
+            ],
+            "line": 372
+          }
+        ],
+        "functions": [
+          {
+            "name": "DefCoordArm",
+            "line": 47,
+            "end": 85
+          },
+          {
+            "name": "DefCoordForearm",
+            "line": 87,
+            "end": 147
+          },
+          {
+            "name": "DefCoordHand",
+            "line": 150,
+            "end": 191
+          },
+          {
+            "name": "joint_angle_rot",
+            "line": 193,
+            "end": 232
+          },
+          {
+            "name": "Rot2EulerAngle",
+            "line": 235,
+            "end": 343
+          },
+          {
+            "name": "Rot2EulerAngle_scipy",
+            "line": 346,
+            "end": 377
+          },
+          {
+            "name": "Rot2EulerP",
+            "line": 383,
+            "end": 484
+          },
+          {
+            "name": "EulerP2Rot",
+            "line": 499,
+            "end": 542
+          },
+          {
+            "name": "transformation_matrix",
+            "line": 555,
+            "end": 596
+          },
+          {
+            "name": "transform_up_Z2Y",
+            "line": 601,
+            "end": 634
+          },
+          {
+            "name": "EulerP2Angular",
+            "line": 638,
+            "end": 724
+          },
+          {
+            "name": "Rot2LocalAngularEP",
+            "line": 727,
+            "end": 793
+          },
+          {
+            "name": "included_angle",
+            "line": 796,
+            "end": 858
+          },
+          {
+            "name": "V_Elbow_cal",
+            "line": 862,
+            "end": 887
+          },
+          {
+            "name": "V_Elbow_cal_1",
+            "line": 889,
+            "end": 913
+          },
+          {
+            "name": "arm_natural_pos",
+            "line": 916,
+            "end": 946
+          },
+          {
+            "name": "UpperExtremty_coord",
+            "line": 949,
+            "end": 1017
+          },
+          {
+            "name": "finger_angle_cal",
+            "line": 1019,
+            "end": 1072
+          }
+        ]
+      },
+      {
+        "path": "LabProject/function/plotFig_function.py",
+        "sha256": "87bd1b44207e74e6e94910ae867fd7f28215932101d13e416b83d05cccffdcee",
+        "imports": [
+          {
+            "module": "os",
+            "alias": null,
+            "line": 1
+          },
+          {
+            "module": "pandas",
+            "alias": "pd",
+            "line": 2
+          },
+          {
+            "module": "numpy",
+            "alias": "np",
+            "line": 3
+          },
+          {
+            "module": "scipy",
+            "names": [
+              "signal"
+            ],
+            "line": 4
+          },
+          {
+            "module": "ezc3d",
+            "alias": null,
+            "line": 5
+          },
+          {
+            "module": "math",
+            "alias": null,
+            "line": 6
+          },
+          {
+            "module": "logging",
+            "alias": null,
+            "line": 7
+          },
+          {
+            "module": "pandas",
+            "names": [
+              "DataFrame"
+            ],
+            "line": 8
+          },
+          {
+            "module": "matplotlib.pyplot",
+            "alias": "plt",
+            "line": 9
+          },
+          {
+            "module": "scipy.fftpack",
+            "names": [
+              "fft",
+              "fftfreq"
+            ],
+            "line": 10
+          },
+          {
+            "module": "scipy.signal",
+            "names": [
+              "find_peaks"
+            ],
+            "line": 11
+          },
+          {
+            "module": "gc",
+            "alias": null,
+            "line": 12
+          },
+          {
+            "module": "sys",
+            "alias": null,
+            "line": 13
+          },
+          {
+            "module": "gen_function",
+            "alias": "gen",
+            "line": 16
+          },
+          {
+            "module": "scipy.interpolate",
+            "names": [
+              "interp1d"
+            ],
+            "line": 17
+          }
+        ],
+        "functions": [
+          {
+            "name": "compare_mean_std_cloud",
+            "line": 41,
+            "end": 173
+          },
+          {
+            "name": "compare_mean_std_cloud_onecol",
+            "line": 191,
+            "end": 333
+          },
+          {
+            "name": "emg_table",
+            "line": 335,
+            "end": 407
+          },
+          {
+            "name": "find_and_filter_peaks",
+            "line": 411,
+            "end": 462
+          },
+          {
+            "name": "plot_arm_angular",
+            "line": 465,
+            "end": 683
+          }
+        ]
+      },
+      {
+        "path": "LabProject/non2run/gen_function.py",
+        "sha256": "3b63fde561fd582bf802b01adfc2326d7bf496ef56ca73828c702235c2a0452a",
+        "imports": [
+          {
+            "module": "ezc3d",
+            "alias": null,
+            "line": 2
+          },
+          {
+            "module": "os",
+            "alias": null,
+            "line": 3
+          },
+          {
+            "module": "numpy",
+            "alias": "np",
+            "line": 4
+          },
+          {
+            "module": "pandas",
+            "alias": "pd",
+            "line": 5
+          },
+          {
+            "module": "math",
+            "alias": null,
+            "line": 8
+          },
+          {
+            "module": "logging",
+            "alias": null,
+            "line": 9
+          },
+          {
+            "module": "csv",
+            "alias": null,
+            "line": 10
+          },
+          {
+            "module": "matplotlib.pyplot",
+            "alias": "plt",
+            "line": 12
+          },
+          {
+            "module": "collections",
+            "names": [
+              "Counter"
+            ],
+            "line": 234
+          }
+        ],
+        "functions": [
+          {
+            "name": "read_c3d",
+            "line": 41,
+            "end": 167
+          },
+          {
+            "name": "Read_File",
+            "line": 173,
+            "end": 215
+          },
+          {
+            "name": "open_trc",
+            "line": 220,
+            "end": 250
+          },
+          {
+            "name": "conf95_ellipse",
+            "line": 253,
+            "end": 303
+          }
+        ]
+      }
+    ],
+    "resolution_scope": "Static candidate relationships; original ambient sys.path and sys.modules were not preserved. New entry never imports these drivers.",
+    "resolution": {
+      "driver.func": "LabProject/function/gen_function_001.py",
+      "Kinematic_function.gen": "LabProject/function/gen_function_001.py",
+      "plotFig_function.gen": "AMBIGUOUS: driver directory non2run/gen_function.py precedes appended function directory"
+    },
+    "runtime_loading": "Only three allowlisted pure kinematic functions, compiled from Git in memory; other files static only.",
+    "patches": [
+      "EulerP2Angular.Time = np.arange(DataL) / smprate",
+      "angular_adapter uses supplied motion rate and copies input before candidate mutation"
+    ],
+    "driver_execution": "Not executed: top-level IO and in-function path overrides."
+  }
+}
