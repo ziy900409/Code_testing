@@ -3,6 +3,8 @@
 候選：`2ec841e6373529f807b6a1c1b56a57ead5189eef`。驗證根目錄依本次使用者指定為 `LabProject/non2run/verification`。
 本規格先於計算修正建立；實作可驗證，研究方法仍暫定。KB 不在本次修改範圍，概念判定未取得，不授予方法簽核。
 
+後續補充：研究者已確認 Cortex 事件與時鐘定義，見 [CORTEX_TIMING_DECISIONS.md](../../CORTEX_TIMING_DECISIONS.md)。下列原始假設保留作事前規格紀錄；最新事件關係以該文件為準，新定義尚未套入診斷程式。
+
 ## 已知答案與介面
 
 | 單元 | 輸入與預期 | 判準 |

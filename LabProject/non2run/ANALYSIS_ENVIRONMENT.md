@@ -65,8 +65,10 @@ $selection = Join-Path $dataRoot '6.Reproducibility/<先前階段目錄>/selecti
 
 ## 後續完整重跑如何接續
 
+最新 Cortex 時間定義見 [CORTEX_TIMING_DECISIONS.md](CORTEX_TIMING_DECISIONS.md)：EMG 零點對應 analog trigger onset，分期 start 是同一 C3D 錄製基準上的任務起點。現有 probe 的分期事件／EMG 首有效時間假設尚未依此修改；原有診斷映射不能當作正式同步結果。
+
 `timing.SampleAxis`、`interval`、`synchronize`、`resample_stream` 與 `candidate.angular_adapter` 是後續科學入口可重用的介面。
 動作不自動重取樣；EMG 新介面的 polyphase 重取樣僅完成合成驗證，尚未用於真實科學結果。
-正式同步必須有明確分期編號基準、共同事件與設備延遲依據；本階段只列出假設，沒有替研究者作此決定。
+共同事件與時間零點已由研究者補充；仍須明確 start 欄位單位／影格基準，驗證 trigger 偵測，再把上述對應套入各通道時間軸。正式分析窗稍後確認。
 後續須在新科學驅動程式接上已驗證的校正、濾波、MVC、峰值與彙整單元，才可提供完整 12 人重跑。
 不要直接在候選主程式修幾個路徑後執行；其中仍有資料補零、雙重截取、固定倍率與尚未驗證的彙整。
