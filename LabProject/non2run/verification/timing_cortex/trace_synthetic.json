@@ -1,0 +1,208 @@
+{
+ "targets": [
+  "cortex_timing:task_window"
+ ],
+ "inputs": "LabProject/non2run/verification/timing_cortex/inputs.py",
+ "cases": [
+  {
+   "name": "first_task_frame_nonzero_header",
+   "steps": [
+    {
+     "func": "task_window",
+     "file": "../../tools/cortex_timing.py",
+     "line": 10,
+     "source": "def task_window(motion, start, seconds, trigger_index, analog):",
+     "changes": {
+      "motion": {
+       "type": "SampleAxis",
+       "repr": "SampleAxis(rate=100, count=1000, first=248, t0=0.0)"
+      },
+      "start": 1,
+      "seconds": 0.2,
+      "trigger_index": 1500,
+      "analog": {
+       "type": "SampleAxis",
+       "repr": "SampleAxis(rate=2000, count=20000, first=4960, t0=0.0)"
+      }
+     }
+    },
+    {
+     "func": "task_window",
+     "file": "../../tools/cortex_timing.py",
+     "line": 11,
+     "source": "index = integer(start) - 1",
+     "changes": {
+      "index": 0
+     }
+    },
+    {
+     "func": "task_window",
+     "file": "../../tools/cortex_timing.py",
+     "line": 14,
+     "source": "j = integer(trigger_index)",
+     "changes": {
+      "j": 1500
+     }
+    },
+    {
+     "func": "task_window",
+     "file": "../../tools/cortex_timing.py",
+     "line": 17,
+     "source": "s = index / motion.rate",
+     "changes": {
+      "s": 0.0
+     }
+    },
+    {
+     "func": "task_window",
+     "file": "../../tools/cortex_timing.py",
+     "line": 18,
+     "source": "t = j / analog.rate",
+     "changes": {
+      "t": 0.75
+     }
+    },
+    {
+     "func": "task_window",
+     "file": "../../tools/cortex_timing.py",
+     "line": 19,
+     "source": "bounds = interval(motion, s, s + seconds)",
+     "changes": {
+      "bounds": [
+       0,
+       20
+      ]
+     }
+    },
+    {
+     "func": "task_window",
+     "file": "../../tools/cortex_timing.py",
+     "line": 20,
+     "source": "return",
+     "changes": {
+      "<return>": {
+       "motion_start_index": 0,
+       "stage_start_recording_1based": 1,
+       "motion_interval_s": [
+        0.0,
+        0.2
+       ],
+       "motion_slice": [
+        0,
+        20
+       ],
+       "trigger_analog_relative_index": 1500,
+       "trigger_time_s": 0.75,
+       "emg_interval_s": [
+        -0.75,
+        -0.55
+       ],
+       "offset_s": -0.75,
+       "stage_basis": "recording_1based; independent of header first_frame"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "name": "distinct_task_and_trigger",
+   "steps": [
+    {
+     "func": "task_window",
+     "file": "../../tools/cortex_timing.py",
+     "line": 10,
+     "source": "def task_window(motion, start, seconds, trigger_index, analog):",
+     "changes": {
+      "motion": {
+       "type": "SampleAxis",
+       "repr": "SampleAxis(rate=100, count=1000, first=248, t0=0.0)"
+      },
+      "start": 201,
+      "seconds": 0.2,
+      "trigger_index": 1500,
+      "analog": {
+       "type": "SampleAxis",
+       "repr": "SampleAxis(rate=2000, count=20000, first=4960, t0=0.0)"
+      }
+     }
+    },
+    {
+     "func": "task_window",
+     "file": "../../tools/cortex_timing.py",
+     "line": 11,
+     "source": "index = integer(start) - 1",
+     "changes": {
+      "index": 200
+     }
+    },
+    {
+     "func": "task_window",
+     "file": "../../tools/cortex_timing.py",
+     "line": 14,
+     "source": "j = integer(trigger_index)",
+     "changes": {
+      "j": 1500
+     }
+    },
+    {
+     "func": "task_window",
+     "file": "../../tools/cortex_timing.py",
+     "line": 17,
+     "source": "s = index / motion.rate",
+     "changes": {
+      "s": 2.0
+     }
+    },
+    {
+     "func": "task_window",
+     "file": "../../tools/cortex_timing.py",
+     "line": 18,
+     "source": "t = j / analog.rate",
+     "changes": {
+      "t": 0.75
+     }
+    },
+    {
+     "func": "task_window",
+     "file": "../../tools/cortex_timing.py",
+     "line": 19,
+     "source": "bounds = interval(motion, s, s + seconds)",
+     "changes": {
+      "bounds": [
+       200,
+       220
+      ]
+     }
+    },
+    {
+     "func": "task_window",
+     "file": "../../tools/cortex_timing.py",
+     "line": 20,
+     "source": "return",
+     "changes": {
+      "<return>": {
+       "motion_start_index": 200,
+       "stage_start_recording_1based": 201,
+       "motion_interval_s": [
+        2.0,
+        2.2
+       ],
+       "motion_slice": [
+        200,
+        220
+       ],
+       "trigger_analog_relative_index": 1500,
+       "trigger_time_s": 0.75,
+       "emg_interval_s": [
+        1.25,
+        1.45
+       ],
+       "offset_s": -0.75,
+       "stage_basis": "recording_1based; independent of header first_frame"
+      }
+     }
+    }
+   ]
+  }
+ ]
+}

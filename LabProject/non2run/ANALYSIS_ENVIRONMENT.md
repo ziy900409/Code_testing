@@ -23,6 +23,13 @@ $py = 'LabProject/non2run/.venv-analysis/Scripts/python.exe'
 & $py -B LabProject/non2run/verification/timing/impact.py
 ```
 
+上列 `timing/checks.py` 會重新產生舊階段 CHECKS；本次請執行下列新證據入口，保留舊驗證檔案：
+
+```powershell
+& $py -B LabProject/non2run/verification/timing_cortex/checks.py
+& $py -B LabProject/non2run/verification/timing_cortex/impact.py
+```
+
 鎖定檔已建立，正常恢復不必再次解析版本。需要更新時才執行：
 
 ```powershell
@@ -48,6 +55,8 @@ uv --no-cache pip compile LabProject/non2run/requirements-analysis.in --python-v
 必須明確提供診斷窗長；預設依正式盤點選來源完整且字典序最前的任務，不依訊號品質挑選。
 兩套儀器的選擇保存在資料根目錄內 `selection.json`；可用 `--selection` 指定該檔重跑同一來源。
 來源會再次依盤點完整配對，不信任 selection 內其他欄位，不改寫錄製／分期兩套試次標籤。
+指定 selection 時，其所在舊 timing 目錄的 output_hashes 也會核對；須保留該目錄的證據檔案。
+新入口排除 Excel `~$` 鎖定檔，保留真正分期工作簿的前後 hash。Vicon 在診斷窗相同時核對舊時間軸、情境與逐樣本映射位元組。
 
 ```powershell
 $dataRoot = '<使用者指定的研究資料根目錄>'
@@ -65,10 +74,12 @@ $selection = Join-Path $dataRoot '6.Reproducibility/<先前階段目錄>/selecti
 
 ## 後續完整重跑如何接續
 
-最新 Cortex 時間定義見 [CORTEX_TIMING_DECISIONS.md](CORTEX_TIMING_DECISIONS.md)：EMG 零點對應 analog trigger onset，分期 start 是同一 C3D 錄製基準上的任務起點。現有 probe 的分期事件／EMG 首有效時間假設尚未依此修改；原有診斷映射不能當作正式同步結果。
+最新 Cortex 時間定義見 [CORTEX_TIMING_DECISIONS.md](CORTEX_TIMING_DECISIONS.md)：EMG 零點對應 analog trigger onset，分期 start 是同一 C3D 錄製基準上的任務起點。probe 已依此修改；`_02` 的舊映射仍只作歷史診斷。新證據在 `verification/timing_cortex` 與資料根目錄 `_04`。
 
 `timing.SampleAxis`、`interval`、`synchronize`、`resample_stream` 與 `candidate.angular_adapter` 是後續科學入口可重用的介面。
 動作不自動重取樣；EMG 新介面的 polyphase 重取樣僅完成合成驗證，尚未用於真實科學結果。
-共同事件、時間零點與 start 從 1 開始的影格編號均已由研究者確認。下一步驗證 start - 1 的相對索引與 trigger 偵測，再把上述對應套入各通道時間軸。正式分析窗稍後確認。
+共同事件、時間零點與 start 從 1 開始的影格編號均已由研究者確認並套入入口。Cortex 的 `cortex_timing.timestamp_window` 直接用每通道原時間欄；`timing_evidence` 獨立重讀 CSV／C3D 核對輸出，沒有內插或重取樣。
+全 trigger 樣本、局部 EMG 原始字串／值、原始列號及半開窗邊界均存資料根目錄。CSV 原始字串欄沿用 Excel 公式前綴保護，可逆，獨立核對以同一轉義比對原始 token。
+trigger 生產參數、完整時間欄的量化／缺失成因與處理策略仍未決；正式分析窗稍後確認。
 後續須在新科學驅動程式接上已驗證的校正、濾波、MVC、峰值與彙整單元，才可提供完整 12 人重跑。
 不要直接在候選主程式修幾個路徑後執行；其中仍有資料補零、雙重截取、固定倍率與尚未驗證的彙整。

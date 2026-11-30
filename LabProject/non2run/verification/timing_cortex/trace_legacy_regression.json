@@ -1,0 +1,185 @@
+{
+ "targets": [
+  "timing:interval"
+ ],
+ "inputs": "LabProject/non2run/verification/timing/inputs.py",
+ "cases": [
+  {
+   "name": "exact_boundary",
+   "steps": [
+    {
+     "func": "interval",
+     "file": "../../tools/timing.py",
+     "line": 60,
+     "source": "def interval(axis, start, stop):",
+     "changes": {
+      "axis": {
+       "type": "SampleAxis",
+       "repr": "SampleAxis(rate=100, count=100, first=250, t0=0.0)"
+      },
+      "start": 0.2,
+      "stop": 0.5
+     }
+    },
+    {
+     "func": "interval",
+     "file": "../../tools/timing.py",
+     "line": 63,
+     "source": "left = (start-axis.t0)*axis.rate",
+     "changes": {
+      "left": 20.0
+     }
+    },
+    {
+     "func": "interval",
+     "file": "../../tools/timing.py",
+     "line": 64,
+     "source": "right = (stop-axis.t0)*axis.rate",
+     "changes": {
+      "right": 50.0
+     }
+    },
+    {
+     "func": "interval",
+     "file": "../../tools/timing.py",
+     "line": 67,
+     "source": "lo, hi = _ceil_sample(left), _ceil_sample(right)",
+     "changes": {
+      "lo": 20,
+      "hi": 50
+     }
+    },
+    {
+     "func": "interval",
+     "file": "../../tools/timing.py",
+     "line": 70,
+     "source": "return",
+     "changes": {
+      "<return>": [
+       20,
+       50
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "name": "between_samples",
+   "steps": [
+    {
+     "func": "interval",
+     "file": "../../tools/timing.py",
+     "line": 60,
+     "source": "def interval(axis, start, stop):",
+     "changes": {
+      "axis": {
+       "type": "SampleAxis",
+       "repr": "SampleAxis(rate=120, count=120, first=900, t0=0.0)"
+      },
+      "start": 0.201,
+      "stop": 0.509
+     }
+    },
+    {
+     "func": "interval",
+     "file": "../../tools/timing.py",
+     "line": 63,
+     "source": "left = (start-axis.t0)*axis.rate",
+     "changes": {
+      "left": 24.12
+     }
+    },
+    {
+     "func": "interval",
+     "file": "../../tools/timing.py",
+     "line": 64,
+     "source": "right = (stop-axis.t0)*axis.rate",
+     "changes": {
+      "right": 61.08
+     }
+    },
+    {
+     "func": "interval",
+     "file": "../../tools/timing.py",
+     "line": 67,
+     "source": "lo, hi = _ceil_sample(left), _ceil_sample(right)",
+     "changes": {
+      "lo": 25,
+      "hi": 62
+     }
+    },
+    {
+     "func": "interval",
+     "file": "../../tools/timing.py",
+     "line": 70,
+     "source": "return",
+     "changes": {
+      "<return>": [
+       25,
+       62
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "name": "recording_right_edge",
+   "steps": [
+    {
+     "func": "interval",
+     "file": "../../tools/timing.py",
+     "line": 60,
+     "source": "def interval(axis, start, stop):",
+     "changes": {
+      "axis": {
+       "type": "SampleAxis",
+       "repr": "SampleAxis(rate=200, count=200, first=1, t0=0.0)"
+      },
+      "start": 0.8,
+      "stop": 1.0
+     }
+    },
+    {
+     "func": "interval",
+     "file": "../../tools/timing.py",
+     "line": 63,
+     "source": "left = (start-axis.t0)*axis.rate",
+     "changes": {
+      "left": 160.0
+     }
+    },
+    {
+     "func": "interval",
+     "file": "../../tools/timing.py",
+     "line": 64,
+     "source": "right = (stop-axis.t0)*axis.rate",
+     "changes": {
+      "right": 200.0
+     }
+    },
+    {
+     "func": "interval",
+     "file": "../../tools/timing.py",
+     "line": 67,
+     "source": "lo, hi = _ceil_sample(left), _ceil_sample(right)",
+     "changes": {
+      "lo": 160,
+      "hi": 200
+     }
+    },
+    {
+     "func": "interval",
+     "file": "../../tools/timing.py",
+     "line": 70,
+     "source": "return",
+     "changes": {
+      "<return>": [
+       160,
+       200
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

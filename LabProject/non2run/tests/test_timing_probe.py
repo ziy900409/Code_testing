@@ -16,6 +16,14 @@ from repro_audit import write_csv
 
 
 class ProbeTests(unittest.TestCase):
+    def test_staging_sources_exclude_excel_lock_files(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            folder = root/'1.Motion'/'2.Cortex'; folder.mkdir(parents=True)
+            for name in ['synthetic_Staging.xlsx', '~$synthetic_Staging.xlsx', 'unrelated.xlsx']:
+                (folder/name).write_text('synthetic', encoding='utf-8')
+            self.assertEqual([p.name for p in probe.staging_workbooks(root)], ['synthetic_Staging.xlsx'])
+
     def test_destination_guards_and_no_overwrite(self):
         with tempfile.TemporaryDirectory() as d:
             root=Path(d); data=root/'data'; data.mkdir()

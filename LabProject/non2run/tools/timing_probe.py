@@ -15,11 +15,13 @@ import traceback
 import ezc3d
 import numpy as np
 import pandas as pd
-from detecta import detect_onset
 
 from candidate import CANDIDATE, environment, inspect_candidate
 from repro_audit import REPO, inside, sha256, validate_destination, write_csv
 from timing import SampleAxis, clock_axis, interval, synchronize
+from cortex_timing import (task_window, trigger_diagnostics, clock_diagnostics,
+                           timestamp_window, observed_mapping, decimal_quantum)
+from timing_evidence import verify_written_evidence
 
 
 def csv_rows(path):
@@ -85,6 +87,12 @@ def snapshots(root, relatives):
         stat = path.stat()
         result[relative] = {'sha256':sha256(path),'bytes':stat.st_size,'mtime_ns':stat.st_mtime_ns}
     return result
+
+
+def staging_workbooks(root):
+    # Excel ~$ files are locks, not provenance workbooks; never try to open them.
+    return sorted(p for p in (root/'1.Motion'/'2.Cortex').glob('*Staging*.xlsx')
+                  if not p.name.startswith('~$'))
 
 
 def binary_header(path):
@@ -155,7 +163,71 @@ def mappings_for_window(motion, emg, motion_start, seconds, motion_event, emg_ev
     return result,pairs
 
 
-def probe_trial(root, trial, seconds):
+def cortex_probe(root, trial, seconds, motion, analog, trigger, output=None):
+    evidence = trigger_diagnostics(trigger, analog.rate)
+    if output is not None:
+        write_csv(output/'cortex_trigger_samples.csv', [
+            {'analog_relative_index': j, 'c3d_time_s': j/analog.rate, 'trigger_value': float(v)}
+            for j, v in enumerate(trigger)])
+    window = None
+    window_failure = None
+    if evidence['selected_index'] is not None:
+        try:
+            window = task_window(motion, float(trial['staging']['start_frame']), seconds,
+                                 evidence['selected_index'], analog)
+        except ValueError as exc:
+            window_failure = str(exc)
+    # Strings preserve written timestamp precision, including scientific notation.
+    raw = pd.read_csv(source_path(root, trial['sources']['emg']), dtype=str, keep_default_na=False)
+    columns = [i for i, name in enumerate(raw.columns) if 'EMG' in name]
+    if not columns or any(i == 0 for i in columns):
+        raise ValueError('No explicit preceding EMG timestamp columns.')
+    clocks, pairs, samples = [], [], []
+    for i in columns:
+        tokens = raw.iloc[:, i-1].tolist()
+        ts = pd.to_numeric(raw.iloc[:, i-1], errors='coerce').to_numpy(dtype=float)
+        values = pd.to_numeric(raw.iloc[:, i], errors='coerce').to_numpy(dtype=float)
+        row = clock_diagnostics(ts, values, tokens)
+        row.update(channel=str(raw.columns[i]), timestamp_column=str(raw.columns[i-1]),
+                   timestamp_column_index=i-1, signal_column_index=i,
+                   invalid_timestamp_token_rows=[j for j, token in enumerate(tokens)
+                       if token.strip() and not np.isfinite(ts[j])],
+                   local_window_status='blocked_trigger_or_motion_window')
+        row['local_failure_reason'] = window_failure or evidence['status']
+        if window is not None:
+            candidate_rows = np.flatnonzero(np.isfinite(ts) &
+                (ts >= window['emg_interval_s'][0]) & (ts < window['emg_interval_s'][1]))
+            if len(candidate_rows):
+                a, b = max(0, int(candidate_rows[0])-1), min(len(ts), int(candidate_rows[-1])+2)
+                row['attempted_support_rows'] = [a, b]
+                for j in range(a, b):
+                    samples.append({'channel': row['channel'], 'emg_raw_row': j,
+                        'emg_csv_line': j+2, 'timestamp_raw': tokens[j],
+                        'timestamp_s': float(ts[j]), 'written_quantum_s': decimal_quantum(tokens[j]),
+                        'signal_raw': raw.iloc[j, i], 'signal_value': float(values[j]),
+                        'inside_half_open_window': bool(np.isfinite(ts[j]) and
+                            window['emg_interval_s'][0] <= ts[j] < window['emg_interval_s'][1])})
+            try:
+                local = timestamp_window(ts, values, *window['emg_interval_s'])
+                trace = observed_mapping(motion, window, ts, local, row['channel'])
+                row.update(local_window=local, local_window_status=local['status'],
+                    local_failure_reason=None,
+                    max_nearest_error_s=max(abs(r['nearest_error_s']) for r in trace))
+                pairs.extend(trace)
+            except ValueError as exc:
+                row.update(local_window_status='blocked_clock_or_coverage', local_failure_reason=str(exc))
+        clocks.append(row)
+    if output is not None:
+        write_csv(output/'cortex_emg_window_samples.csv', samples)
+    return {'trigger_candidates': evidence, 'confirmed_window': window,
+        'motion_window_failure': window_failure, 'emg_clocks': clocks,
+        'scenarios': [{'name': 'confirmed_trigger_origin', 'parameter_status': 'trigger_detection_provisional',
+            'window': window, 'channels': [{'channel': r['channel'], 'status': r['local_window_status'],
+                'reason': r['local_failure_reason'], 'window': r.get('local_window')} for r in clocks]}],
+        'physical_synchronization_status': 'Confirmed event definition; conditional on provisional trigger detector. Device latency/drift not measured.'}, pairs
+
+
+def probe_trial(root, trial, seconds, output=None):
     path = source_path(root,trial['sources']['motion'])
     c = ezc3d.c3d(str(path))
     h = c['header']
@@ -196,39 +268,8 @@ def probe_trial(root, trial, seconds):
     else:
         if 'trigger1' not in labels: raise ValueError('Cortex trigger channel absent.')
         trigger = c['data']['analogs'][0,labels.index('trigger1'),:]
-        if not np.isfinite(trigger).all(): raise ValueError('Nonfinite trigger.')
-        threshold=3*float(np.std(trigger[:51]))
-        onset=detect_onset(trigger,threshold,n_above=10,n_below=0,show=False)
-        report['trigger_candidates']={'method':'historical detecta; diagnostic only','threshold':threshold,
-            'n_above':10,'n_below':0,'baseline_samples':51,'count':len(onset),
-            'first_candidates_analog_indices':onset[:20].tolist(),
-            'threshold_degenerate':threshold<=0,
-            'first_time_relative_to_c3d_s':float(onset[0,0]/analog.rate) if len(onset) else None,
-            'candidate_driver_uses_detected_onset':False}
-        clocks,emg_axes=csv_clocks(source_path(root,trial['sources']['emg']),seconds)
-        report['emg_clocks']=clocks
-        stage=float(trial['staging']['start_frame'])
-        for basis in ['relative_index','ezc3d_frame','c3d_label']:
-            try:
-                index=motion.frame_index(stage,basis); start=index/motion.rate
-                interval(motion,start,start+seconds)
-                scenario={'stage_basis':basis,'stage_motion_index':index,'motion_start_s':start,
-                          'status':'arithmetic_only_pending_event_identity','channels':[]}
-                if len(onset):scenario['stage_minus_first_trigger_s']=start-float(onset[0,0]/analog.rate)
-                for channel,axis,offset in emg_axes:
-                    label=basis+' / '+channel
-                    try:
-                        result,trace=mappings_for_window(motion,axis,start,seconds,start,axis.t0,label,offset)
-                        scenario['channels'].append({'channel':channel,**result,
-                            'assumption':'Staged motion event = first valid EMG timestamp; NOT established by source metadata.'})
-                        pairs.extend(trace)
-                    except ValueError:
-                        scenario['channels'].append({'channel':channel,'status':'blocked_window_coverage'})
-                report['scenarios'].append(scenario)
-            except ValueError:
-                report['scenarios'].append({'stage_basis':basis,'status':'out_of_range'})
-        report['historical_emg_start_s']=0
-        report['physical_synchronization_status']='UNRESOLVED: event correspondence, stage basis, hardware latency, clock drift'
+        cortex, pairs = cortex_probe(root, trial, seconds, motion, analog, trigger, output)
+        report.update(cortex)
     del c
     gc.collect()
     return report,pairs
@@ -268,17 +309,29 @@ def main(argv=None):
             if sha256(source_path(root,str((audit/name).relative_to(root)))) != expected:
                 raise ValueError('Formal inventory artifact hash mismatch.')
         requested=None
+        baseline = None
+        baseline_relatives = []
         if args.selection:
             selection_path=source_path(root,str(args.selection))
             prior=json.loads(selection_path.read_text(encoding='utf-8'))
             if not isinstance(prior,list) or len(prior)!=2 or any(t['candidate_commit']!=CANDIDATE for t in prior):
                 raise ValueError('Selection must contain two trials at the pinned candidate.')
             requested=[t['sources']['motion'] for t in prior]
+            baseline = selection_path.parent
+            baseline_hashes = json.loads((baseline/'output_hashes.json').read_text(encoding='utf-8'))
+            for name, expected in baseline_hashes.items():
+                p = source_path(root, str((baseline/name).relative_to(root)))
+                if sha256(p) != expected:
+                    raise ValueError('Prior timing evidence hash mismatch.')
+                baseline_relatives.append(str(p.relative_to(root)))
+            baseline_relatives.append(str((baseline/'output_hashes.json').relative_to(root)))
         selected=complete_sources(root,audit,requested)
         (output/'selection.json').write_text(json.dumps(selected,ensure_ascii=False,indent=2),encoding='utf-8')
         relatives=[p for t in selected for p in t['sources'].values()]
-        staging_workbooks=list((root/'1.Motion'/'2.Cortex').glob('*Staging*.xlsx'))
-        relatives += [str(p.relative_to(root)) for p in staging_workbooks]
+        relatives += baseline_relatives
+        relatives += [str((audit/name).relative_to(root)) for name in
+            ['identity_map.csv','staging_links.csv','raw_inventory.csv','emg_inventory.csv','output_hashes.json']]
+        relatives += [str(p.relative_to(root)) for p in staging_workbooks(root)]
         before=snapshots(root,relatives)
         for trial in selected:
             record=trial['recording']; snap=before[record['path']]
@@ -291,11 +344,27 @@ def main(argv=None):
         (output/'inputs_before.json').write_text(json.dumps(before,ensure_ascii=False,indent=2),encoding='utf-8')
         reports=[]
         for trial in selected:
-            report,pairs=probe_trial(root,trial,args.window_seconds)
+            report,pairs=probe_trial(root,trial,args.window_seconds,output)
+            if trial['system'] == 'Vicon' and baseline is not None:
+                old = json.loads((baseline/'vicon_timing.json').read_text(encoding='utf-8'))
+                fields = ['motion_axis','analog_axis','scenarios','emg_channels']
+                comparison = {k: old[k] == report[k] for k in fields}
+                report['baseline_regression'] = {'fields_equal': comparison,
+                    'baseline_relative': str(baseline.relative_to(root)),
+                    'same_window': old['half_open_window_seconds'] == args.window_seconds}
+                if report['baseline_regression']['same_window'] and not all(comparison.values()):
+                    raise ValueError('Vicon timing regression mismatch.')
             reports.append(report)
             write_csv(output/(trial['system'].lower()+'_sample_mapping.csv'),pairs)
+            if trial['system'] == 'Vicon' and baseline is not None:
+                same = sha256(output/'vicon_sample_mapping.csv') == sha256(baseline/'vicon_sample_mapping.csv')
+                report['baseline_regression']['sample_mapping_bytes_equal'] = same
+                if report['baseline_regression']['same_window'] and not same:
+                    raise ValueError('Vicon per-sample regression mismatch.')
             (output/(trial['system'].lower()+'_timing.json')).write_text(json.dumps(report,ensure_ascii=False,indent=2,allow_nan=False),encoding='utf-8')
             print('Completed one acquisition-system timing probe.')
+        independent = verify_written_evidence(root, output)
+        (output/'independent_checks.json').write_text(json.dumps(independent, ensure_ascii=False, indent=2), encoding='utf-8')
         after=snapshots(root,relatives)
         (output/'inputs_after.json').write_text(json.dumps(after,ensure_ascii=False,indent=2),encoding='utf-8')
         if before!=after: raise ValueError('Source changed during validation.')
@@ -303,6 +372,9 @@ def main(argv=None):
                     'utc':datetime.now(timezone.utc).isoformat(),'window_seconds':args.window_seconds,
                     'selection_input_relative':str(selection_path.relative_to(root)) if args.selection else None,
                     'audit_relative':str(audit.relative_to(root)), 'audit_hashes':audit_hashes,
+                    'timing_definition': 'Cortex recording_1based start; trigger=EMG zero; observed per-channel timestamps',
+                    'verification_sources': {str(p.relative_to(REPO)): sha256(p)
+                        for p in (REPO/'LabProject/non2run/verification/timing_cortex').glob('*') if p.is_file()},
                     'tools':{p.name:sha256(p) for p in Path(__file__).parent.glob('*.py')}}
         (output/'run.json').write_text(json.dumps(provenance,ensure_ascii=False,indent=2),encoding='utf-8')
         lines=['# Sampling and synchronization recon','',
@@ -321,22 +393,29 @@ def main(argv=None):
                 a=report[kind+'_axis']
                 lines.append(f"{kind}: ezc3d first={a['first']}, last={a['first']+a['count']-1}, N={a['count']}; local time i/fs; C3D binary label is ezc3d frame + 1.")
             if report['source_chain']['system']=='Cortex':
-                lines += ['', '| EMG channel | Prefix diagnostic Hz | Full clock | Local window | Reason |',
+                lines += ['', 'Trigger status: '+report['trigger_candidates']['status'],
+                          'Trigger event meaning is researcher-confirmed; historical detector parameters remain provisional.',
+                          'Confirmed window: '+json.dumps(report['confirmed_window']),
+                          '| EMG channel | Full extent endpoint Hz | Full clock | Local window | Reason |',
                           '|---|---:|---|---|---|']
                 for row in report['emg_clocks']:
-                    lines.append(f"| {row['channel']} | {row.get('prefix_diagnostic_rate_hz','unavailable')} | {row['full_clock_status']} | {row['local_window_status']} | {row.get('prefix_failure_reason','')} |")
-                lines += ['', 'Prefix estimates do not repair missing timestamps or establish an accepted device sampling rate.',
-                          'The diagnostic jitter tolerance and contiguous prefix row bounds are retained per channel.',
-                          'Trigger is detected using the historical threshold/run-length rule; its identity is not accepted.',
-                          'stage_minus_first_trigger_s is retained for each interpretation; the legacy driver computes trigger onset but does not use it to anchor the cut.','']
+                    lines.append(f"| {row['channel']} | {row.get('endpoint_row_rate_hz','unavailable')} | {row['full_clock_status']} | {row['local_window_status']} | {row['local_failure_reason']} |")
+                lines += ['', 'Full extent and local estimates are separate; local pass never validates the whole clock.',
+                          'Raw timestamp strings, local signals, original rows, support bounds and nearest observed samples are retained.',
+                          'Written decimal precision and rounding envelope are diagnostic evidence, not a clock reconstruction.',
+                          'Full trigger samples, all candidates, short rejected runs and sensitivity sweeps are retained.',
+                          'No interpolation, resampling, zero trimming or cross-channel cropping was performed.','']
+            elif 'baseline_regression' in report:
+                lines += ['Vicon regression: '+json.dumps(report['baseline_regression']), '']
         lines += ['## Limits and required decisions',
-                  'Cortex stage frame basis and correspondence of staged event, trigger and EMG origin remain unresolved.',
-                  'All Cortex sample mappings explicitly ASSUME stage event equals EMG first valid timestamp.',
-                  'CSV prefixes are inspected separately; internal missing timestamps block full-clock validation.',
+                  'Cortex start is recording-relative 1-based; S=(start-1)/fm; T=analog relative index/fa; EMG time=C3D time-T.',
+                  'Trigger threshold, sustained duration and multiple-event selection still require method evidence/decision.',
+                  'Missing timestamps, nonuniform clocks and rounding compatibility are retained without repair or exclusion.',
                   'Vicon common-file origin is a provisional alignment; device delay and drift were not measured.',
                   'A mapping residual within half a sample is arithmetic consistency, not proof of physical synchronization.',
                   'The diagnostic window is not a decision about the eventual scientific analysis window.',
                   'MVC mapping, peak windows, filters, quaternion conventions/smoothing and statistics remain unverified.']
+        lines += ['', '## Independent reread checks', json.dumps(independent, ensure_ascii=False, indent=2)]
         (output/'REPORT.md').write_text('\n'.join(lines)+'\n',encoding='utf-8')
         hashes={p.name:sha256(p) for p in output.iterdir() if p.is_file() and p.name!='INCOMPLETE'}
         (output/'output_hashes.json').write_text(json.dumps(hashes,indent=2),encoding='utf-8')

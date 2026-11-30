@@ -1,0 +1,165 @@
+{
+  "scope": "Assumed synthetic inputs only; not accepted acquisition tolerances.",
+  "confirmed_definition": {
+    "motion_start_index": 200,
+    "stage_start_recording_1based": 201,
+    "motion_interval_s": [
+      2.0,
+      2.2
+    ],
+    "motion_slice": [
+      200,
+      220
+    ],
+    "trigger_analog_relative_index": 1500,
+    "trigger_time_s": 0.75,
+    "emg_interval_s": [
+      1.25,
+      1.45
+    ],
+    "offset_s": -0.75,
+    "stage_basis": "recording_1based; independent of header first_frame"
+  },
+  "old_stage_equals_emg_first_origin_interval_s": [
+    0.0,
+    0.2
+  ],
+  "old_start_without_minus_one_motion_s": 2.01,
+  "trigger_parameter_sensitivity": [
+    {
+      "threshold_multiplier": 0.5,
+      "n_above": 5,
+      "candidates": [
+        [
+          150,
+          157
+        ],
+        [
+          300,
+          349
+        ]
+      ]
+    },
+    {
+      "threshold_multiplier": 0.5,
+      "n_above": 10,
+      "candidates": [
+        [
+          300,
+          349
+        ]
+      ]
+    },
+    {
+      "threshold_multiplier": 0.5,
+      "n_above": 20,
+      "candidates": [
+        [
+          300,
+          349
+        ]
+      ]
+    },
+    {
+      "threshold_multiplier": 1,
+      "n_above": 5,
+      "candidates": [
+        [
+          300,
+          349
+        ]
+      ]
+    },
+    {
+      "threshold_multiplier": 1,
+      "n_above": 10,
+      "candidates": [
+        [
+          300,
+          349
+        ]
+      ]
+    },
+    {
+      "threshold_multiplier": 1,
+      "n_above": 20,
+      "candidates": [
+        [
+          300,
+          349
+        ]
+      ]
+    },
+    {
+      "threshold_multiplier": 2,
+      "n_above": 5,
+      "candidates": [
+        [
+          300,
+          349
+        ]
+      ]
+    },
+    {
+      "threshold_multiplier": 2,
+      "n_above": 10,
+      "candidates": [
+        [
+          300,
+          349
+        ]
+      ]
+    },
+    {
+      "threshold_multiplier": 2,
+      "n_above": 20,
+      "candidates": [
+        [
+          300,
+          349
+        ]
+      ]
+    }
+  ],
+  "clock_tolerance_sensitivity": [
+    {
+      "tolerance_samples": 0.02,
+      "status": "rejected",
+      "reason": "Timestamps do not support a uniform clock."
+    },
+    {
+      "tolerance_samples": 0.05,
+      "status": "rejected",
+      "reason": "Timestamps do not support a uniform clock."
+    },
+    {
+      "tolerance_samples": 0.2,
+      "status": "rejected",
+      "reason": "Timestamps do not support a uniform clock."
+    },
+    {
+      "tolerance_samples": 0.3,
+      "status": "accepted",
+      "qc": {
+        "max_step_jitter_samples": 0.14511647787998305,
+        "max_grid_residual_samples": 0.20047018593723606,
+        "tolerance_samples": 0.3
+      }
+    }
+  ],
+  "channel_sample_counts_boolean_oracle": [
+    {
+      "rate_hz": 1200,
+      "selected": 240
+    },
+    {
+      "rate_hz": 1370.5,
+      "selected": 274
+    },
+    {
+      "rate_hz": 2222.2222,
+      "selected": 445
+    }
+  ],
+  "source_sha256": "c730f9c639ed972b477c3284041ee2670b27ae86e967dbad80e53d3da7175c37"
+}
