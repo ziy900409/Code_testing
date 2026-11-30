@@ -69,6 +69,6 @@ $selection = Join-Path $dataRoot '6.Reproducibility/<先前階段目錄>/selecti
 
 `timing.SampleAxis`、`interval`、`synchronize`、`resample_stream` 與 `candidate.angular_adapter` 是後續科學入口可重用的介面。
 動作不自動重取樣；EMG 新介面的 polyphase 重取樣僅完成合成驗證，尚未用於真實科學結果。
-共同事件與時間零點已由研究者補充；仍須明確 start 欄位單位／影格基準，驗證 trigger 偵測，再把上述對應套入各通道時間軸。正式分析窗稍後確認。
+共同事件、時間零點與 start 從 1 開始的影格編號均已由研究者確認。下一步驗證 start - 1 的相對索引與 trigger 偵測，再把上述對應套入各通道時間軸。正式分析窗稍後確認。
 後續須在新科學驅動程式接上已驗證的校正、濾波、MVC、峰值與彙整單元，才可提供完整 12 人重跑。
 不要直接在候選主程式修幾個路徑後執行；其中仍有資料補零、雙重截取、固定倍率與尚未驗證的彙整。
