@@ -1,0 +1,16 @@
+{
+  "head": "ce558a873bb8554a8a90b549c1e05885f664365a",
+  "initial_worktree_clean": true,
+  "codegraph_exists": false,
+  "locked_environment_unchanged": true,
+  "pinned_candidate_hashes_passed": true,
+  "latest_unit_evidence_hashes_passed": true,
+  "previous_final_seals_passed": 7,
+  "previous_archive_state": {
+    "count": 741,
+    "digest": "89f0eadd3dd1121c2ad2284bdd2f907aeacffa5570c4d7f00d020327d077c3ec"
+  },
+  "kb_origin_main": "a5cb69ab9edaba5d951831fd12896ad221bfeb51",
+  "method_approval": "NONE",
+  "source_drift": "Must separately revalidate historical source snapshots in study stage; seal integrity is not source identity."
+}

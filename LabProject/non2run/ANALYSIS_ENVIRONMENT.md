@@ -214,3 +214,24 @@ GUI 控制項／設定／版本／操作紀錄／圖片／差異與真實報告�
 合成 line trace 使用 sci-code-verify 的固定 hash trace.py，明確 target 名稱與 vars 記在各 TRACE_META；TRACE.md 原文納入 VERIFY。參考實作只在暫存目錄，沒有保存進 repo。
 封存後不得直接重跑 specifications/scaffold/validate 或覆寫 CHECKS/trace/IMPACT；修改時用新單元／新證據目錄與 incremental trace diff。舊 guards 不重跑、不改寫。
 本輪研究封存只有唯讀 aggregate hash 與既有 FINAL_HASHES 核對，沒有新真實輸出或真實 iMVC。細節／方法限制與具體缺件見新 VERIFY 及 PROGRESS 最新交接。
+
+## 可追溯整合入口（2026-12-01）
+
+沿用既有 .venv-analysis，PREFLIGHT 核對已鎖定環境／候選／舊證據；沒有安裝或更新依賴、啟用授權、接硬體或執行歷史 driver。
+新工具 reproduction_io／driver／synthetic／records 只新增工程與合成介面；所有真實來源、個別狀態及報告寫研究根目錄的新階段。外部寫入必須經權限工具。
+CLI action：preflight、trial（必須 --job）、cohort、summarize、statistics、compare、verify、synthetic；無 --overwrite。preflight／--dry-run 不呼叫科學計算。
+
+```powershell
+# manifest 與 newOutput 必須是研究根目錄內的明示路徑；newOutput 必須尚未存在。
+& $py -B LabProject/non2run/tools/reproduction_driver.py preflight --data-root $dataRoot --manifest $manifest --output $newOutput
+& $py -B LabProject/non2run/tools/reproduction_driver.py trial --data-root $dataRoot --manifest $manifest --job '<manifest 中明示 job_id>' --output $anotherNewOutput
+& $py -B LabProject/non2run/tools/reproduction_driver.py verify --data-root $dataRoot --output $archivedOutput --seal-sha256 $recordedSeal
+```
+
+返回 0 為所要求範圍完成（合成成功或 verify）；3 為已封存門檻阻擋，沒有研究結果；1 為 INCOMPLETE；2 為啟動前拒絕。PREFLIGHT_ONLY 不代表研究 readiness 通過。
+正式 task adapter 尚未實作／驗收；summarize／statistics／compare 只有封存輸入檢查與未決介面，不能宣稱完整研究流程已可正式執行。
+實際輸入方法仍 null；沒有修改同步定義、正式窗、EMG 重取樣與目標頻率。不同 fs 不壓成同一長度，未接受的 MVC reference 不透過 manifest 自動提升。
+驗收封存為 verification/integration、aggregation、comparison；重跑 tests/test_reproduction 或 integration/checks.py 為唯讀合成驗證。不要重跑 evidence／trace_evidence／synthetic_retry／prepare_study 到既存目的地。
+synthetic_01 保留初次成功；synthetic_02 明示引用 _01 seal，保存新增的合成彙整／比對與空間圖，兩者均無研究資料。合成 recipe 不代表原始 C3D／CSV task adapter 或正式圖表已驗。
+新 guards 分別檢查 UTF-8、資料隔離、舊封存、來源／SPEC／新 evidence、index／commit bytes；原科學單元與舊產生器不變。
+研究 _01 為來源／門檻診斷，_02 為引用 _01 seal 的逐來源狀態視圖；兩者都不是正式單試次或批次數值輸出。獨立核對沒有產生新的來源方法判定。

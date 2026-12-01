@@ -1,0 +1,6 @@
+{
+  "path": "synthetic_01",
+  "seal_sha256": "fdec954604c0c91d05bdf2bb00a8e539107da402f5f6a550bf92b9c5ec7a276c",
+  "reason": "New diagnostic aggregate/comparison outputs after initial recipe archive. Initial successful archive is preserved.",
+  "kind": "SYNTHETIC_ONLY"
+}

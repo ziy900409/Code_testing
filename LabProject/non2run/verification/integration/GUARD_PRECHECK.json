@@ -1,0 +1,17 @@
+{
+  "exit_code": 1,
+  "assertion_failures": 1,
+  "errors": 0,
+  "mutant": false,
+  "reproducer": [
+    {
+      "path": "LabProject/non2run/verification/calibration/trace_synthetic.json",
+      "raw_bytes_equal": true,
+      "old_filtered_rule_passed": false,
+      "stored_git_blob": "b25d8f97903a3b9cca6b16d7494a2cfaac6e3c66",
+      "current_raw_blob": "b25d8f97903a3b9cca6b16d7494a2cfaac6e3c66",
+      "filtered_blob": "a792f6791bc0eebf7af3e1179661b233f78c2621"
+    }
+  ],
+  "diagnosis": "Unchanged committed raw CRLF bytes were rejected by applying Git clean conversion unconditionally. Accept exact bytes first, otherwise require unchanged Git-filtered object."
+}

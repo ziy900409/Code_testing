@@ -1,0 +1,14 @@
+{
+  "trace_tool_sha256": "ff95c16e607d63132711eafcffe4f0924819fafa5afd5eda6b224ee5b06ded50",
+  "target": "reproduction_records:aggregate_records",
+  "variables": "mean",
+  "predict": "mean",
+  "lines": "40-48",
+  "exit_codes": {
+    "trace": 0,
+    "render": 0
+  },
+  "inputs_sha256": "12aeffa4c5deaf64d89048719141079c7df2488f6824f02568b76be9e5d6e5eb",
+  "trace_sha256": "594e3745bedb4862332e8f92dd484feeedd0e1a9735fcedc5df6f33ba6fc3a20",
+  "real_inputs": false
+}

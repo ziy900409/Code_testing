@@ -1,0 +1,826 @@
+{
+ "targets": [
+  "reproduction_records:aggregate_records"
+ ],
+ "inputs": "C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\verification\\aggregation\\inputs.py",
+ "cases": [
+  {
+   "name": "invented_unequal_groups",
+   "steps": [
+    {
+     "func": "aggregate_records",
+     "file": "../../tools/reproduction_records.py",
+     "line": 16,
+     "source": "def aggregate_records(rows, levels):",
+     "changes": {
+      "rows": [
+       {
+        "type": "dict",
+        "repr": "{'subject': 'invented_A', 'task': 'invented_task', 'condition': 'A', 'metric': 'invented_metric', 'unit': 'invented_unit', 'definition': 'invented_definition', 'trial': '1', 'value': 0, 'block': 'x..."
+       },
+       {
+        "type": "dict",
+        "repr": "{'subject': 'invented_A', 'task': 'invented_task', 'condition': 'A', 'metric': 'invented_metric', 'unit': 'invented_unit', 'definition': 'invented_definition', 'trial': '2', 'value': 6, 'block': 'x..."
+       },
+       {
+        "type": "dict",
+        "repr": "{'subject': 'invented_A', 'task': 'invented_task', 'condition': 'A', 'metric': 'invented_metric', 'unit': 'invented_unit', 'definition': 'invented_definition', 'trial': '3', 'value': 9, 'block': 'y..."
+       }
+      ],
+      "levels": [
+       {
+        "type": "list",
+        "repr": "['subject', 'task', 'condition', 'metric', 'unit', 'definition', 'block']"
+       },
+       [
+        "subject",
+        "task",
+        "condition",
+        "metric",
+        "unit",
+        "definition"
+       ]
+      ]
+     }
+    },
+    {
+     "func": "aggregate_records",
+     "file": "../../tools/reproduction_records.py",
+     "line": 18,
+     "source": "rows = [dict(r) for r in rows]",
+     "changes": {
+      "r": {
+       "type": "dict",
+       "repr": "{'subject': 'invented_A', 'task': 'invented_task', 'condition': 'A', 'metric': 'invented_metric', 'unit': 'invented_unit', 'definition': 'invented_definition', 'trial': '1', 'value': 0, 'block': 'x..."
+      }
+     }
+    },
+    {
+     "func": "aggregate_records",
+     "file": "../../tools/reproduction_records.py",
+     "line": 18,
+     "source": "rows = [dict(r) for r in rows]",
+     "changes": {
+      "r": {
+       "type": "dict",
+       "repr": "{'subject': 'invented_A', 'task': 'invented_task', 'condition': 'A', 'metric': 'invented_metric', 'unit': 'invented_unit', 'definition': 'invented_definition', 'trial': '2', 'value': 6, 'block': 'x..."
+      }
+     }
+    },
+    {
+     "func": "aggregate_records",
+     "file": "../../tools/reproduction_records.py",
+     "line": 18,
+     "source": "rows = [dict(r) for r in rows]",
+     "changes": {
+      "r": {
+       "type": "dict",
+       "repr": "{'subject': 'invented_A', 'task': 'invented_task', 'condition': 'A', 'metric': 'invented_metric', 'unit': 'invented_unit', 'definition': 'invented_definition', 'trial': '3', 'value': 9, 'block': 'y..."
+      }
+     }
+    },
+    {
+     "func": "aggregate_records",
+     "file": "../../tools/reproduction_records.py",
+     "line": 21,
+     "source": "seen = set()",
+     "changes": {
+      "seen": {
+       "type": "set",
+       "repr": "set()"
+      }
+     }
+    },
+    {
+     "func": "aggregate_records",
+     "file": "../../tools/reproduction_records.py",
+     "line": 22,
+     "source": "for r in rows:",
+     "changes": {
+      "r": {
+       "type": "dict",
+       "repr": "{'subject': 'invented_A', 'task': 'invented_task', 'condition': 'A', 'metric': 'invented_metric', 'unit': 'invented_unit', 'definition': 'invented_definition', 'trial': '1', 'value': 0, 'block': 'x..."
+      }
+     }
+    },
+    {
+     "func": "aggregate_records",
+     "file": "../../tools/reproduction_records.py",
+     "line": 23,
+     "source": "k = _key(r, IDENTITY + ('unit', 'definition'))",
+     "changes": {
+      "k": {
+       "type": "tuple",
+       "repr": "('invented_A', 'invented_task', 'A', '1', 'invented_metric', 'invented_unit', 'invented_definition')"
+      }
+     }
+    },
+    {
+     "func": "aggregate_records",
+     "file": "../../tools/reproduction_records.py",
+     "line": 26,
+     "source": "seen.add(k)",
+     "changes": {
+      "seen": {
+       "type": "set",
+       "repr": "{('invented_A', 'invented_task', 'A', '1', 'invented_metric', 'invented_unit', 'invented_definition')}"
+      }
+     }
+    },
+    {
+     "func": "aggregate_records",
+     "file": "../../tools/reproduction_records.py",
+     "line": 22,
+     "source": "for r in rows:",
+     "changes": {
+      "r": {
+       "type": "dict",
+       "repr": "{'subject': 'invented_A', 'task': 'invented_task', 'condition': 'A', 'metric': 'invented_metric', 'unit': 'invented_unit', 'definition': 'invented_definition', 'trial': '2', 'value': 6, 'block': 'x..."
+      }
+     }
+    },
+    {
+     "func": "aggregate_records",
+     "file": "../../tools/reproduction_records.py",
+     "line": 23,
+     "source": "k = _key(r, IDENTITY + ('unit', 'definition'))",
+     "changes": {
+      "k": {
+       "type": "tuple",
+       "repr": "('invented_A', 'invented_task', 'A', '2', 'invented_metric', 'invented_unit', 'invented_definition')"
+      }
+     }
+    },
+    {
+     "func": "aggregate_records",
+     "file": "../../tools/reproduction_records.py",
+     "line": 26,
+     "source": "seen.add(k)",
+     "changes": {
+      "seen": {
+       "type": "set",
+       "repr": "{('invented_A', 'invented_task', 'A', '1', 'invented_metric', 'invented_unit', 'invented_definition'), ('invented_A', 'invented_task', 'A', '2', 'invented_metric', 'invented_unit', 'invented_defini..."
+      }
+     }
+    },
+    {
+     "func": "aggregate_records",
+     "file": "../../tools/reproduction_records.py",
+     "line": 22,
+     "source": "for r in rows:",
+     "changes": {
+      "r": {
+       "type": "dict",
+       "repr": "{'subject': 'invented_A', 'task': 'invented_task', 'condition': 'A', 'metric': 'invented_metric', 'unit': 'invented_unit', 'definition': 'invented_definition', 'trial': '3', 'value': 9, 'block': 'y..."
+      }
+     }
+    },
+    {
+     "func": "aggregate_records",
+     "file": "../../tools/reproduction_records.py",
+     "line": 23,
+     "source": "k = _key(r, IDENTITY + ('unit', 'definition'))",
+     "changes": {
+      "k": {
+       "type": "tuple",
+       "repr": "('invented_A', 'invented_task', 'A', '3', 'invented_metric', 'invented_unit', 'invented_definition')"
+      }
+     }
+    },
+    {
+     "func": "aggregate_records",
+     "file": "../../tools/reproduction_records.py",
+     "line": 26,
+     "source": "seen.add(k)",
+     "changes": {
+      "seen": {
+       "type": "set",
+       "repr": "{('invented_A', 'invented_task', 'A', '1', 'invented_metric', 'invented_unit', 'invented_definition'), ('invented_A', 'invented_task', 'A', '3', 'invented_metric', 'invented_unit', 'invented_defini..."
+      }
+     }
+    },
+    {
+     "func": "aggregate_records",
+     "file": "../../tools/reproduction_records.py",
+     "line": 31,
+     "source": "previous = set(rows[0])",
+     "changes": {
+      "previous": {
+       "type": "set",
+       "repr": "{'level_counts', 'block', 'lineage', 'unit', 'subject', 'definition', 'task', 'value', 'leaves', 'trial', 'condition', 'metric'}"
+      }
+     }
+    },
+    {
+     "func": "aggregate_records",
+     "file": "../../tools/reproduction_records.py",
+     "line": 32,
+     "source": "for fields in levels:",
+     "changes": {
+      "fields": {
+       "type": "list",
+       "repr": "['subject', 'task', 'condition', 'metric', 'unit', 'definition', 'block']"
+      }
+     }
+    },
+    {
+     "func": "aggregate_records",
+     "file": "../../tools/reproduction_records.py",
+     "line": 36,
+     "source": "groups = {}",
+     "changes": {
+      "groups": {}
+     }
+    },
+    {
+     "func": "aggregate_records",
+     "file": "../../tools/reproduction_records.py",
+     "line": 37,
+     "source": "for r in rows:",
+     "changes": {
+      "r": {
+       "type": "dict",
+       "repr": "{'subject': 'invented_A', 'task': 'invented_task', 'condition': 'A', 'metric': 'invented_metric', 'unit': 'invented_unit', 'definition': 'invented_definition', 'trial': '1', 'value': 0, 'block': 'x..."
+      }
+     }
+    },
+    {
+     "func": "aggregate_records",
+     "file": "../../tools/reproduction_records.py",
+     "line": 38,
+     "source": "groups.setdefault(_key(r, fields), []).append(r)",
+     "changes": {
+      "groups": {
+       "('invented_A', 'invented_task', 'A', 'invented_metric', 'invented_unit', 'invented_definition', 'x')": [
+        {
+         "type": "dict",
+         "repr": "{'subject': 'invented_A', 'task': 'invented_task', 'condition': 'A', 'metric': 'invented_metric', 'unit': 'invented_unit', 'definition': 'invented_definition', 'trial': '1', 'value': 0, 'block': 'x..."
+        }
+       ]
+      }
+     }
+    },
+    {
+     "func": "aggregate_records",
+     "file": "../../tools/reproduction_records.py",
+     "line": 37,
+     "source": "for r in rows:",
+     "changes": {
+      "r": {
+       "type": "dict",
+       "repr": "{'subject': 'invented_A', 'task': 'invented_task', 'condition': 'A', 'metric': 'invented_metric', 'unit': 'invented_unit', 'definition': 'invented_definition', 'trial': '2', 'value': 6, 'block': 'x..."
+      }
+     }
+    },
+    {
+     "func": "aggregate_records",
+     "file": "../../tools/reproduction_records.py",
+     "line": 38,
+     "source": "groups.setdefault(_key(r, fields), []).append(r)",
+     "changes": {
+      "groups": {
+       "('invented_A', 'invented_task', 'A', 'invented_metric', 'invented_unit', 'invented_definition', 'x')": [
+        {
+         "type": "dict",
+         "repr": "{'subject': 'invented_A', 'task': 'invented_task', 'condition': 'A', 'metric': 'invented_metric', 'unit': 'invented_unit', 'definition': 'invented_definition', 'trial': '1', 'value': 0, 'block': 'x..."
+        },
+        {
+         "type": "dict",
+         "repr": "{'subject': 'invented_A', 'task': 'invented_task', 'condition': 'A', 'metric': 'invented_metric', 'unit': 'invented_unit', 'definition': 'invented_definition', 'trial': '2', 'value': 6, 'block': 'x..."
+        }
+       ]
+      }
+     }
+    },
+    {
+     "func": "aggregate_records",
+     "file": "../../tools/reproduction_records.py",
+     "line": 37,
+     "source": "for r in rows:",
+     "changes": {
+      "r": {
+       "type": "dict",
+       "repr": "{'subject': 'invented_A', 'task': 'invented_task', 'condition': 'A', 'metric': 'invented_metric', 'unit': 'invented_unit', 'definition': 'invented_definition', 'trial': '3', 'value': 9, 'block': 'y..."
+      }
+     }
+    },
+    {
+     "func": "aggregate_records",
+     "file": "../../tools/reproduction_records.py",
+     "line": 38,
+     "source": "groups.setdefault(_key(r, fields), []).append(r)",
+     "changes": {
+      "groups": {
+       "('invented_A', 'invented_task', 'A', 'invented_metric', 'invented_unit', 'invented_definition', 'x')": [
+        {
+         "type": "dict",
+         "repr": "{'subject': 'invented_A', 'task': 'invented_task', 'condition': 'A', 'metric': 'invented_metric', 'unit': 'invented_unit', 'definition': 'invented_definition', 'trial': '1', 'value': 0, 'block': 'x..."
+        },
+        {
+         "type": "dict",
+         "repr": "{'subject': 'invented_A', 'task': 'invented_task', 'condition': 'A', 'metric': 'invented_metric', 'unit': 'invented_unit', 'definition': 'invented_definition', 'trial': '2', 'value': 6, 'block': 'x..."
+        }
+       ],
+       "('invented_A', 'invented_task', 'A', 'invented_metric', 'invented_unit', 'invented_definition', 'y')": [
+        {
+         "type": "dict",
+         "repr": "{'subject': 'invented_A', 'task': 'invented_task', 'condition': 'A', 'metric': 'invented_metric', 'unit': 'invented_unit', 'definition': 'invented_definition', 'trial': '3', 'value': 9, 'block': 'y..."
+        }
+       ]
+      }
+     }
+    },
+    {
+     "func": "aggregate_records",
+     "file": "../../tools/reproduction_records.py",
+     "line": 39,
+     "source": "reduced = []",
+     "changes": {
+      "reduced": []
+     }
+    },
+    {
+     "func": "aggregate_records",
+     "file": "../../tools/reproduction_records.py",
+     "line": 40,
+     "source": "for k, members in sorted(groups.items()):",
+     "changes": {
+      "k": {
+       "type": "tuple",
+       "repr": "('invented_A', 'invented_task', 'A', 'invented_metric', 'invented_unit', 'invented_definition', 'x')"
+      },
+      "members": [
+       {
+        "type": "dict",
+        "repr": "{'subject': 'invented_A', 'task': 'invented_task', 'condition': 'A', 'metric': 'invented_metric', 'unit': 'invented_unit', 'definition': 'invented_definition', 'trial': '1', 'value': 0, 'block': 'x..."
+       },
+       {
+        "type": "dict",
+        "repr": "{'subject': 'invented_A', 'task': 'invented_task', 'condition': 'A', 'metric': 'invented_metric', 'unit': 'invented_unit', 'definition': 'invented_definition', 'trial': '2', 'value': 6, 'block': 'x..."
+       }
+      ]
+     }
+    },
+    {
+     "func": "aggregate_records",
+     "file": "../../tools/reproduction_records.py",
+     "line": 42,
+     "source": "mean = group_means([[r['value']] for r in members], ['group'] * len(members))['values'][0, 0]",
+     "changes": {
+      "r": {
+       "type": "dict",
+       "repr": "{'subject': 'invented_A', 'task': 'invented_task', 'condition': 'A', 'metric': 'invented_metric', 'unit': 'invented_unit', 'definition': 'invented_definition', 'trial': '1', 'value': 0, 'block': 'x..."
+      }
+     }
+    },
+    {
+     "func": "aggregate_records",
+     "file": "../../tools/reproduction_records.py",
+     "line": 42,
+     "source": "mean = group_means([[r['value']] for r in members], ['group'] * len(members))['values'][0, 0]",
+     "changes": {
+      "r": {
+       "type": "dict",
+       "repr": "{'subject': 'invented_A', 'task': 'invented_task', 'condition': 'A', 'metric': 'invented_metric', 'unit': 'invented_unit', 'definition': 'invented_definition', 'trial': '2', 'value': 6, 'block': 'x..."
+      }
+     }
+    },
+    {
+     "func": "aggregate_records",
+     "file": "../../tools/reproduction_records.py",
+     "line": 42,
+     "source": "mean = group_means([[r['value']] for r in members], ['group'] * len(members))['values'][0, 0]",
+     "changes": {
+      "r": {
+       "type": "dict",
+       "repr": "{'subject': 'invented_A', 'task': 'invented_task', 'condition': 'A', 'metric': 'invented_metric', 'unit': 'invented_unit', 'definition': 'invented_definition', 'trial': '3', 'value': 9, 'block': 'y..."
+      },
+      "mean": 3.0
+     }
+    },
+    {
+     "func": "aggregate_records",
+     "file": "../../tools/reproduction_records.py",
+     "line": 44,
+     "source": "leaves=[leaf for r in members for leaf in r['leaves']],",
+     "changes": {
+      "r": {
+       "type": "dict",
+       "repr": "{'subject': 'invented_A', 'task': 'invented_task', 'condition': 'A', 'metric': 'invented_metric', 'unit': 'invented_unit', 'definition': 'invented_definition', 'trial': '1', 'value': 0, 'block': 'x..."
+      },
+      "leaf": "invented_0"
+     }
+    },
+    {
+     "func": "aggregate_records",
+     "file": "../../tools/reproduction_records.py",
+     "line": 44,
+     "source": "leaves=[leaf for r in members for leaf in r['leaves']],",
+     "changes": {
+      "r": {
+       "type": "dict",
+       "repr": "{'subject': 'invented_A', 'task': 'invented_task', 'condition': 'A', 'metric': 'invented_metric', 'unit': 'invented_unit', 'definition': 'invented_definition', 'trial': '2', 'value': 6, 'block': 'x..."
+      },
+      "leaf": "invented_1"
+     }
+    },
+    {
+     "func": "aggregate_records",
+     "file": "../../tools/reproduction_records.py",
+     "line": 44,
+     "source": "leaves=[leaf for r in members for leaf in r['leaves']],",
+     "changes": {
+      "r": {
+       "type": "dict",
+       "repr": "{'subject': 'invented_A', 'task': 'invented_task', 'condition': 'A', 'metric': 'invented_metric', 'unit': 'invented_unit', 'definition': 'invented_definition', 'trial': '3', 'value': 9, 'block': 'y..."
+      }
+     }
+    },
+    {
+     "func": "aggregate_records",
+     "file": "../../tools/reproduction_records.py",
+     "line": 45,
+     "source": "level_counts=[r['level_counts'] for r in members] + [len(members)]))",
+     "changes": {
+      "r": {
+       "type": "dict",
+       "repr": "{'subject': 'invented_A', 'task': 'invented_task', 'condition': 'A', 'metric': 'invented_metric', 'unit': 'invented_unit', 'definition': 'invented_definition', 'trial': '1', 'value': 0, 'block': 'x..."
+      }
+     }
+    },
+    {
+     "func": "aggregate_records",
+     "file": "../../tools/reproduction_records.py",
+     "line": 45,
+     "source": "level_counts=[r['level_counts'] for r in members] + [len(members)]))",
+     "changes": {
+      "r": {
+       "type": "dict",
+       "repr": "{'subject': 'invented_A', 'task': 'invented_task', 'condition': 'A', 'metric': 'invented_metric', 'unit': 'invented_unit', 'definition': 'invented_definition', 'trial': '2', 'value': 6, 'block': 'x..."
+      }
+     }
+    },
+    {
+     "func": "aggregate_records",
+     "file": "../../tools/reproduction_records.py",
+     "line": 45,
+     "source": "level_counts=[r['level_counts'] for r in members] + [len(members)]))",
+     "changes": {
+      "r": {
+       "type": "dict",
+       "repr": "{'subject': 'invented_A', 'task': 'invented_task', 'condition': 'A', 'metric': 'invented_metric', 'unit': 'invented_unit', 'definition': 'invented_definition', 'trial': '3', 'value': 9, 'block': 'y..."
+      }
+     }
+    },
+    {
+     "func": "aggregate_records",
+     "file": "../../tools/reproduction_records.py",
+     "line": 43,
+     "source": "reduced.append(dict(zip(fields, k), value=float(mean),",
+     "changes": {
+      "reduced": [
+       {
+        "type": "dict",
+        "repr": "{'subject': 'invented_A', 'task': 'invented_task', 'condition': 'A', 'metric': 'invented_metric', 'unit': 'invented_unit', 'definition': 'invented_definition', 'block': 'x', 'value': 3.0, 'leaves':..."
+       }
+      ]
+     }
+    },
+    {
+     "func": "aggregate_records",
+     "file": "../../tools/reproduction_records.py",
+     "line": 40,
+     "source": "for k, members in sorted(groups.items()):",
+     "changes": {
+      "k": {
+       "type": "tuple",
+       "repr": "('invented_A', 'invented_task', 'A', 'invented_metric', 'invented_unit', 'invented_definition', 'y')"
+      },
+      "members": [
+       {
+        "type": "dict",
+        "repr": "{'subject': 'invented_A', 'task': 'invented_task', 'condition': 'A', 'metric': 'invented_metric', 'unit': 'invented_unit', 'definition': 'invented_definition', 'trial': '3', 'value': 9, 'block': 'y..."
+       }
+      ]
+     }
+    },
+    {
+     "func": "aggregate_records",
+     "file": "../../tools/reproduction_records.py",
+     "line": 42,
+     "source": "mean = group_means([[r['value']] for r in members], ['group'] * len(members))['values'][0, 0]",
+     "changes": {
+      "mean": 9.0
+     }
+    },
+    {
+     "func": "aggregate_records",
+     "file": "../../tools/reproduction_records.py",
+     "line": 44,
+     "source": "leaves=[leaf for r in members for leaf in r['leaves']],",
+     "changes": {
+      "leaf": "invented_2"
+     }
+    },
+    {
+     "func": "aggregate_records",
+     "file": "../../tools/reproduction_records.py",
+     "line": 43,
+     "source": "reduced.append(dict(zip(fields, k), value=float(mean),",
+     "changes": {
+      "reduced": [
+       {
+        "type": "dict",
+        "repr": "{'subject': 'invented_A', 'task': 'invented_task', 'condition': 'A', 'metric': 'invented_metric', 'unit': 'invented_unit', 'definition': 'invented_definition', 'block': 'x', 'value': 3.0, 'leaves':..."
+       },
+       {
+        "type": "dict",
+        "repr": "{'subject': 'invented_A', 'task': 'invented_task', 'condition': 'A', 'metric': 'invented_metric', 'unit': 'invented_unit', 'definition': 'invented_definition', 'block': 'y', 'value': 9.0, 'leaves':..."
+       }
+      ]
+     }
+    },
+    {
+     "func": "aggregate_records",
+     "file": "../../tools/reproduction_records.py",
+     "line": 46,
+     "source": "rows, previous = reduced, set(fields)",
+     "changes": {
+      "rows": [
+       {
+        "type": "dict",
+        "repr": "{'subject': 'invented_A', 'task': 'invented_task', 'condition': 'A', 'metric': 'invented_metric', 'unit': 'invented_unit', 'definition': 'invented_definition', 'block': 'x', 'value': 3.0, 'leaves':..."
+       },
+       {
+        "type": "dict",
+        "repr": "{'subject': 'invented_A', 'task': 'invented_task', 'condition': 'A', 'metric': 'invented_metric', 'unit': 'invented_unit', 'definition': 'invented_definition', 'block': 'y', 'value': 9.0, 'leaves':..."
+       }
+      ],
+      "previous": {
+       "type": "set",
+       "repr": "{'block', 'unit', 'subject', 'definition', 'task', 'condition', 'metric'}"
+      }
+     }
+    },
+    {
+     "func": "aggregate_records",
+     "file": "../../tools/reproduction_records.py",
+     "line": 32,
+     "source": "for fields in levels:",
+     "changes": {
+      "fields": [
+       "subject",
+       "task",
+       "condition",
+       "metric",
+       "unit",
+       "definition"
+      ]
+     }
+    },
+    {
+     "func": "aggregate_records",
+     "file": "../../tools/reproduction_records.py",
+     "line": 36,
+     "source": "groups = {}",
+     "changes": {
+      "groups": {}
+     }
+    },
+    {
+     "func": "aggregate_records",
+     "file": "../../tools/reproduction_records.py",
+     "line": 37,
+     "source": "for r in rows:",
+     "changes": {
+      "r": {
+       "type": "dict",
+       "repr": "{'subject': 'invented_A', 'task': 'invented_task', 'condition': 'A', 'metric': 'invented_metric', 'unit': 'invented_unit', 'definition': 'invented_definition', 'block': 'x', 'value': 3.0, 'leaves':..."
+      }
+     }
+    },
+    {
+     "func": "aggregate_records",
+     "file": "../../tools/reproduction_records.py",
+     "line": 38,
+     "source": "groups.setdefault(_key(r, fields), []).append(r)",
+     "changes": {
+      "groups": {
+       "('invented_A', 'invented_task', 'A', 'invented_metric', 'invented_unit', 'invented_definition')": [
+        {
+         "type": "dict",
+         "repr": "{'subject': 'invented_A', 'task': 'invented_task', 'condition': 'A', 'metric': 'invented_metric', 'unit': 'invented_unit', 'definition': 'invented_definition', 'block': 'x', 'value': 3.0, 'leaves':..."
+        }
+       ]
+      }
+     }
+    },
+    {
+     "func": "aggregate_records",
+     "file": "../../tools/reproduction_records.py",
+     "line": 37,
+     "source": "for r in rows:",
+     "changes": {
+      "r": {
+       "type": "dict",
+       "repr": "{'subject': 'invented_A', 'task': 'invented_task', 'condition': 'A', 'metric': 'invented_metric', 'unit': 'invented_unit', 'definition': 'invented_definition', 'block': 'y', 'value': 9.0, 'leaves':..."
+      }
+     }
+    },
+    {
+     "func": "aggregate_records",
+     "file": "../../tools/reproduction_records.py",
+     "line": 38,
+     "source": "groups.setdefault(_key(r, fields), []).append(r)",
+     "changes": {
+      "groups": {
+       "('invented_A', 'invented_task', 'A', 'invented_metric', 'invented_unit', 'invented_definition')": [
+        {
+         "type": "dict",
+         "repr": "{'subject': 'invented_A', 'task': 'invented_task', 'condition': 'A', 'metric': 'invented_metric', 'unit': 'invented_unit', 'definition': 'invented_definition', 'block': 'x', 'value': 3.0, 'leaves':..."
+        },
+        {
+         "type": "dict",
+         "repr": "{'subject': 'invented_A', 'task': 'invented_task', 'condition': 'A', 'metric': 'invented_metric', 'unit': 'invented_unit', 'definition': 'invented_definition', 'block': 'y', 'value': 9.0, 'leaves':..."
+        }
+       ]
+      }
+     }
+    },
+    {
+     "func": "aggregate_records",
+     "file": "../../tools/reproduction_records.py",
+     "line": 39,
+     "source": "reduced = []",
+     "changes": {
+      "reduced": []
+     }
+    },
+    {
+     "func": "aggregate_records",
+     "file": "../../tools/reproduction_records.py",
+     "line": 40,
+     "source": "for k, members in sorted(groups.items()):",
+     "changes": {
+      "k": [
+       "invented_A",
+       "invented_task",
+       "A",
+       "invented_metric",
+       "invented_unit",
+       "invented_definition"
+      ],
+      "members": [
+       {
+        "type": "dict",
+        "repr": "{'subject': 'invented_A', 'task': 'invented_task', 'condition': 'A', 'metric': 'invented_metric', 'unit': 'invented_unit', 'definition': 'invented_definition', 'block': 'x', 'value': 3.0, 'leaves':..."
+       },
+       {
+        "type": "dict",
+        "repr": "{'subject': 'invented_A', 'task': 'invented_task', 'condition': 'A', 'metric': 'invented_metric', 'unit': 'invented_unit', 'definition': 'invented_definition', 'block': 'y', 'value': 9.0, 'leaves':..."
+       }
+      ]
+     }
+    },
+    {
+     "func": "aggregate_records",
+     "file": "../../tools/reproduction_records.py",
+     "line": 42,
+     "source": "mean = group_means([[r['value']] for r in members], ['group'] * len(members))['values'][0, 0]",
+     "changes": {
+      "r": {
+       "type": "dict",
+       "repr": "{'subject': 'invented_A', 'task': 'invented_task', 'condition': 'A', 'metric': 'invented_metric', 'unit': 'invented_unit', 'definition': 'invented_definition', 'block': 'x', 'value': 3.0, 'leaves':..."
+      }
+     }
+    },
+    {
+     "func": "aggregate_records",
+     "file": "../../tools/reproduction_records.py",
+     "line": 42,
+     "source": "mean = group_means([[r['value']] for r in members], ['group'] * len(members))['values'][0, 0]",
+     "changes": {
+      "r": {
+       "type": "dict",
+       "repr": "{'subject': 'invented_A', 'task': 'invented_task', 'condition': 'A', 'metric': 'invented_metric', 'unit': 'invented_unit', 'definition': 'invented_definition', 'block': 'y', 'value': 9.0, 'leaves':..."
+      }
+     }
+    },
+    {
+     "func": "aggregate_records",
+     "file": "../../tools/reproduction_records.py",
+     "line": 42,
+     "source": "mean = group_means([[r['value']] for r in members], ['group'] * len(members))['values'][0, 0]",
+     "changes": {
+      "mean": 6.0
+     }
+    },
+    {
+     "func": "aggregate_records",
+     "file": "../../tools/reproduction_records.py",
+     "line": 44,
+     "source": "leaves=[leaf for r in members for leaf in r['leaves']],",
+     "changes": {
+      "r": {
+       "type": "dict",
+       "repr": "{'subject': 'invented_A', 'task': 'invented_task', 'condition': 'A', 'metric': 'invented_metric', 'unit': 'invented_unit', 'definition': 'invented_definition', 'block': 'x', 'value': 3.0, 'leaves':..."
+      },
+      "leaf": "invented_0"
+     }
+    },
+    {
+     "func": "aggregate_records",
+     "file": "../../tools/reproduction_records.py",
+     "line": 44,
+     "source": "leaves=[leaf for r in members for leaf in r['leaves']],",
+     "changes": {
+      "leaf": "invented_1"
+     }
+    },
+    {
+     "func": "aggregate_records",
+     "file": "../../tools/reproduction_records.py",
+     "line": 44,
+     "source": "leaves=[leaf for r in members for leaf in r['leaves']],",
+     "changes": {
+      "r": {
+       "type": "dict",
+       "repr": "{'subject': 'invented_A', 'task': 'invented_task', 'condition': 'A', 'metric': 'invented_metric', 'unit': 'invented_unit', 'definition': 'invented_definition', 'block': 'y', 'value': 9.0, 'leaves':..."
+      },
+      "leaf": "invented_2"
+     }
+    },
+    {
+     "func": "aggregate_records",
+     "file": "../../tools/reproduction_records.py",
+     "line": 45,
+     "source": "level_counts=[r['level_counts'] for r in members] + [len(members)]))",
+     "changes": {
+      "r": {
+       "type": "dict",
+       "repr": "{'subject': 'invented_A', 'task': 'invented_task', 'condition': 'A', 'metric': 'invented_metric', 'unit': 'invented_unit', 'definition': 'invented_definition', 'block': 'x', 'value': 3.0, 'leaves':..."
+      }
+     }
+    },
+    {
+     "func": "aggregate_records",
+     "file": "../../tools/reproduction_records.py",
+     "line": 45,
+     "source": "level_counts=[r['level_counts'] for r in members] + [len(members)]))",
+     "changes": {
+      "r": {
+       "type": "dict",
+       "repr": "{'subject': 'invented_A', 'task': 'invented_task', 'condition': 'A', 'metric': 'invented_metric', 'unit': 'invented_unit', 'definition': 'invented_definition', 'block': 'y', 'value': 9.0, 'leaves':..."
+      }
+     }
+    },
+    {
+     "func": "aggregate_records",
+     "file": "../../tools/reproduction_records.py",
+     "line": 43,
+     "source": "reduced.append(dict(zip(fields, k), value=float(mean),",
+     "changes": {
+      "reduced": [
+       {
+        "type": "dict",
+        "repr": "{'subject': 'invented_A', 'task': 'invented_task', 'condition': 'A', 'metric': 'invented_metric', 'unit': 'invented_unit', 'definition': 'invented_definition', 'value': 6.0, 'leaves': ['invented_0'..."
+       }
+      ]
+     }
+    },
+    {
+     "func": "aggregate_records",
+     "file": "../../tools/reproduction_records.py",
+     "line": 46,
+     "source": "rows, previous = reduced, set(fields)",
+     "changes": {
+      "rows": [
+       {
+        "type": "dict",
+        "repr": "{'subject': 'invented_A', 'task': 'invented_task', 'condition': 'A', 'metric': 'invented_metric', 'unit': 'invented_unit', 'definition': 'invented_definition', 'value': 6.0, 'leaves': ['invented_0'..."
+       }
+      ],
+      "previous": {
+       "type": "set",
+       "repr": "{'unit', 'subject', 'definition', 'task', 'condition', 'metric'}"
+      }
+     }
+    },
+    {
+     "func": "aggregate_records",
+     "file": "../../tools/reproduction_records.py",
+     "line": 47,
+     "source": "return",
+     "changes": {
+      "<return>": [
+       {
+        "type": "dict",
+        "repr": "{'subject': 'invented_A', 'task': 'invented_task', 'condition': 'A', 'metric': 'invented_metric', 'unit': 'invented_unit', 'definition': 'invented_definition', 'value': 6.0, 'leaves': ['invented_0'..."
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

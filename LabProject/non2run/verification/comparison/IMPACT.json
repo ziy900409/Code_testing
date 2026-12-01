@@ -1,0 +1,9 @@
+{
+  "assumptions": "Invented values and tolerances.",
+  "absolute_difference": 1,
+  "specified_atol": 0.2,
+  "unsupported_relaxed_atol": 2,
+  "verdict_changes": true,
+  "causal_conclusion": null,
+  "method_approval": "NONE"
+}

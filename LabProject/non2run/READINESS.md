@@ -1,0 +1,27 @@
+# Asymmetry 完整重現 readiness
+
+2026-12-01（Europe/Amsterdam）；起始 HEAD `ce558a873bb8554a8a90b549c1e05885f664365a`，首次工作樹乾淨。
+本階段已獲授權：門檻滿足後依序單試次、十二人、統計與比對；不再要求重複授權。
+PASS_SYNTHETIC 是實作證據；充分檔案證據與研究者方法核可各自判定。未取得 judge 不要求憑記憶猜參數。
+真實逐筆狀態、來源差異、參數與名單只存研究根目錄 `6.Reproducibility/integration_20261201_01/`。
+逐來源身分／任務／條件的交付視圖為 `integration_20261201_02/STATUS.json`，明示引用 `_01` seal；不是重跑或向舊階段追加。
+
+| 條件 | 實作驗收 | 檔案證據充分性 | 方法核可 | 證據位置與缺件／受影響輸出 |
+|---|---|---|---|---|
+| 完整研究對象與來源身分 | 盤點介面已驗 | 未充分：來源資料夾非研究者身分認證 | 未決 | 研究區 audit_20261130_02/identity_map.csv；全部十二筆仍為 directory_provenance_only_pending_person_confirmation；需正式名冊與來源／別名對照，影響所有個體／組統計 |
+| 任務、條件、試次、兩套來源鏈 | 盤點與 selection 已驗 | 局部來源鏈充分；錄製／分期標籤與預期規則未全解決 | 未決 | 同區 raw_inventory、staging_links、condition_completeness、trial_completeness；timing_20261130_02/selection.json；不得猜配或改標籤 |
+| 每通道單位、fs、時間基準 | timing／clock_export 已驗 | 所選 Cortex native fs 有來源；全體單位／時鐘未逐筆驗 | 部分同步定義確認 | CORTEX_TIMING_DECISIONS.md；研究區 export_clock_20261130_01；需逐來源 units 與有效時間範圍，影響濾波、峰窗、頻譜 |
+| 同步、正式窗、缺失、邊界 | timing_cortex 局部窗已驗 | 正式主窗／頻譜窗、缺失政策、延遲／漂移評估缺 | start-1、analog index/fs、t_EMG=t_C3D-T 已確認；其餘未決 | timing_20261130_04；verification/peak_windows；診斷窗不得升格 |
+| 濾波、校正與座標 | 六個相關單元合成通過 | 實際 cutoff 適用性、靜態姿勢來源／列、上臂軸與 Euler 慣例缺 | 暫定 | verification/filtering、calibration、segment_frames、joint_rotation、kinematic_angles、timing；COMPUTATION_INVENTORY.md |
+| MVC 試次、處理、分母與通道 | mvc_preprocess／reference／loading／normalization 合成通過 | 原 MVC 試次與處理、貼點、公式/cache 使用／重算與正式 reference 缺 | 暫定；formal_usable=False | 研究區 mvc_reference_20261201_04、mvc_reference_loading_20261201_03；不可用 cache 診斷取代正式分母 |
+| 峰、峰窗、頻譜與斜率 | peak_detection／peak_windows／spectral_metrics 已驗 | 正式 adaptive 選峰、秒窗、幅度／功率、grid、時間尺度缺 | 暫定 | 各 SPEC／VERIFY；固定 height 不是歷史 adaptive15 的替代核可 |
+| 平面橢圓及全部任務輸出 | ellipse_metrics／window_summary 合成通過 | 同名函式當年解析、平面與單位、5.99／2.45 定義缺 | 暫定 | COMPUTATION_INVENTORY.md 任務表；ellipse_metrics/SPEC、VERIFY；面積單位長度²，非名稱即可證明 95% 均值信賴域；秩不足拒絕 |
+| 試次／受試者彙整、統計 | group_means 只驗算術；新介面另驗 | 研究設計、假設／對比、有效試次、排除、模型／校正、效果量／CI 未具備 | 未決 | verification/aggregation/SPEC.md；固定候選 Statistic_table 僅 ai-extracted 線索，statistic.R 空檔非方法證據 |
+| 舊結果對應與容差 | 盤點指紋只作候選；新 exact-key 比對另驗 | 未認證身分／指標／窗／單位，無正式 tolerance | 未決 | audit workbook_coverage、row_fingerprints、merge_candidates；verification/comparison/SPEC.md；不得按列配對或調容差 |
+| 實際產出版本／模組解析 | 固定 Git blob／AST 已驗 | `2ec841e` 是候選，未證明當年產出與同名模組 | 未決 | HISTORICAL_CODE_REVIEW.md；computation_inventory/SOURCES.json、SUPPLEMENTAL_SOURCES.json |
+| 全部單元方法判定 | 十二單元既有 CHECKS／trace 封存 | 可讀／hash 完整不代表方法依據充分 | 全部暫定 | 各最新 SPEC／VERIFY；KB origin/main a5cb69a，相關 judge=null／未建立；KB-WRITES 不變 |
+
+受控官方重新匯出不是獨立工程的先決條件；Delsys 官方轉換來源事實接受，舊五項 NOT_RUN 保留。
+現階段不具完整單試次門檻，因而沒有十二人正式納入集合或正式統計。這是現有科學／來源缺件，不是沿用舊授權暫停。
+實際原來源 hash、封存與候選重驗見新階段及 verification/integration/PREFLIGHT.json；既有文件 drift 不隱藏、不歸因、不覆寫。
+本輪所查現行 audit inputs、最新 loading source snapshots 與 selection outputs 均一致；先前舊文件來源 drift 的歷史紀錄仍保留，這個局部重驗不改判所有舊外部文件。

@@ -1,0 +1,1327 @@
+{
+  "baseline": {
+    "repo": {
+      "run": 15,
+      "assertions": [],
+      "errors": [],
+      "skipped": 0,
+      "measurements": {
+        "test_reproduction.ReproductionAggregation.test_duplicate_missing_nan_and_unsafe_level": {},
+        "test_reproduction.ReproductionAggregation.test_hand_calculation_keys_and_order": {},
+        "test_reproduction.ReproductionAggregation.test_hierarchy_equal_group_not_leaf_weighted": {},
+        "test_reproduction.ReproductionComparison.test_exact_key_order_unmatched_and_duplicate_pairs": {},
+        "test_reproduction.ReproductionComparison.test_known_tolerance_and_unexplained_no_causal_claim": {},
+        "test_reproduction.ReproductionComparison.test_metadata_precedes_numeric_and_missing_tolerance": {},
+        "test_reproduction.ReproductionIntegration.test_all_approved_strings_do_not_promote_unaccepted_adapter": {},
+        "test_reproduction.ReproductionIntegration.test_archive_immutable_membership_hash_and_incomplete": {},
+        "test_reproduction.ReproductionIntegration.test_complete_recipe_preserves_raw_indices_rates_and_repetition": {},
+        "test_reproduction.ReproductionIntegration.test_failures_propagate_and_later_jobs_continue": {},
+        "test_reproduction.ReproductionIntegration.test_preflight_has_no_scientific_calls_and_does_not_promote_identity": {},
+        "test_reproduction.ReproductionIntegration.test_recipe_cutoff_mapping_and_units_are_effective": {},
+        "test_reproduction.ReproductionIntegration.test_source_hash_missing_and_duplicate_jobs": {},
+        "test_reproduction.ReproductionIntegration.test_stage_dry_run_and_reverification_detects_source_change": {},
+        "test_reproduction.ReproductionIntegration.test_system_and_selection_are_not_guessed": {}
+      },
+      "exit_code": 0
+    },
+    "checks": {
+      "run": 6,
+      "assertions": [],
+      "errors": [],
+      "skipped": 0,
+      "measurements": {
+        "checks.KnownAnswers.test_comparison_hand_answer_and_unresolved_method": {
+          "synthetic_difference": 1,
+          "predefined_limit": 0.2,
+          "cause": null
+        },
+        "checks.KnownAnswers.test_composed_filter_and_exact_denominator_oracle": {
+          "max_ba_oracle_percent_error": 2.842170943040401e-14,
+          "denominator_indices": [
+            1,
+            0
+          ]
+        },
+        "checks.KnownAnswers.test_cross_person_and_cutoff_contract": {
+          "synthetic_cutoff_max_difference": 0.29576837991976346,
+          "cross_owner_rejected": true
+        },
+        "checks.KnownAnswers.test_hierarchy_hand_answer": {
+          "equal_group_mean": 6.0,
+          "trial_weighted_alternative": 5
+        },
+        "checks.KnownAnswers.test_raw_peak_indices_and_half_open_seconds": {
+          "motion_start_index": 2,
+          "emg_window_s": [
+            0.1,
+            0.5
+          ],
+          "raw_slices": [
+            [
+              5,
+              45
+            ],
+            [
+              4,
+              36
+            ]
+          ]
+        },
+        "checks.KnownAnswers.test_spatial_known_answers": {
+          "ellipse_area": 25.090853326670484,
+          "finger_degrees": 90,
+          "virtual_marker": [
+            [
+              2.0,
+              4.0,
+              6.0
+            ]
+          ]
+        }
+      },
+      "exit_code": 0
+    }
+  },
+  "mutants": [
+    {
+      "name": "source_hash_ignored",
+      "file": "reproduction_driver.py",
+      "repo": {
+        "run": 15,
+        "assertions": [
+          "test_reproduction.ReproductionIntegration.test_source_hash_missing_and_duplicate_jobs"
+        ],
+        "errors": [],
+        "skipped": 0,
+        "measurements": {
+          "test_reproduction.ReproductionAggregation.test_duplicate_missing_nan_and_unsafe_level": {},
+          "test_reproduction.ReproductionAggregation.test_hand_calculation_keys_and_order": {},
+          "test_reproduction.ReproductionAggregation.test_hierarchy_equal_group_not_leaf_weighted": {},
+          "test_reproduction.ReproductionComparison.test_exact_key_order_unmatched_and_duplicate_pairs": {},
+          "test_reproduction.ReproductionComparison.test_known_tolerance_and_unexplained_no_causal_claim": {},
+          "test_reproduction.ReproductionComparison.test_metadata_precedes_numeric_and_missing_tolerance": {},
+          "test_reproduction.ReproductionIntegration.test_all_approved_strings_do_not_promote_unaccepted_adapter": {},
+          "test_reproduction.ReproductionIntegration.test_archive_immutable_membership_hash_and_incomplete": {},
+          "test_reproduction.ReproductionIntegration.test_complete_recipe_preserves_raw_indices_rates_and_repetition": {},
+          "test_reproduction.ReproductionIntegration.test_failures_propagate_and_later_jobs_continue": {},
+          "test_reproduction.ReproductionIntegration.test_preflight_has_no_scientific_calls_and_does_not_promote_identity": {},
+          "test_reproduction.ReproductionIntegration.test_recipe_cutoff_mapping_and_units_are_effective": {},
+          "test_reproduction.ReproductionIntegration.test_source_hash_missing_and_duplicate_jobs": {},
+          "test_reproduction.ReproductionIntegration.test_stage_dry_run_and_reverification_detects_source_change": {},
+          "test_reproduction.ReproductionIntegration.test_system_and_selection_are_not_guessed": {}
+        },
+        "details": "............F..\n======================================================================\nFAIL: test_source_hash_missing_and_duplicate_jobs (test_reproduction.ReproductionIntegration.test_source_hash_missing_and_duplicate_jobs)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"<unit>\\tests\\test_reproduction.py\", line 78, in test_source_hash_missing_and_duplicate_jobs\n    self.assertEqual(driver.preflight(root, m)['jobs'][0]['status'], 'REJECTED')\nAssertionError: 'METHOD_UNRESOLVED' != 'REJECTED'\n- METHOD_UNRESOLVED\n+ REJECTED\n\n\n----------------------------------------------------------------------\nRan 15 tests in 0.133s\n\nFAILED (failures=1)\n",
+        "exit_code": 1,
+        "new_assertions": [
+          "test_reproduction.ReproductionIntegration.test_source_hash_missing_and_duplicate_jobs"
+        ],
+        "new_errors": []
+      },
+      "checks": {
+        "run": 6,
+        "assertions": [],
+        "errors": [],
+        "skipped": 0,
+        "measurements": {
+          "checks.KnownAnswers.test_comparison_hand_answer_and_unresolved_method": {
+            "synthetic_difference": 1,
+            "predefined_limit": 0.2,
+            "cause": null
+          },
+          "checks.KnownAnswers.test_composed_filter_and_exact_denominator_oracle": {
+            "max_ba_oracle_percent_error": 2.842170943040401e-14,
+            "denominator_indices": [
+              1,
+              0
+            ]
+          },
+          "checks.KnownAnswers.test_cross_person_and_cutoff_contract": {
+            "synthetic_cutoff_max_difference": 0.29576837991976346,
+            "cross_owner_rejected": true
+          },
+          "checks.KnownAnswers.test_hierarchy_hand_answer": {
+            "equal_group_mean": 6.0,
+            "trial_weighted_alternative": 5
+          },
+          "checks.KnownAnswers.test_raw_peak_indices_and_half_open_seconds": {
+            "motion_start_index": 2,
+            "emg_window_s": [
+              0.1,
+              0.5
+            ],
+            "raw_slices": [
+              [
+                5,
+                45
+              ],
+              [
+                4,
+                36
+              ]
+            ]
+          },
+          "checks.KnownAnswers.test_spatial_known_answers": {
+            "ellipse_area": 25.090853326670484,
+            "finger_degrees": 90,
+            "virtual_marker": [
+              [
+                2.0,
+                4.0,
+                6.0
+              ]
+            ]
+          }
+        },
+        "exit_code": 0,
+        "new_assertions": [],
+        "new_errors": []
+      },
+      "killed_by_assertion": true
+    },
+    {
+      "name": "duplicate_job_ignored",
+      "file": "reproduction_driver.py",
+      "repo": {
+        "run": 15,
+        "assertions": [
+          "test_reproduction.ReproductionIntegration.test_source_hash_missing_and_duplicate_jobs"
+        ],
+        "errors": [],
+        "skipped": 0,
+        "measurements": {
+          "test_reproduction.ReproductionAggregation.test_duplicate_missing_nan_and_unsafe_level": {},
+          "test_reproduction.ReproductionAggregation.test_hand_calculation_keys_and_order": {},
+          "test_reproduction.ReproductionAggregation.test_hierarchy_equal_group_not_leaf_weighted": {},
+          "test_reproduction.ReproductionComparison.test_exact_key_order_unmatched_and_duplicate_pairs": {},
+          "test_reproduction.ReproductionComparison.test_known_tolerance_and_unexplained_no_causal_claim": {},
+          "test_reproduction.ReproductionComparison.test_metadata_precedes_numeric_and_missing_tolerance": {},
+          "test_reproduction.ReproductionIntegration.test_all_approved_strings_do_not_promote_unaccepted_adapter": {},
+          "test_reproduction.ReproductionIntegration.test_archive_immutable_membership_hash_and_incomplete": {},
+          "test_reproduction.ReproductionIntegration.test_complete_recipe_preserves_raw_indices_rates_and_repetition": {},
+          "test_reproduction.ReproductionIntegration.test_failures_propagate_and_later_jobs_continue": {},
+          "test_reproduction.ReproductionIntegration.test_preflight_has_no_scientific_calls_and_does_not_promote_identity": {},
+          "test_reproduction.ReproductionIntegration.test_recipe_cutoff_mapping_and_units_are_effective": {},
+          "test_reproduction.ReproductionIntegration.test_source_hash_missing_and_duplicate_jobs": {},
+          "test_reproduction.ReproductionIntegration.test_stage_dry_run_and_reverification_detects_source_change": {},
+          "test_reproduction.ReproductionIntegration.test_system_and_selection_are_not_guessed": {}
+        },
+        "details": "............F..\n======================================================================\nFAIL: test_source_hash_missing_and_duplicate_jobs (test_reproduction.ReproductionIntegration.test_source_hash_missing_and_duplicate_jobs)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"<unit>\\tests\\test_reproduction.py\", line 84, in test_source_hash_missing_and_duplicate_jobs\n    with self.assertRaises(ReproductionError): driver.validate_manifest(m)\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: ReproductionError not raised\n\n----------------------------------------------------------------------\nRan 15 tests in 0.159s\n\nFAILED (failures=1)\n",
+        "exit_code": 1,
+        "new_assertions": [
+          "test_reproduction.ReproductionIntegration.test_source_hash_missing_and_duplicate_jobs"
+        ],
+        "new_errors": []
+      },
+      "checks": {
+        "run": 6,
+        "assertions": [],
+        "errors": [],
+        "skipped": 0,
+        "measurements": {
+          "checks.KnownAnswers.test_comparison_hand_answer_and_unresolved_method": {
+            "synthetic_difference": 1,
+            "predefined_limit": 0.2,
+            "cause": null
+          },
+          "checks.KnownAnswers.test_composed_filter_and_exact_denominator_oracle": {
+            "max_ba_oracle_percent_error": 2.842170943040401e-14,
+            "denominator_indices": [
+              1,
+              0
+            ]
+          },
+          "checks.KnownAnswers.test_cross_person_and_cutoff_contract": {
+            "synthetic_cutoff_max_difference": 0.29576837991976346,
+            "cross_owner_rejected": true
+          },
+          "checks.KnownAnswers.test_hierarchy_hand_answer": {
+            "equal_group_mean": 6.0,
+            "trial_weighted_alternative": 5
+          },
+          "checks.KnownAnswers.test_raw_peak_indices_and_half_open_seconds": {
+            "motion_start_index": 2,
+            "emg_window_s": [
+              0.1,
+              0.5
+            ],
+            "raw_slices": [
+              [
+                5,
+                45
+              ],
+              [
+                4,
+                36
+              ]
+            ]
+          },
+          "checks.KnownAnswers.test_spatial_known_answers": {
+            "ellipse_area": 25.090853326670484,
+            "finger_degrees": 90,
+            "virtual_marker": [
+              [
+                2.0,
+                4.0,
+                6.0
+              ]
+            ]
+          }
+        },
+        "exit_code": 0,
+        "new_assertions": [],
+        "new_errors": []
+      },
+      "killed_by_assertion": true
+    },
+    {
+      "name": "failure_promoted",
+      "file": "reproduction_driver.py",
+      "repo": {
+        "run": 15,
+        "assertions": [
+          "test_reproduction.ReproductionIntegration.test_failures_propagate_and_later_jobs_continue"
+        ],
+        "errors": [],
+        "skipped": 0,
+        "measurements": {
+          "test_reproduction.ReproductionAggregation.test_duplicate_missing_nan_and_unsafe_level": {},
+          "test_reproduction.ReproductionAggregation.test_hand_calculation_keys_and_order": {},
+          "test_reproduction.ReproductionAggregation.test_hierarchy_equal_group_not_leaf_weighted": {},
+          "test_reproduction.ReproductionComparison.test_exact_key_order_unmatched_and_duplicate_pairs": {},
+          "test_reproduction.ReproductionComparison.test_known_tolerance_and_unexplained_no_causal_claim": {},
+          "test_reproduction.ReproductionComparison.test_metadata_precedes_numeric_and_missing_tolerance": {},
+          "test_reproduction.ReproductionIntegration.test_all_approved_strings_do_not_promote_unaccepted_adapter": {},
+          "test_reproduction.ReproductionIntegration.test_archive_immutable_membership_hash_and_incomplete": {},
+          "test_reproduction.ReproductionIntegration.test_complete_recipe_preserves_raw_indices_rates_and_repetition": {},
+          "test_reproduction.ReproductionIntegration.test_failures_propagate_and_later_jobs_continue": {},
+          "test_reproduction.ReproductionIntegration.test_preflight_has_no_scientific_calls_and_does_not_promote_identity": {},
+          "test_reproduction.ReproductionIntegration.test_recipe_cutoff_mapping_and_units_are_effective": {},
+          "test_reproduction.ReproductionIntegration.test_source_hash_missing_and_duplicate_jobs": {},
+          "test_reproduction.ReproductionIntegration.test_stage_dry_run_and_reverification_detects_source_change": {},
+          "test_reproduction.ReproductionIntegration.test_system_and_selection_are_not_guessed": {}
+        },
+        "details": ".........F.....\n======================================================================\nFAIL: test_failures_propagate_and_later_jobs_continue (test_reproduction.ReproductionIntegration.test_failures_propagate_and_later_jobs_continue)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"<unit>\\tests\\test_reproduction.py\", line 105, in test_failures_propagate_and_later_jobs_continue\n    self.assertEqual([r['status'] for r in records],\nAssertionError: Lists differ: ['SUCCESS_SYNTHETIC', 'MISSING_SOURCE', 'SU[33 chars]VED'] != ['CALCULATION_FAILED', 'MISSING_SOURCE', 'S[34 chars]VED']\n\nFirst differing element 0:\n'SUCCESS_SYNTHETIC'\n'CALCULATION_FAILED'\n\n- ['SUCCESS_SYNTHETIC',\n+ ['CALCULATION_FAILED',\n   'MISSING_SOURCE',\n   'SUCCESS_SYNTHETIC',\n   'METHOD_UNRESOLVED']\n\n----------------------------------------------------------------------\nRan 15 tests in 0.145s\n\nFAILED (failures=1)\n",
+        "exit_code": 1,
+        "new_assertions": [
+          "test_reproduction.ReproductionIntegration.test_failures_propagate_and_later_jobs_continue"
+        ],
+        "new_errors": []
+      },
+      "checks": {
+        "run": 6,
+        "assertions": [],
+        "errors": [],
+        "skipped": 0,
+        "measurements": {
+          "checks.KnownAnswers.test_comparison_hand_answer_and_unresolved_method": {
+            "synthetic_difference": 1,
+            "predefined_limit": 0.2,
+            "cause": null
+          },
+          "checks.KnownAnswers.test_composed_filter_and_exact_denominator_oracle": {
+            "max_ba_oracle_percent_error": 2.842170943040401e-14,
+            "denominator_indices": [
+              1,
+              0
+            ]
+          },
+          "checks.KnownAnswers.test_cross_person_and_cutoff_contract": {
+            "synthetic_cutoff_max_difference": 0.29576837991976346,
+            "cross_owner_rejected": true
+          },
+          "checks.KnownAnswers.test_hierarchy_hand_answer": {
+            "equal_group_mean": 6.0,
+            "trial_weighted_alternative": 5
+          },
+          "checks.KnownAnswers.test_raw_peak_indices_and_half_open_seconds": {
+            "motion_start_index": 2,
+            "emg_window_s": [
+              0.1,
+              0.5
+            ],
+            "raw_slices": [
+              [
+                5,
+                45
+              ],
+              [
+                4,
+                36
+              ]
+            ]
+          },
+          "checks.KnownAnswers.test_spatial_known_answers": {
+            "ellipse_area": 25.090853326670484,
+            "finger_degrees": 90,
+            "virtual_marker": [
+              [
+                2.0,
+                4.0,
+                6.0
+              ]
+            ]
+          }
+        },
+        "exit_code": 0,
+        "new_assertions": [],
+        "new_errors": []
+      },
+      "killed_by_assertion": true
+    },
+    {
+      "name": "archive_members_ignored",
+      "file": "reproduction_io.py",
+      "repo": {
+        "run": 15,
+        "assertions": [
+          "test_reproduction.ReproductionIntegration.test_archive_immutable_membership_hash_and_incomplete"
+        ],
+        "errors": [],
+        "skipped": 0,
+        "measurements": {
+          "test_reproduction.ReproductionAggregation.test_duplicate_missing_nan_and_unsafe_level": {},
+          "test_reproduction.ReproductionAggregation.test_hand_calculation_keys_and_order": {},
+          "test_reproduction.ReproductionAggregation.test_hierarchy_equal_group_not_leaf_weighted": {},
+          "test_reproduction.ReproductionComparison.test_exact_key_order_unmatched_and_duplicate_pairs": {},
+          "test_reproduction.ReproductionComparison.test_known_tolerance_and_unexplained_no_causal_claim": {},
+          "test_reproduction.ReproductionComparison.test_metadata_precedes_numeric_and_missing_tolerance": {},
+          "test_reproduction.ReproductionIntegration.test_all_approved_strings_do_not_promote_unaccepted_adapter": {},
+          "test_reproduction.ReproductionIntegration.test_archive_immutable_membership_hash_and_incomplete": {},
+          "test_reproduction.ReproductionIntegration.test_complete_recipe_preserves_raw_indices_rates_and_repetition": {},
+          "test_reproduction.ReproductionIntegration.test_failures_propagate_and_later_jobs_continue": {},
+          "test_reproduction.ReproductionIntegration.test_preflight_has_no_scientific_calls_and_does_not_promote_identity": {},
+          "test_reproduction.ReproductionIntegration.test_recipe_cutoff_mapping_and_units_are_effective": {},
+          "test_reproduction.ReproductionIntegration.test_source_hash_missing_and_duplicate_jobs": {},
+          "test_reproduction.ReproductionIntegration.test_stage_dry_run_and_reverification_detects_source_change": {},
+          "test_reproduction.ReproductionIntegration.test_system_and_selection_are_not_guessed": {}
+        },
+        "details": ".......F.......\n======================================================================\nFAIL: test_archive_immutable_membership_hash_and_incomplete (test_reproduction.ReproductionIntegration.test_archive_immutable_membership_hash_and_incomplete)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"<unit>\\tests\\test_reproduction.py\", line 151, in test_archive_immutable_membership_hash_and_incomplete\n    with self.assertRaises(ReproductionError): verify_archive(out, digest)\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: ReproductionError not raised\n\n----------------------------------------------------------------------\nRan 15 tests in 0.120s\n\nFAILED (failures=1)\n",
+        "exit_code": 1,
+        "new_assertions": [
+          "test_reproduction.ReproductionIntegration.test_archive_immutable_membership_hash_and_incomplete"
+        ],
+        "new_errors": []
+      },
+      "checks": {
+        "run": 6,
+        "assertions": [],
+        "errors": [],
+        "skipped": 0,
+        "measurements": {
+          "checks.KnownAnswers.test_comparison_hand_answer_and_unresolved_method": {
+            "synthetic_difference": 1,
+            "predefined_limit": 0.2,
+            "cause": null
+          },
+          "checks.KnownAnswers.test_composed_filter_and_exact_denominator_oracle": {
+            "max_ba_oracle_percent_error": 2.842170943040401e-14,
+            "denominator_indices": [
+              1,
+              0
+            ]
+          },
+          "checks.KnownAnswers.test_cross_person_and_cutoff_contract": {
+            "synthetic_cutoff_max_difference": 0.29576837991976346,
+            "cross_owner_rejected": true
+          },
+          "checks.KnownAnswers.test_hierarchy_hand_answer": {
+            "equal_group_mean": 6.0,
+            "trial_weighted_alternative": 5
+          },
+          "checks.KnownAnswers.test_raw_peak_indices_and_half_open_seconds": {
+            "motion_start_index": 2,
+            "emg_window_s": [
+              0.1,
+              0.5
+            ],
+            "raw_slices": [
+              [
+                5,
+                45
+              ],
+              [
+                4,
+                36
+              ]
+            ]
+          },
+          "checks.KnownAnswers.test_spatial_known_answers": {
+            "ellipse_area": 25.090853326670484,
+            "finger_degrees": 90,
+            "virtual_marker": [
+              [
+                2.0,
+                4.0,
+                6.0
+              ]
+            ]
+          }
+        },
+        "exit_code": 0,
+        "new_assertions": [],
+        "new_errors": []
+      },
+      "killed_by_assertion": true
+    },
+    {
+      "name": "cross_owner_allowed",
+      "file": "reproduction_synthetic.py",
+      "repo": {
+        "run": 15,
+        "assertions": [
+          "test_reproduction.ReproductionIntegration.test_recipe_cutoff_mapping_and_units_are_effective"
+        ],
+        "errors": [],
+        "skipped": 0,
+        "measurements": {
+          "test_reproduction.ReproductionAggregation.test_duplicate_missing_nan_and_unsafe_level": {},
+          "test_reproduction.ReproductionAggregation.test_hand_calculation_keys_and_order": {},
+          "test_reproduction.ReproductionAggregation.test_hierarchy_equal_group_not_leaf_weighted": {},
+          "test_reproduction.ReproductionComparison.test_exact_key_order_unmatched_and_duplicate_pairs": {},
+          "test_reproduction.ReproductionComparison.test_known_tolerance_and_unexplained_no_causal_claim": {},
+          "test_reproduction.ReproductionComparison.test_metadata_precedes_numeric_and_missing_tolerance": {},
+          "test_reproduction.ReproductionIntegration.test_all_approved_strings_do_not_promote_unaccepted_adapter": {},
+          "test_reproduction.ReproductionIntegration.test_archive_immutable_membership_hash_and_incomplete": {},
+          "test_reproduction.ReproductionIntegration.test_complete_recipe_preserves_raw_indices_rates_and_repetition": {},
+          "test_reproduction.ReproductionIntegration.test_failures_propagate_and_later_jobs_continue": {},
+          "test_reproduction.ReproductionIntegration.test_preflight_has_no_scientific_calls_and_does_not_promote_identity": {},
+          "test_reproduction.ReproductionIntegration.test_recipe_cutoff_mapping_and_units_are_effective": {},
+          "test_reproduction.ReproductionIntegration.test_source_hash_missing_and_duplicate_jobs": {},
+          "test_reproduction.ReproductionIntegration.test_stage_dry_run_and_reverification_detects_source_change": {},
+          "test_reproduction.ReproductionIntegration.test_system_and_selection_are_not_guessed": {}
+        },
+        "details": "...........F...\n======================================================================\nFAIL: test_recipe_cutoff_mapping_and_units_are_effective (test_reproduction.ReproductionIntegration.test_recipe_cutoff_mapping_and_units_are_effective)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"<unit>\\tests\\test_reproduction.py\", line 133, in test_recipe_cutoff_mapping_and_units_are_effective\n    with self.assertRaises(ReproductionError): compose_trial(b)\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: ReproductionError not raised\n\n----------------------------------------------------------------------\nRan 15 tests in 0.128s\n\nFAILED (failures=1)\n",
+        "exit_code": 1,
+        "new_assertions": [
+          "test_reproduction.ReproductionIntegration.test_recipe_cutoff_mapping_and_units_are_effective"
+        ],
+        "new_errors": []
+      },
+      "checks": {
+        "run": 6,
+        "assertions": [
+          "checks.KnownAnswers.test_cross_person_and_cutoff_contract"
+        ],
+        "errors": [],
+        "skipped": 0,
+        "measurements": {
+          "checks.KnownAnswers.test_comparison_hand_answer_and_unresolved_method": {
+            "synthetic_difference": 1,
+            "predefined_limit": 0.2,
+            "cause": null
+          },
+          "checks.KnownAnswers.test_composed_filter_and_exact_denominator_oracle": {
+            "max_ba_oracle_percent_error": 2.842170943040401e-14,
+            "denominator_indices": [
+              1,
+              0
+            ]
+          },
+          "checks.KnownAnswers.test_cross_person_and_cutoff_contract": {},
+          "checks.KnownAnswers.test_hierarchy_hand_answer": {
+            "equal_group_mean": 6.0,
+            "trial_weighted_alternative": 5
+          },
+          "checks.KnownAnswers.test_raw_peak_indices_and_half_open_seconds": {
+            "motion_start_index": 2,
+            "emg_window_s": [
+              0.1,
+              0.5
+            ],
+            "raw_slices": [
+              [
+                5,
+                45
+              ],
+              [
+                4,
+                36
+              ]
+            ]
+          },
+          "checks.KnownAnswers.test_spatial_known_answers": {
+            "ellipse_area": 25.090853326670484,
+            "finger_degrees": 90,
+            "virtual_marker": [
+              [
+                2.0,
+                4.0,
+                6.0
+              ]
+            ]
+          }
+        },
+        "details": "..F...\n======================================================================\nFAIL: test_cross_person_and_cutoff_contract (checks.KnownAnswers.test_cross_person_and_cutoff_contract)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"<unit>\\verification\\integration\\checks.py\", line 61, in test_cross_person_and_cutoff_contract\n    with self.assertRaises(ReproductionError): compose_trial(other)\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: ReproductionError not raised\n\n----------------------------------------------------------------------\nRan 6 tests in 0.048s\n\nFAILED (failures=1)\n",
+        "exit_code": 1,
+        "new_assertions": [
+          "checks.KnownAnswers.test_cross_person_and_cutoff_contract"
+        ],
+        "new_errors": []
+      },
+      "killed_by_assertion": true
+    },
+    {
+      "name": "filter_parameter_not_forwarded",
+      "file": "reproduction_synthetic.py",
+      "repo": {
+        "run": 15,
+        "assertions": [],
+        "errors": [],
+        "skipped": 0,
+        "measurements": {
+          "test_reproduction.ReproductionAggregation.test_duplicate_missing_nan_and_unsafe_level": {},
+          "test_reproduction.ReproductionAggregation.test_hand_calculation_keys_and_order": {},
+          "test_reproduction.ReproductionAggregation.test_hierarchy_equal_group_not_leaf_weighted": {},
+          "test_reproduction.ReproductionComparison.test_exact_key_order_unmatched_and_duplicate_pairs": {},
+          "test_reproduction.ReproductionComparison.test_known_tolerance_and_unexplained_no_causal_claim": {},
+          "test_reproduction.ReproductionComparison.test_metadata_precedes_numeric_and_missing_tolerance": {},
+          "test_reproduction.ReproductionIntegration.test_all_approved_strings_do_not_promote_unaccepted_adapter": {},
+          "test_reproduction.ReproductionIntegration.test_archive_immutable_membership_hash_and_incomplete": {},
+          "test_reproduction.ReproductionIntegration.test_complete_recipe_preserves_raw_indices_rates_and_repetition": {},
+          "test_reproduction.ReproductionIntegration.test_failures_propagate_and_later_jobs_continue": {},
+          "test_reproduction.ReproductionIntegration.test_preflight_has_no_scientific_calls_and_does_not_promote_identity": {},
+          "test_reproduction.ReproductionIntegration.test_recipe_cutoff_mapping_and_units_are_effective": {},
+          "test_reproduction.ReproductionIntegration.test_source_hash_missing_and_duplicate_jobs": {},
+          "test_reproduction.ReproductionIntegration.test_stage_dry_run_and_reverification_detects_source_change": {},
+          "test_reproduction.ReproductionIntegration.test_system_and_selection_are_not_guessed": {}
+        },
+        "exit_code": 0,
+        "new_assertions": [],
+        "new_errors": []
+      },
+      "checks": {
+        "run": 6,
+        "assertions": [
+          "checks.KnownAnswers.test_composed_filter_and_exact_denominator_oracle"
+        ],
+        "errors": [],
+        "skipped": 0,
+        "measurements": {
+          "checks.KnownAnswers.test_comparison_hand_answer_and_unresolved_method": {
+            "synthetic_difference": 1,
+            "predefined_limit": 0.2,
+            "cause": null
+          },
+          "checks.KnownAnswers.test_composed_filter_and_exact_denominator_oracle": {},
+          "checks.KnownAnswers.test_cross_person_and_cutoff_contract": {
+            "synthetic_cutoff_max_difference": 0.5201681691982847,
+            "cross_owner_rejected": true
+          },
+          "checks.KnownAnswers.test_hierarchy_hand_answer": {
+            "equal_group_mean": 6.0,
+            "trial_weighted_alternative": 5
+          },
+          "checks.KnownAnswers.test_raw_peak_indices_and_half_open_seconds": {
+            "motion_start_index": 2,
+            "emg_window_s": [
+              0.1,
+              0.5
+            ],
+            "raw_slices": [
+              [
+                5,
+                45
+              ],
+              [
+                4,
+                36
+              ]
+            ]
+          },
+          "checks.KnownAnswers.test_spatial_known_answers": {
+            "ellipse_area": 25.090853326670484,
+            "finger_degrees": 90,
+            "virtual_marker": [
+              [
+                2.0,
+                4.0,
+                6.0
+              ]
+            ]
+          }
+        },
+        "details": ".F....\n======================================================================\nFAIL: test_composed_filter_and_exact_denominator_oracle (checks.KnownAnswers.test_composed_filter_and_exact_denominator_oracle)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"<unit>\\verification\\integration\\checks.py\", line 31, in test_composed_filter_and_exact_denominator_oracle\n    self.assertLess(error, 1e-10)\nAssertionError: 3.661782415336802 not less than 1e-10\n\n----------------------------------------------------------------------\nRan 6 tests in 0.035s\n\nFAILED (failures=1)\n",
+        "exit_code": 1,
+        "new_assertions": [
+          "checks.KnownAnswers.test_composed_filter_and_exact_denominator_oracle"
+        ],
+        "new_errors": []
+      },
+      "killed_by_assertion": true
+    },
+    {
+      "name": "trigger_offset_omitted",
+      "file": "reproduction_synthetic.py",
+      "repo": {
+        "run": 15,
+        "assertions": [
+          "test_reproduction.ReproductionIntegration.test_complete_recipe_preserves_raw_indices_rates_and_repetition"
+        ],
+        "errors": [],
+        "skipped": 0,
+        "measurements": {
+          "test_reproduction.ReproductionAggregation.test_duplicate_missing_nan_and_unsafe_level": {},
+          "test_reproduction.ReproductionAggregation.test_hand_calculation_keys_and_order": {},
+          "test_reproduction.ReproductionAggregation.test_hierarchy_equal_group_not_leaf_weighted": {},
+          "test_reproduction.ReproductionComparison.test_exact_key_order_unmatched_and_duplicate_pairs": {},
+          "test_reproduction.ReproductionComparison.test_known_tolerance_and_unexplained_no_causal_claim": {},
+          "test_reproduction.ReproductionComparison.test_metadata_precedes_numeric_and_missing_tolerance": {},
+          "test_reproduction.ReproductionIntegration.test_all_approved_strings_do_not_promote_unaccepted_adapter": {},
+          "test_reproduction.ReproductionIntegration.test_archive_immutable_membership_hash_and_incomplete": {},
+          "test_reproduction.ReproductionIntegration.test_complete_recipe_preserves_raw_indices_rates_and_repetition": {},
+          "test_reproduction.ReproductionIntegration.test_failures_propagate_and_later_jobs_continue": {},
+          "test_reproduction.ReproductionIntegration.test_preflight_has_no_scientific_calls_and_does_not_promote_identity": {},
+          "test_reproduction.ReproductionIntegration.test_recipe_cutoff_mapping_and_units_are_effective": {},
+          "test_reproduction.ReproductionIntegration.test_source_hash_missing_and_duplicate_jobs": {},
+          "test_reproduction.ReproductionIntegration.test_stage_dry_run_and_reverification_detects_source_change": {},
+          "test_reproduction.ReproductionIntegration.test_system_and_selection_are_not_guessed": {}
+        },
+        "details": "........F......\n======================================================================\nFAIL: test_complete_recipe_preserves_raw_indices_rates_and_repetition (test_reproduction.ReproductionIntegration.test_complete_recipe_preserves_raw_indices_rates_and_repetition)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"<unit>\\tests\\test_reproduction.py\", line 120, in test_complete_recipe_preserves_raw_indices_rates_and_repetition\n    self.assertEqual(one['window']['emg_interval_s'], [.1, .5])\nAssertionError: Lists differ: [0.2, 0.6000000000000001] != [0.1, 0.5]\n\nFirst differing element 0:\n0.2\n0.1\n\n- [0.2, 0.6000000000000001]\n+ [0.1, 0.5]\n\n----------------------------------------------------------------------\nRan 15 tests in 0.299s\n\nFAILED (failures=1)\n",
+        "exit_code": 1,
+        "new_assertions": [
+          "test_reproduction.ReproductionIntegration.test_complete_recipe_preserves_raw_indices_rates_and_repetition"
+        ],
+        "new_errors": []
+      },
+      "checks": {
+        "run": 6,
+        "assertions": [
+          "checks.KnownAnswers.test_raw_peak_indices_and_half_open_seconds"
+        ],
+        "errors": [],
+        "skipped": 0,
+        "measurements": {
+          "checks.KnownAnswers.test_comparison_hand_answer_and_unresolved_method": {
+            "synthetic_difference": 1,
+            "predefined_limit": 0.2,
+            "cause": null
+          },
+          "checks.KnownAnswers.test_composed_filter_and_exact_denominator_oracle": {
+            "max_ba_oracle_percent_error": 2.842170943040401e-14,
+            "denominator_indices": [
+              1,
+              0
+            ]
+          },
+          "checks.KnownAnswers.test_cross_person_and_cutoff_contract": {
+            "synthetic_cutoff_max_difference": 0.29576837991976346,
+            "cross_owner_rejected": true
+          },
+          "checks.KnownAnswers.test_hierarchy_hand_answer": {
+            "equal_group_mean": 6.0,
+            "trial_weighted_alternative": 5
+          },
+          "checks.KnownAnswers.test_raw_peak_indices_and_half_open_seconds": {},
+          "checks.KnownAnswers.test_spatial_known_answers": {
+            "ellipse_area": 25.090853326670484,
+            "finger_degrees": 90,
+            "virtual_marker": [
+              [
+                2.0,
+                4.0,
+                6.0
+              ]
+            ]
+          }
+        },
+        "details": "....F.\n======================================================================\nFAIL: test_raw_peak_indices_and_half_open_seconds (checks.KnownAnswers.test_raw_peak_indices_and_half_open_seconds)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"<unit>\\verification\\integration\\checks.py\", line 44, in test_raw_peak_indices_and_half_open_seconds\n    self.assertAlmostEqual(result['window']['trigger_time_s'], .1)\nAssertionError: 0.0 != 0.1 within 7 places (0.1 difference)\n\n----------------------------------------------------------------------\nRan 6 tests in 0.046s\n\nFAILED (failures=1)\n",
+        "exit_code": 1,
+        "new_assertions": [
+          "checks.KnownAnswers.test_raw_peak_indices_and_half_open_seconds"
+        ],
+        "new_errors": []
+      },
+      "killed_by_assertion": true
+    },
+    {
+      "name": "positional_denominator",
+      "file": "reproduction_synthetic.py",
+      "repo": {
+        "run": 15,
+        "assertions": [
+          "test_reproduction.ReproductionIntegration.test_complete_recipe_preserves_raw_indices_rates_and_repetition"
+        ],
+        "errors": [],
+        "skipped": 0,
+        "measurements": {
+          "test_reproduction.ReproductionAggregation.test_duplicate_missing_nan_and_unsafe_level": {},
+          "test_reproduction.ReproductionAggregation.test_hand_calculation_keys_and_order": {},
+          "test_reproduction.ReproductionAggregation.test_hierarchy_equal_group_not_leaf_weighted": {},
+          "test_reproduction.ReproductionComparison.test_exact_key_order_unmatched_and_duplicate_pairs": {},
+          "test_reproduction.ReproductionComparison.test_known_tolerance_and_unexplained_no_causal_claim": {},
+          "test_reproduction.ReproductionComparison.test_metadata_precedes_numeric_and_missing_tolerance": {},
+          "test_reproduction.ReproductionIntegration.test_all_approved_strings_do_not_promote_unaccepted_adapter": {},
+          "test_reproduction.ReproductionIntegration.test_archive_immutable_membership_hash_and_incomplete": {},
+          "test_reproduction.ReproductionIntegration.test_complete_recipe_preserves_raw_indices_rates_and_repetition": {},
+          "test_reproduction.ReproductionIntegration.test_failures_propagate_and_later_jobs_continue": {},
+          "test_reproduction.ReproductionIntegration.test_preflight_has_no_scientific_calls_and_does_not_promote_identity": {},
+          "test_reproduction.ReproductionIntegration.test_recipe_cutoff_mapping_and_units_are_effective": {},
+          "test_reproduction.ReproductionIntegration.test_source_hash_missing_and_duplicate_jobs": {},
+          "test_reproduction.ReproductionIntegration.test_stage_dry_run_and_reverification_detects_source_change": {},
+          "test_reproduction.ReproductionIntegration.test_system_and_selection_are_not_guessed": {}
+        },
+        "details": "........F......\n======================================================================\nFAIL: test_complete_recipe_preserves_raw_indices_rates_and_repetition (test_reproduction.ReproductionIntegration.test_complete_recipe_preserves_raw_indices_rates_and_repetition)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"<unit>\\tests\\test_reproduction.py\", line 123, in test_complete_recipe_preserves_raw_indices_rates_and_repetition\n    self.assertEqual([m['lineage']['denominator_index'] for m in one['metrics']], [1, 0])\nAssertionError: Lists differ: [0, 0] != [1, 0]\n\nFirst differing element 0:\n0\n1\n\n- [0, 0]\n?  ^\n\n+ [1, 0]\n?  ^\n\n\n----------------------------------------------------------------------\nRan 15 tests in 0.259s\n\nFAILED (failures=1)\n",
+        "exit_code": 1,
+        "new_assertions": [
+          "test_reproduction.ReproductionIntegration.test_complete_recipe_preserves_raw_indices_rates_and_repetition"
+        ],
+        "new_errors": []
+      },
+      "checks": {
+        "run": 6,
+        "assertions": [
+          "checks.KnownAnswers.test_composed_filter_and_exact_denominator_oracle"
+        ],
+        "errors": [],
+        "skipped": 0,
+        "measurements": {
+          "checks.KnownAnswers.test_comparison_hand_answer_and_unresolved_method": {
+            "synthetic_difference": 1,
+            "predefined_limit": 0.2,
+            "cause": null
+          },
+          "checks.KnownAnswers.test_composed_filter_and_exact_denominator_oracle": {},
+          "checks.KnownAnswers.test_cross_person_and_cutoff_contract": {
+            "synthetic_cutoff_max_difference": 0.29576837991976346,
+            "cross_owner_rejected": true
+          },
+          "checks.KnownAnswers.test_hierarchy_hand_answer": {
+            "equal_group_mean": 6.0,
+            "trial_weighted_alternative": 5
+          },
+          "checks.KnownAnswers.test_raw_peak_indices_and_half_open_seconds": {
+            "motion_start_index": 2,
+            "emg_window_s": [
+              0.1,
+              0.5
+            ],
+            "raw_slices": [
+              [
+                5,
+                45
+              ],
+              [
+                4,
+                36
+              ]
+            ]
+          },
+          "checks.KnownAnswers.test_spatial_known_answers": {
+            "ellipse_area": 25.090853326670484,
+            "finger_degrees": 90,
+            "virtual_marker": [
+              [
+                2.0,
+                4.0,
+                6.0
+              ]
+            ]
+          }
+        },
+        "details": ".F....\n======================================================================\nFAIL: test_composed_filter_and_exact_denominator_oracle (checks.KnownAnswers.test_composed_filter_and_exact_denominator_oracle)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"<unit>\\verification\\integration\\checks.py\", line 31, in test_composed_filter_and_exact_denominator_oracle\n    self.assertLess(error, 1e-10)\nAssertionError: 45.0435162941249 not less than 1e-10\n\n----------------------------------------------------------------------\nRan 6 tests in 0.032s\n\nFAILED (failures=1)\n",
+        "exit_code": 1,
+        "new_assertions": [
+          "checks.KnownAnswers.test_composed_filter_and_exact_denominator_oracle"
+        ],
+        "new_errors": []
+      },
+      "killed_by_assertion": true
+    },
+    {
+      "name": "hierarchy_leaf_weighted",
+      "file": "reproduction_records.py",
+      "repo": {
+        "run": 15,
+        "assertions": [
+          "test_reproduction.ReproductionAggregation.test_hierarchy_equal_group_not_leaf_weighted"
+        ],
+        "errors": [],
+        "skipped": 0,
+        "measurements": {
+          "test_reproduction.ReproductionAggregation.test_duplicate_missing_nan_and_unsafe_level": {},
+          "test_reproduction.ReproductionAggregation.test_hand_calculation_keys_and_order": {},
+          "test_reproduction.ReproductionAggregation.test_hierarchy_equal_group_not_leaf_weighted": {},
+          "test_reproduction.ReproductionComparison.test_exact_key_order_unmatched_and_duplicate_pairs": {},
+          "test_reproduction.ReproductionComparison.test_known_tolerance_and_unexplained_no_causal_claim": {},
+          "test_reproduction.ReproductionComparison.test_metadata_precedes_numeric_and_missing_tolerance": {},
+          "test_reproduction.ReproductionIntegration.test_all_approved_strings_do_not_promote_unaccepted_adapter": {},
+          "test_reproduction.ReproductionIntegration.test_archive_immutable_membership_hash_and_incomplete": {},
+          "test_reproduction.ReproductionIntegration.test_complete_recipe_preserves_raw_indices_rates_and_repetition": {},
+          "test_reproduction.ReproductionIntegration.test_failures_propagate_and_later_jobs_continue": {},
+          "test_reproduction.ReproductionIntegration.test_preflight_has_no_scientific_calls_and_does_not_promote_identity": {},
+          "test_reproduction.ReproductionIntegration.test_recipe_cutoff_mapping_and_units_are_effective": {},
+          "test_reproduction.ReproductionIntegration.test_source_hash_missing_and_duplicate_jobs": {},
+          "test_reproduction.ReproductionIntegration.test_stage_dry_run_and_reverification_detects_source_change": {},
+          "test_reproduction.ReproductionIntegration.test_system_and_selection_are_not_guessed": {}
+        },
+        "details": "..F............\n======================================================================\nFAIL: test_hierarchy_equal_group_not_leaf_weighted (test_reproduction.ReproductionAggregation.test_hierarchy_equal_group_not_leaf_weighted)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"<unit>\\tests\\test_reproduction.py\", line 202, in test_hierarchy_equal_group_not_leaf_weighted\n    self.assertEqual(result[0]['value'], 6)\nAssertionError: 5.0 != 6\n\n----------------------------------------------------------------------\nRan 15 tests in 0.212s\n\nFAILED (failures=1)\n",
+        "exit_code": 1,
+        "new_assertions": [
+          "test_reproduction.ReproductionAggregation.test_hierarchy_equal_group_not_leaf_weighted"
+        ],
+        "new_errors": []
+      },
+      "checks": {
+        "run": 6,
+        "assertions": [
+          "checks.KnownAnswers.test_hierarchy_hand_answer"
+        ],
+        "errors": [],
+        "skipped": 0,
+        "measurements": {
+          "checks.KnownAnswers.test_comparison_hand_answer_and_unresolved_method": {
+            "synthetic_difference": 1,
+            "predefined_limit": 0.2,
+            "cause": null
+          },
+          "checks.KnownAnswers.test_composed_filter_and_exact_denominator_oracle": {
+            "max_ba_oracle_percent_error": 2.842170943040401e-14,
+            "denominator_indices": [
+              1,
+              0
+            ]
+          },
+          "checks.KnownAnswers.test_cross_person_and_cutoff_contract": {
+            "synthetic_cutoff_max_difference": 0.29576837991976346,
+            "cross_owner_rejected": true
+          },
+          "checks.KnownAnswers.test_hierarchy_hand_answer": {},
+          "checks.KnownAnswers.test_raw_peak_indices_and_half_open_seconds": {
+            "motion_start_index": 2,
+            "emg_window_s": [
+              0.1,
+              0.5
+            ],
+            "raw_slices": [
+              [
+                5,
+                45
+              ],
+              [
+                4,
+                36
+              ]
+            ]
+          },
+          "checks.KnownAnswers.test_spatial_known_answers": {
+            "ellipse_area": 25.090853326670484,
+            "finger_degrees": 90,
+            "virtual_marker": [
+              [
+                2.0,
+                4.0,
+                6.0
+              ]
+            ]
+          }
+        },
+        "details": "...F..\n======================================================================\nFAIL: test_hierarchy_hand_answer (checks.KnownAnswers.test_hierarchy_hand_answer)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"<unit>\\verification\\integration\\checks.py\", line 73, in test_hierarchy_hand_answer\n    self.assertEqual(result[0]['value'], 6)\nAssertionError: 5.0 != 6\n\n----------------------------------------------------------------------\nRan 6 tests in 0.051s\n\nFAILED (failures=1)\n",
+        "exit_code": 1,
+        "new_assertions": [
+          "checks.KnownAnswers.test_hierarchy_hand_answer"
+        ],
+        "new_errors": []
+      },
+      "killed_by_assertion": true
+    },
+    {
+      "name": "unsafe_group_keys",
+      "file": "reproduction_records.py",
+      "repo": {
+        "run": 15,
+        "assertions": [
+          "test_reproduction.ReproductionAggregation.test_duplicate_missing_nan_and_unsafe_level"
+        ],
+        "errors": [],
+        "skipped": 0,
+        "measurements": {
+          "test_reproduction.ReproductionAggregation.test_duplicate_missing_nan_and_unsafe_level": {},
+          "test_reproduction.ReproductionAggregation.test_hand_calculation_keys_and_order": {},
+          "test_reproduction.ReproductionAggregation.test_hierarchy_equal_group_not_leaf_weighted": {},
+          "test_reproduction.ReproductionComparison.test_exact_key_order_unmatched_and_duplicate_pairs": {},
+          "test_reproduction.ReproductionComparison.test_known_tolerance_and_unexplained_no_causal_claim": {},
+          "test_reproduction.ReproductionComparison.test_metadata_precedes_numeric_and_missing_tolerance": {},
+          "test_reproduction.ReproductionIntegration.test_all_approved_strings_do_not_promote_unaccepted_adapter": {},
+          "test_reproduction.ReproductionIntegration.test_archive_immutable_membership_hash_and_incomplete": {},
+          "test_reproduction.ReproductionIntegration.test_complete_recipe_preserves_raw_indices_rates_and_repetition": {},
+          "test_reproduction.ReproductionIntegration.test_failures_propagate_and_later_jobs_continue": {},
+          "test_reproduction.ReproductionIntegration.test_preflight_has_no_scientific_calls_and_does_not_promote_identity": {},
+          "test_reproduction.ReproductionIntegration.test_recipe_cutoff_mapping_and_units_are_effective": {},
+          "test_reproduction.ReproductionIntegration.test_source_hash_missing_and_duplicate_jobs": {},
+          "test_reproduction.ReproductionIntegration.test_stage_dry_run_and_reverification_detects_source_change": {},
+          "test_reproduction.ReproductionIntegration.test_system_and_selection_are_not_guessed": {}
+        },
+        "details": "F..............\n======================================================================\nFAIL: test_duplicate_missing_nan_and_unsafe_level (test_reproduction.ReproductionAggregation.test_duplicate_missing_nan_and_unsafe_level)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"<unit>\\tests\\test_reproduction.py\", line 194, in test_duplicate_missing_nan_and_unsafe_level\n    with self.assertRaises(ReproductionError): aggregate_records([row()], [['metric']])\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: ReproductionError not raised\n\n----------------------------------------------------------------------\nRan 15 tests in 0.210s\n\nFAILED (failures=1)\n",
+        "exit_code": 1,
+        "new_assertions": [
+          "test_reproduction.ReproductionAggregation.test_duplicate_missing_nan_and_unsafe_level"
+        ],
+        "new_errors": []
+      },
+      "checks": {
+        "run": 6,
+        "assertions": [],
+        "errors": [],
+        "skipped": 0,
+        "measurements": {
+          "checks.KnownAnswers.test_comparison_hand_answer_and_unresolved_method": {
+            "synthetic_difference": 1,
+            "predefined_limit": 0.2,
+            "cause": null
+          },
+          "checks.KnownAnswers.test_composed_filter_and_exact_denominator_oracle": {
+            "max_ba_oracle_percent_error": 2.842170943040401e-14,
+            "denominator_indices": [
+              1,
+              0
+            ]
+          },
+          "checks.KnownAnswers.test_cross_person_and_cutoff_contract": {
+            "synthetic_cutoff_max_difference": 0.29576837991976346,
+            "cross_owner_rejected": true
+          },
+          "checks.KnownAnswers.test_hierarchy_hand_answer": {
+            "equal_group_mean": 6.0,
+            "trial_weighted_alternative": 5
+          },
+          "checks.KnownAnswers.test_raw_peak_indices_and_half_open_seconds": {
+            "motion_start_index": 2,
+            "emg_window_s": [
+              0.1,
+              0.5
+            ],
+            "raw_slices": [
+              [
+                5,
+                45
+              ],
+              [
+                4,
+                36
+              ]
+            ]
+          },
+          "checks.KnownAnswers.test_spatial_known_answers": {
+            "ellipse_area": 25.090853326670484,
+            "finger_degrees": 90,
+            "virtual_marker": [
+              [
+                2.0,
+                4.0,
+                6.0
+              ]
+            ]
+          }
+        },
+        "exit_code": 0,
+        "new_assertions": [],
+        "new_errors": []
+      },
+      "killed_by_assertion": true
+    },
+    {
+      "name": "pair_duplicate_ignored",
+      "file": "reproduction_records.py",
+      "repo": {
+        "run": 15,
+        "assertions": [
+          "test_reproduction.ReproductionComparison.test_exact_key_order_unmatched_and_duplicate_pairs"
+        ],
+        "errors": [],
+        "skipped": 0,
+        "measurements": {
+          "test_reproduction.ReproductionAggregation.test_duplicate_missing_nan_and_unsafe_level": {},
+          "test_reproduction.ReproductionAggregation.test_hand_calculation_keys_and_order": {},
+          "test_reproduction.ReproductionAggregation.test_hierarchy_equal_group_not_leaf_weighted": {},
+          "test_reproduction.ReproductionComparison.test_exact_key_order_unmatched_and_duplicate_pairs": {},
+          "test_reproduction.ReproductionComparison.test_known_tolerance_and_unexplained_no_causal_claim": {},
+          "test_reproduction.ReproductionComparison.test_metadata_precedes_numeric_and_missing_tolerance": {},
+          "test_reproduction.ReproductionIntegration.test_all_approved_strings_do_not_promote_unaccepted_adapter": {},
+          "test_reproduction.ReproductionIntegration.test_archive_immutable_membership_hash_and_incomplete": {},
+          "test_reproduction.ReproductionIntegration.test_complete_recipe_preserves_raw_indices_rates_and_repetition": {},
+          "test_reproduction.ReproductionIntegration.test_failures_propagate_and_later_jobs_continue": {},
+          "test_reproduction.ReproductionIntegration.test_preflight_has_no_scientific_calls_and_does_not_promote_identity": {},
+          "test_reproduction.ReproductionIntegration.test_recipe_cutoff_mapping_and_units_are_effective": {},
+          "test_reproduction.ReproductionIntegration.test_source_hash_missing_and_duplicate_jobs": {},
+          "test_reproduction.ReproductionIntegration.test_stage_dry_run_and_reverification_detects_source_change": {},
+          "test_reproduction.ReproductionIntegration.test_system_and_selection_are_not_guessed": {}
+        },
+        "details": "...F...........\n======================================================================\nFAIL: test_exact_key_order_unmatched_and_duplicate_pairs (test_reproduction.ReproductionComparison.test_exact_key_order_unmatched_and_duplicate_pairs)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"<unit>\\tests\\test_reproduction.py\", line 234, in test_exact_key_order_unmatched_and_duplicate_pairs\n    with self.assertRaises(ReproductionError): compare_records([n], [o], [p, p], [tol])\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: ReproductionError not raised\n\n----------------------------------------------------------------------\nRan 15 tests in 0.229s\n\nFAILED (failures=1)\n",
+        "exit_code": 1,
+        "new_assertions": [
+          "test_reproduction.ReproductionComparison.test_exact_key_order_unmatched_and_duplicate_pairs"
+        ],
+        "new_errors": []
+      },
+      "checks": {
+        "run": 6,
+        "assertions": [
+          "checks.KnownAnswers.test_comparison_hand_answer_and_unresolved_method"
+        ],
+        "errors": [],
+        "skipped": 0,
+        "measurements": {
+          "checks.KnownAnswers.test_comparison_hand_answer_and_unresolved_method": {},
+          "checks.KnownAnswers.test_composed_filter_and_exact_denominator_oracle": {
+            "max_ba_oracle_percent_error": 2.842170943040401e-14,
+            "denominator_indices": [
+              1,
+              0
+            ]
+          },
+          "checks.KnownAnswers.test_cross_person_and_cutoff_contract": {
+            "synthetic_cutoff_max_difference": 0.29576837991976346,
+            "cross_owner_rejected": true
+          },
+          "checks.KnownAnswers.test_hierarchy_hand_answer": {
+            "equal_group_mean": 6.0,
+            "trial_weighted_alternative": 5
+          },
+          "checks.KnownAnswers.test_raw_peak_indices_and_half_open_seconds": {
+            "motion_start_index": 2,
+            "emg_window_s": [
+              0.1,
+              0.5
+            ],
+            "raw_slices": [
+              [
+                5,
+                45
+              ],
+              [
+                4,
+                36
+              ]
+            ]
+          },
+          "checks.KnownAnswers.test_spatial_known_answers": {
+            "ellipse_area": 25.090853326670484,
+            "finger_degrees": 90,
+            "virtual_marker": [
+              [
+                2.0,
+                4.0,
+                6.0
+              ]
+            ]
+          }
+        },
+        "details": "F.....\n======================================================================\nFAIL: test_comparison_hand_answer_and_unresolved_method (checks.KnownAnswers.test_comparison_hand_answer_and_unresolved_method)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"<unit>\\verification\\integration\\checks.py\", line 86, in test_comparison_hand_answer_and_unresolved_method\n    with self.assertRaises(ReproductionError): compare_records([n], [o], [pair, pair], [tol])\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: ReproductionError not raised\n\n----------------------------------------------------------------------\nRan 6 tests in 0.048s\n\nFAILED (failures=1)\n",
+        "exit_code": 1,
+        "new_assertions": [
+          "checks.KnownAnswers.test_comparison_hand_answer_and_unresolved_method"
+        ],
+        "new_errors": []
+      },
+      "killed_by_assertion": true
+    },
+    {
+      "name": "method_difference_ignored",
+      "file": "reproduction_records.py",
+      "repo": {
+        "run": 15,
+        "assertions": [
+          "test_reproduction.ReproductionComparison.test_metadata_precedes_numeric_and_missing_tolerance"
+        ],
+        "errors": [],
+        "skipped": 0,
+        "measurements": {
+          "test_reproduction.ReproductionAggregation.test_duplicate_missing_nan_and_unsafe_level": {},
+          "test_reproduction.ReproductionAggregation.test_hand_calculation_keys_and_order": {},
+          "test_reproduction.ReproductionAggregation.test_hierarchy_equal_group_not_leaf_weighted": {},
+          "test_reproduction.ReproductionComparison.test_exact_key_order_unmatched_and_duplicate_pairs": {},
+          "test_reproduction.ReproductionComparison.test_known_tolerance_and_unexplained_no_causal_claim": {},
+          "test_reproduction.ReproductionComparison.test_metadata_precedes_numeric_and_missing_tolerance": {},
+          "test_reproduction.ReproductionIntegration.test_all_approved_strings_do_not_promote_unaccepted_adapter": {},
+          "test_reproduction.ReproductionIntegration.test_archive_immutable_membership_hash_and_incomplete": {},
+          "test_reproduction.ReproductionIntegration.test_complete_recipe_preserves_raw_indices_rates_and_repetition": {},
+          "test_reproduction.ReproductionIntegration.test_failures_propagate_and_later_jobs_continue": {},
+          "test_reproduction.ReproductionIntegration.test_preflight_has_no_scientific_calls_and_does_not_promote_identity": {},
+          "test_reproduction.ReproductionIntegration.test_recipe_cutoff_mapping_and_units_are_effective": {},
+          "test_reproduction.ReproductionIntegration.test_source_hash_missing_and_duplicate_jobs": {},
+          "test_reproduction.ReproductionIntegration.test_stage_dry_run_and_reverification_detects_source_change": {},
+          "test_reproduction.ReproductionIntegration.test_system_and_selection_are_not_guessed": {}
+        },
+        "details": ".....F.........\n======================================================================\nFAIL: test_metadata_precedes_numeric_and_missing_tolerance (test_reproduction.ReproductionComparison.test_metadata_precedes_numeric_and_missing_tolerance)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"<unit>\\tests\\test_reproduction.py\", line 220, in test_metadata_precedes_numeric_and_missing_tolerance\n    self.assertEqual(result['status'], 'METADATA_DIFFERENT')\nAssertionError: 'TOLERANCE_UNRESOLVED' != 'METADATA_DIFFERENT'\n- TOLERANCE_UNRESOLVED\n+ METADATA_DIFFERENT\n\n\n----------------------------------------------------------------------\nRan 15 tests in 0.294s\n\nFAILED (failures=1)\n",
+        "exit_code": 1,
+        "new_assertions": [
+          "test_reproduction.ReproductionComparison.test_metadata_precedes_numeric_and_missing_tolerance"
+        ],
+        "new_errors": []
+      },
+      "checks": {
+        "run": 6,
+        "assertions": [],
+        "errors": [],
+        "skipped": 0,
+        "measurements": {
+          "checks.KnownAnswers.test_comparison_hand_answer_and_unresolved_method": {
+            "synthetic_difference": 1,
+            "predefined_limit": 0.2,
+            "cause": null
+          },
+          "checks.KnownAnswers.test_composed_filter_and_exact_denominator_oracle": {
+            "max_ba_oracle_percent_error": 2.842170943040401e-14,
+            "denominator_indices": [
+              1,
+              0
+            ]
+          },
+          "checks.KnownAnswers.test_cross_person_and_cutoff_contract": {
+            "synthetic_cutoff_max_difference": 0.29576837991976346,
+            "cross_owner_rejected": true
+          },
+          "checks.KnownAnswers.test_hierarchy_hand_answer": {
+            "equal_group_mean": 6.0,
+            "trial_weighted_alternative": 5
+          },
+          "checks.KnownAnswers.test_raw_peak_indices_and_half_open_seconds": {
+            "motion_start_index": 2,
+            "emg_window_s": [
+              0.1,
+              0.5
+            ],
+            "raw_slices": [
+              [
+                5,
+                45
+              ],
+              [
+                4,
+                36
+              ]
+            ]
+          },
+          "checks.KnownAnswers.test_spatial_known_answers": {
+            "ellipse_area": 25.090853326670484,
+            "finger_degrees": 90,
+            "virtual_marker": [
+              [
+                2.0,
+                4.0,
+                6.0
+              ]
+            ]
+          }
+        },
+        "exit_code": 0,
+        "new_assertions": [],
+        "new_errors": []
+      },
+      "killed_by_assertion": true
+    },
+    {
+      "name": "tolerance_relaxed",
+      "file": "reproduction_records.py",
+      "repo": {
+        "run": 15,
+        "assertions": [
+          "test_reproduction.ReproductionComparison.test_known_tolerance_and_unexplained_no_causal_claim"
+        ],
+        "errors": [],
+        "skipped": 0,
+        "measurements": {
+          "test_reproduction.ReproductionAggregation.test_duplicate_missing_nan_and_unsafe_level": {},
+          "test_reproduction.ReproductionAggregation.test_hand_calculation_keys_and_order": {},
+          "test_reproduction.ReproductionAggregation.test_hierarchy_equal_group_not_leaf_weighted": {},
+          "test_reproduction.ReproductionComparison.test_exact_key_order_unmatched_and_duplicate_pairs": {},
+          "test_reproduction.ReproductionComparison.test_known_tolerance_and_unexplained_no_causal_claim": {},
+          "test_reproduction.ReproductionComparison.test_metadata_precedes_numeric_and_missing_tolerance": {},
+          "test_reproduction.ReproductionIntegration.test_all_approved_strings_do_not_promote_unaccepted_adapter": {},
+          "test_reproduction.ReproductionIntegration.test_archive_immutable_membership_hash_and_incomplete": {},
+          "test_reproduction.ReproductionIntegration.test_complete_recipe_preserves_raw_indices_rates_and_repetition": {},
+          "test_reproduction.ReproductionIntegration.test_failures_propagate_and_later_jobs_continue": {},
+          "test_reproduction.ReproductionIntegration.test_preflight_has_no_scientific_calls_and_does_not_promote_identity": {},
+          "test_reproduction.ReproductionIntegration.test_recipe_cutoff_mapping_and_units_are_effective": {},
+          "test_reproduction.ReproductionIntegration.test_source_hash_missing_and_duplicate_jobs": {},
+          "test_reproduction.ReproductionIntegration.test_stage_dry_run_and_reverification_detects_source_change": {},
+          "test_reproduction.ReproductionIntegration.test_system_and_selection_are_not_guessed": {}
+        },
+        "details": "....F..........\n======================================================================\nFAIL: test_known_tolerance_and_unexplained_no_causal_claim (test_reproduction.ReproductionComparison.test_known_tolerance_and_unexplained_no_causal_claim)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"<unit>\\tests\\test_reproduction.py\", line 213, in test_known_tolerance_and_unexplained_no_causal_claim\n    self.assertEqual(result['status'], 'UNEXPLAINED')\nAssertionError: 'IN_TOLERANCE' != 'UNEXPLAINED'\n- IN_TOLERANCE\n+ UNEXPLAINED\n\n\n----------------------------------------------------------------------\nRan 15 tests in 0.196s\n\nFAILED (failures=1)\n",
+        "exit_code": 1,
+        "new_assertions": [
+          "test_reproduction.ReproductionComparison.test_known_tolerance_and_unexplained_no_causal_claim"
+        ],
+        "new_errors": []
+      },
+      "checks": {
+        "run": 6,
+        "assertions": [
+          "checks.KnownAnswers.test_comparison_hand_answer_and_unresolved_method"
+        ],
+        "errors": [],
+        "skipped": 0,
+        "measurements": {
+          "checks.KnownAnswers.test_comparison_hand_answer_and_unresolved_method": {},
+          "checks.KnownAnswers.test_composed_filter_and_exact_denominator_oracle": {
+            "max_ba_oracle_percent_error": 2.842170943040401e-14,
+            "denominator_indices": [
+              1,
+              0
+            ]
+          },
+          "checks.KnownAnswers.test_cross_person_and_cutoff_contract": {
+            "synthetic_cutoff_max_difference": 0.29576837991976346,
+            "cross_owner_rejected": true
+          },
+          "checks.KnownAnswers.test_hierarchy_hand_answer": {
+            "equal_group_mean": 6.0,
+            "trial_weighted_alternative": 5
+          },
+          "checks.KnownAnswers.test_raw_peak_indices_and_half_open_seconds": {
+            "motion_start_index": 2,
+            "emg_window_s": [
+              0.1,
+              0.5
+            ],
+            "raw_slices": [
+              [
+                5,
+                45
+              ],
+              [
+                4,
+                36
+              ]
+            ]
+          },
+          "checks.KnownAnswers.test_spatial_known_answers": {
+            "ellipse_area": 25.090853326670484,
+            "finger_degrees": 90,
+            "virtual_marker": [
+              [
+                2.0,
+                4.0,
+                6.0
+              ]
+            ]
+          }
+        },
+        "details": "F.....\n======================================================================\nFAIL: test_comparison_hand_answer_and_unresolved_method (checks.KnownAnswers.test_comparison_hand_answer_and_unresolved_method)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"<unit>\\verification\\integration\\checks.py\", line 81, in test_comparison_hand_answer_and_unresolved_method\n    self.assertEqual(result['status'], 'UNEXPLAINED')\nAssertionError: 'IN_TOLERANCE' != 'UNEXPLAINED'\n- IN_TOLERANCE\n+ UNEXPLAINED\n\n\n----------------------------------------------------------------------\nRan 6 tests in 0.061s\n\nFAILED (failures=1)\n",
+        "exit_code": 1,
+        "new_assertions": [
+          "checks.KnownAnswers.test_comparison_hand_answer_and_unresolved_method"
+        ],
+        "new_errors": []
+      },
+      "killed_by_assertion": true
+    }
+  ],
+  "sources": {
+    "tools/reproduction_driver.py": "3e5cc6c87bb4fed92baf1c5d1d918c637278c969586776a958290f1535c18aaa",
+    "tools/reproduction_io.py": "8c7c7323bfd05746f12aee19be1f330ea3a9558faf8dc82247a0411e5deb7149",
+    "tools/reproduction_records.py": "625db7909b53a1fcbc290a8fcdfb1af7964085b5e3434fba69d685c9a0114a2d",
+    "tools/reproduction_synthetic.py": "9d577b4e347762ec3fc146391d498f5232fdceba9aafe4c6ada7f0359451cfb3",
+    "tests/test_reproduction.py": "ad36639a9591903ac4d6afd75312591e7f581ecf85e57ec50ef120bdd3f2a453",
+    "verification/integration/checks.py": "554ed63a3d20475aedaa86c17baac6b11b361cb3eacaff39a639eac5504c0de6",
+    "verification/integration/SPEC.md": "b83507882cdda979e0949a3d7de1c8368b86f3c0024d311238fd353d0d16ce36",
+    "verification/aggregation/SPEC.md": "7a5632d24ecc4223cca9a6255fccbaa5f6122b02970ab56e504bd72e7dc872c5",
+    "verification/comparison/SPEC.md": "6a673874d600e2c1c50941b8a5233424ebc20291c10b3422364d468b670dfe2f"
+  },
+  "m0_reds_subtracted": true,
+  "all_discriminated": true,
+  "sources_unchanged": true,
+  "scope": "Repo column is every repo test importing new modules: test_reproduction.py. Full repo regression separately recorded.",
+  "implementation_only": true,
+  "method_approval": "NONE"
+}

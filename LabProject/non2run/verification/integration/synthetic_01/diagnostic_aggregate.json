@@ -1,0 +1,66 @@
+[
+  {
+    "subject": "invented_invented_A",
+    "task": "invented_task",
+    "condition": "invented_condition",
+    "metric": "invented_mean_a",
+    "unit": "%",
+    "definition": "invented_diagnostic_percent",
+    "value": 34.40494825942104,
+    "leaves": [
+      "invented_A:a"
+    ],
+    "level_counts": [
+      [],
+      1
+    ]
+  },
+  {
+    "subject": "invented_invented_A",
+    "task": "invented_task",
+    "condition": "invented_condition",
+    "metric": "invented_mean_b",
+    "unit": "%",
+    "definition": "invented_diagnostic_percent",
+    "value": 34.611728571456034,
+    "leaves": [
+      "invented_A:b"
+    ],
+    "level_counts": [
+      [],
+      1
+    ]
+  },
+  {
+    "subject": "invented_invented_B",
+    "task": "invented_task",
+    "condition": "invented_condition",
+    "metric": "invented_mean_a",
+    "unit": "%",
+    "definition": "invented_diagnostic_percent",
+    "value": 34.40494825942104,
+    "leaves": [
+      "invented_B:a"
+    ],
+    "level_counts": [
+      [],
+      1
+    ]
+  },
+  {
+    "subject": "invented_invented_B",
+    "task": "invented_task",
+    "condition": "invented_condition",
+    "metric": "invented_mean_b",
+    "unit": "%",
+    "definition": "invented_diagnostic_percent",
+    "value": 34.611728571456034,
+    "leaves": [
+      "invented_B:b"
+    ],
+    "level_counts": [
+      [],
+      1
+    ]
+  }
+]

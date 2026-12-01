@@ -1,0 +1,15 @@
+{
+  "repo_tests": 109,
+  "repo_passed": 108,
+  "repo_skipped": 1,
+  "new_repo_tests": 15,
+  "independent_checks": 6,
+  "mutants": 13,
+  "mutation_assertion_discrimination": true,
+  "new_mutation_errors": 0,
+  "full_trial_reproduced": false,
+  "formal_cohort_passed": false,
+  "statistics_executed": false,
+  "real_numerical_comparison": false,
+  "method_approval": "NONE"
+}

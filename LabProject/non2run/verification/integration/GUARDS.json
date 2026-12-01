@@ -1,0 +1,23 @@
+{
+  "baseline": "ce558a873bb8554a8a90b549c1e05885f664365a",
+  "utf8_strict": true,
+  "changes_only_authorized_non2run": true,
+  "source_and_spec_hashes": true,
+  "old_sources_and_evidence_preserved": true,
+  "old_seals_checked": 6,
+  "previous_success_and_incomplete_archives_unchanged": true,
+  "prior_archive_state": {
+    "count": 741,
+    "digest": "89f0eadd3dd1121c2ad2284bdd2f907aeacffa5570c4d7f00d020327d077c3ec"
+  },
+  "new_study_archives_sealed": true,
+  "old_five_not_run_preserved": true,
+  "privacy": "New files checked for all audit source identities/aliases and input file basenames; synthetic data/source review. Not universal disclosure proof.",
+  "study_seal_sha256": "e7ba39757810b1279418539e23266836ba9fda85beb7e1ebd1f2d4fd22099471",
+  "status_view_seal_sha256": "e13456690871df29b3fe8bde61dd933ff3087d158241532f13e6e4c84868ea25",
+  "real_science_executed": false,
+  "formal_cohort_passed": false,
+  "method_approval": "NONE",
+  "scope": "No formal task adapter, admitted research metrics, statistics or authenticated old-result numerical pairs.",
+  "index_and_commit_bytes": "Run --index-only before commit and --commit-only after commit."
+}

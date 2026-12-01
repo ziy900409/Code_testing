@@ -1,0 +1,7 @@
+{
+  "status": "SUCCESS_SYNTHETIC",
+  "formal_usable": false,
+  "nested_seal_sha256": "33d959613ad7cf6c8cdfadca4ed90dfb105e26f6826fe410653eacaa7d5533a1",
+  "retry_of": "synthetic_01",
+  "limitations": "No real-data task adapters, formal statistics or study figures."
+}

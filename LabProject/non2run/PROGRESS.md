@@ -21,6 +21,7 @@
 | 階段 H：MVC 參考表驗證 | 實作驗收與獨立檔案診斷完成；方法暫定 | `verification/mvc_reference/VERIFY.md`；真實報告 `6.Reproducibility/mvc_reference_20261201_04/REPORT.md`；嚴格拒絕保持 |
 | 階段 I：MVC 讀取／通道來源鏈 | 實作與檔案候選驗收；正式對應仍未決 | `verification/mvc_reference_loading/VERIFY.md`；不提升公式/cache 或 mapping |
 | 階段 J：獨立科學計算單元 | 十二單元通過合成驗收；方法暫定 | `COMPUTATION_INVENTORY.md`、各 SPEC／VERIFY、`verification/computation_inventory/SUMMARY.json`；沒有真實 iMVC 或完整單試次重現 |
+| 階段 K：readiness／新驅動與 cohort 診斷 | 新介面與合成整合通過；完整研究門檻未滿足 | `READINESS.md`、`verification/integration`、`aggregation`、`comparison`；真實逐筆狀態只存研究區新階段，沒有正式指標／統計 |
 
 ## 驗證紀錄
 
@@ -167,3 +168,28 @@ KB 已 fetch 並讀 origin/main a5cb69a；現有相關概念 judge=null，其他
 真實逐通道 fs/cutoff 與訊號處理核對尚未執行：需同次來源／native fs、正式參數適用性及對應小範圍計算範圍；本輪合成值不是實際通道 fs。
 完整單試次尚缺實際產出版本／模組解析、原 MVC 與校正姿勢來源、貼點／通道 mapping、正式 reference／公式策略、峰與頻譜方法／正式窗、完整時鐘與 missing 策略、延遲／漂移評估及重取樣決策。取得方法及來源後，須建立新驅動逐中間量驗收。
 每套完整單試次驗收後才能擴至十二人與統計；本輪沒有這些執行。官方 Delsys 來源事實接受，舊五項 NOT_RUN 原狀保留，受控重新匯出不阻擋獨立單元。
+
+## 最新交接：readiness 與可追溯整合入口
+
+2026-12-01（Europe/Amsterdam）；起始 HEAD `ce558a873bb8554a8a90b549c1e05885f664365a`，首次工作樹乾淨；全部既有檔案、成功與 INCOMPLETE 保留。沒有 CodeGraph 索引，未建立索引。
+本階段授權已涵蓋依驗收門檻推進完整單試次→十二人→統計／舊結果比對，不再沿用前階段「另獲範圍授權」限制；科學來源與方法門檻仍必須成立。
+[READINESS](READINESS.md) 分列實作／檔案充分性／方法核可；十二筆來源身分均只有資料夾 provenance，未認證為研究對象，不能以來源數量宣稱十二人通過。
+先寫 integration／aggregation／comparison SPEC，再建立 reproduction_* 新入口；沒有執行歷史主程式、頂端 I/O 或測試片段，也沒有修改既有科學單元。
+介面涵蓋 preflight／dry-run、明示 selection 試次、cohort、封存指標彙整／統計／比對與 verify；正式 task adapter 尚未實作／驗收，回傳 ADAPTER_NOT_ACCEPTED，不以 manifest 自填 approved 提升 diagnostic_only 單元。
+合成 recipe 組裝已驗單元，保存不同 fs、原時間、原索引、每步值、單位、分母來源與指標 lineage；另驗 hierarchy、exact-key comparison、封存與來源改動。合成空間圖僅驗數值呈現，不宣稱正式任務圖已完成。
+執行數字由新 CHECKS／REGRESSION／VERIFY 產生；M0、repo／checks assertion、errors 與 exit 分列，扣除 M0 reds，crash 不算 kill。舊產生器與 trace 未重跑／覆寫。
+真實資料階段 `6.Reproducibility/integration_20261201_01` 只做來源 hash 重驗、cohort manifest 與每筆門檻狀態；保留既有 selection，補足的 task 分支依來源完整性及 audit 路徑序，不依訊號結果選樣。
+預期試次／條件沿用舊盤點的 provisional 表，與實際錄製來源分開，錄製編號／分期標籤不改寫；subjects、正式納入集合為空，不把來源候選升格實驗單位。
+統計 SPEC 記錄固定候選 rm_anova／Bonferroni posthoc 的靜態線索；實際設計、納入／排除、有效試次、假設／對比、模型／假設檢查、效果量／CI／精度未具備，沒有自行補統計方法或對齊舊 p 值。
+舊工作簿保持唯讀，公式/cache 診斷仍引用既有 MVC 階段；來源／窗／單位／定義與容差未認證，正式 pairs 為空，沒有真實數值差異或因果結論。
+具體科學缺件仍為正式名冊與來源／別名 mapping、原 MVC／校正姿勢／通道貼點／公式策略、正式窗與 missing／延遲／漂移／重取樣、上臂軸／Euler、峰／頻譜／ellipse 定義與研究者方法判定。
+KB 已 fetch，origin/main 仍 a5cb69a；相關 judge=null／未建立，學習需求留本 repo，不修改限定其他專案的 KB queue。Delsys 官方轉換來源接受，舊五項 NOT_RUN 不變。
+新來源 revalidation 保留先前已知文件 drift；封存完整性與原來源一致性分開，不能稱全來源通過。真實差異位置與 hash 只在研究目錄。
+下一位先讀 READINESS、三份新 SPEC／VERIFY、研究階段 REPORT／cohort_manifest／source_revalidation／independent_verification／FINAL_HASHES。取得缺件後增量實作正式 task adapter，逐中間量及全部輸出獨立驗收封存，才進全批／統計。
+本輪只 commit，不 push；新 index／commit bytes 與記錄 hash 以 integration/guards.py 另驗。已封存產物不得直接重跑覆寫；修改另建增量證據。
+
+本階段最終合成驗收（由 integration/finalize.py 產生）：repo 109 項、通過 108、既有跳過 1；新整合 15 項，獨立 checks 6 項，13 類 mutation 全由 assertion 揭露、無新增 errors。正式研究方法核可 NONE。
+
+研究 `_01` 已封存，獨立 CSV／hash／身分／標籤／逐筆狀態核對通過；本輪所查現行 audit inputs、最新 loading source snapshots 與 selection outputs 一致。先前舊外部文件 drift 的歷史紀錄不因此改判。
+另建 `integration_20261201_02/STATUS.json`，按每筆來源身分／task／condition 保存預期、實際來源角色與工作狀態，明示引用 `_01` seal，沒有向已封存 `_01` 追加。來源身分未認證為真人，完整單試次／十二人仍未通過；正式統計與舊結果數值比對未執行。
+新 guard 初版錯把已提交且逐 bytes 相同的 CRLF trace 先過 Git clean filter，因而 assertion 拒絕；最小重現與三種 hash 留 GUARD_PRECHECK。修正為先驗 exact bytes，只有不同時才核對原 Git filter；沒有改舊 trace。原 PROGRESS 混合換行保留，新增行使用 LF；index／commit bytes 仍另驗。

@@ -27,3 +27,14 @@ KB 現有佇列明限已授權的另一研究專案；本輪程式／合成證�
 | ellipse-covariance-definition | sample covariance、5.99／2.45 係數及正確軸比所代表的研究量 | ellipse_metrics | gen_function_001 253–303；同名模組的當年解析未證實 | 待建立 |
 
 所有學習需求保持暫定；實作驗收與 candidate 行為核對不填 researcher judge，也不替研究者撰寫概念理解。
+
+## 2026-12-01 整合／統計／比對
+
+origin/main 仍 a5cb69a；既有三份相關概念 judge=null，aggregation-levels 與下列概念尚未建立。只記本研究需求，不擴寫受限定的外部 KB queue。
+
+| 概念 | 需要的判定 | 卡住項目 | 閱讀／來源起點 | status.judge |
+|---|---|---|---|---|
+| repeated-measures-study-design | 實驗單位、條件與配對、有效試次／缺失、模型／假設／多重比較、效果量與 CI | 正式 aggregation／statistics | 原研究設計／事前分析規格；候選 Statistic_table 的 rm_anova／Bonferroni 僅靜態線索 | 未建立／未取得 |
+| comparison-tolerance-provenance | 相同指標／單位／窗的可比性及數值／顯示精度容差依據 | 舊結果正式 pairs 與 numerical comparison | 認證 workbook／sheet／cell、計算精度規格；不能從舊差值回推 | 未建立／未取得 |
+
+整合已知答案與合成 impact 只證明工程／算術；不代寫研究者的定義、理解或方法核可。

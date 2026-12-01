@@ -1,0 +1,86 @@
+[
+  {
+    "new_key": [
+      "invented_invented_A",
+      "invented_task",
+      "invented_condition",
+      "1",
+      "invented_mean_a"
+    ],
+    "old_key": [
+      "invented_invented_A",
+      "invented_task",
+      "invented_condition",
+      "1",
+      "invented_mean_a"
+    ],
+    "numeric_compared": true,
+    "causal_conclusion": null,
+    "difference": 0.0,
+    "limit": 3.4504948259421046e-08,
+    "status": "IN_TOLERANCE"
+  },
+  {
+    "new_key": [
+      "invented_invented_A",
+      "invented_task",
+      "invented_condition",
+      "1",
+      "invented_mean_b"
+    ],
+    "old_key": [
+      "invented_invented_A",
+      "invented_task",
+      "invented_condition",
+      "1",
+      "invented_mean_b"
+    ],
+    "numeric_compared": true,
+    "causal_conclusion": null,
+    "difference": 0.0,
+    "limit": 3.471172857145604e-08,
+    "status": "IN_TOLERANCE"
+  },
+  {
+    "new_key": [
+      "invented_invented_B",
+      "invented_task",
+      "invented_condition",
+      "1",
+      "invented_mean_a"
+    ],
+    "old_key": [
+      "invented_invented_B",
+      "invented_task",
+      "invented_condition",
+      "1",
+      "invented_mean_a"
+    ],
+    "numeric_compared": true,
+    "causal_conclusion": null,
+    "difference": 0.0,
+    "limit": 3.4504948259421046e-08,
+    "status": "IN_TOLERANCE"
+  },
+  {
+    "new_key": [
+      "invented_invented_B",
+      "invented_task",
+      "invented_condition",
+      "1",
+      "invented_mean_b"
+    ],
+    "old_key": [
+      "invented_invented_B",
+      "invented_task",
+      "invented_condition",
+      "1",
+      "invented_mean_b"
+    ],
+    "numeric_compared": true,
+    "causal_conclusion": null,
+    "difference": 0.0,
+    "limit": 3.471172857145604e-08,
+    "status": "IN_TOLERANCE"
+  }
+]

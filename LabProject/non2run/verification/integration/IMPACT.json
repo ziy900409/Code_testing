@@ -1,0 +1,8 @@
+{
+  "assumptions": "All data and method values are invented, not study observations.",
+  "cutoff_changed_max_absolute_difference": 0.29576837991976346,
+  "baseline_mean": 34.40494825942104,
+  "reversed_name_assignment_mean": 13.761979303768417,
+  "method_approval": "NONE",
+  "real_results": false
+}

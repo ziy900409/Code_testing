@@ -1,0 +1,337 @@
+{
+ "targets": [
+  "reproduction_records:compare_records"
+ ],
+ "inputs": "C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\verification\\comparison\\inputs.py",
+ "cases": [
+  {
+   "name": "invented_unexplained_difference",
+   "steps": [
+    {
+     "func": "compare_records",
+     "file": "../../tools/reproduction_records.py",
+     "line": 50,
+     "source": "def compare_records(new, old, pairs, tolerances):",
+     "changes": {
+      "new": [
+       {
+        "type": "dict",
+        "repr": "{'subject': 'invented_A', 'task': 'invented_task', 'condition': 'A', 'trial': '1', 'metric': 'invented_metric', 'unit': 'invented_unit', 'definition': 'invented_definition', 'window': 'invented_win..."
+       }
+      ],
+      "old": [
+       {
+        "type": "dict",
+        "repr": "{'subject': 'invented_A', 'task': 'invented_task', 'condition': 'A', 'trial': '1', 'metric': 'invented_metric', 'unit': 'invented_unit', 'definition': 'invented_definition', 'window': 'invented_win..."
+       }
+      ],
+      "pairs": [
+       {
+        "new": {
+         "type": "dict",
+         "repr": "{'subject': 'invented_A', 'task': 'invented_task', 'condition': 'A', 'trial': '1', 'metric': 'invented_metric', 'unit': 'invented_unit', 'definition': 'invented_definition', 'window': 'invented_win..."
+        },
+        "old": {
+         "type": "dict",
+         "repr": "{'subject': 'invented_A', 'task': 'invented_task', 'condition': 'A', 'trial': '1', 'metric': 'invented_metric', 'unit': 'invented_unit', 'definition': 'invented_definition', 'window': 'invented_win..."
+        },
+        "evidence": "invented_exact_key_and_cell"
+       }
+      ],
+      "tolerances": [
+       {
+        "type": "dict",
+        "repr": "{'metric': 'invented_metric', 'unit': 'invented_unit', 'definition': 'invented_definition', 'window': 'invented_window', 'atol': 0.2, 'rtol': 0, 'basis': 'Invented SPEC hand calculation'}"
+       }
+      ]
+     }
+    },
+    {
+     "func": "compare_records",
+     "file": "../../tools/reproduction_records.py",
+     "line": 59,
+     "source": "ni, oi = index(new), index(old)",
+     "changes": {
+      "ni": {
+       "('invented_A', 'invented_task', 'A', '1', 'invented_metric')": {
+        "type": "dict",
+        "repr": "{'subject': 'invented_A', 'task': 'invented_task', 'condition': 'A', 'trial': '1', 'metric': 'invented_metric', 'unit': 'invented_unit', 'definition': 'invented_definition', 'window': 'invented_win..."
+       }
+      },
+      "oi": {
+       "('invented_A', 'invented_task', 'A', '1', 'invented_metric')": {
+        "type": "dict",
+        "repr": "{'subject': 'invented_A', 'task': 'invented_task', 'condition': 'A', 'trial': '1', 'metric': 'invented_metric', 'unit': 'invented_unit', 'definition': 'invented_definition', 'window': 'invented_win..."
+       }
+      }
+     }
+    },
+    {
+     "func": "compare_records",
+     "file": "../../tools/reproduction_records.py",
+     "line": 60,
+     "source": "used_new, used_old, result = set(), set(), []",
+     "changes": {
+      "used_new": {
+       "type": "set",
+       "repr": "set()"
+      },
+      "used_old": {
+       "type": "set",
+       "repr": "set()"
+      },
+      "result": []
+     }
+    },
+    {
+     "func": "compare_records",
+     "file": "../../tools/reproduction_records.py",
+     "line": 61,
+     "source": "for pair in pairs:",
+     "changes": {
+      "pair": {
+       "new": {
+        "type": "dict",
+        "repr": "{'subject': 'invented_A', 'task': 'invented_task', 'condition': 'A', 'trial': '1', 'metric': 'invented_metric', 'unit': 'invented_unit', 'definition': 'invented_definition', 'window': 'invented_win..."
+       },
+       "old": {
+        "type": "dict",
+        "repr": "{'subject': 'invented_A', 'task': 'invented_task', 'condition': 'A', 'trial': '1', 'metric': 'invented_metric', 'unit': 'invented_unit', 'definition': 'invented_definition', 'window': 'invented_win..."
+       },
+       "evidence": "invented_exact_key_and_cell"
+      }
+     }
+    },
+    {
+     "func": "compare_records",
+     "file": "../../tools/reproduction_records.py",
+     "line": 62,
+     "source": "nk, ok = _key(pair['new'], IDENTITY), _key(pair['old'], IDENTITY)",
+     "changes": {
+      "nk": [
+       "invented_A",
+       "invented_task",
+       "A",
+       "1",
+       "invented_metric"
+      ],
+      "ok": [
+       "invented_A",
+       "invented_task",
+       "A",
+       "1",
+       "invented_metric"
+      ]
+     }
+    },
+    {
+     "func": "compare_records",
+     "file": "../../tools/reproduction_records.py",
+     "line": 65,
+     "source": "used_new.add(nk)",
+     "changes": {
+      "used_new": {
+       "type": "set",
+       "repr": "{('invented_A', 'invented_task', 'A', '1', 'invented_metric')}"
+      }
+     }
+    },
+    {
+     "func": "compare_records",
+     "file": "../../tools/reproduction_records.py",
+     "line": 66,
+     "source": "used_old.add(ok)",
+     "changes": {
+      "used_old": {
+       "type": "set",
+       "repr": "{('invented_A', 'invented_task', 'A', '1', 'invented_metric')}"
+      }
+     }
+    },
+    {
+     "func": "compare_records",
+     "file": "../../tools/reproduction_records.py",
+     "line": 67,
+     "source": "base = dict(new_key=list(nk), old_key=list(ok), numeric_compared=False, causal_conclusion=None)",
+     "changes": {
+      "base": {
+       "new_key": [
+        "invented_A",
+        "invented_task",
+        "A",
+        "1",
+        "invented_metric"
+       ],
+       "old_key": [
+        "invented_A",
+        "invented_task",
+        "A",
+        "1",
+        "invented_metric"
+       ],
+       "numeric_compared": false,
+       "causal_conclusion": null
+      }
+     }
+    },
+    {
+     "func": "compare_records",
+     "file": "../../tools/reproduction_records.py",
+     "line": 71,
+     "source": "n, o = ni[nk], oi[ok]",
+     "changes": {
+      "n": {
+       "type": "dict",
+       "repr": "{'subject': 'invented_A', 'task': 'invented_task', 'condition': 'A', 'trial': '1', 'metric': 'invented_metric', 'unit': 'invented_unit', 'definition': 'invented_definition', 'window': 'invented_win..."
+      },
+      "o": {
+       "type": "dict",
+       "repr": "{'subject': 'invented_A', 'task': 'invented_task', 'condition': 'A', 'trial': '1', 'metric': 'invented_metric', 'unit': 'invented_unit', 'definition': 'invented_definition', 'window': 'invented_win..."
+      }
+     }
+    },
+    {
+     "func": "compare_records",
+     "file": "../../tools/reproduction_records.py",
+     "line": 77,
+     "source": "differences = [label for f, label in (('source_set', 'SOURCE_DIFFERENT'),",
+     "changes": {
+      "f": "source_set",
+      "label": "SOURCE_DIFFERENT"
+     }
+    },
+    {
+     "func": "compare_records",
+     "file": "../../tools/reproduction_records.py",
+     "line": 77,
+     "source": "differences = [label for f, label in (('source_set', 'SOURCE_DIFFERENT'),",
+     "changes": {
+      "f": "inclusion_set",
+      "label": "INCLUSION_DIFFERENT"
+     }
+    },
+    {
+     "func": "compare_records",
+     "file": "../../tools/reproduction_records.py",
+     "line": 77,
+     "source": "differences = [label for f, label in (('source_set', 'SOURCE_DIFFERENT'),",
+     "changes": {
+      "differences": []
+     }
+    },
+    {
+     "func": "compare_records",
+     "file": "../../tools/reproduction_records.py",
+     "line": 84,
+     "source": "tolerance_key = _key(n, ('metric', 'definition', 'unit')) + (n['window'],)",
+     "changes": {
+      "tolerance_key": [
+       "invented_metric",
+       "invented_definition",
+       "invented_unit",
+       "invented_window"
+      ]
+     }
+    },
+    {
+     "func": "compare_records",
+     "file": "../../tools/reproduction_records.py",
+     "line": 85,
+     "source": "matches = [t for t in tolerances if _key(t, ('metric', 'definition', 'unit')) + (t['window'],) == tolerance_key]",
+     "changes": {
+      "t": {
+       "type": "dict",
+       "repr": "{'metric': 'invented_metric', 'unit': 'invented_unit', 'definition': 'invented_definition', 'window': 'invented_window', 'atol': 0.2, 'rtol': 0, 'basis': 'Invented SPEC hand calculation'}"
+      }
+     }
+    },
+    {
+     "func": "compare_records",
+     "file": "../../tools/reproduction_records.py",
+     "line": 85,
+     "source": "matches = [t for t in tolerances if _key(t, ('metric', 'definition', 'unit')) + (t['window'],) == tolerance_key]",
+     "changes": {
+      "matches": [
+       {
+        "type": "dict",
+        "repr": "{'metric': 'invented_metric', 'unit': 'invented_unit', 'definition': 'invented_definition', 'window': 'invented_window', 'atol': 0.2, 'rtol': 0, 'basis': 'Invented SPEC hand calculation'}"
+       }
+      ]
+     }
+    },
+    {
+     "func": "compare_records",
+     "file": "../../tools/reproduction_records.py",
+     "line": 89,
+     "source": "tol = matches[0]",
+     "changes": {
+      "tol": {
+       "type": "dict",
+       "repr": "{'metric': 'invented_metric', 'unit': 'invented_unit', 'definition': 'invented_definition', 'window': 'invented_window', 'atol': 0.2, 'rtol': 0, 'basis': 'Invented SPEC hand calculation'}"
+      }
+     }
+    },
+    {
+     "func": "compare_records",
+     "file": "../../tools/reproduction_records.py",
+     "line": 90,
+     "source": "values = [n.get('value'), o.get('value'), tol.get('atol'), tol.get('rtol')]",
+     "changes": {
+      "values": [
+       11,
+       10,
+       0.2,
+       0
+      ]
+     }
+    },
+    {
+     "func": "compare_records",
+     "file": "../../tools/reproduction_records.py",
+     "line": 94,
+     "source": "difference = n['value'] - o['value']",
+     "changes": {
+      "difference": 1
+     }
+    },
+    {
+     "func": "compare_records",
+     "file": "../../tools/reproduction_records.py",
+     "line": 95,
+     "source": "limit = tol['atol'] + tol['rtol'] * abs(o['value'])",
+     "changes": {
+      "limit": 0.2
+     }
+    },
+    {
+     "func": "compare_records",
+     "file": "../../tools/reproduction_records.py",
+     "line": 96,
+     "source": "result.append(dict(base, numeric_compared=True, difference=difference, limit=limit,",
+     "changes": {
+      "result": [
+       {
+        "type": "dict",
+        "repr": "{'new_key': ['invented_A', 'invented_task', 'A', '1', 'invented_metric'], 'old_key': ['invented_A', 'invented_task', 'A', '1', 'invented_metric'], 'numeric_compared': True, 'causal_conclusion': Non..."
+       }
+      ]
+     }
+    },
+    {
+     "func": "compare_records",
+     "file": "../../tools/reproduction_records.py",
+     "line": 102,
+     "source": "return",
+     "changes": {
+      "<return>": [
+       {
+        "type": "dict",
+        "repr": "{'new_key': ['invented_A', 'invented_task', 'A', '1', 'invented_metric'], 'old_key': ['invented_A', 'invented_task', 'A', '1', 'invented_metric'], 'numeric_compared': True, 'causal_conclusion': Non..."
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

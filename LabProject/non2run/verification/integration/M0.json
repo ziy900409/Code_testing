@@ -1,0 +1,83 @@
+{
+  "repo": {
+    "run": 15,
+    "assertions": [],
+    "errors": [],
+    "skipped": 0,
+    "measurements": {
+      "test_reproduction.ReproductionAggregation.test_duplicate_missing_nan_and_unsafe_level": {},
+      "test_reproduction.ReproductionAggregation.test_hand_calculation_keys_and_order": {},
+      "test_reproduction.ReproductionAggregation.test_hierarchy_equal_group_not_leaf_weighted": {},
+      "test_reproduction.ReproductionComparison.test_exact_key_order_unmatched_and_duplicate_pairs": {},
+      "test_reproduction.ReproductionComparison.test_known_tolerance_and_unexplained_no_causal_claim": {},
+      "test_reproduction.ReproductionComparison.test_metadata_precedes_numeric_and_missing_tolerance": {},
+      "test_reproduction.ReproductionIntegration.test_all_approved_strings_do_not_promote_unaccepted_adapter": {},
+      "test_reproduction.ReproductionIntegration.test_archive_immutable_membership_hash_and_incomplete": {},
+      "test_reproduction.ReproductionIntegration.test_complete_recipe_preserves_raw_indices_rates_and_repetition": {},
+      "test_reproduction.ReproductionIntegration.test_failures_propagate_and_later_jobs_continue": {},
+      "test_reproduction.ReproductionIntegration.test_preflight_has_no_scientific_calls_and_does_not_promote_identity": {},
+      "test_reproduction.ReproductionIntegration.test_recipe_cutoff_mapping_and_units_are_effective": {},
+      "test_reproduction.ReproductionIntegration.test_source_hash_missing_and_duplicate_jobs": {},
+      "test_reproduction.ReproductionIntegration.test_stage_dry_run_and_reverification_detects_source_change": {},
+      "test_reproduction.ReproductionIntegration.test_system_and_selection_are_not_guessed": {}
+    },
+    "exit_code": 0
+  },
+  "checks": {
+    "run": 6,
+    "assertions": [],
+    "errors": [],
+    "skipped": 0,
+    "measurements": {
+      "checks.KnownAnswers.test_comparison_hand_answer_and_unresolved_method": {
+        "synthetic_difference": 1,
+        "predefined_limit": 0.2,
+        "cause": null
+      },
+      "checks.KnownAnswers.test_composed_filter_and_exact_denominator_oracle": {
+        "max_ba_oracle_percent_error": 2.842170943040401e-14,
+        "denominator_indices": [
+          1,
+          0
+        ]
+      },
+      "checks.KnownAnswers.test_cross_person_and_cutoff_contract": {
+        "synthetic_cutoff_max_difference": 0.29576837991976346,
+        "cross_owner_rejected": true
+      },
+      "checks.KnownAnswers.test_hierarchy_hand_answer": {
+        "equal_group_mean": 6.0,
+        "trial_weighted_alternative": 5
+      },
+      "checks.KnownAnswers.test_raw_peak_indices_and_half_open_seconds": {
+        "motion_start_index": 2,
+        "emg_window_s": [
+          0.1,
+          0.5
+        ],
+        "raw_slices": [
+          [
+            5,
+            45
+          ],
+          [
+            4,
+            36
+          ]
+        ]
+      },
+      "checks.KnownAnswers.test_spatial_known_answers": {
+        "ellipse_area": 25.090853326670484,
+        "finger_degrees": 90,
+        "virtual_marker": [
+          [
+            2.0,
+            4.0,
+            6.0
+          ]
+        ]
+      }
+    },
+    "exit_code": 0
+  }
+}

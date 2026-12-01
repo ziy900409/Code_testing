@@ -1,0 +1,1792 @@
+{
+ "targets": [
+  "reproduction_synthetic:compose_trial"
+ ],
+ "inputs": "C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\verification\\integration\\inputs.py",
+ "cases": [
+  {
+   "name": "invented_two_rates_and_reversed_denominators",
+   "steps": [
+    {
+     "func": "compose_trial",
+     "file": "../../tools/reproduction_synthetic.py",
+     "line": 56,
+     "source": "def compose_trial(config):",
+     "changes": {
+      "config": {
+       "type": "dict",
+       "repr": "{'owner': 'invented_subject_A', 'system': 'invented_clock_system', 'channels': [{'name': 'a', 'owner': 'invented_subject_A', 'fs': 100, 'times': [0.05, 0.060000000000000005, 0.07, 0.08, 0.09, 0.1, ..."
+      }
+     }
+    },
+    {
+     "func": "compose_trial",
+     "file": "../../tools/reproduction_synthetic.py",
+     "line": 60,
+     "source": "owner, denominator = config['owner'], config['denominators']",
+     "changes": {
+      "owner": "invented_subject_A",
+      "denominator": {
+       "owner": "invented_subject_A",
+       "channels": [
+        "b",
+        "a"
+       ],
+       "values": [
+        10,
+        4
+       ],
+       "unit": "invented_voltage",
+       "source_id": "invented_mvc_invented_subject_A"
+      }
+     }
+    },
+    {
+     "func": "compose_trial",
+     "file": "../../tools/reproduction_synthetic.py",
+     "line": 63,
+     "source": "channels = config['channels']",
+     "changes": {
+      "channels": [
+       {
+        "type": "dict",
+        "repr": "{'name': 'a', 'owner': 'invented_subject_A', 'fs': 100, 'times': [0.05, 0.060000000000000005, 0.07, 0.08, 0.09, 0.1, 0.11, 0.12000000000000001, 0.13, 0.14, 0.15000000000000002, 0.16, 0.169999999999..."
+       },
+       {
+        "type": "dict",
+        "repr": "{'name': 'b', 'owner': 'invented_subject_A', 'fs': 80, 'times': [0.05, 0.0625, 0.07500000000000001, 0.0875, 0.1, 0.1125, 0.125, 0.1375, 0.15000000000000002, 0.1625, 0.175, 0.1875, 0.2, 0.2125000000..."
+       }
+      ]
+     }
+    },
+    {
+     "func": "compose_trial",
+     "file": "../../tools/reproduction_synthetic.py",
+     "line": 64,
+     "source": "names = [c['name'] for c in channels]",
+     "changes": {
+      "c": {
+       "type": "dict",
+       "repr": "{'name': 'a', 'owner': 'invented_subject_A', 'fs': 100, 'times': [0.05, 0.060000000000000005, 0.07, 0.08, 0.09, 0.1, 0.11, 0.12000000000000001, 0.13, 0.14, 0.15000000000000002, 0.16, 0.169999999999..."
+      }
+     }
+    },
+    {
+     "func": "compose_trial",
+     "file": "../../tools/reproduction_synthetic.py",
+     "line": 64,
+     "source": "names = [c['name'] for c in channels]",
+     "changes": {
+      "c": {
+       "type": "dict",
+       "repr": "{'name': 'b', 'owner': 'invented_subject_A', 'fs': 80, 'times': [0.05, 0.0625, 0.07500000000000001, 0.0875, 0.1, 0.1125, 0.125, 0.1375, 0.15000000000000002, 0.1625, 0.175, 0.1875, 0.2, 0.2125000000..."
+      }
+     }
+    },
+    {
+     "func": "compose_trial",
+     "file": "../../tools/reproduction_synthetic.py",
+     "line": 64,
+     "source": "names = [c['name'] for c in channels]",
+     "changes": {
+      "names": [
+       "a",
+       "b"
+      ]
+     }
+    },
+    {
+     "func": "compose_trial",
+     "file": "../../tools/reproduction_synthetic.py",
+     "line": 67,
+     "source": "motion, analog = SampleAxis(**config['motion']), SampleAxis(**config['analog'])",
+     "changes": {
+      "motion": {
+       "type": "SampleAxis",
+       "repr": "SampleAxis(rate=10, count=20, first=41, t0=0.0)"
+      },
+      "analog": {
+       "type": "SampleAxis",
+       "repr": "SampleAxis(rate=10, count=30, first=7, t0=0.0)"
+      }
+     }
+    },
+    {
+     "func": "compose_trial",
+     "file": "../../tools/reproduction_synthetic.py",
+     "line": 68,
+     "source": "window = task_window(motion, config['start'], config['seconds'], config['trigger_index'], analog)",
+     "changes": {
+      "window": {
+       "type": "dict",
+       "repr": "{'motion_start_index': 2, 'stage_start_recording_1based': 3, 'motion_interval_s': [0.2, 0.6000000000000001], 'motion_slice': [2, 6], 'trigger_analog_relative_index': 1, 'trigger_time_s': 0.1, 'emg_..."
+      }
+     }
+    },
+    {
+     "func": "compose_trial",
+     "file": "../../tools/reproduction_synthetic.py",
+     "line": 69,
+     "source": "intermediates, metrics = [], []",
+     "changes": {
+      "intermediates": [],
+      "metrics": []
+     }
+    },
+    {
+     "func": "compose_trial",
+     "file": "../../tools/reproduction_synthetic.py",
+     "line": 70,
+     "source": "for channel in channels:",
+     "changes": {
+      "channel": {
+       "type": "dict",
+       "repr": "{'name': 'a', 'owner': 'invented_subject_A', 'fs': 100, 'times': [0.05, 0.060000000000000005, 0.07, 0.08, 0.09, 0.1, 0.11, 0.12000000000000001, 0.13, 0.14, 0.15000000000000002, 0.16, 0.169999999999..."
+      }
+     }
+    },
+    {
+     "func": "compose_trial",
+     "file": "../../tools/reproduction_synthetic.py",
+     "line": 73,
+     "source": "values, times = np.asarray(channel['values']), np.asarray(channel['times'])",
+     "changes": {
+      "values": {
+       "type": "ndarray",
+       "shape": [
+        120
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": -1.0,
+       "max": 3.0
+      },
+      "times": {
+       "type": "ndarray",
+       "shape": [
+        120
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 0.05,
+       "max": 1.24
+      }
+     }
+    },
+    {
+     "func": "compose_trial",
+     "file": "../../tools/reproduction_synthetic.py",
+     "line": 74,
+     "source": "fs = channel['fs']",
+     "changes": {
+      "fs": 100
+     }
+    },
+    {
+     "func": "compose_trial",
+     "file": "../../tools/reproduction_synthetic.py",
+     "line": 77,
+     "source": "f = config['filter']",
+     "changes": {
+      "f": {
+       "order": 2,
+       "cutoff": 10,
+       "btype": "lowpass",
+       "padtype": "odd",
+       "padlen": 9
+      }
+     }
+    },
+    {
+     "func": "compose_trial",
+     "file": "../../tools/reproduction_synthetic.py",
+     "line": 78,
+     "source": "sos = butter_sos(fs, f['order'], f['cutoff'], f['btype'])",
+     "changes": {
+      "sos": {
+       "type": "ndarray",
+       "shape": [
+        1,
+        6
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": -1.1429805025399011,
+       "max": 1.0,
+       "values": [
+        [
+         0.0674552738890719,
+         0.1349105477781438,
+         0.0674552738890719,
+         1.0,
+         -1.1429805025399011,
+         0.41280159809618877
+        ]
+       ]
+      }
+     }
+    },
+    {
+     "func": "compose_trial",
+     "file": "../../tools/reproduction_synthetic.py",
+     "line": 79,
+     "source": "filtered = zero_phase(values, sos, f['padtype'], f['padlen'])",
+     "changes": {
+      "filtered": {
+       "type": "ndarray",
+       "shape": [
+        120
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": -0.893114536988136,
+       "max": 3.0029010862749916
+      }
+     }
+    },
+    {
+     "func": "compose_trial",
+     "file": "../../tools/reproduction_synthetic.py",
+     "line": 80,
+     "source": "rectified = rectify(filtered[:, None])[:, 0]",
+     "changes": {
+      "rectified": {
+       "type": "ndarray",
+       "shape": [
+        120
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 0.11109470812666485,
+       "max": 3.0029010862749916
+      }
+     }
+    },
+    {
+     "func": "compose_trial",
+     "file": "../../tools/reproduction_synthetic.py",
+     "line": 81,
+     "source": "local = timestamp_window(times, rectified, *window['emg_interval_s'])",
+     "changes": {
+      "local": {
+       "type": "dict",
+       "repr": "{'emg_slice': [5, 45], 'support_rows': [5, 46], 'support_time_s': [0.1, 0.5], 'support_stop_s': 0.51, 'rate_hz': 100.0, 'qc': {'max_step_jitter_samples': 4.6629367034256575e-15, 'max_grid_residual_..."
+      }
+     }
+    },
+    {
+     "func": "compose_trial",
+     "file": "../../tools/reproduction_synthetic.py",
+     "line": 82,
+     "source": "lo, hi = local['emg_slice']",
+     "changes": {
+      "lo": 5,
+      "hi": 45
+     }
+    },
+    {
+     "func": "compose_trial",
+     "file": "../../tools/reproduction_synthetic.py",
+     "line": 83,
+     "source": "dindex = denominator['channels'].index(channel['name'])",
+     "changes": {
+      "dindex": 1
+     }
+    },
+    {
+     "func": "compose_trial",
+     "file": "../../tools/reproduction_synthetic.py",
+     "line": 84,
+     "source": "percent = diagnostic_percent(rectified[:, None], [denominator['values'][dindex]],",
+     "changes": {
+      "percent": {
+       "values": {
+        "type": "ndarray",
+        "shape": [
+         120,
+         1
+        ],
+        "dtype": "float64",
+        "nan": 0,
+        "min": 2.7773677031666213,
+        "max": 75.07252715687478
+       },
+       "channels": [
+        "a"
+       ],
+       "formal_usable": false,
+       "diagnostic_only": true
+      }
+     }
+    },
+    {
+     "func": "compose_trial",
+     "file": "../../tools/reproduction_synthetic.py",
+     "line": 86,
+     "source": "selected = percent['values'][lo:hi, 0]",
+     "changes": {
+      "selected": {
+       "type": "ndarray",
+       "shape": [
+        40
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 2.8058812130359274,
+       "max": 72.32783927720256
+      }
+     }
+    },
+    {
+     "func": "compose_trial",
+     "file": "../../tools/reproduction_synthetic.py",
+     "line": 87,
+     "source": "description = describe(selected[:, None])",
+     "changes": {
+      "description": {
+       "mean": {
+        "type": "ndarray",
+        "shape": [
+         1
+        ],
+        "dtype": "float64",
+        "nan": 0,
+        "min": 34.40494825942104,
+        "max": 34.40494825942104,
+        "values": [
+         34.40494825942104
+        ]
+       },
+       "min": {
+        "type": "ndarray",
+        "shape": [
+         1
+        ],
+        "dtype": "float64",
+        "nan": 0,
+        "min": 2.8058812130359274,
+        "max": 2.8058812130359274,
+        "values": [
+         2.8058812130359274
+        ]
+       },
+       "max": {
+        "type": "ndarray",
+        "shape": [
+         1
+        ],
+        "dtype": "float64",
+        "nan": 0,
+        "min": 72.32783927720256,
+        "max": 72.32783927720256,
+        "values": [
+         72.32783927720256
+        ]
+       },
+       "std": {
+        "type": "ndarray",
+        "shape": [
+         1
+        ],
+        "dtype": "float64",
+        "nan": 0,
+        "min": 23.646583877358612,
+        "max": 23.646583877358612,
+        "values": [
+         23.646583877358612
+        ]
+       }
+      }
+     }
+    },
+    {
+     "func": "compose_trial",
+     "file": "../../tools/reproduction_synthetic.py",
+     "line": 88,
+     "source": "blocks = block_means(selected[:, None], fs, config['block_seconds'], config['tail'])",
+     "changes": {
+      "blocks": {
+       "values": {
+        "type": "ndarray",
+        "shape": [
+         4,
+         1
+        ],
+        "dtype": "float64",
+        "nan": 0,
+        "min": 13.827676706743713,
+        "max": 54.88162207843986,
+        "values": [
+         [
+          13.827676706743713
+         ],
+         [
+          54.87888643677489
+         ],
+         [
+          14.031607815725696
+         ],
+         [
+          54.88162207843986
+         ]
+        ]
+       },
+       "starts": {
+        "type": "ndarray",
+        "shape": [
+         4
+        ],
+        "dtype": "int32",
+        "nan": 0,
+        "min": 0.0,
+        "max": 30.0,
+        "values": [
+         0,
+         10,
+         20,
+         30
+        ]
+       },
+       "discarded": 0,
+       "width": 10
+      }
+     }
+    },
+    {
+     "func": "compose_trial",
+     "file": "../../tools/reproduction_synthetic.py",
+     "line": 89,
+     "source": "block_times = (blocks['starts'] + lo) / fs + times[0]",
+     "changes": {
+      "block_times": {
+       "type": "ndarray",
+       "shape": [
+        4
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 0.1,
+       "max": 0.39999999999999997,
+       "values": [
+        0.1,
+        0.2,
+        0.3,
+        0.39999999999999997
+       ]
+      }
+     }
+    },
+    {
+     "func": "compose_trial",
+     "file": "../../tools/reproduction_synthetic.py",
+     "line": 90,
+     "source": "slope = linear_slope(block_times, blocks['values'][:, 0])",
+     "changes": {
+      "slope": 82.31455749403926
+     }
+    },
+    {
+     "func": "compose_trial",
+     "file": "../../tools/reproduction_synthetic.py",
+     "line": 91,
+     "source": "p = config['peak']",
+     "changes": {
+      "p": {
+       "before": 0.02,
+       "after": 0.03,
+       "grid_tolerance": 1e-10,
+       "polarity": "positive",
+       "height": 0
+      }
+     }
+    },
+    {
+     "func": "compose_trial",
+     "file": "../../tools/reproduction_synthetic.py",
+     "line": 92,
+     "source": "peaks = local_peaks(selected, [0, len(selected)], p['polarity'], p['height'])",
+     "changes": {
+      "peaks": {
+       "type": "ndarray",
+       "shape": [
+        4
+       ],
+       "dtype": "int64",
+       "nan": 0,
+       "min": 5.0,
+       "max": 35.0,
+       "values": [
+        5,
+        15,
+        25,
+        35
+       ]
+      }
+     }
+    },
+    {
+     "func": "compose_trial",
+     "file": "../../tools/reproduction_synthetic.py",
+     "line": 95,
+     "source": "peak_times = times[lo + peaks]",
+     "changes": {
+      "peak_times": {
+       "type": "ndarray",
+       "shape": [
+        4
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 0.15000000000000002,
+       "max": 0.45,
+       "values": [
+        0.15000000000000002,
+        0.25,
+        0.35,
+        0.45
+       ]
+      }
+     }
+    },
+    {
+     "func": "compose_trial",
+     "file": "../../tools/reproduction_synthetic.py",
+     "line": 96,
+     "source": "pw = peak_windows(percent['values'][:, 0], times, peak_times, p['before'], p['after'], fs, p['grid_tolerance'])",
+     "changes": {
+      "pw": {
+       "indices": {
+        "type": "ndarray",
+        "shape": [
+         4,
+         2
+        ],
+        "dtype": "int64",
+        "nan": 0,
+        "min": 9.0,
+        "max": 43.0
+       },
+       "mean": {
+        "type": "ndarray",
+        "shape": [
+         4
+        ],
+        "dtype": "float64",
+        "nan": 0,
+        "min": 15.602736581542516,
+        "max": 68.90967956997416,
+        "values": [
+         15.602736581542516,
+         68.90967956997416,
+         17.785775389928393,
+         67.78575844503774
+        ]
+       },
+       "max": {
+        "type": "ndarray",
+        "shape": [
+         4
+        ],
+        "dtype": "float64",
+        "nan": 0,
+        "min": 22.19196627901926,
+        "max": 72.32783927720256,
+        "values": [
+         22.19196627901926,
+         72.32755374350461,
+         22.327859003769497,
+         72.32783927720256
+        ]
+       },
+       "bounds": {
+        "type": "ndarray",
+        "shape": [
+         4,
+         2
+        ],
+        "dtype": "float64",
+        "nan": 0,
+        "min": 0.13000000000000003,
+        "max": 0.48
+       }
+      }
+     }
+    },
+    {
+     "func": "compose_trial",
+     "file": "../../tools/reproduction_synthetic.py",
+     "line": 97,
+     "source": "spectrum = spectral_median(filtered[lo:hi], fs, **config['spectrum'])",
+     "changes": {
+      "spectrum": 0.0
+     }
+    },
+    {
+     "func": "compose_trial",
+     "file": "../../tools/reproduction_synthetic.py",
+     "line": 98,
+     "source": "mvc_probe = across_trials([trial_maximum(rectified[:, None])])",
+     "changes": {
+      "mvc_probe": {
+       "type": "ndarray",
+       "shape": [
+        1
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 3.0029010862749916,
+       "max": 3.0029010862749916,
+       "values": [
+        3.0029010862749916
+       ]
+      }
+     }
+    },
+    {
+     "func": "compose_trial",
+     "file": "../../tools/reproduction_synthetic.py",
+     "line": 99,
+     "source": "lineage = dict(source_id=channel['source_id'], owner=owner, channel=channel['name'],",
+     "changes": {
+      "lineage": {
+       "type": "dict",
+       "repr": "{'source_id': 'invented_invented_subject_A_a', 'owner': 'invented_subject_A', 'channel': 'a', 'denominator_source': 'invented_mvc_invented_subject_A', 'denominator_index': 1, 'denominator_value': 4..."
+      }
+     }
+    },
+    {
+     "func": "compose_trial",
+     "file": "../../tools/reproduction_synthetic.py",
+     "line": 104,
+     "source": "metrics.append(dict(channel=channel['name'], summary=description, slope_per_second=slope,",
+     "changes": {
+      "metrics": [
+       {
+        "channel": "a",
+        "summary": {
+         "mean": {
+          "type": "ndarray",
+          "shape": [
+           1
+          ],
+          "dtype": "float64",
+          "nan": 0,
+          "min": 34.40494825942104,
+          "max": 34.40494825942104,
+          "values": [
+           34.40494825942104
+          ]
+         },
+         "min": {
+          "type": "ndarray",
+          "shape": [
+           1
+          ],
+          "dtype": "float64",
+          "nan": 0,
+          "min": 2.8058812130359274,
+          "max": 2.8058812130359274,
+          "values": [
+           2.8058812130359274
+          ]
+         },
+         "max": {
+          "type": "ndarray",
+          "shape": [
+           1
+          ],
+          "dtype": "float64",
+          "nan": 0,
+          "min": 72.32783927720256,
+          "max": 72.32783927720256,
+          "values": [
+           72.32783927720256
+          ]
+         },
+         "std": {
+          "type": "ndarray",
+          "shape": [
+           1
+          ],
+          "dtype": "float64",
+          "nan": 0,
+          "min": 23.646583877358612,
+          "max": 23.646583877358612,
+          "values": [
+           23.646583877358612
+          ]
+         }
+        },
+        "slope_per_second": 82.31455749403926,
+        "spectral_median_hz": 0.0,
+        "peak_summary": {
+         "indices": {
+          "type": "ndarray",
+          "shape": [
+           4,
+           2
+          ],
+          "dtype": "int64",
+          "nan": 0,
+          "min": 9.0,
+          "max": 43.0
+         },
+         "mean": {
+          "type": "ndarray",
+          "shape": [
+           4
+          ],
+          "dtype": "float64",
+          "nan": 0,
+          "min": 15.602736581542516,
+          "max": 68.90967956997416,
+          "values": [
+           15.602736581542516,
+           68.90967956997416,
+           17.785775389928393,
+           67.78575844503774
+          ]
+         },
+         "max": {
+          "type": "ndarray",
+          "shape": [
+           4
+          ],
+          "dtype": "float64",
+          "nan": 0,
+          "min": 22.19196627901926,
+          "max": 72.32783927720256,
+          "values": [
+           22.19196627901926,
+           72.32755374350461,
+           22.327859003769497,
+           72.32783927720256
+          ]
+         },
+         "bounds": {
+          "type": "ndarray",
+          "shape": [
+           4,
+           2
+          ],
+          "dtype": "float64",
+          "nan": 0,
+          "min": 0.13000000000000003,
+          "max": 0.48
+         }
+        },
+        "lineage": {
+         "type": "dict",
+         "repr": "{'source_id': 'invented_invented_subject_A_a', 'owner': 'invented_subject_A', 'channel': 'a', 'denominator_source': 'invented_mvc_invented_subject_A', 'denominator_index': 1, 'denominator_value': 4..."
+        }
+       }
+      ]
+     }
+    },
+    {
+     "func": "compose_trial",
+     "file": "../../tools/reproduction_synthetic.py",
+     "line": 106,
+     "source": "intermediates.append(dict(raw=channel, filter_sos=sos, filtered=filtered,",
+     "changes": {
+      "intermediates": [
+       {
+        "type": "dict",
+        "repr": "{'raw': {'name': 'a', 'owner': 'invented_subject_A', 'fs': 100, 'times': [0.05, 0.060000000000000005, 0.07, 0.08, 0.09, 0.1, 0.11, 0.12000000000000001, 0.13, 0.14, 0.15000000000000002, 0.16, 0.1699..."
+       }
+      ]
+     }
+    },
+    {
+     "func": "compose_trial",
+     "file": "../../tools/reproduction_synthetic.py",
+     "line": 70,
+     "source": "for channel in channels:",
+     "changes": {
+      "channel": {
+       "type": "dict",
+       "repr": "{'name': 'b', 'owner': 'invented_subject_A', 'fs': 80, 'times': [0.05, 0.0625, 0.07500000000000001, 0.0875, 0.1, 0.1125, 0.125, 0.1375, 0.15000000000000002, 0.1625, 0.175, 0.1875, 0.2, 0.2125000000..."
+      }
+     }
+    },
+    {
+     "func": "compose_trial",
+     "file": "../../tools/reproduction_synthetic.py",
+     "line": 73,
+     "source": "values, times = np.asarray(channel['values']), np.asarray(channel['times'])",
+     "changes": {
+      "values": {
+       "type": "ndarray",
+       "shape": [
+        120
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": -2.5,
+       "max": 7.5
+      },
+      "times": {
+       "type": "ndarray",
+       "shape": [
+        120
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 0.05,
+       "max": 1.5375
+      }
+     }
+    },
+    {
+     "func": "compose_trial",
+     "file": "../../tools/reproduction_synthetic.py",
+     "line": 74,
+     "source": "fs = channel['fs']",
+     "changes": {
+      "fs": 80
+     }
+    },
+    {
+     "func": "compose_trial",
+     "file": "../../tools/reproduction_synthetic.py",
+     "line": 78,
+     "source": "sos = butter_sos(fs, f['order'], f['cutoff'], f['btype'])",
+     "changes": {
+      "sos": {
+       "type": "ndarray",
+       "shape": [
+        1,
+        6
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": -0.9428090415820631,
+       "max": 1.0,
+       "values": [
+        [
+         0.09763107293781749,
+         0.19526214587563498,
+         0.09763107293781749,
+         1.0,
+         -0.9428090415820631,
+         0.33333333333333326
+        ]
+       ]
+      }
+     }
+    },
+    {
+     "func": "compose_trial",
+     "file": "../../tools/reproduction_synthetic.py",
+     "line": 79,
+     "source": "filtered = zero_phase(values, sos, f['padtype'], f['padlen'])",
+     "changes": {
+      "filtered": {
+       "type": "ndarray",
+       "shape": [
+        120
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": -2.247527631338562,
+       "max": 7.506189104410967
+      }
+     }
+    },
+    {
+     "func": "compose_trial",
+     "file": "../../tools/reproduction_synthetic.py",
+     "line": 80,
+     "source": "rectified = rectify(filtered[:, None])[:, 0]",
+     "changes": {
+      "rectified": {
+       "type": "ndarray",
+       "shape": [
+        120
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 0.636301543830413,
+       "max": 7.506189104410967
+      }
+     }
+    },
+    {
+     "func": "compose_trial",
+     "file": "../../tools/reproduction_synthetic.py",
+     "line": 81,
+     "source": "local = timestamp_window(times, rectified, *window['emg_interval_s'])",
+     "changes": {
+      "local": {
+       "type": "dict",
+       "repr": "{'emg_slice': [4, 36], 'support_rows': [4, 37], 'support_time_s': [0.1, 0.5], 'support_stop_s': 0.5125, 'rate_hz': 80.0, 'qc': {'max_step_jitter_samples': 3.552713678800501e-15, 'max_grid_residual_..."
+      }
+     }
+    },
+    {
+     "func": "compose_trial",
+     "file": "../../tools/reproduction_synthetic.py",
+     "line": 82,
+     "source": "lo, hi = local['emg_slice']",
+     "changes": {
+      "lo": 4,
+      "hi": 36
+     }
+    },
+    {
+     "func": "compose_trial",
+     "file": "../../tools/reproduction_synthetic.py",
+     "line": 83,
+     "source": "dindex = denominator['channels'].index(channel['name'])",
+     "changes": {
+      "dindex": 0
+     }
+    },
+    {
+     "func": "compose_trial",
+     "file": "../../tools/reproduction_synthetic.py",
+     "line": 84,
+     "source": "percent = diagnostic_percent(rectified[:, None], [denominator['values'][dindex]],",
+     "changes": {
+      "percent": {
+       "values": {
+        "type": "ndarray",
+        "shape": [
+         120,
+         1
+        ],
+        "dtype": "float64",
+        "nan": 0,
+        "min": 6.36301543830413,
+        "max": 75.06189104410967
+       },
+       "channels": [
+        "b"
+       ],
+       "formal_usable": false,
+       "diagnostic_only": true
+      }
+     }
+    },
+    {
+     "func": "compose_trial",
+     "file": "../../tools/reproduction_synthetic.py",
+     "line": 86,
+     "source": "selected = percent['values'][lo:hi, 0]",
+     "changes": {
+      "selected": {
+       "type": "ndarray",
+       "shape": [
+        32
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 6.6212987843123985,
+       "max": 72.47558307227936
+      }
+     }
+    },
+    {
+     "func": "compose_trial",
+     "file": "../../tools/reproduction_synthetic.py",
+     "line": 87,
+     "source": "description = describe(selected[:, None])",
+     "changes": {
+      "description": {
+       "mean": {
+        "type": "ndarray",
+        "shape": [
+         1
+        ],
+        "dtype": "float64",
+        "nan": 0,
+        "min": 34.611728571456034,
+        "max": 34.611728571456034,
+        "values": [
+         34.611728571456034
+        ]
+       },
+       "min": {
+        "type": "ndarray",
+        "shape": [
+         1
+        ],
+        "dtype": "float64",
+        "nan": 0,
+        "min": 6.6212987843123985,
+        "max": 6.6212987843123985,
+        "values": [
+         6.6212987843123985
+        ]
+       },
+       "max": {
+        "type": "ndarray",
+        "shape": [
+         1
+        ],
+        "dtype": "float64",
+        "nan": 0,
+        "min": 72.47558307227936,
+        "max": 72.47558307227936,
+        "values": [
+         72.47558307227936
+        ]
+       },
+       "std": {
+        "type": "ndarray",
+        "shape": [
+         1
+        ],
+        "dtype": "float64",
+        "nan": 0,
+        "min": 23.489078766746854,
+        "max": 23.489078766746854,
+        "values": [
+         23.489078766746854
+        ]
+       }
+      }
+     }
+    },
+    {
+     "func": "compose_trial",
+     "file": "../../tools/reproduction_synthetic.py",
+     "line": 88,
+     "source": "blocks = block_means(selected[:, None], fs, config['block_seconds'], config['tail'])",
+     "changes": {
+      "blocks": {
+       "values": {
+        "type": "ndarray",
+        "shape": [
+         4,
+         1
+        ],
+        "dtype": "float64",
+        "nan": 0,
+        "min": 14.281109391750318,
+        "max": 54.834279633466615,
+        "values": [
+         [
+          14.281109391750318
+         ],
+         [
+          54.83122038027049
+         ],
+         [
+          14.500304880336714
+         ],
+         [
+          54.834279633466615
+         ]
+        ]
+       },
+       "starts": {
+        "type": "ndarray",
+        "shape": [
+         4
+        ],
+        "dtype": "int32",
+        "nan": 0,
+        "min": 0.0,
+        "max": 24.0,
+        "values": [
+         0,
+         8,
+         16,
+         24
+        ]
+       },
+       "discarded": 0,
+       "width": 8
+      }
+     }
+    },
+    {
+     "func": "compose_trial",
+     "file": "../../tools/reproduction_synthetic.py",
+     "line": 90,
+     "source": "slope = linear_slope(block_times, blocks['values'][:, 0])",
+     "changes": {
+      "slope": 81.32859522521512
+     }
+    },
+    {
+     "func": "compose_trial",
+     "file": "../../tools/reproduction_synthetic.py",
+     "line": 92,
+     "source": "peaks = local_peaks(selected, [0, len(selected)], p['polarity'], p['height'])",
+     "changes": {
+      "peaks": {
+       "type": "ndarray",
+       "shape": [
+        4
+       ],
+       "dtype": "int64",
+       "nan": 0,
+       "min": 4.0,
+       "max": 28.0,
+       "values": [
+        4,
+        12,
+        20,
+        28
+       ]
+      }
+     }
+    },
+    {
+     "func": "compose_trial",
+     "file": "../../tools/reproduction_synthetic.py",
+     "line": 96,
+     "source": "pw = peak_windows(percent['values'][:, 0], times, peak_times, p['before'], p['after'], fs, p['grid_tolerance'])",
+     "changes": {
+      "pw": {
+       "indices": {
+        "type": "ndarray",
+        "shape": [
+         4,
+         2
+        ],
+        "dtype": "int64",
+        "nan": 0,
+        "min": 7.0,
+        "max": 35.0
+       },
+       "mean": {
+        "type": "ndarray",
+        "shape": [
+         4
+        ],
+        "dtype": "float64",
+        "nan": 0,
+        "min": 17.08812706515833,
+        "max": 67.19213817721939,
+        "values": [
+         17.08812706515833,
+         67.19213817721939,
+         17.192057587171295,
+         67.19204215186404
+        ]
+       },
+       "max": {
+        "type": "ndarray",
+        "shape": [
+         4
+        ],
+        "dtype": "float64",
+        "nan": 0,
+        "min": 22.336220857915297,
+        "max": 72.47558307227936,
+        "values": [
+         22.336220857915297,
+         72.47558307227936,
+         22.475276313385624,
+         72.4752566620501
+        ]
+       },
+       "bounds": {
+        "type": "ndarray",
+        "shape": [
+         4,
+         2
+        ],
+        "dtype": "float64",
+        "nan": 0,
+        "min": 0.13000000000000003,
+        "max": 0.48
+       }
+      }
+     }
+    },
+    {
+     "func": "compose_trial",
+     "file": "../../tools/reproduction_synthetic.py",
+     "line": 98,
+     "source": "mvc_probe = across_trials([trial_maximum(rectified[:, None])])",
+     "changes": {
+      "mvc_probe": {
+       "type": "ndarray",
+       "shape": [
+        1
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 7.506189104410967,
+       "max": 7.506189104410967,
+       "values": [
+        7.506189104410967
+       ]
+      }
+     }
+    },
+    {
+     "func": "compose_trial",
+     "file": "../../tools/reproduction_synthetic.py",
+     "line": 99,
+     "source": "lineage = dict(source_id=channel['source_id'], owner=owner, channel=channel['name'],",
+     "changes": {
+      "lineage": {
+       "type": "dict",
+       "repr": "{'source_id': 'invented_invented_subject_A_b', 'owner': 'invented_subject_A', 'channel': 'b', 'denominator_source': 'invented_mvc_invented_subject_A', 'denominator_index': 0, 'denominator_value': 1..."
+      }
+     }
+    },
+    {
+     "func": "compose_trial",
+     "file": "../../tools/reproduction_synthetic.py",
+     "line": 104,
+     "source": "metrics.append(dict(channel=channel['name'], summary=description, slope_per_second=slope,",
+     "changes": {
+      "metrics": [
+       {
+        "channel": "a",
+        "summary": {
+         "mean": {
+          "type": "ndarray",
+          "shape": [
+           1
+          ],
+          "dtype": "float64",
+          "nan": 0,
+          "min": 34.40494825942104,
+          "max": 34.40494825942104,
+          "values": [
+           34.40494825942104
+          ]
+         },
+         "min": {
+          "type": "ndarray",
+          "shape": [
+           1
+          ],
+          "dtype": "float64",
+          "nan": 0,
+          "min": 2.8058812130359274,
+          "max": 2.8058812130359274,
+          "values": [
+           2.8058812130359274
+          ]
+         },
+         "max": {
+          "type": "ndarray",
+          "shape": [
+           1
+          ],
+          "dtype": "float64",
+          "nan": 0,
+          "min": 72.32783927720256,
+          "max": 72.32783927720256,
+          "values": [
+           72.32783927720256
+          ]
+         },
+         "std": {
+          "type": "ndarray",
+          "shape": [
+           1
+          ],
+          "dtype": "float64",
+          "nan": 0,
+          "min": 23.646583877358612,
+          "max": 23.646583877358612,
+          "values": [
+           23.646583877358612
+          ]
+         }
+        },
+        "slope_per_second": 82.31455749403926,
+        "spectral_median_hz": 0.0,
+        "peak_summary": {
+         "indices": {
+          "type": "ndarray",
+          "shape": [
+           4,
+           2
+          ],
+          "dtype": "int64",
+          "nan": 0,
+          "min": 9.0,
+          "max": 43.0
+         },
+         "mean": {
+          "type": "ndarray",
+          "shape": [
+           4
+          ],
+          "dtype": "float64",
+          "nan": 0,
+          "min": 15.602736581542516,
+          "max": 68.90967956997416,
+          "values": [
+           15.602736581542516,
+           68.90967956997416,
+           17.785775389928393,
+           67.78575844503774
+          ]
+         },
+         "max": {
+          "type": "ndarray",
+          "shape": [
+           4
+          ],
+          "dtype": "float64",
+          "nan": 0,
+          "min": 22.19196627901926,
+          "max": 72.32783927720256,
+          "values": [
+           22.19196627901926,
+           72.32755374350461,
+           22.327859003769497,
+           72.32783927720256
+          ]
+         },
+         "bounds": {
+          "type": "ndarray",
+          "shape": [
+           4,
+           2
+          ],
+          "dtype": "float64",
+          "nan": 0,
+          "min": 0.13000000000000003,
+          "max": 0.48
+         }
+        },
+        "lineage": {
+         "type": "dict",
+         "repr": "{'source_id': 'invented_invented_subject_A_a', 'owner': 'invented_subject_A', 'channel': 'a', 'denominator_source': 'invented_mvc_invented_subject_A', 'denominator_index': 1, 'denominator_value': 4..."
+        }
+       },
+       {
+        "channel": "b",
+        "summary": {
+         "mean": {
+          "type": "ndarray",
+          "shape": [
+           1
+          ],
+          "dtype": "float64",
+          "nan": 0,
+          "min": 34.611728571456034,
+          "max": 34.611728571456034,
+          "values": [
+           34.611728571456034
+          ]
+         },
+         "min": {
+          "type": "ndarray",
+          "shape": [
+           1
+          ],
+          "dtype": "float64",
+          "nan": 0,
+          "min": 6.6212987843123985,
+          "max": 6.6212987843123985,
+          "values": [
+           6.6212987843123985
+          ]
+         },
+         "max": {
+          "type": "ndarray",
+          "shape": [
+           1
+          ],
+          "dtype": "float64",
+          "nan": 0,
+          "min": 72.47558307227936,
+          "max": 72.47558307227936,
+          "values": [
+           72.47558307227936
+          ]
+         },
+         "std": {
+          "type": "ndarray",
+          "shape": [
+           1
+          ],
+          "dtype": "float64",
+          "nan": 0,
+          "min": 23.489078766746854,
+          "max": 23.489078766746854,
+          "values": [
+           23.489078766746854
+          ]
+         }
+        },
+        "slope_per_second": 81.32859522521512,
+        "spectral_median_hz": 0.0,
+        "peak_summary": {
+         "indices": {
+          "type": "ndarray",
+          "shape": [
+           4,
+           2
+          ],
+          "dtype": "int64",
+          "nan": 0,
+          "min": 7.0,
+          "max": 35.0
+         },
+         "mean": {
+          "type": "ndarray",
+          "shape": [
+           4
+          ],
+          "dtype": "float64",
+          "nan": 0,
+          "min": 17.08812706515833,
+          "max": 67.19213817721939,
+          "values": [
+           17.08812706515833,
+           67.19213817721939,
+           17.192057587171295,
+           67.19204215186404
+          ]
+         },
+         "max": {
+          "type": "ndarray",
+          "shape": [
+           4
+          ],
+          "dtype": "float64",
+          "nan": 0,
+          "min": 22.336220857915297,
+          "max": 72.47558307227936,
+          "values": [
+           22.336220857915297,
+           72.47558307227936,
+           22.475276313385624,
+           72.4752566620501
+          ]
+         },
+         "bounds": {
+          "type": "ndarray",
+          "shape": [
+           4,
+           2
+          ],
+          "dtype": "float64",
+          "nan": 0,
+          "min": 0.13000000000000003,
+          "max": 0.48
+         }
+        },
+        "lineage": {
+         "type": "dict",
+         "repr": "{'source_id': 'invented_invented_subject_A_b', 'owner': 'invented_subject_A', 'channel': 'b', 'denominator_source': 'invented_mvc_invented_subject_A', 'denominator_index': 0, 'denominator_value': 1..."
+        }
+       }
+      ]
+     }
+    },
+    {
+     "func": "compose_trial",
+     "file": "../../tools/reproduction_synthetic.py",
+     "line": 106,
+     "source": "intermediates.append(dict(raw=channel, filter_sos=sos, filtered=filtered,",
+     "changes": {
+      "intermediates": [
+       {
+        "type": "dict",
+        "repr": "{'raw': {'name': 'a', 'owner': 'invented_subject_A', 'fs': 100, 'times': [0.05, 0.060000000000000005, 0.07, 0.08, 0.09, 0.1, 0.11, 0.12000000000000001, 0.13, 0.14, 0.15000000000000002, 0.16, 0.1699..."
+       },
+       {
+        "type": "dict",
+        "repr": "{'raw': {'name': 'b', 'owner': 'invented_subject_A', 'fs': 80, 'times': [0.05, 0.0625, 0.07500000000000001, 0.0875, 0.1, 0.1125, 0.125, 0.1375, 0.15000000000000002, 0.1625, 0.175, 0.1875, 0.2, 0.21..."
+       }
+      ]
+     }
+    },
+    {
+     "func": "compose_trial",
+     "file": "../../tools/reproduction_synthetic.py",
+     "line": 110,
+     "source": "basis = cluster_basis([1, 2, 3], [2, 2, 3], [1, 3, 3])",
+     "changes": {
+      "basis": {
+       "type": "ndarray",
+       "shape": [
+        3,
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": -1.0,
+       "max": 1.0
+      }
+     }
+    },
+    {
+     "func": "compose_trial",
+     "file": "../../tools/reproduction_synthetic.py",
+     "line": 111,
+     "source": "local_marker = transform_point([2, 4, 6], [1, 2, 3], basis, 'global_to_local')",
+     "changes": {
+      "local_marker": {
+       "type": "ndarray",
+       "shape": [
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": -2.0,
+       "max": 3.0,
+       "values": [
+        1.0,
+        3.0,
+        -2.0
+       ]
+      }
+     }
+    },
+    {
+     "func": "compose_trial",
+     "file": "../../tools/reproduction_synthetic.py",
+     "line": 112,
+     "source": "virtual = virtual_marker(local_marker, [[1, 2, 3]], [[2, 2, 3]], [[1, 3, 3]])",
+     "changes": {
+      "virtual": {
+       "type": "ndarray",
+       "shape": [
+        1,
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 2.0,
+       "max": 6.0,
+       "values": [
+        [
+         2.0,
+         4.0,
+         6.0
+        ]
+       ]
+      }
+     }
+    },
+    {
+     "func": "compose_trial",
+     "file": "../../tools/reproduction_synthetic.py",
+     "line": 113,
+     "source": "k = config['kinematics']",
+     "changes": {
+      "k": {
+       "arm_rule": "cross_product_proposal",
+       "side": "right",
+       "sequence": "zxy",
+       "convention": "intrinsic"
+      }
+     }
+    },
+    {
+     "func": "compose_trial",
+     "file": "../../tools/reproduction_synthetic.py",
+     "line": 114,
+     "source": "arm = arm_frame([0, 2, 0], [1, 0, 0], [-1, 0, 0], k['arm_rule'])",
+     "changes": {
+      "arm": {
+       "type": "ndarray",
+       "shape": [
+        3,
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": -1.0,
+       "max": 1.0
+      }
+     }
+    },
+    {
+     "func": "compose_trial",
+     "file": "../../tools/reproduction_synthetic.py",
+     "line": 115,
+     "source": "forearm = forearm_frame([1, 2, 0], [-1, 2, 0], [0, 0, 0], [1, 0, 0], k['side'])",
+     "changes": {
+      "forearm": {
+       "type": "ndarray",
+       "shape": [
+        3,
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": -1.0,
+       "max": 1.0
+      }
+     }
+    },
+    {
+     "func": "compose_trial",
+     "file": "../../tools/reproduction_synthetic.py",
+     "line": 116,
+     "source": "hand = hand_frame([-1, 0, 0], [1, 0, 0], [0, -1, 0])",
+     "changes": {
+      "hand": {
+       "type": "ndarray",
+       "shape": [
+        3,
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": -1.0,
+       "max": 1.0
+      }
+     }
+    },
+    {
+     "func": "compose_trial",
+     "file": "../../tools/reproduction_synthetic.py",
+     "line": 117,
+     "source": "relative = relative_rotation(arm[None], forearm[None], arm, forearm)",
+     "changes": {
+      "relative": {
+       "type": "ndarray",
+       "shape": [
+        1,
+        3,
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 0.0,
+       "max": 1.0
+      }
+     }
+    },
+    {
+     "func": "compose_trial",
+     "file": "../../tools/reproduction_synthetic.py",
+     "line": 118,
+     "source": "angles = euler_angles(relative, k['sequence'], k['convention'])",
+     "changes": {
+      "angles": {
+       "type": "ndarray",
+       "shape": [
+        1,
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 0.0,
+       "max": 0.0,
+       "values": [
+        [
+         -0.0,
+         0.0,
+         0.0
+        ]
+       ]
+      }
+     }
+    },
+    {
+     "func": "compose_trial",
+     "file": "../../tools/reproduction_synthetic.py",
+     "line": 119,
+     "source": "fingers = angle_between([[1, 0, 0]], [[0, 1, 0]])",
+     "changes": {
+      "fingers": {
+       "type": "ndarray",
+       "shape": [
+        1
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 90.0,
+       "max": 90.0,
+       "values": [
+        90.0
+       ]
+      }
+     }
+    },
+    {
+     "func": "compose_trial",
+     "file": "../../tools/reproduction_synthetic.py",
+     "line": 120,
+     "source": "points = np.array([[2, 0], [-2, 0], [0, 1], [0, -1]], dtype=float)",
+     "changes": {
+      "points": {
+       "type": "ndarray",
+       "shape": [
+        4,
+        2
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": -2.0,
+       "max": 2.0
+      }
+     }
+    },
+    {
+     "func": "compose_trial",
+     "file": "../../tools/reproduction_synthetic.py",
+     "line": 121,
+     "source": "ellipse = ellipse_metrics(points, **config['ellipse'])",
+     "changes": {
+      "ellipse": {
+       "area": 25.090853326670484,
+       "ratio": 2.0,
+       "center": {
+        "type": "ndarray",
+        "shape": [
+         2
+        ],
+        "dtype": "float64",
+        "nan": 0,
+        "min": 0.0,
+        "max": 0.0,
+        "values": [
+         0.0,
+         0.0
+        ]
+       },
+       "eigenvalues": {
+        "type": "ndarray",
+        "shape": [
+         2
+        ],
+        "dtype": "float64",
+        "nan": 0,
+        "min": 0.6666666666666666,
+        "max": 2.6666666666666665,
+        "values": [
+         0.6666666666666666,
+         2.6666666666666665
+        ]
+       }
+      }
+     }
+    },
+    {
+     "func": "compose_trial",
+     "file": "../../tools/reproduction_synthetic.py",
+     "line": 122,
+     "source": "spatial = dict(basis=basis, local_marker=local_marker, virtual_marker=virtual,",
+     "changes": {
+      "spatial": {
+       "type": "dict",
+       "repr": "{'basis': array([[ 1.,  0.,  0.],\n       [ 0.,  0.,  1.],\n       [ 0., -1.,  0.]]), 'local_marker': array([ 1.,  3., -2.]), 'virtual_marker': array([[2., 4., 6.]]), 'arm': array([[ 0.,  0., -1.],\n ..."
+      }
+     }
+    },
+    {
+     "func": "compose_trial",
+     "file": "../../tools/reproduction_synthetic.py",
+     "line": 126,
+     "source": "return",
+     "changes": {
+      "<return>": {
+       "type": "dict",
+       "repr": "{'kind': 'SYNTHETIC_ONLY', 'formal_usable': False, 'config': {'owner': 'invented_subject_A', 'system': 'invented_clock_system', 'channels': [{'name': 'a', 'owner': 'invented_subject_A', 'fs': 100, ..."
+      }
+     }
+    }
+   ]
+  }
+ ]
+}

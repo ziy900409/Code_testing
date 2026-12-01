@@ -88,4 +88,18 @@ MVC 原路徑是帶通→各格式 notch→abs→原 fs 低通→歷史 Fourier 
 實作驗收以獨立已知答案、line trace、合成 impact、M0 後正式 mutation 及 repo 回歸為準；errors 不算 mutation kill。舊 timing／MVC 証據逐 bytes 保留。
 所有方法 status.judge 仍未取得或 null。需要取得：實際產出版本與同名模組解析、原 MVC／校正姿勢來源、通道貼點與正式 reference、濾波／窗／峰／頻譜定義及群組納入／權重。
 完整單試次前還須決定完整時鐘／缺失政策、正式主窗／頻譜窗、延遲／漂移評估與 EMG 重取樣／目標頻率；依原同步定義逐通道接入新驅動並逐中間量核對。函式通過不能代替這些條件。
-每套完整單試次來源、方法與輸出驗收後，才可另獲範圍授權進入十二人與統計。原官方匯出五項 NOT_RUN、受控再匯出的非阻擋地位及所有成功／INCOMPLETE 封存不變。
+每套完整單試次來源、方法與輸出驗收後，再進入十二人與統計。2026-12-01 本階段已獲依門檻順序執行的範圍授權，不需再次申請；原官方匯出五項 NOT_RUN、受控再匯出的非阻擋地位及所有成功／INCOMPLETE 封存不變。
+
+## 可追溯整合入口與現行門檻（2026-12-01）
+
+[READINESS](READINESS.md) 是現行實作／檔案／方法分欄表；不以合成驗收替代研究者判定。
+新入口為 tools/reproduction_driver.py，規格見 verification/integration/SPEC；彙整／統計與比對各有獨立 SPEC／VERIFY。沒有修改歷史主程式或既有科學基線。
+完整研究方法缺件時，實作 preflight／dry-run、trial／cohort／summarize／statistics／compare 的明示 manifest 介面及結構化拒絕；正式 task adapter 尚未驗收，不輸出真實研究數值。
+manifest 的研究對象與來源身分分層，預期 trial 表明示 provisional，不以資料夾、別名或錄製標籤猜人或改寫分期；實際來源工作全部留狀態，不靜默排除。
+每次執行保存 HEAD／工具 hash／環境／原輸入 hash／方法（未決時 null）／納入規則／窗與索引；新目的地必須不存在，所有成功及 INCOMPLETE 保留。重試另建階段並記錄 prior seal。
+新封存 FINAL_HASHES 驗 exact file membership 與 bytes，下一階段固定 seal hash；這是改動偵測，不宣稱防止惡意重簽。verify 另重查來源／manifest／工具。
+合成 recipe 及圖只作單元銜接證據；正式來源讀取→全部 task branches／中間量→必要圖表仍須未來 adapter 增量驗收。這個工程界線不得包裝成每套完整單試次已通過。
+統計只讀驗收封存的指標；設計／納入與方法未具備時記錄 METHOD_UNRESOLVED，不以樣本或試次當人，不產生 p 值／效果量／CI。
+舊結果數值配對須認證研究對象／來源別名→task／condition／trial→definition／unit／window→workbook hash／sheet／cell；容差須先具依據，不對齊 Excel 調參。
+現行真實階段 integration_20261201_01 的 REPORT、cohort_manifest、逐筆 preflight 與 source_revalidation 只存研究根目錄，沒有正式納入集合；完整研究仍待 READINESS 缺件。
+逐來源身分／任務／條件的交付視圖另封存 integration_20261201_02，引用 _01 seal，不追加舊檔。現行來源快照核對一致與既有舊外部文件 drift 的歷史範圍分開。
