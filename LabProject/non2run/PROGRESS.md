@@ -1,5 +1,13 @@
 # 專案進度
 
+## 隨滑鼠轉動座標重算（2026-12-01）
+
+研究者指示改用隨滑鼠轉動的座標作診斷並重做分析。新入口 `tools/mouse_frame_dispersion_run.py`，規格／已知答案／mutation／獨立核對在 `verification/mouse_frame_dispersion`。
+heading（主要）：M1–M3 水平投影逐幀求 yaw，把 M2−手指水平向量轉回滑鼠朝向；plane（對照）：沿用三點平面座標，因貼點平面傾斜隨滑鼠／條件而異，只作對照。
+正式窗、濾波、係數、等權平均、納入與統計設定不變；真實結果在研究根目錄 `mouse_frame_dispersion_20261201_01`，獨立核對 `_02` 全數通過。
+LargeFlick 正式面積主要反映滑鼠 yaw 幅度；heading 座標下手指相對滑鼠的分散接近追蹤雜訊量級，條件差異仍不顯著；SmallFlick 仍依完整性規則阻擋。
+結果為 PROVISIONAL_DIAGNOSTIC_ONLY；研究量定義（全域相對位置 vs 滑鼠座標）待研究者判定，不改正式結果、不填 KB judge。
+
 ## 高面積來源診斷（2026-12-01）
 
 研究者指定三個條件組，已由封存指標重算等權平均，固定檢查這兩人的四條件及相同條件既存群組。新入口 `tools/dispersion_diagnosis_run.py`、規格與合成證據 `verification/dispersion_diagnosis`；原主程式與正式科學單元未改。

@@ -1,0 +1,26 @@
+{
+ "heading_sign_flipped": {
+  "exit": 1,
+  "summary": "FAILED (failures=2)",
+  "failures": 2,
+  "errors": 0
+ },
+ "no_filter": {
+  "exit": 1,
+  "summary": "FAILED (failures=1)",
+  "failures": 1,
+  "errors": 0
+ },
+ "wrong_plane_axes": {
+  "exit": 1,
+  "summary": "FAILED (failures=1)",
+  "failures": 1,
+  "errors": 0
+ },
+ "heading_from_first_axis_only": {
+  "exit": 1,
+  "summary": "FAILED (failures=1)",
+  "failures": 1,
+  "errors": 0
+ }
+}
