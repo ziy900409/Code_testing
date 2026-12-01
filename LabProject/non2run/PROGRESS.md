@@ -193,3 +193,10 @@ KB 已 fetch，origin/main 仍 a5cb69a；相關 judge=null／未建立，學習�
 研究 `_01` 已封存，獨立 CSV／hash／身分／標籤／逐筆狀態核對通過；本輪所查現行 audit inputs、最新 loading source snapshots 與 selection outputs 一致。先前舊外部文件 drift 的歷史紀錄不因此改判。
 另建 `integration_20261201_02/STATUS.json`，按每筆來源身分／task／condition 保存預期、實際來源角色與工作狀態，明示引用 `_01` seal，沒有向已封存 `_01` 追加。來源身分未認證為真人，完整單試次／十二人仍未通過；正式統計與舊結果數值比對未執行。
 新 guard 初版錯把已提交且逐 bytes 相同的 CRLF trace 先過 Git clean filter，因而 assertion 拒絕；最小重現與三種 hash 留 GUARD_PRECHECK。修正為先驗 exact bytes，只有不同時才核對原 Git filter；沒有改舊 trace。原 PROGRESS 混合換行保留，新增行使用 LF；index／commit bytes 仍另驗。
+
+## 最新範圍選擇：整段任務相對位置分散
+
+2026-12-01；基線 6388cef，起始工作樹乾淨。研究者明確選擇每試次整段任務的相對位置分散，比較 I、B、HS、DA；新 verification/task_dispersion/SPEC.md 記原文及適用範圍。
+正式任務起訖／實際 task 標籤、橢圓參數與主要指標、聚合／納入及統計方法仍未核可。已詢問實際任務與整段起訖依據，不沿用舊碼固定窗或由檔名猜任務。
+這條動作標記支線不需 EMG／MVC／重取樣／峰窗；不把完整研究的其他缺件當成它的永久先決條件。自身來源／窗／時鐘單位／前處理／指標與方法仍要驗收。
+本次僅增量規格與進度更新；舊 SPEC／VERIFY／CHECKS／trace 及全部研究封存保持。沒有修改計算、產生真實數值或執行統計，也沒有新增研究者 judge 核可。

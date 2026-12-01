@@ -103,3 +103,8 @@ manifest 的研究對象與來源身分分層，預期 trial 表明示 provision
 舊結果數值配對須認證研究對象／來源別名→task／condition／trial→definition／unit／window→workbook hash／sheet／cell；容差須先具依據，不對齊 Excel 調參。
 現行真實階段 integration_20261201_01 的 REPORT、cohort_manifest、逐筆 preflight 與 source_revalidation 只存研究根目錄，沒有正式納入集合；完整研究仍待 READINESS 缺件。
 逐來源身分／任務／條件的交付視圖另封存 integration_20261201_02，引用 _01 seal，不追加舊檔。現行來源快照核對一致與既有舊外部文件 drift 的歷史範圍分開。
+
+## 整段任務相對位置分散（研究者範圍選擇）
+
+2026-12-01：研究者選擇每試次整段任務的相對位置分散，比較 I、B、HS、DA。增量規格位於 verification/task_dispersion/SPEC.md；既有科學與整合 SPEC／VERIFY 不覆寫。
+先確認實際任務與正式任務起訖，再建立只依賴動作標記的指標／繪圖入口；EMG／MVC 未決不作這條支線的先決條件。面積／軸比的主要次要地位、彙整與檢定仍是待判提案，不由本次範圍選擇自動核可。

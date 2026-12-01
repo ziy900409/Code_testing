@@ -25,3 +25,8 @@ PASS_SYNTHETIC 是實作證據；充分檔案證據與研究者方法核可各�
 現階段不具完整單試次門檻，因而沒有十二人正式納入集合或正式統計。這是現有科學／來源缺件，不是沿用舊授權暫停。
 實際原來源 hash、封存與候選重驗見新階段及 verification/integration/PREFLIGHT.json；既有文件 drift 不隱藏、不歸因、不覆寫。
 本輪所查現行 audit inputs、最新 loading source snapshots 與 selection outputs 均一致；先前舊文件來源 drift 的歷史紀錄仍保留，這個局部重驗不改判所有舊外部文件。
+
+## 整段任務分散支線的範圍更新
+
+研究者已選「整段任務的相對位置分散」，比較 I、B、HS、DA；見 [增量規格](verification/task_dispersion/SPEC.md)。這項選擇只確認研究區段層級與條件集合，未核可正式起訖／橢圓係數／統計方法。
+這條動作標記支線不依賴 EMG／MVC／EMG 重取樣／峰窗；自身來源、任務標籤、正式窗、動作前處理／單位／平面、指標與納入方法仍需確認。完整研究 readiness 與既有封存判定不變。

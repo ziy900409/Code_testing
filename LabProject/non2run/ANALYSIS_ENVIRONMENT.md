@@ -235,3 +235,8 @@ CLI action：preflight、trial（必須 --job）、cohort、summarize、statisti
 synthetic_01 保留初次成功；synthetic_02 明示引用 _01 seal，保存新增的合成彙整／比對與空間圖，兩者均無研究資料。合成 recipe 不代表原始 C3D／CSV task adapter 或正式圖表已驗。
 新 guards 分別檢查 UTF-8、資料隔離、舊封存、來源／SPEC／新 evidence、index／commit bytes；原科學單元與舊產生器不變。
 研究 _01 為來源／門檻診斷，_02 為引用 _01 seal 的逐來源狀態視圖；兩者都不是正式單試次或批次數值輸出。獨立核對沒有產生新的來源方法判定。
+
+## 整段任務分散支線的規格更新
+
+2026-12-01 的 task_dispersion/SPEC 只記錄整段任務與 I／B／HS／DA 的研究範圍選擇；環境、計算工具與依賴不變，沒有執行真實計算或新增預設參數。
+舊 evidence seals 保留；此次文件更新由 task_dispersion/DOCUMENT_CHECKS.json 記錄相對 6388cef 的文件 hash 及舊科學證據未變，不重跑舊產生器。正式動作支線需自己的驗收，不要求不相關的 EMG／MVC 輸入。

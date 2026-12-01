@@ -1,0 +1,28 @@
+{
+  "baseline": "6388cef8c36b1cd430a47768d0d5bbe65304ecb4",
+  "scope": "Documentation-only researcher scope selection; no computation or research-data writes.",
+  "old_scientific_specs_and_sealed_evidence_unchanged": true,
+  "utf8_strict": true,
+  "source_hashes": {
+    "ANALYSIS_ENVIRONMENT.md": "1d142534ab5aff5694f22d40fe32ed7721e763c28aecaf7d14482ca4b748ad23",
+    "PROGRESS.md": "480ec7622837e83ea1f9712e5bb8b6d1a330bb219ee830404c16305e0acfd7ff",
+    "READINESS.md": "fb7738c629368acb513030d85f27ac6bfabb321da14d71bb7aa962a9360746c6",
+    "REPRODUCTION_PLAN.md": "cb123991279b128e8449d96b21ed8eaffdfb6e6f97a4d9d83e36131444a440d0",
+    "verification/task_dispersion/SPEC.md": "aff67c75a515912ee86eec5a0a7df1fadbfb389bdc509a9815711cd3d8b92a47"
+  },
+  "superseded_general_documents": [
+    "ANALYSIS_ENVIRONMENT.md",
+    "PROGRESS.md",
+    "READINESS.md",
+    "REPRODUCTION_PLAN.md"
+  ],
+  "approval_scope": [
+    "Whole-task dispersion per trial",
+    "Conditions I, B, HS, DA"
+  ],
+  "formal_window_approved": false,
+  "statistical_method_approved": false,
+  "new_method_judge": false,
+  "scientific_code_changed": false,
+  "tests": "No computation changed; document integrity checked, old evidence generators not rerun."
+}
