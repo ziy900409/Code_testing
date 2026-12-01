@@ -1,0 +1,29 @@
+{
+  "trace_initial": {
+    "exit_code": 1,
+    "assertions": 0,
+    "errors": 1,
+    "symptom": "TypeError: load_reference() got an unexpected keyword argument 'evidence'",
+    "cause": "Skill trace tool sends args cases to the first target; resolver cases were sent to loader.",
+    "fix": "Use resolve_chain as first target, loader as second; no changes to scientific logic."
+  },
+  "private_stage_initial": {
+    "exit_code": 1,
+    "assertions": 1,
+    "errors": 0,
+    "cause": "Independent verifier incorrectly assumed every table was invalid_reference. A valid file candidate can still have mapping_unresolved.",
+    "fix": "Compare each saved audit independently; distinguish valid file candidate with unresolved mapping from invalid reference. Preserve failed study stage INCOMPLETE; use a new stage.",
+    "regression": "Repo and known-answer conditional provenance checks assert mapping_unresolved for valid file candidates."
+  },
+  "guard_initial": {
+    "exit_code": 1,
+    "assertions": 1,
+    "errors": 0,
+    "cause": "A pre-existing historical code file uses CRLF in the worktree and LF in Git; raw-byte equality was an incorrect baseline guard for that file.",
+    "probe": "CRLF-to-LF comparison and git hash-object --path both equal the baseline blob; no file changes were made.",
+    "fix": "Keep raw-byte checks for old evidence and new recorded index/commit files; compare other pre-existing code with its existing Git filters. Preserve successful study _02 and seal a new stage."
+  },
+  "mutation_kill_credit": false,
+  "historical_code_executed": false,
+  "diagnosis": "Reproduced from retained study artifacts and deterministic synthetic trace invocation; separated reference validity, source selection and harness target routing."
+}

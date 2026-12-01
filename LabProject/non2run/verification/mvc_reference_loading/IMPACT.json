@@ -1,0 +1,23 @@
+{
+  "assumptions": "Invented u/v, a/b, literal values and source assertions; no selected laboratory output.",
+  "exact_order": [
+    4.0,
+    20.0
+  ],
+  "positional_order": [
+    20.0,
+    4.0
+  ],
+  "changed_denominators": 2,
+  "conditional_strict_denominators": [],
+  "assumed_proven_denominators": [
+    4.0,
+    20.0
+  ],
+  "conditional_status_changed": true,
+  "formula_alignment_reason": "invalid_reference",
+  "assumed_cache_replacement_audit_passed": true,
+  "external_missing_status": "unresolved",
+  "all_formal_usable_false": true,
+  "real_normalizations_computed": 0
+}

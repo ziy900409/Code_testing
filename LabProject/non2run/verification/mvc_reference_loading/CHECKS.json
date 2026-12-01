@@ -1,0 +1,411 @@
+{
+  "baseline": {
+    "name": "M0",
+    "repo": {
+      "run": 82,
+      "failures": [],
+      "errors": [],
+      "skipped": 1,
+      "exit_code": 0
+    },
+    "known_answers": {
+      "run": 5,
+      "failures": [],
+      "errors": [],
+      "skipped": 0,
+      "exit_code": 0
+    }
+  },
+  "mutants": [
+    {
+      "name": "ignore_hash",
+      "repo": {
+        "run": 82,
+        "failures": [
+          "test_mvc_reference_loading.LoadingTests.test_hash_missing_file_and_sheet_refusals (reason='source_hash_mismatch')"
+        ],
+        "errors": [],
+        "skipped": 1,
+        "exit_code": 1,
+        "output": ".................................F.................................s..............\n======================================================================\nFAIL: test_hash_missing_file_and_sheet_refusals (test_mvc_reference_loading.LoadingTests.test_hash_missing_file_and_sheet_refusals) (reason='source_hash_mismatch')\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\HSINYH~1.YAN\\AppData\\Local\\Temp\\mvc_loading_mutation_z99np_m9\\tests\\test_mvc_reference_loading.py\", line 61, in test_hash_missing_file_and_sheet_refusals\n    self.assertEqual(result['reason'], reason)\nAssertionError: 'strict_candidate_only' != 'source_hash_mismatch'\n- strict_candidate_only\n+ source_hash_mismatch\n\n\n----------------------------------------------------------------------\nRan 82 tests in 0.912s\n\nFAILED (failures=1, skipped=1)\n",
+        "new_failures": [
+          "test_mvc_reference_loading.LoadingTests.test_hash_missing_file_and_sheet_refusals (reason='source_hash_mismatch')"
+        ],
+        "new_errors": []
+      },
+      "known_answers": {
+        "run": 5,
+        "failures": [
+          "<run_path>.KnownAnswers.test_source_hash_and_sheet"
+        ],
+        "errors": [],
+        "skipped": 0,
+        "exit_code": 1,
+        "output": "....F\n======================================================================\nFAIL: test_source_hash_and_sheet (<run_path>.KnownAnswers.test_source_hash_and_sheet)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"verification/mvc_reference_loading/checks.py\", line 43, in test_source_hash_and_sheet\n    self.assertEqual(result['reason'], 'source_hash_mismatch')\nAssertionError: 'strict_candidate_only' != 'source_hash_mismatch'\n- strict_candidate_only\n+ source_hash_mismatch\n\n\n----------------------------------------------------------------------\nRan 5 tests in 0.117s\n\nFAILED (failures=1)\n",
+        "new_failures": [
+          "<run_path>.KnownAnswers.test_source_hash_and_sheet"
+        ],
+        "new_errors": []
+      }
+    },
+    {
+      "name": "first_sheet",
+      "repo": {
+        "run": 82,
+        "failures": [
+          "test_mvc_reference_loading.LoadingTests.test_explicit_sheet_order_and_locator",
+          "test_mvc_reference_loading.LoadingTests.test_invalid_reference_is_not_a_mapping_verdict"
+        ],
+        "errors": [],
+        "skipped": 1,
+        "exit_code": 1,
+        "output": "................................F.F................................s..............\n======================================================================\nFAIL: test_explicit_sheet_order_and_locator (test_mvc_reference_loading.LoadingTests.test_explicit_sheet_order_and_locator)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\HSINYH~1.YAN\\AppData\\Local\\Temp\\mvc_loading_mutation_oker6eju\\tests\\test_mvc_reference_loading.py\", line 47, in test_explicit_sheet_order_and_locator\n    self.assertEqual(result['alignment']['denominators'], [3, 8])\nAssertionError: Lists differ: [7.0, 12.0] != [3, 8]\n\nFirst differing element 0:\n7.0\n3\n\n- [7.0, 12.0]\n+ [3, 8]\n\n======================================================================\nFAIL: test_invalid_reference_is_not_a_mapping_verdict (test_mvc_reference_loading.LoadingTests.test_invalid_reference_is_not_a_mapping_verdict)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\HSINYH~1.YAN\\AppData\\Local\\Temp\\mvc_loading_mutation_oker6eju\\tests\\test_mvc_reference_loading.py\", line 100, in test_invalid_reference_is_not_a_mapping_verdict\n    self.assertEqual(result['alignment']['reason'], 'invalid_reference')\nAssertionError: 'exact_names_only' != 'invalid_reference'\n- exact_names_only\n+ invalid_reference\n\n\n----------------------------------------------------------------------\nRan 82 tests in 0.919s\n\nFAILED (failures=2, skipped=1)\n",
+        "new_failures": [
+          "test_mvc_reference_loading.LoadingTests.test_explicit_sheet_order_and_locator",
+          "test_mvc_reference_loading.LoadingTests.test_invalid_reference_is_not_a_mapping_verdict"
+        ],
+        "new_errors": []
+      },
+      "known_answers": {
+        "run": 5,
+        "failures": [
+          "<run_path>.KnownAnswers.test_formula_and_missing_rejected (options={'formula': True})",
+          "<run_path>.KnownAnswers.test_formula_and_missing_rejected (options={'formula': True, 'cache': None})",
+          "<run_path>.KnownAnswers.test_formula_and_missing_rejected (options={'formula': True, 'cache': '3'})",
+          "<run_path>.KnownAnswers.test_formula_and_missing_rejected (options={'formula': True, 'bad_range': True})",
+          "<run_path>.KnownAnswers.test_formula_and_missing_rejected (options={'missing': True})",
+          "<run_path>.KnownAnswers.test_literal_cells_and_reordered_denominators",
+          "<run_path>.KnownAnswers.test_source_hash_and_sheet"
+        ],
+        "errors": [],
+        "skipped": 0,
+        "exit_code": 1,
+        "output": ".FFFFFF.F\n======================================================================\nFAIL: test_formula_and_missing_rejected (<run_path>.KnownAnswers.test_formula_and_missing_rejected) (options={'formula': True})\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"verification/mvc_reference_loading/checks.py\", line 76, in test_formula_and_missing_rejected\n    self.assertEqual(loaded['reason'], 'invalid_reference')\nAssertionError: 'strict_candidate_only' != 'invalid_reference'\n- strict_candidate_only\n+ invalid_reference\n\n\n======================================================================\nFAIL: test_formula_and_missing_rejected (<run_path>.KnownAnswers.test_formula_and_missing_rejected) (options={'formula': True, 'cache': None})\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"verification/mvc_reference_loading/checks.py\", line 76, in test_formula_and_missing_rejected\n    self.assertEqual(loaded['reason'], 'invalid_reference')\nAssertionError: 'strict_candidate_only' != 'invalid_reference'\n- strict_candidate_only\n+ invalid_reference\n\n\n======================================================================\nFAIL: test_formula_and_missing_rejected (<run_path>.KnownAnswers.test_formula_and_missing_rejected) (options={'formula': True, 'cache': '3'})\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"verification/mvc_reference_loading/checks.py\", line 76, in test_formula_and_missing_rejected\n    self.assertEqual(loaded['reason'], 'invalid_reference')\nAssertionError: 'strict_candidate_only' != 'invalid_reference'\n- strict_candidate_only\n+ invalid_reference\n\n\n======================================================================\nFAIL: test_formula_and_missing_rejected (<run_path>.KnownAnswers.test_formula_and_missing_rejected) (options={'formula': True, 'bad_range': True})\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"verification/mvc_reference_loading/checks.py\", line 76, in test_formula_and_missing_rejected\n    self.assertEqual(loaded['reason'], 'invalid_reference')\nAssertionError: 'strict_candidate_only' != 'invalid_reference'\n- strict_candidate_only\n+ invalid_reference\n\n\n======================================================================\nFAIL: test_formula_and_missing_rejected (<run_path>.KnownAnswers.test_formula_and_missing_rejected) (options={'missing': True})\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"verification/mvc_reference_loading/checks.py\", line 76, in test_formula_and_missing_rejected\n    self.assertEqual(loaded['reason'], 'invalid_reference')\nAssertionError: 'strict_candidate_only' != 'invalid_reference'\n- strict_candidate_only\n+ invalid_reference\n\n\n======================================================================\nFAIL: test_literal_cells_and_reordered_denominators (<run_path>.KnownAnswers.test_literal_cells_and_reordered_denominators)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"verification/mvc_reference_loading/checks.py\", line 35, in test_literal_cells_and_reordered_denominators\n    self.assertEqual(result['alignment']['denominators'], [4.0, 20.0])\nAssertionError: Lists differ: [90.0, 90.0] != [4.0, 20.0]\n\nFirst differing element 0:\n90.0\n4.0\n\n- [90.0, 90.0]\n?  ^^    ^\n\n+ [4.0, 20.0]\n?  ^    ^\n\n\n======================================================================\nFAIL: test_source_hash_and_sheet (<run_path>.KnownAnswers.test_source_hash_and_sheet)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"verification/mvc_reference_loading/checks.py\", line 45, in test_source_hash_and_sheet\n    self.assertEqual(self.load()['reference']['denominators'], {'b': 20.0, 'a': 4.0})\nAssertionError: {'b': 90.0, 'a': 90.0} != {'b': 20.0, 'a': 4.0}\n- {'a': 90.0, 'b': 90.0}\n?       ^^         ^\n\n+ {'a': 4.0, 'b': 20.0}\n?       ^         ^\n\n\n----------------------------------------------------------------------\nRan 5 tests in 0.116s\n\nFAILED (failures=7)\n",
+        "new_failures": [
+          "<run_path>.KnownAnswers.test_formula_and_missing_rejected (options={'formula': True, 'bad_range': True})",
+          "<run_path>.KnownAnswers.test_formula_and_missing_rejected (options={'formula': True, 'cache': '3'})",
+          "<run_path>.KnownAnswers.test_formula_and_missing_rejected (options={'formula': True, 'cache': None})",
+          "<run_path>.KnownAnswers.test_formula_and_missing_rejected (options={'formula': True})",
+          "<run_path>.KnownAnswers.test_formula_and_missing_rejected (options={'missing': True})",
+          "<run_path>.KnownAnswers.test_literal_cells_and_reordered_denominators",
+          "<run_path>.KnownAnswers.test_source_hash_and_sheet"
+        ],
+        "new_errors": []
+      }
+    },
+    {
+      "name": "cache_promoted",
+      "repo": {
+        "run": 82,
+        "failures": [
+          "test_mvc_reference_loading.LoadingTests.test_cache_diagnostics_cannot_promote (options={})",
+          "test_mvc_reference_loading.LoadingTests.test_cache_diagnostics_cannot_promote (options={'bad_range': True})"
+        ],
+        "errors": [],
+        "skipped": 1,
+        "exit_code": 1,
+        "output": "...............................FF...................................s..............\n======================================================================\nFAIL: test_cache_diagnostics_cannot_promote (test_mvc_reference_loading.LoadingTests.test_cache_diagnostics_cannot_promote) (options={})\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\HSINYH~1.YAN\\AppData\\Local\\Temp\\mvc_loading_mutation_jlzqpctd\\tests\\test_mvc_reference_loading.py\", line 117, in test_cache_diagnostics_cannot_promote\n    self.assertEqual(loaded['reason'], 'invalid_reference')\nAssertionError: 'strict_candidate_only' != 'invalid_reference'\n- strict_candidate_only\n+ invalid_reference\n\n\n======================================================================\nFAIL: test_cache_diagnostics_cannot_promote (test_mvc_reference_loading.LoadingTests.test_cache_diagnostics_cannot_promote) (options={'bad_range': True})\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\HSINYH~1.YAN\\AppData\\Local\\Temp\\mvc_loading_mutation_jlzqpctd\\tests\\test_mvc_reference_loading.py\", line 117, in test_cache_diagnostics_cannot_promote\n    self.assertEqual(loaded['reason'], 'invalid_reference')\nAssertionError: 'strict_candidate_only' != 'invalid_reference'\n- strict_candidate_only\n+ invalid_reference\n\n\n----------------------------------------------------------------------\nRan 82 tests in 0.938s\n\nFAILED (failures=2, skipped=1)\n",
+        "new_failures": [
+          "test_mvc_reference_loading.LoadingTests.test_cache_diagnostics_cannot_promote (options={'bad_range': True})",
+          "test_mvc_reference_loading.LoadingTests.test_cache_diagnostics_cannot_promote (options={})"
+        ],
+        "new_errors": []
+      },
+      "known_answers": {
+        "run": 5,
+        "failures": [
+          "<run_path>.KnownAnswers.test_formula_and_missing_rejected (options={'formula': True})",
+          "<run_path>.KnownAnswers.test_formula_and_missing_rejected (options={'formula': True, 'bad_range': True})"
+        ],
+        "errors": [],
+        "skipped": 0,
+        "exit_code": 1,
+        "output": ".FF...\n======================================================================\nFAIL: test_formula_and_missing_rejected (<run_path>.KnownAnswers.test_formula_and_missing_rejected) (options={'formula': True})\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"verification/mvc_reference_loading/checks.py\", line 76, in test_formula_and_missing_rejected\n    self.assertEqual(loaded['reason'], 'invalid_reference')\nAssertionError: 'strict_candidate_only' != 'invalid_reference'\n- strict_candidate_only\n+ invalid_reference\n\n\n======================================================================\nFAIL: test_formula_and_missing_rejected (<run_path>.KnownAnswers.test_formula_and_missing_rejected) (options={'formula': True, 'bad_range': True})\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"verification/mvc_reference_loading/checks.py\", line 76, in test_formula_and_missing_rejected\n    self.assertEqual(loaded['reason'], 'invalid_reference')\nAssertionError: 'strict_candidate_only' != 'invalid_reference'\n- strict_candidate_only\n+ invalid_reference\n\n\n----------------------------------------------------------------------\nRan 5 tests in 0.105s\n\nFAILED (failures=2)\n",
+        "new_failures": [
+          "<run_path>.KnownAnswers.test_formula_and_missing_rejected (options={'formula': True, 'bad_range': True})",
+          "<run_path>.KnownAnswers.test_formula_and_missing_rejected (options={'formula': True})"
+        ],
+        "new_errors": []
+      }
+    },
+    {
+      "name": "positional_alignment",
+      "repo": {
+        "run": 82,
+        "failures": [
+          "test_mvc_reference_loading.LoadingTests.test_explicit_sheet_order_and_locator"
+        ],
+        "errors": [],
+        "skipped": 1,
+        "exit_code": 1,
+        "output": "................................F..................................s..............\n======================================================================\nFAIL: test_explicit_sheet_order_and_locator (test_mvc_reference_loading.LoadingTests.test_explicit_sheet_order_and_locator)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\HSINYH~1.YAN\\AppData\\Local\\Temp\\mvc_loading_mutation_sfgf1yha\\tests\\test_mvc_reference_loading.py\", line 47, in test_explicit_sheet_order_and_locator\n    self.assertEqual(result['alignment']['denominators'], [3, 8])\nAssertionError: Lists differ: [8.0, 3.0] != [3, 8]\n\nFirst differing element 0:\n8.0\n3\n\n- [8.0, 3.0]\n+ [3, 8]\n\n----------------------------------------------------------------------\nRan 82 tests in 0.919s\n\nFAILED (failures=1, skipped=1)\n",
+        "new_failures": [
+          "test_mvc_reference_loading.LoadingTests.test_explicit_sheet_order_and_locator"
+        ],
+        "new_errors": []
+      },
+      "known_answers": {
+        "run": 5,
+        "failures": [
+          "<run_path>.KnownAnswers.test_literal_cells_and_reordered_denominators"
+        ],
+        "errors": [],
+        "skipped": 0,
+        "exit_code": 1,
+        "output": "..F..\n======================================================================\nFAIL: test_literal_cells_and_reordered_denominators (<run_path>.KnownAnswers.test_literal_cells_and_reordered_denominators)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"verification/mvc_reference_loading/checks.py\", line 35, in test_literal_cells_and_reordered_denominators\n    self.assertEqual(result['alignment']['denominators'], [4.0, 20.0])\nAssertionError: Lists differ: [20.0, 4.0] != [4.0, 20.0]\n\nFirst differing element 0:\n20.0\n4.0\n\n- [20.0, 4.0]\n+ [4.0, 20.0]\n\n----------------------------------------------------------------------\nRan 5 tests in 0.103s\n\nFAILED (failures=1)\n",
+        "new_failures": [
+          "<run_path>.KnownAnswers.test_literal_cells_and_reordered_denominators"
+        ],
+        "new_errors": []
+      }
+    },
+    {
+      "name": "implicit_identity",
+      "repo": {
+        "run": 82,
+        "failures": [
+          "test_mvc_reference_loading.LoadingTests.test_no_implicit_identity_or_positional_mapping (reason='missing_naming')"
+        ],
+        "errors": [],
+        "skipped": 1,
+        "exit_code": 1,
+        "output": "...................................F...............................s..............\n======================================================================\nFAIL: test_no_implicit_identity_or_positional_mapping (test_mvc_reference_loading.LoadingTests.test_no_implicit_identity_or_positional_mapping) (reason='missing_naming')\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\HSINYH~1.YAN\\AppData\\Local\\Temp\\mvc_loading_mutation_iwvxdmkj\\tests\\test_mvc_reference_loading.py\", line 78, in test_no_implicit_identity_or_positional_mapping\n    self.assertIn(reason, result['reasons'])\nAssertionError: 'missing_naming' not found in ['external_mapping_unresolved']\n\n----------------------------------------------------------------------\nRan 82 tests in 1.572s\n\nFAILED (failures=1, skipped=1)\n",
+        "new_failures": [
+          "test_mvc_reference_loading.LoadingTests.test_no_implicit_identity_or_positional_mapping (reason='missing_naming')"
+        ],
+        "new_errors": []
+      },
+      "known_answers": {
+        "run": 5,
+        "failures": [
+          "<run_path>.KnownAnswers.test_missing_and_duplicate_mapping"
+        ],
+        "errors": [],
+        "skipped": 0,
+        "exit_code": 1,
+        "output": "...F.\n======================================================================\nFAIL: test_missing_and_duplicate_mapping (<run_path>.KnownAnswers.test_missing_and_duplicate_mapping)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"verification/mvc_reference_loading/checks.py\", line 58, in test_missing_and_duplicate_mapping\n    self.assertIn('missing_naming', result['reasons'])\nAssertionError: 'missing_naming' not found in ['external_mapping_unresolved']\n\n----------------------------------------------------------------------\nRan 5 tests in 0.167s\n\nFAILED (failures=1)\n",
+        "new_failures": [
+          "<run_path>.KnownAnswers.test_missing_and_duplicate_mapping"
+        ],
+        "new_errors": []
+      }
+    },
+    {
+      "name": "collapse_duplicate_rules",
+      "repo": {
+        "run": 82,
+        "failures": [
+          "test_mvc_reference_loading.LoadingTests.test_no_implicit_identity_or_positional_mapping (reason='ambiguous_naming')"
+        ],
+        "errors": [],
+        "skipped": 1,
+        "exit_code": 1,
+        "output": "...................................F...............................s..............\n======================================================================\nFAIL: test_no_implicit_identity_or_positional_mapping (test_mvc_reference_loading.LoadingTests.test_no_implicit_identity_or_positional_mapping) (reason='ambiguous_naming')\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\HSINYH~1.YAN\\AppData\\Local\\Temp\\mvc_loading_mutation_t222d54b\\tests\\test_mvc_reference_loading.py\", line 78, in test_no_implicit_identity_or_positional_mapping\n    self.assertIn(reason, result['reasons'])\nAssertionError: 'ambiguous_naming' not found in ['external_mapping_unresolved', 'name_collision']\n\n----------------------------------------------------------------------\nRan 82 tests in 1.143s\n\nFAILED (failures=1, skipped=1)\n",
+        "new_failures": [
+          "test_mvc_reference_loading.LoadingTests.test_no_implicit_identity_or_positional_mapping (reason='ambiguous_naming')"
+        ],
+        "new_errors": []
+      },
+      "known_answers": {
+        "run": 5,
+        "failures": [
+          "<run_path>.KnownAnswers.test_missing_and_duplicate_mapping (reason='ambiguous_naming')"
+        ],
+        "errors": [],
+        "skipped": 0,
+        "exit_code": 1,
+        "output": "...F.\n======================================================================\nFAIL: test_missing_and_duplicate_mapping (<run_path>.KnownAnswers.test_missing_and_duplicate_mapping) (reason='ambiguous_naming')\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"verification/mvc_reference_loading/checks.py\", line 53, in test_missing_and_duplicate_mapping\n    self.assertEqual(result['code_status'], 'unresolved')\nAssertionError: 'proven' != 'unresolved'\n- proven\n+ unresolved\n\n\n----------------------------------------------------------------------\nRan 5 tests in 0.124s\n\nFAILED (failures=1)\n",
+        "new_failures": [
+          "<run_path>.KnownAnswers.test_missing_and_duplicate_mapping (reason='ambiguous_naming')"
+        ],
+        "new_errors": []
+      }
+    },
+    {
+      "name": "collision_ignored",
+      "repo": {
+        "run": 82,
+        "failures": [
+          "test_mvc_reference_loading.LoadingTests.test_no_implicit_identity_or_positional_mapping (reason='name_collision')"
+        ],
+        "errors": [],
+        "skipped": 1,
+        "exit_code": 1,
+        "output": "...................................F...............................s..............\n======================================================================\nFAIL: test_no_implicit_identity_or_positional_mapping (test_mvc_reference_loading.LoadingTests.test_no_implicit_identity_or_positional_mapping) (reason='name_collision')\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\HSINYH~1.YAN\\AppData\\Local\\Temp\\mvc_loading_mutation_db3v9nol\\tests\\test_mvc_reference_loading.py\", line 78, in test_no_implicit_identity_or_positional_mapping\n    self.assertIn(reason, result['reasons'])\nAssertionError: 'name_collision' not found in ['external_mapping_unresolved', 'invalid_or_duplicate_requested']\n\n----------------------------------------------------------------------\nRan 82 tests in 0.877s\n\nFAILED (failures=1, skipped=1)\n",
+        "new_failures": [
+          "test_mvc_reference_loading.LoadingTests.test_no_implicit_identity_or_positional_mapping (reason='name_collision')"
+        ],
+        "new_errors": []
+      },
+      "known_answers": {
+        "run": 5,
+        "failures": [
+          "<run_path>.KnownAnswers.test_missing_and_duplicate_mapping (reason='name_collision')"
+        ],
+        "errors": [],
+        "skipped": 0,
+        "exit_code": 1,
+        "output": "...F.\n======================================================================\nFAIL: test_missing_and_duplicate_mapping (<run_path>.KnownAnswers.test_missing_and_duplicate_mapping) (reason='name_collision')\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"verification/mvc_reference_loading/checks.py\", line 53, in test_missing_and_duplicate_mapping\n    self.assertEqual(result['code_status'], 'unresolved')\nAssertionError: 'proven' != 'unresolved'\n- proven\n+ unresolved\n\n\n----------------------------------------------------------------------\nRan 5 tests in 0.134s\n\nFAILED (failures=1)\n",
+        "new_failures": [
+          "<run_path>.KnownAnswers.test_missing_and_duplicate_mapping (reason='name_collision')"
+        ],
+        "new_errors": []
+      }
+    },
+    {
+      "name": "conditional_is_proven",
+      "repo": {
+        "run": 82,
+        "failures": [
+          "test_mvc_reference_loading.LoadingTests.test_processing_and_naming_evidence_required"
+        ],
+        "errors": [],
+        "skipped": 1,
+        "exit_code": 1,
+        "output": "....................................F..............................s..............\n======================================================================\nFAIL: test_processing_and_naming_evidence_required (test_mvc_reference_loading.LoadingTests.test_processing_and_naming_evidence_required)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\HSINYH~1.YAN\\AppData\\Local\\Temp\\mvc_loading_mutation_0gzo7y52\\tests\\test_mvc_reference_loading.py\", line 85, in test_processing_and_naming_evidence_required\n    self.assertEqual(result['code_status'], 'unresolved')\nAssertionError: 'proven' != 'unresolved'\n- proven\n+ unresolved\n\n\n----------------------------------------------------------------------\nRan 82 tests in 1.194s\n\nFAILED (failures=1, skipped=1)\n",
+        "new_failures": [
+          "test_mvc_reference_loading.LoadingTests.test_processing_and_naming_evidence_required"
+        ],
+        "new_errors": []
+      },
+      "known_answers": {
+        "run": 5,
+        "failures": [
+          "<run_path>.KnownAnswers.test_conditional_and_external_provenance"
+        ],
+        "errors": [],
+        "skipped": 0,
+        "exit_code": 1,
+        "output": "F....\n======================================================================\nFAIL: test_conditional_and_external_provenance (<run_path>.KnownAnswers.test_conditional_and_external_provenance)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"verification/mvc_reference_loading/checks.py\", line 62, in test_conditional_and_external_provenance\n    self.assertEqual(result['code_status'], 'unresolved')\nAssertionError: 'proven' != 'unresolved'\n- proven\n+ unresolved\n\n\n----------------------------------------------------------------------\nRan 5 tests in 0.110s\n\nFAILED (failures=1)\n",
+        "new_failures": [
+          "<run_path>.KnownAnswers.test_conditional_and_external_provenance"
+        ],
+        "new_errors": []
+      }
+    },
+    {
+      "name": "skip_audit",
+      "repo": {
+        "run": 82,
+        "failures": [
+          "test_mvc_reference_loading.LoadingTests.test_cache_diagnostics_cannot_promote (options={})",
+          "test_mvc_reference_loading.LoadingTests.test_cache_diagnostics_cannot_promote (options={'cache': None})",
+          "test_mvc_reference_loading.LoadingTests.test_cache_diagnostics_cannot_promote (options={'cache': '3'})",
+          "test_mvc_reference_loading.LoadingTests.test_cache_diagnostics_cannot_promote (options={'bad_range': True})",
+          "test_mvc_reference_loading.LoadingTests.test_cache_diagnostics_cannot_promote (options={'missing': True})",
+          "test_mvc_reference_loading.LoadingTests.test_invalid_reference_is_not_a_mapping_verdict"
+        ],
+        "errors": [],
+        "skipped": 1,
+        "exit_code": 1,
+        "output": "...............................FFFFF..F................................s..............\n======================================================================\nFAIL: test_cache_diagnostics_cannot_promote (test_mvc_reference_loading.LoadingTests.test_cache_diagnostics_cannot_promote) (options={})\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\HSINYH~1.YAN\\AppData\\Local\\Temp\\mvc_loading_mutation_ry63e74o\\tests\\test_mvc_reference_loading.py\", line 117, in test_cache_diagnostics_cannot_promote\n    self.assertEqual(loaded['reason'], 'invalid_reference')\nAssertionError: 'strict_candidate_only' != 'invalid_reference'\n- strict_candidate_only\n+ invalid_reference\n\n\n======================================================================\nFAIL: test_cache_diagnostics_cannot_promote (test_mvc_reference_loading.LoadingTests.test_cache_diagnostics_cannot_promote) (options={'cache': None})\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\HSINYH~1.YAN\\AppData\\Local\\Temp\\mvc_loading_mutation_ry63e74o\\tests\\test_mvc_reference_loading.py\", line 117, in test_cache_diagnostics_cannot_promote\n    self.assertEqual(loaded['reason'], 'invalid_reference')\nAssertionError: 'strict_candidate_only' != 'invalid_reference'\n- strict_candidate_only\n+ invalid_reference\n\n\n======================================================================\nFAIL: test_cache_diagnostics_cannot_promote (test_mvc_reference_loading.LoadingTests.test_cache_diagnostics_cannot_promote) (options={'cache': '3'})\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\HSINYH~1.YAN\\AppData\\Local\\Temp\\mvc_loading_mutation_ry63e74o\\tests\\test_mvc_reference_loading.py\", line 117, in test_cache_diagnostics_cannot_promote\n    self.assertEqual(loaded['reason'], 'invalid_reference')\nAssertionError: 'strict_candidate_only' != 'invalid_reference'\n- strict_candidate_only\n+ invalid_reference\n\n\n======================================================================\nFAIL: test_cache_diagnostics_cannot_promote (test_mvc_reference_loading.LoadingTests.test_cache_diagnostics_cannot_promote) (options={'bad_range': True})\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\HSINYH~1.YAN\\AppData\\Local\\Temp\\mvc_loading_mutation_ry63e74o\\tests\\test_mvc_reference_loading.py\", line 117, in test_cache_diagnostics_cannot_promote\n    self.assertEqual(loaded['reason'], 'invalid_reference')\nAssertionError: 'strict_candidate_only' != 'invalid_reference'\n- strict_candidate_only\n+ invalid_reference\n\n\n======================================================================\nFAIL: test_cache_diagnostics_cannot_promote (test_mvc_reference_loading.LoadingTests.test_cache_diagnostics_cannot_promote) (options={'missing': True})\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\HSINYH~1.YAN\\AppData\\Local\\Temp\\mvc_loading_mutation_ry63e74o\\tests\\test_mvc_reference_loading.py\", line 117, in test_cache_diagnostics_cannot_promote\n    self.assertEqual(loaded['reason'], 'invalid_reference')\nAssertionError: 'strict_candidate_only' != 'invalid_reference'\n- strict_candidate_only\n+ invalid_reference\n\n\n======================================================================\nFAIL: test_invalid_reference_is_not_a_mapping_verdict (test_mvc_reference_loading.LoadingTests.test_invalid_reference_is_not_a_mapping_verdict)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\HSINYH~1.YAN\\AppData\\Local\\Temp\\mvc_loading_mutation_ry63e74o\\tests\\test_mvc_reference_loading.py\", line 100, in test_invalid_reference_is_not_a_mapping_verdict\n    self.assertEqual(result['alignment']['reason'], 'invalid_reference')\nAssertionError: 'exact_names_only' != 'invalid_reference'\n- exact_names_only\n+ invalid_reference\n\n\n----------------------------------------------------------------------\nRan 82 tests in 0.896s\n\nFAILED (failures=6, skipped=1)\n",
+        "new_failures": [
+          "test_mvc_reference_loading.LoadingTests.test_cache_diagnostics_cannot_promote (options={'bad_range': True})",
+          "test_mvc_reference_loading.LoadingTests.test_cache_diagnostics_cannot_promote (options={'cache': '3'})",
+          "test_mvc_reference_loading.LoadingTests.test_cache_diagnostics_cannot_promote (options={'cache': None})",
+          "test_mvc_reference_loading.LoadingTests.test_cache_diagnostics_cannot_promote (options={'missing': True})",
+          "test_mvc_reference_loading.LoadingTests.test_cache_diagnostics_cannot_promote (options={})",
+          "test_mvc_reference_loading.LoadingTests.test_invalid_reference_is_not_a_mapping_verdict"
+        ],
+        "new_errors": []
+      },
+      "known_answers": {
+        "run": 5,
+        "failures": [
+          "<run_path>.KnownAnswers.test_formula_and_missing_rejected (options={'formula': True})",
+          "<run_path>.KnownAnswers.test_formula_and_missing_rejected (options={'formula': True, 'cache': None})",
+          "<run_path>.KnownAnswers.test_formula_and_missing_rejected (options={'formula': True, 'cache': '3'})",
+          "<run_path>.KnownAnswers.test_formula_and_missing_rejected (options={'formula': True, 'bad_range': True})",
+          "<run_path>.KnownAnswers.test_formula_and_missing_rejected (options={'missing': True})"
+        ],
+        "errors": [],
+        "skipped": 0,
+        "exit_code": 1,
+        "output": ".FFFFF...\n======================================================================\nFAIL: test_formula_and_missing_rejected (<run_path>.KnownAnswers.test_formula_and_missing_rejected) (options={'formula': True})\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"verification/mvc_reference_loading/checks.py\", line 76, in test_formula_and_missing_rejected\n    self.assertEqual(loaded['reason'], 'invalid_reference')\nAssertionError: 'strict_candidate_only' != 'invalid_reference'\n- strict_candidate_only\n+ invalid_reference\n\n\n======================================================================\nFAIL: test_formula_and_missing_rejected (<run_path>.KnownAnswers.test_formula_and_missing_rejected) (options={'formula': True, 'cache': None})\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"verification/mvc_reference_loading/checks.py\", line 76, in test_formula_and_missing_rejected\n    self.assertEqual(loaded['reason'], 'invalid_reference')\nAssertionError: 'strict_candidate_only' != 'invalid_reference'\n- strict_candidate_only\n+ invalid_reference\n\n\n======================================================================\nFAIL: test_formula_and_missing_rejected (<run_path>.KnownAnswers.test_formula_and_missing_rejected) (options={'formula': True, 'cache': '3'})\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"verification/mvc_reference_loading/checks.py\", line 76, in test_formula_and_missing_rejected\n    self.assertEqual(loaded['reason'], 'invalid_reference')\nAssertionError: 'strict_candidate_only' != 'invalid_reference'\n- strict_candidate_only\n+ invalid_reference\n\n\n======================================================================\nFAIL: test_formula_and_missing_rejected (<run_path>.KnownAnswers.test_formula_and_missing_rejected) (options={'formula': True, 'bad_range': True})\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"verification/mvc_reference_loading/checks.py\", line 76, in test_formula_and_missing_rejected\n    self.assertEqual(loaded['reason'], 'invalid_reference')\nAssertionError: 'strict_candidate_only' != 'invalid_reference'\n- strict_candidate_only\n+ invalid_reference\n\n\n======================================================================\nFAIL: test_formula_and_missing_rejected (<run_path>.KnownAnswers.test_formula_and_missing_rejected) (options={'missing': True})\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"verification/mvc_reference_loading/checks.py\", line 76, in test_formula_and_missing_rejected\n    self.assertEqual(loaded['reason'], 'invalid_reference')\nAssertionError: 'strict_candidate_only' != 'invalid_reference'\n- strict_candidate_only\n+ invalid_reference\n\n\n----------------------------------------------------------------------\nRan 5 tests in 0.139s\n\nFAILED (failures=5)\n",
+        "new_failures": [
+          "<run_path>.KnownAnswers.test_formula_and_missing_rejected (options={'formula': True, 'bad_range': True})",
+          "<run_path>.KnownAnswers.test_formula_and_missing_rejected (options={'formula': True, 'cache': '3'})",
+          "<run_path>.KnownAnswers.test_formula_and_missing_rejected (options={'formula': True, 'cache': None})",
+          "<run_path>.KnownAnswers.test_formula_and_missing_rejected (options={'formula': True})",
+          "<run_path>.KnownAnswers.test_formula_and_missing_rejected (options={'missing': True})"
+        ],
+        "new_errors": []
+      }
+    },
+    {
+      "name": "auto_formal_approval",
+      "repo": {
+        "run": 82,
+        "failures": [
+          "test_mvc_reference_loading.LoadingTests.test_explicit_sheet_order_and_locator"
+        ],
+        "errors": [],
+        "skipped": 1,
+        "exit_code": 1,
+        "output": "................................F..................................s..............\n======================================================================\nFAIL: test_explicit_sheet_order_and_locator (test_mvc_reference_loading.LoadingTests.test_explicit_sheet_order_and_locator)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\HSINYH~1.YAN\\AppData\\Local\\Temp\\mvc_loading_mutation_e61yoge8\\tests\\test_mvc_reference_loading.py\", line 52, in test_explicit_sheet_order_and_locator\n    self.assertFalse(result['formal_usable'])\nAssertionError: True is not false\n\n----------------------------------------------------------------------\nRan 82 tests in 0.927s\n\nFAILED (failures=1, skipped=1)\n",
+        "new_failures": [
+          "test_mvc_reference_loading.LoadingTests.test_explicit_sheet_order_and_locator"
+        ],
+        "new_errors": []
+      },
+      "known_answers": {
+        "run": 5,
+        "failures": [
+          "<run_path>.KnownAnswers.test_literal_cells_and_reordered_denominators"
+        ],
+        "errors": [],
+        "skipped": 0,
+        "exit_code": 1,
+        "output": "..F..\n======================================================================\nFAIL: test_literal_cells_and_reordered_denominators (<run_path>.KnownAnswers.test_literal_cells_and_reordered_denominators)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"verification/mvc_reference_loading/checks.py\", line 39, in test_literal_cells_and_reordered_denominators\n    self.assertFalse(result['formal_usable'])\nAssertionError: True is not false\n\n----------------------------------------------------------------------\nRan 5 tests in 0.105s\n\nFAILED (failures=1)\n",
+        "new_failures": [
+          "<run_path>.KnownAnswers.test_literal_cells_and_reordered_denominators"
+        ],
+        "new_errors": []
+      }
+    }
+  ],
+  "all_discriminated": true,
+  "sources_stable": true,
+  "sources": {
+    "tests\\test_cortex_timing.py": "50e47075ec50c90e7bdf5f707e916f07b6fb111ebd576602f52b0a800ef7e2e1",
+    "tests\\test_hpf_export.py": "0bc1581eef07ac6448e728739a43063a63a0cad6a99a3547c6bcf236509c7f1b",
+    "tests\\test_mvc_reference.py": "d617f01c89367fae2d9279b98f08b221a52297e42d9f5f65b95b40829c322fb4",
+    "tests\\test_mvc_reference_loading.py": "26e59ab6fa25072eb195ab46efb3d50e88523d227b2bdba1b756d185f9fc1849",
+    "tests\\test_mvc_reference_xml.py": "a5cc8a0122997a1a9703ad585f98dbc70c102b179b0753b6c8ccd33308c6edd7",
+    "tests\\test_native_origin.py": "78389424c04205ed5e4bb057810a50e521a5f0d5bdd9fd54fb90f71fca0e9170",
+    "tests\\test_official_reexport.py": "66d3e9be8da00ac8237d7977c49ff25d8804cfad53aba762d22160899fcb9cfb",
+    "tests\\test_repro_audit.py": "838bab91f595bd9798caaccad6228bc28b6a2a211c481bca59f74d008d133fe9",
+    "tests\\test_timing.py": "0622d274fb0702bb91ef957781c44a6327a7f917173f03601c2e8b5d7f62b07d",
+    "tests\\test_timing_probe.py": "ce14a92b8203ca8d5b2bdd0990b9b7a4eae0eb3944c1bcf9dc63ea3f8404085e",
+    "tools\\acquisition_chain_review.py": "bd9a9914ce0b29dbbd7b237240d6319ed3a21ff75049d1c32796df593c6eb85f",
+    "tools\\candidate.py": "a90b683217236b691a847a1687b135a70b09f6953b32167e71d999a94f48781f",
+    "tools\\clock_export_probe.py": "0ffaacc04fd3798436aa9ac2d329ab97a7cb6b69705180b7bf849196ea7a8cf7",
+    "tools\\cortex_timing.py": "bee8b9a630083f2734dd0667eee70133a602123d102c398fb9c1933bdaa59cc0",
+    "tools\\hpf_export.py": "2708bc056e6e7f60083f907dccb134ab03f801c9d4bb8c836a513e9cbfc6a9d9",
+    "tools\\mvc_reference.py": "f0c42ce14db3ef74ea5ea06f29c5ee64bff216f54d153af9248420938d557fdd",
+    "tools\\mvc_reference_loading.py": "a812b06032c9b620e3e4e53506ea0f32f2b8f05c978ca23a3601a8b6aea57d08",
+    "tools\\mvc_reference_probe.py": "7054333981ee0c65aa6c9472a05e6ece68338a30161e8055d3f0464895a5a3f4",
+    "tools\\native_origin.py": "efd2154d4f6ce3ca299590d38e9cca7fd12ce8268ad85eebe771967a111a16be",
+    "tools\\native_origin_probe.py": "756d97fa03526ef9e716104967fc5ae1bcc03e54dc32d71099d259ab181c7d9c",
+    "tools\\native_origin_records.py": "6c6bf238c823d06ed7803eb1668a3e058cb9808d639485bcbbf52da774f4af49",
+    "tools\\official_reexport.py": "cabaa6b9a29622fa6a7c4daa1cab329faeb94004653f815710a590968af6cbaa",
+    "tools\\repro_audit.py": "847579df9f511266d5bba5c8c91e57fa77c160bf24e48a438091711bc85d98c6",
+    "tools\\timing.py": "f7fc9a7ade11871e782f8781d0f0f5d664dd12b46b40e046a2cdcbceef9673f2",
+    "tools\\timing_evidence.py": "a2da2d7f968af3250135959f30b02458d70fcfd9991d451bd37ddf4a8e14810d",
+    "tools\\timing_probe.py": "21ed6dedc96854db878cebce0b1b2bb8d66a52d83b24b72e69f8638fd8f30024",
+    "verification\\mvc_reference_loading\\checks.py": "43d890aa1556bc8486650c3903c53445dba0abc0fe7266bb0de9b61a538e1878",
+    "verification\\mvc_reference_loading\\fixtures.py": "754c494140a671c79f31ef88650d31e07b8523e6f673b06440c9c221395acba8",
+    "verification\\mvc_reference_loading\\guards.py": "4346aa0bb29489526762eebd932b589049af51fe6dd2f0693d1903196573b655",
+    "verification\\mvc_reference_loading\\history.py": "33262b8170a64651edf0fe51e060b3569d90d36737df940e5ebd5341d60a3d7b",
+    "verification\\mvc_reference_loading\\impact.py": "0d62edf6043549f09804e9584af80c40cc8932ebd261c66a415c3b20690eeb63",
+    "verification\\mvc_reference_loading\\independent.py": "f19bcdd65ff398984ff75923ad6604d612266c229dc13eb8c0b7a95b613f21c3",
+    "verification\\mvc_reference_loading\\inputs.py": "c9ed59b7112baa2692032acba2cd0ec1b8c5f59865a4f6bfb8ddffbcfd0c2b74",
+    "verification\\mvc_reference_loading\\mutate.py": "7566def8a9643cb8f514d70fc6f6752e635b4081d9e1a25aaa932c2e457825b9",
+    "verification\\mvc_reference_loading\\probe.py": "5c6cb413b78b1cefcadc26c82a28ec79622b444eb2475dbb2fac44de38daccb3",
+    "verification\\mvc_reference_loading\\regression.py": "394fa931eca96265a3fe76a8bfd6cef2c58750556ff8ef3abac8c50651940323",
+    "verification\\mvc_reference_loading\\SPEC.md": "175bc3f492202b4452d68827d1ff7ca9483ad8bf2bcc2cca8375046ae5cce38e",
+    "verification\\mvc_reference_loading\\write_verification.py": "fa39b79a93864551b218bf68f5cc3a3bfb2865a4f7ecd57b2cca832221dfcf01"
+  },
+  "m0_reds_subtracted": true,
+  "scope": "New formal mvc_reference_loading module only; full repo suite and independent literal known answers."
+}

@@ -125,3 +125,22 @@ trigger 極性、門檻、持續時間、多事件規則、延遲／漂移、缺
 
 下一步先讀本單元 SPEC／VERIFY 與研究根目錄 `_04` 的 REPORT／independent_verification／FINAL_HASHES。取得實際通道／肌群 mapping、原 MVC 計算與公式/cache 的使用／重算來源證據後，再決定可否建立正式 reference。
 MVC 試次、濾波／包絡／最大窗與方法判定未完成前，不接正式 iMVC；正式窗、EMG 重取樣與目標頻率均保持不變，完整十二人與統計仍未執行。
+
+## 最新交接：mvc_reference_loading
+
+起始 HEAD 與預期 `e5ed1807872a3646436b3f1b133f33e598a034b9` 一致；首次工作樹乾淨，後續變更均保留。沒有 CodeGraph 索引，未建立索引。
+新驗收單元為 `verification/mvc_reference_loading`；先寫 SPEC，再建立指定 sheet／SHA-256 的嚴格讀取及有來源的精確對應介面。舊 mvc_reference 程式與全部驗收產物不變。
+固定候選碼的讀取端使用未指定 sheet／engine 的 read_excel，再取最後列第三欄起，以 .values 做除法。這是靜態程式規則，不能自行推論所選資料曾錯配。
+EMG_processing 在格式判斷前無條件覆蓋傳入路徑；因此同一 selection 的當年 processing_data 欄位／順序保持 unresolved。條件式欄序投影與實際執行證據分開。
+歷史命名字典、逐通道原名／命名／MVC 欄／摘要 cell、來源定位及完整報告只在研究目錄新階段；候選版本仍未證明是當年產出版本。
+當前 pandas 的預設 sheet 與 cache 路徑有安裝版來源證據；當年 engine、版本、實際載入檔案、sheet 與 cache 更新／使用仍未決。
+新介面沿用 audit_reference／align_reference；缺規則、碰撞、重複名稱、缺來源及未證明處理順序都拒絕完成對應。formula/cache 診斷只引用舊 _04，formal_usable 永遠 False。
+合成已知答案、正式模組 M0／mutation（repo 與 checks 的 assertion／errors／exit 分欄）、trace／impact、回歸及新舊封存核對見新 VERIFY、CHECKS、GUARDS。
+現行研究階段為 `6.Reproducibility/mvc_reference_loading_20261201_03/`；本輪 `_01` 因獨立 verifier 誤將有效檔案候選也預期為 invalid_reference 而停止，INCOMPLETE 與 assertion 原狀保留。`_02` 為前版成功封存，亦保留。新 PRECHECK 保存原因及修正，未放寬正式邏輯。
+既有所有階段（含 INCOMPLETE）保留。來源前後 hash／size／mtime、獨立 AST／原 XML／header 核對另存現行階段；有效檔案候選但處理順序未證明時為 mapping_unresolved，無效 reference 才是 invalid_reference。
+新增 guard 曾因既有程式 CRLF／Git LF 的 raw-byte 判準失敗；已用原 Git filter 核對未變動內容，未重寫舊檔。舊證據與新 index／commit bytes 仍分別逐 bytes 核對。
+KB 本輪 fetch 後 origin/main 仍為 a5cb69a；MVC 概念未建立／judge 未取得，學習需求沿用本機 KB-WRITES，未寫入限定其他專案的 KB 佇列。
+實作、檔案、因果與方法判定分列；實際貼點／肌群、MVC 試次與處理定義、公式接受依據仍缺。Delsys 官方轉換來源已接受，舊五項 NOT_RUN 維持。
+不接入真實 iMVC、不跑歷史主程式、完整十二人或統計；同步、正式窗、EMG 重取樣與目標頻率保持。驗收通過後只 commit，不 push。
+
+下一步先讀新 SPEC／VERIFY 及研究階段 REPORT／claims／source_chains／independent_verification／FINAL_HASHES。取得可認證的實際產出版本與同試次處理來源、通道到電極紀錄及 MVC 計算／公式重算依據，再由研究者判斷方法。

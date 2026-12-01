@@ -96,3 +96,12 @@ MVC 只驗證現存表算術及精確唯一名稱，並回查公式／cache 原 
 完整檔案證據在研究根目錄 `6.Reproducibility/mvc_reference_20261201_04/`；實作驗收在 `verification/mvc_reference`。公式拒絕規則保持，診斷 cache 一致不新增方法核可。
 沒有修改 start-1、analog 相對 index/fs、t_EMG=t_C3D-T 或 first_frame 處理；正式窗、EMG 重取樣、目標頻率、缺失策略與延遲／漂移仍沿用既有狀態。
 MVC 方法、通道／肌群與真實 iMVC 尚未核可；沒有執行歷史科學主程式、完整十二人或統計。
+
+## MVC 歷史讀取／對應來源鏈（2026-12-01）
+
+新單元 `verification/mvc_reference_loading` 只新增來源讀取／對應驗收。原 mvc_reference 的程式、trace、CHECKS 與固定基線 guards 不覆寫。
+候選的最後列取值及 .values 除法是可定位的靜態事實；EMG_processing 覆蓋路徑使選定資料的歷史欄序不能認證，不推論已證明錯配。
+命名規則、檔案 cell 關係與實際電極／肌群外部依據分層；當年 engine／版本／sheet／cache 行為未決。研究者尚未給 MVC 方法 judge。
+新介面嚴格讀公式原值並經 audit／align；缺證據／歧義返回 unresolved。既有 cache 算術只作 diagnostic_only，不能自動提升成正式 reference。
+Delsys 官方轉換來源確認繼續接受；舊五項 NOT_RUN、start-1、analog 相對 index/fs、t_EMG=t_C3D-T、正式窗、EMG 重取樣與目標頻率均不變。
+真實完整來源鏈及操作僅存研究根目錄新 `6.Reproducibility/mvc_reference_loading_20261201_03/`；本輪 `_01` 的 verifier assertion／INCOMPLETE、`_02` 前版成功封存保留。有效檔案候選仍可有 mapping_unresolved，不誤標為 invalid_reference；沒有真實 iMVC、完整十二人或統計。

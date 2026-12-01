@@ -1,0 +1,20 @@
+{
+  "baseline_head": "e5ed1807872a3646436b3f1b133f33e598a034b9",
+  "utf8_strict": true,
+  "changes_under_non2run": true,
+  "selected_identifiers_and_saved_numeric_tokens_absent": true,
+  "legacy_git_objects_and_raw_mvc_evidence_unchanged": true,
+  "current_source_hashes": true,
+  "legacy_eol_scope": "Existing Git filters only; no worktree rewrites. Old evidence raw bytes and new index/commit bytes checked separately.",
+  "old_study_files_including_incomplete_unchanged": true,
+  "old_study_files_checked": 723,
+  "old_seals_checked": 13,
+  "source_hash_size_mtime_unchanged": true,
+  "independent_verification_passed": true,
+  "formula_rejection_and_unresolved_provenance_preserved": true,
+  "no_method_approval_or_real_normalization": true,
+  "official_five_not_run_unchanged": true,
+  "byte_gate": "Run --index-only after staging and --commit-only after committing; both read-only.",
+  "privacy_scope": "Selected identifiers/exact numeric tokens plus manual source review, not universal disclosure proof.",
+  "seal_scope": "Stored artifacts only; pre-existing external-document source drift remains unresolved."
+}

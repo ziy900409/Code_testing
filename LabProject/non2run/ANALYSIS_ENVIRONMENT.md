@@ -177,4 +177,20 @@ $report = Join-Path $dataRoot '6.Reproducibility/mvc_reference_20261201_04'
 含 CRLF 產物的 whitespace 驗收使用 `git -c core.whitespace=cr-at-eol diff --cached --check`；其他行尾空白仍照常拒絕。
 本輪已 fetch 並讀 KB `origin/main a5cb69a`；MVC 概念未取得 judge。既有 KB 佇列限定另一專案，需求只留本專案 `verification/kb-drafts/KB-WRITES.md`。
 實作、檔案、因果與方法分開；官方轉換來源已接受，版本／選項、缺失成因、硬體完整性及 MVC 方法仍未決。五項重新匯出比較維持 NOT_RUN。
+
+## MVC 歷史讀取與通道來源鏈驗收
+
+沿用 `.venv-analysis`，沒有安裝／更新工具。`tools/mvc_reference_loading.py` 提供 strict loader／resolver，舊模組與 XML／cache reader 不修改。
+指定檔案 bytes SHA-256 與精確 sheet，使用 data_only=False；只有檔案候選資格，沒有方法核可或 cache 接受入口。
+`verification/mvc_reference_loading/history.py` 僅以 git show／AST 讀固定候選；原 bytes／locators 只輸出研究目錄，沒有 import 或執行歷史程式。
+`probe.py --data-root <研究根目錄> --output <不存在的新研究階段>` 以同一 selection 保存來源鏈；外部寫入必須經權限工具。`independent.py <研究根目錄> <新階段>` 可唯讀重驗。
+合成重驗：依序執行新單元 `regression.py`、`mutate.py`、`impact.py`；CHECKS 保留兩欄 assertion／errors／exit 與 M0，沒有重寫舊六類 mutation。
+trace 使用 sci-code-verify 的 trace.py，target 為 mvc_reference_loading:load_reference 與 resolve_chain，inputs 為新單元 inputs.py，path 指向 tools。
+`write_verification.py --trace-tool <技能 trace.py>` 由執行結果生成 VERIFY；`guards.py --data-root <研究根目錄> --report <新階段>` 只生成新 GUARDS／EVIDENCE_HASHES。
+新 guard 固定本輪基線，舊 guards 不重跑／不改寫；`--index-only`／`--commit-only` 唯讀核對 index／HEAD bytes 與記錄雜湊。
+現行研究封存為 `mvc_reference_loading_20261201_03`；本輪 `_01` 的 verifier assertion／INCOMPLETE、`_02` 前版成功封存保留。trace 以 resolve_chain 為第一 target，因 args 案例送到第一 target；最初呼叫錯誤與 verifier 修正記在 PRECHECK。
+既有程式依原 Git filter 核對 baseline object；保留工作樹 CRLF／blob LF 的原狀，不為新 guard 重寫舊檔。舊 MVC 證據與新增證據仍逐 bytes 核對；該 guard 初始失敗另留 PRECHECK。
+本輪以單次 `git -c core.autocrlf=false add` 保存證據 bytes，未改全域設定；提交後仍核對 HEAD bytes，禁止 push。
+當前安裝版 pandas／openpyxl 來源與歷史未明的依賴環境分列；讀取端沒指定 engine 不足以證明當年使用 cache。
+正式 reference 尚缺實際產出版本、同試次來源／貼點、MVC 計算及公式更新／接受依據；方法保持暫定。
 GUI 控制項／設定／版本／操作紀錄／圖片／差異與真實報告只在研究目錄；沒有研究數值輸出到 repo，也沒有新科學分析結果。

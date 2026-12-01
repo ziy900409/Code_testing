@@ -68,3 +68,13 @@ HPF／CSV 匯出核對見 `verification/clock_export/` 與資料根目錄 `6.Rep
 現行診斷為 `6.Reproducibility/mvc_reference_20261201_04/`；前面失敗與成功輪次保留。獨立 XML、Decimal 與 pandas 的一致只證明現存檔案算術，不核可原 MVC 訊號處理或 cache 使用策略。
 正式模組 mutation 的 repo／checks assertion、errors 與 M0 分欄，配合合成 trace／impact 及資料隔離 guards；不將參考實作 mutation 代替正式實作驗收。
 後續需取得 MVC 試次、通道／肌群對應、濾波／包絡／最大窗與公式/cache 更新／使用證據。尚無研究者 judge，方法保持暫定；未接正式 iMVC、完整十二人或統計。
+
+## MVC 歷史讀取與通道來源鏈的獨立驗收
+
+新單元 `verification/mvc_reference_loading` 保留舊單元的嚴格拒絕與證據；新 SPEC 固定 explicit sheet／bytes SHA-256、逐通道精確 naming pairs 及有來源的處理順序。
+固定候選讀取端的最後列／位置除法已定位；入口覆蓋路徑使同一 selection 的當年 processing_data 欄序未決，不作已證明真實錯配的結論。
+歷史字典 effective 規則、條件式 schema 投影、檔案欄與 cell、實際貼點外部證據分開記錄；缺證據返回 unresolved，不按位置或模糊名稱補足。
+候選分母、diagnostic_only 算術通過與正式可用 reference 分開；新介面沒有 cache 接受或方法核可權限，formal_usable 永遠 False，仍經 audit／align。
+合成含重排、缺對應、重複／碰撞、無效 reference、公式有無 cache、過期 cache、錯誤範圍與缺值；新正式邏輯先 M0 再 mutation，errors／crash 不算 kill。
+獨立研究來源核對在新 `mvc_reference_loading_20261201_03`，完整報告只在研究根目錄；本輪 `_01` 的獨立 verifier 原因碼 assertion／INCOMPLETE、`_02` 前版成功封存保留。有效檔案候選但 mapping 未決不得誤標 invalid_reference。前後來源 hash／size／mtime、舊封存與新證據 bytes 分別驗證。
+當年實際產出版本、依賴／engine／sheet／cache 使用、同試次通道到電極、MVC 處理與公式更新依據仍未決；方法暫定，不接真實 iMVC。
