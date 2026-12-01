@@ -205,3 +205,19 @@ KB 已 fetch，origin/main 仍 a5cb69a；相關 judge=null／未建立，學習�
 
 研究者再確認兩任務固定時長均為 20 秒；最新增量決策見 verification/task_dispersion/WINDOW_DECISION.md，動作窗為正式任務起點 S 起的 [S,S+20)。Cortex start-1／實際 fm 與不重扣 first_frame 不變，其他來源正式起點未因本次回覆自動核可。
 此決策解除兩任務窗長未知，不解除逐來源起點、橢圓／前處理與統計方法的待決；沒有修改計算或執行真實分析。DOCUMENT_CHECKS_WINDOW 保存相對 f6034f6 的文件差異，原科學證據與研究封存保持。
+
+## 最新交接：task_dispersion 實作與歷史定義重現
+
+起始 HEAD 89a4afa，工作樹乾淨；沒有 CodeGraph index，未建立索引。研究者新確認 Vicon data 起始即分析起點、十二個來源資料夾是不同受試者，並明確選擇歷史濾波／面積、試次等權平均、各任務重複量數 ANOVA／Bonferroni；新事實與範圍見 ANALYSIS_DECISION。
+先寫 IMPLEMENTATION_SPEC／dispersion_statistics/SPEC，再建立獨立 motion reader／20秒窗／filter→relative XY→ellipse／繪圖與統計入口。沒有執行歷史主程式；EMG／MVC不再作此支線的gate，既有同步與五項NOT_RUN不改。
+初版harness近零值atol=0及未關NPZ造成的 assertion／Windows鎖檔error留 IMPLEMENTATION_PRECHECK；按既定容差與context manager修正，不算科學缺陷或mutation kill。
+初版真實preflight的Vicon欄名不認是reader缺少固定候選 vicon2cortex 映射，不是已證明缺標記；原封存保持，label_mapping_01 保存原runner／tests及增量M0／mutation／trace。新preflight明示引用舊seal，不改數學或調參貼舊值。
+新回歸及mutation數字由SUMMARY／CHECKS／label_mapping_01/REGRESSION產生；errors與assertion／退出碼分欄，扣M0 reds，crash不算kill。舊計算單元／CHECKS／trace不改。
+兩任務×兩系統四個來源規則選出的代表試次，已完成來源、原索引、BA／SOS與scalar covariance area獨立核對後才啟動全批。真實逐筆來源、輸出、圖及統計只在研究目錄 dispersion 階段。
+候選程式runtime仍未知；20秒／新確認Vicon起點不等於候選舊窗，5.99 reported area與2.45圖半徑的幾何面積分列。歷史r不當正確軸比檢定。不同儀器原XY物理可比性與統計方法適用性仍屬明列限制，沒有代填KB judge。
+所有舊成功／INCOMPLETE與先前source drift範圍保留；本支線通過不宣稱完整Asymmetry所有指標重現。驗收通過後只commit、不push；新source／artifact與index／commit bytes另核對。
+
+最終交付為研究根目錄 `6.Reproducibility/dispersion_results_20261201_01/RESULTS.html` 與 run／independent／invalid_markers。LargeFlick 完整十二人集合已完成歷史定義統計，Decimal個體條件彙整、statsmodels raw ANOVA、SciPy與歷史PG配對核對通過；SmallFlick 有必要試次的20秒窗含原始標記無效／缺失，完整集合統計保持阻擋。
+研究者回覆沒有核可的缺失／最低有效試次規則或完整重建來源，因此未剔除或補值，也未提供SmallFlick完整集合p值。已成功試次與失敗來源／原索引／validity證據全保留；四個代表試次與全批的metric及每步NPZ arrays一致。
+原 `dispersion_execution_20261201_01` 父階段因完整工作皆須成功的獨立核對assertion而保留INCOMPLETE，其single／batch子封存保持。新results階段引用prior batch seal、逐bytes核對原父階段未變，分開核對成功試次與保留失敗工作，交付部分結果而非把INCOMPLETE改成功。
+新回歸117項、既有跳過1項；獨立checks5項，原13類與reader增量2類mutation均由assertion揭露且無新errors，數字見SUMMARY／兩份CHECKS。科學與源頭限制保留，不把數值重現當整體方法judge或完整兩任務通過。

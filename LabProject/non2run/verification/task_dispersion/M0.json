@@ -1,0 +1,78 @@
+{
+  "repo": {
+    "run": 8,
+    "assertions": [],
+    "errors": [],
+    "skipped": 0,
+    "measurements": {
+      "test_task_dispersion.DispersionStatisticsTests.test_anova_hand_answer_and_independent_statsmodels": {},
+      "test_task_dispersion.DispersionStatisticsTests.test_equal_trial_means_subject_pairing_and_complete_set": {},
+      "test_task_dispersion.DispersionStatisticsTests.test_paired_t_ci_and_explicit_family": {},
+      "test_task_dispersion.TaskDispersionTests.test_exact_twenty_seconds_and_no_clipping": {},
+      "test_task_dispersion.TaskDispersionTests.test_filter_relative_signal_and_rerun_consistency": {},
+      "test_task_dispersion.TaskDispersionTests.test_geometry_known_axes_area_and_translation": {},
+      "test_task_dispersion.TaskDispersionTests.test_invalid_residual_is_not_zero_filled_or_dropped": {},
+      "test_task_dispersion.TaskDispersionTests.test_reader_and_batch_agree_and_invalid_expected_trials_block_statistics": {}
+    },
+    "exit_code": 0
+  },
+  "checks": {
+    "run": 5,
+    "assertions": [],
+    "errors": [],
+    "skipped": 0,
+    "measurements": {
+      "new_task_dispersion.Checks.test_covariance_and_geometry_hand_answer": {
+        "eigenvalues": [
+          2.6666666666666665,
+          0.6666666666666666
+        ],
+        "area": 25.143213204230314,
+        "ratio": 2.0
+      },
+      "new_task_dispersion.Checks.test_exact_raw_indices": {
+        "raw_indices": [
+          2,
+          202
+        ],
+        "n": 200
+      },
+      "new_task_dispersion.Checks.test_filter_ba_oracle_and_subtraction": {
+        "max_ba_error": 1.7763568394002505e-15,
+        "reported_area": 18.91185867932975,
+        "geometry_area": 18.951324160713995
+      },
+      "new_dispersion_statistics.Checks.test_anova_ss_f_and_df": {
+        "SS": 35.1875,
+        "F": 5.686868686868687,
+        "p": 0.018304420994724093,
+        "df1": 3,
+        "df2": 9
+      },
+      "new_dispersion_statistics.Checks.test_every_pair_preserves_pairing_family_and_ci": {
+        "A": "I",
+        "B": "B",
+        "n": 4,
+        "df": 3,
+        "mean_difference": 2.5,
+        "t": 3.872983346207417,
+        "p_unc": 0.030466291662170977,
+        "p_bonf": 0.18279774997302586,
+        "family_size": 6,
+        "marginal_ci": [
+          0.4457397432394794,
+          4.554260256760521
+        ],
+        "simultaneous_ci": [
+          -1.5224440155859975,
+          6.5224440155859975
+        ],
+        "confidence": 0.95,
+        "paired_dz": 1.9364916731037085,
+        "paired_dz_ci": null,
+        "effect_definition": "paired dz diagnostic; historical pairwise default hedges is separately retained"
+      }
+    },
+    "exit_code": 0
+  }
+}

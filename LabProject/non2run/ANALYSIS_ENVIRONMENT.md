@@ -242,3 +242,14 @@ synthetic_01 保留初次成功；synthetic_02 明示引用 _01 seal，保存新
 舊 evidence seals 保留；此次文件更新由 task_dispersion/DOCUMENT_CHECKS.json 記錄相對 6388cef 的文件 hash 及舊科學證據未變，不重跑舊產生器。正式動作支線需自己的驗收，不要求不相關的 EMG／MVC 輸入。
 
 研究者其後確認 LargeFlick／SmallFlick 都採任務起點後 20 秒；WINDOW_DECISION.md 記錄適用範圍，DOCUMENT_CHECKS_WINDOW.json 記錄本次文件差異。環境與計算工具未改，不重跑舊證據產生器，也沒有執行真實分析。
+
+## task_dispersion 歷史定義實作
+
+沿用鎖定 .venv-analysis；Pingouin 0.5.5、ezc3d 1.7.0 的實際 signature 與環境保存於各研究階段 software.json；沒有安裝／更新依賴。
+原資源 detector 缺 psutil，依禁止安裝規則改用 Windows GlobalMemoryStatusEx／stdlib 記 RESOURCES；採逐試次 C3D 讀取，只保留小型 geometry 作overview，不需GPU。
+入口 tools/task_dispersion_run.py preflight|run 需要 --data-root、--manifest、--output；重試可 --prior-stage 與固定 --prior-seal-sha256。新目錄必須不存在；真實參數、操作、來源與結果只在研究目錄。
+verification/task_dispersion/execute_study.py 只在新增 M0／mutation 通過後，先做兩任務×兩系統完整代表試次，獨立核對通過才全批；來源改動／方法不一致／缺件不靜默忽略。
+舊科學單元不變；新 unit CHECKS／trace／impact 及 label_mapping_01 增量證據分開，初版runner／tests bytes 留baseline。不要重跑已封存產生器。
+新增科學 trace／資料型態驗證只用虛構資料。真實圖片、NPZ、指標、每人條件表與統計報告均留研究根目錄，repo只記一般交接與非識別驗收狀態。
+
+實際交付入口為 task_dispersion/partial_results.py：在原execution父階段因必要試次失敗而保留INCOMPLETE後，只讀其已封存batch子輸出，獨立核對成功試次，保留失敗集合並另封存results報告。它不重新選樣／補值或追加舊檔；LargeFlick完整統計與SmallFlick阻擋狀態分開。新implementation_guards驗證原CHECKS對baseline副本、增量sources與新舊封存，再驗index／commit bytes。

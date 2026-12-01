@@ -38,3 +38,5 @@ origin/main 仍 a5cb69a；既有三份相關概念 judge=null，aggregation-leve
 | comparison-tolerance-provenance | 相同指標／單位／窗的可比性及數值／顯示精度容差依據 | 舊結果正式 pairs 與 numerical comparison | 認證 workbook／sheet／cell、計算精度規格；不能從舊差值回推 | 未建立／未取得 |
 
 整合已知答案與合成 impact 只證明工程／算術；不代寫研究者的定義、理解或方法核可。
+
+task_dispersion 實作：使用者已明確選歷史定義重現並提供Vicon起點與十二資料夾各為不同人的來源事實；不將此記成ellipse／filter／repeated-measures概念judge通過。真實數值與方法限制留研究目錄，KB queue仍不擴寫其他專案。

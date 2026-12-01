@@ -1,0 +1,13 @@
+{
+  "repo_tests": 117,
+  "repo_skipped": 1,
+  "assertions": 0,
+  "errors": 0,
+  "new_tests": 8,
+  "independent_checks": 5,
+  "original_mutants": 13,
+  "incremental_mutants": 2,
+  "all_discriminated": true,
+  "method_judge": "PROVISIONAL",
+  "real_results_location": "Research root only; no real metrics or statistics copied here."
+}

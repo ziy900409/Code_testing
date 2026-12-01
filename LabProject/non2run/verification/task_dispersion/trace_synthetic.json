@@ -1,0 +1,440 @@
+{
+ "targets": [
+  "task_dispersion:marker_window",
+  "task_dispersion:ellipse_geometry"
+ ],
+ "inputs": "C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\verification\\task_dispersion\\inputs.py",
+ "cases": [
+  {
+   "name": "invented_recording_window",
+   "steps": [
+    {
+     "func": "marker_window",
+     "file": "../../tools/task_dispersion.py",
+     "line": 10,
+     "source": "def marker_window(points, residuals, fs, start_1based, seconds):",
+     "changes": {
+      "points": {
+       "type": "ndarray",
+       "shape": [
+        250,
+        2,
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 0.0,
+       "max": 0.0
+      },
+      "residuals": {
+       "type": "ndarray",
+       "shape": [
+        250,
+        2
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 0.0,
+       "max": 0.0
+      },
+      "fs": 10,
+      "start_1based": 3,
+      "seconds": 20
+     }
+    },
+    {
+     "func": "marker_window",
+     "file": "../../tools/task_dispersion.py",
+     "line": 16,
+     "source": "start = integer(start_1based) - 1",
+     "changes": {
+      "start": 2
+     }
+    },
+    {
+     "func": "marker_window",
+     "file": "../../tools/task_dispersion.py",
+     "line": 17,
+     "source": "axis = SampleAxis(fs, len(points))",
+     "changes": {
+      "axis": {
+       "type": "SampleAxis",
+       "repr": "SampleAxis(rate=10, count=250, first=0, t0=0.0)"
+      }
+     }
+    },
+    {
+     "func": "marker_window",
+     "file": "../../tools/task_dispersion.py",
+     "line": 18,
+     "source": "lo, hi = interval(axis, start / fs, start / fs + seconds)",
+     "changes": {
+      "lo": 2,
+      "hi": 202
+     }
+    },
+    {
+     "func": "marker_window",
+     "file": "../../tools/task_dispersion.py",
+     "line": 19,
+     "source": "raw, residual = points[lo:hi].copy(), residuals[lo:hi].copy()",
+     "changes": {
+      "raw": {
+       "type": "ndarray",
+       "shape": [
+        200,
+        2,
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 0.0,
+       "max": 0.0
+      },
+      "residual": {
+       "type": "ndarray",
+       "shape": [
+        200,
+        2
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 0.0,
+       "max": 0.0
+      }
+     }
+    },
+    {
+     "func": "marker_window",
+     "file": "../../tools/task_dispersion.py",
+     "line": 22,
+     "source": "return",
+     "changes": {
+      "<return>": {
+       "raw": {
+        "type": "ndarray",
+        "shape": [
+         200,
+         2,
+         3
+        ],
+        "dtype": "float64",
+        "nan": 0,
+        "min": 0.0,
+        "max": 0.0
+       },
+       "residuals": {
+        "type": "ndarray",
+        "shape": [
+         200,
+         2
+        ],
+        "dtype": "float64",
+        "nan": 0,
+        "min": 0.0,
+        "max": 0.0
+       },
+       "raw_indices": [
+        2,
+        202
+       ],
+       "times": {
+        "type": "ndarray",
+        "shape": [
+         200
+        ],
+        "dtype": "float64",
+        "nan": 0,
+        "min": 0.2,
+        "max": 20.1
+       },
+       "fs": 10.0,
+       "seconds": 20
+      }
+     }
+    }
+   ]
+  },
+  {
+   "name": "invented_geometry",
+   "steps": [
+    {
+     "func": "ellipse_geometry",
+     "file": "../../tools/task_dispersion.py",
+     "line": 26,
+     "source": "def ellipse_geometry(xy, radius_factor):",
+     "changes": {
+      "xy": [
+       [
+        2,
+        0
+       ],
+       [
+        -2,
+        0
+       ],
+       [
+        0,
+        1
+       ],
+       [
+        0,
+        -1
+       ]
+      ],
+      "radius_factor": 2.45
+     }
+    },
+    {
+     "func": "ellipse_geometry",
+     "file": "../../tools/task_dispersion.py",
+     "line": 27,
+     "source": "xy = np.asarray(xy, dtype=float)",
+     "changes": {
+      "xy": {
+       "type": "ndarray",
+       "shape": [
+        4,
+        2
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": -2.0,
+       "max": 2.0
+      }
+     }
+    },
+    {
+     "func": "ellipse_geometry",
+     "file": "../../tools/task_dispersion.py",
+     "line": 32,
+     "source": "center = np.mean(xy, axis=0)",
+     "changes": {
+      "center": {
+       "type": "ndarray",
+       "shape": [
+        2
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 0.0,
+       "max": 0.0,
+       "values": [
+        0.0,
+        0.0
+       ]
+      }
+     }
+    },
+    {
+     "func": "ellipse_geometry",
+     "file": "../../tools/task_dispersion.py",
+     "line": 33,
+     "source": "covariance = np.cov(xy, rowvar=False, ddof=1)",
+     "changes": {
+      "covariance": {
+       "type": "ndarray",
+       "shape": [
+        2,
+        2
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 0.0,
+       "max": 2.6666666666666665,
+       "values": [
+        [
+         2.6666666666666665,
+         0.0
+        ],
+        [
+         0.0,
+         0.6666666666666666
+        ]
+       ]
+      }
+     }
+    },
+    {
+     "func": "ellipse_geometry",
+     "file": "../../tools/task_dispersion.py",
+     "line": 34,
+     "source": "eigenvalues, eigenvectors = np.linalg.eigh(covariance)",
+     "changes": {
+      "eigenvalues": {
+       "type": "ndarray",
+       "shape": [
+        2
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 0.6666666666666666,
+       "max": 2.6666666666666665,
+       "values": [
+        0.6666666666666666,
+        2.6666666666666665
+       ]
+      },
+      "eigenvectors": {
+       "type": "ndarray",
+       "shape": [
+        2,
+        2
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 0.0,
+       "max": 1.0,
+       "values": [
+        [
+         0.0,
+         1.0
+        ],
+        [
+         1.0,
+         0.0
+        ]
+       ]
+      }
+     }
+    },
+    {
+     "func": "ellipse_geometry",
+     "file": "../../tools/task_dispersion.py",
+     "line": 35,
+     "source": "order = np.argsort(eigenvalues)[::-1]",
+     "changes": {
+      "order": {
+       "type": "ndarray",
+       "shape": [
+        2
+       ],
+       "dtype": "int64",
+       "nan": 0,
+       "min": 0.0,
+       "max": 1.0,
+       "values": [
+        1,
+        0
+       ]
+      }
+     }
+    },
+    {
+     "func": "ellipse_geometry",
+     "file": "../../tools/task_dispersion.py",
+     "line": 36,
+     "source": "eigenvalues, eigenvectors = eigenvalues[order], eigenvectors[:, order]",
+     "changes": {
+      "eigenvalues": {
+       "type": "ndarray",
+       "shape": [
+        2
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 0.6666666666666666,
+       "max": 2.6666666666666665,
+       "values": [
+        2.6666666666666665,
+        0.6666666666666666
+       ]
+      },
+      "eigenvectors": {
+       "type": "ndarray",
+       "shape": [
+        2,
+        2
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 0.0,
+       "max": 1.0,
+       "values": [
+        [
+         1.0,
+         0.0
+        ],
+        [
+         0.0,
+         1.0
+        ]
+       ]
+      }
+     }
+    },
+    {
+     "func": "ellipse_geometry",
+     "file": "../../tools/task_dispersion.py",
+     "line": 39,
+     "source": "semiaxes = radius_factor * np.sqrt(eigenvalues)",
+     "changes": {
+      "semiaxes": {
+       "type": "ndarray",
+       "shape": [
+        2
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 2.000416623272929,
+       "max": 4.000833246545858,
+       "values": [
+        4.000833246545858,
+        2.000416623272929
+       ]
+      }
+     }
+    },
+    {
+     "func": "ellipse_geometry",
+     "file": "../../tools/task_dispersion.py",
+     "line": 40,
+     "source": "theta = np.linspace(0, 2 * np.pi, 361)",
+     "changes": {
+      "theta": {
+       "type": "ndarray",
+       "shape": [
+        361
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 0.0,
+       "max": 6.283185307179586
+      }
+     }
+    },
+    {
+     "func": "ellipse_geometry",
+     "file": "../../tools/task_dispersion.py",
+     "line": 41,
+     "source": "vertices = center + np.column_stack((semiaxes[0] * np.cos(theta), semiaxes[1] * np.sin(theta))) @ eigenvectors.T",
+     "changes": {
+      "vertices": {
+       "type": "ndarray",
+       "shape": [
+        361,
+        2
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": -4.000833246545858,
+       "max": 4.000833246545858
+      }
+     }
+    },
+    {
+     "func": "ellipse_geometry",
+     "file": "../../tools/task_dispersion.py",
+     "line": 42,
+     "source": "return",
+     "changes": {
+      "<return>": {
+       "type": "dict",
+       "repr": "{'center': array([0., 0.]), 'covariance': array([[2.66666667, 0.        ],\n       [0.        , 0.66666667]]), 'eigenvalues': array([2.66666667, 0.66666667]), 'eigenvectors': array([[1., 0.],\n      ..."
+      }
+     }
+    }
+   ]
+  }
+ ]
+}

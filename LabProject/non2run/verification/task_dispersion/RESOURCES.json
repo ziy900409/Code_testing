@@ -1,0 +1,9 @@
+{
+  "cpu_logical": 28,
+  "platform": "Windows-11-10.0.26200-SP0",
+  "memory_total_bytes": 34049155072,
+  "memory_available_bytes": 6458863616,
+  "disk_free_bytes": 690918703104,
+  "strategy": "Sequential C3D reads, per-trial arrays released; only small geometry retained. No GPU or new dependency required.",
+  "precheck": "Skill detector requires absent psutil; installation prohibited. Used native Windows memory API and Python stdlib."
+}

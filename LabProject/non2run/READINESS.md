@@ -32,3 +32,13 @@ PASS_SYNTHETIC 是實作證據；充分檔案證據與研究者方法核可各�
 這條動作標記支線不依賴 EMG／MVC／EMG 重取樣／峰窗；自身來源、任務標籤、正式窗、動作前處理／單位／平面、指標與納入方法仍需確認。完整研究 readiness 與既有封存判定不變。
 
 後續研究者已確認任務 LargeFlick／SmallFlick，兩者均從正式任務起點取 20 秒；最新範圍依 task_dispersion/TASK_SCOPE.md 與 WINDOW_DECISION.md。窗長已確認，逐來源正式起點及其他方法仍須驗證；此局部決策不提升完整研究 readiness。
+
+## 歷史定義實作的新增來源事實與授權
+
+研究者確認 Vicon data 第一個樣本就是分析起點，十二個來源資料夾分別為不同受試者；這條支線可依原 canonical_id 作十二位個體，不合併跨儀器別名。Cortex 仍用唯一分期 start-1。
+研究者明確選擇原濾波／橢圓面積、個體條件內試次等權平均、各任務重複量數 ANOVA 與 Bonferroni；詳 task_dispersion/ANALYSIS_DECISION.md。這是允許附限制重現數值的明確範圍選擇，不代填 KB judge。
+新增實作為 tools/task_dispersion、task_dispersion_run、dispersion_plotting、dispersion_statistics；支線沒有 EMG／MVC gate。四個代表試次通過 source／BA濾波／scalar covariance area 獨立核對後才全批。
+第一輪 Vicon reader 沒有套固定候選的 MOS2／RMD1 mapping，原因與舊封存保留；增量 label_mapping_01 只補精確白名單，沒有改訊號或為舊結果調參。
+完整研究的其他計算、硬體／EMG 時鐘與五項 NOT_RUN 仍保持既有狀態。此分散支線的真實逐筆狀態、實際納入、統計與圖表只在研究目錄新 dispersion 階段。
+
+分散支線的結果現行交付為 dispersion_results_20261201_01：LargeFlick 完整十二人統計獨立核對通過；SmallFlick 有必要試次含無效／缺失標記。研究者無既定處理規格，因此其完整集合推論未執行，不自行剔除或補值。這個部分交付不改判完整研究 readiness。

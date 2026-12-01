@@ -1,0 +1,7 @@
+{
+  "assumptions": "Invented complete matrix; family12 is an alternative, not the selected per-task protocol.",
+  "family6_p": 0.18279774997302586,
+  "family12_p": 0.3655954999460517,
+  "difference_mean": 2.5,
+  "method_judge": "PROVISIONAL"
+}

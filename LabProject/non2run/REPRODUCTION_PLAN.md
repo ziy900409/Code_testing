@@ -110,3 +110,9 @@ manifest 的研究對象與來源身分分層，預期 trial 表明示 provision
 先確認實際任務與正式任務起訖，再建立只依賴動作標記的指標／繪圖入口；EMG／MVC 未決不作這條支線的先決條件。面積／軸比的主要次要地位、彙整與檢定仍是待判提案，不由本次範圍選擇自動核可。
 
 後續任務與窗長已明確：LargeFlick、SmallFlick 各以正式任務起點後 20 秒比較 I／B／HS／DA，沿用半開窗。最新增量決策見 task_dispersion/WINDOW_DECISION.md；逐試次正式起點、其他方法與驗收仍需具備，不能沿用歷史固定 1 秒起點或任意裁短。
+
+研究者後續已提供 Vicon data 首樣本為起點及十二資料夾各為不同人的來源事實，並明確選擇歷史定義的濾波／面積、試次等權平均與各任務 rm_anova／Bonferroni 比較。ANALYSIS_DECISION 記適用範圍與方法限制，不將其推成所有研究方法 judge 通過。
+實作先 IMPLEMENTATION_SPEC 與 dispersion_statistics/SPEC，再以合成／oracle／M0／mutation 驗收。preflight_01 缺 Vicon 原生 mapping 的初版封存保留，_02 明示引用 prior seal；四個來源規則選出的代表試次獨立核對後，才跑全部歷史來源集合。
+歷史 reported area 的5.99與圖半徑2.45保留分列；20秒與新確認的Vicon起點不同於部分候選舊窗，不能宣稱逐值完全等於舊Excel。不同任務的統計 family 範圍、球形性／殘差診斷與實際完整納入必須在研究報告中明示。
+
+現行部分交付保存於研究根目錄 dispersion_results_20261201_01，LargeFlick完整十二人統計／來源及實作oracles通過，SmallFlick完整集合因必要試次標記缺失而拒絕。研究者沒有既定缺失處理規格，維持原試次／個體集合，不以排除或補值換取完整結果。原execution父階段INCOMPLETE及全部子封存保留，新results明示引用prior seal。

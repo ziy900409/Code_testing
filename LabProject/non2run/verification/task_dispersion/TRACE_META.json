@@ -1,0 +1,14 @@
+{
+  "tool_sha256": "ff95c16e607d63132711eafcffe4f0924819fafa5afd5eda6b224ee5b06ded50",
+  "targets": [
+    "task_dispersion:marker_window",
+    "task_dispersion:ellipse_geometry"
+  ],
+  "vars": "lo,hi,eigenvalues,semiaxes",
+  "predict": "lo,hi,semiaxes",
+  "exit_codes": [
+    0,
+    0
+  ],
+  "real_inputs": false
+}

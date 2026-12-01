@@ -1,0 +1,14 @@
+{
+  "tool_sha256": "ff95c16e607d63132711eafcffe4f0924819fafa5afd5eda6b224ee5b06ded50",
+  "targets": [
+    "dispersion_statistics:condition_anova",
+    "dispersion_statistics:paired_comparisons"
+  ],
+  "vars": "sd,mean,differences",
+  "predict": "sd,mean",
+  "exit_codes": [
+    0,
+    0
+  ],
+  "real_inputs": false
+}

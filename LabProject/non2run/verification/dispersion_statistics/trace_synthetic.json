@@ -1,0 +1,1133 @@
+{
+ "targets": [
+  "dispersion_statistics:condition_anova",
+  "dispersion_statistics:paired_comparisons"
+ ],
+ "inputs": "C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\verification\\dispersion_statistics\\inputs.py",
+ "cases": [
+  {
+   "name": "invented_anova",
+   "steps": [
+    {
+     "func": "condition_anova",
+     "file": "../../tools/dispersion_statistics.py",
+     "line": 41,
+     "source": "def condition_anova(matrix, conditions, correction):",
+     "changes": {
+      "matrix": [
+       [
+        5,
+        4,
+        2,
+        1
+       ],
+       [
+        6,
+        4,
+        3,
+        2
+       ],
+       [
+        7,
+        4,
+        1,
+        6
+       ],
+       [
+        8,
+        4,
+        5,
+        3
+       ]
+      ],
+      "conditions": [
+       "I",
+       "B",
+       "HS",
+       "DA"
+      ],
+      "correction": "none"
+     }
+    },
+    {
+     "func": "condition_anova",
+     "file": "../../tools/dispersion_statistics.py",
+     "line": 42,
+     "source": "matrix = np.asarray(matrix, dtype=float)",
+     "changes": {
+      "matrix": {
+       "type": "ndarray",
+       "shape": [
+        4,
+        4
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 1.0,
+       "max": 8.0
+      }
+     }
+    },
+    {
+     "func": "condition_anova",
+     "file": "../../tools/dispersion_statistics.py",
+     "line": 47,
+     "source": "frame = pd.DataFrame(matrix, columns=conditions).assign(subject=np.arange(len(matrix)))",
+     "changes": {
+      "frame": {
+       "type": "DataFrame",
+       "repr": "     I    B   HS   DA  subject\n0  5.0  4.0  2.0  1.0        0\n1  6.0  4.0  3.0  2.0        1\n2  7.0  4.0  1.0  6.0        2\n3  8.0  4.0  5.0  3.0        3"
+      }
+     }
+    },
+    {
+     "func": "condition_anova",
+     "file": "../../tools/dispersion_statistics.py",
+     "line": 48,
+     "source": "frame = frame.melt(id_vars='subject', var_name='condition', value_name='value')",
+     "changes": {
+      "frame": {
+       "type": "DataFrame",
+       "repr": "    subject condition  value\n0         0         I    5.0\n1         1         I    6.0\n2         2         I    7.0\n3         3         I    8.0\n4         0         B    4.0\n5         1         B  ..."
+      }
+     }
+    },
+    {
+     "func": "condition_anova",
+     "file": "../../tools/dispersion_statistics.py",
+     "line": 49,
+     "source": "aov = pg.rm_anova(data=frame, dv='value', within='condition', subject='subject',",
+     "changes": {
+      "aov": {
+       "type": "DataFrame",
+       "repr": "      Source       SS  DF         MS         F     p-unc       ng2       eps\n0  condition  35.1875   3  11.729167  5.686869  0.018304  0.559086  0.457926\n1      Error  18.5625   9   2.062500       ..."
+      }
+     }
+    },
+    {
+     "func": "condition_anova",
+     "file": "../../tools/dispersion_statistics.py",
+     "line": 51,
+     "source": "effect, error = aov.iloc[0], aov.iloc[1]",
+     "changes": {
+      "effect": {
+       "type": "Series",
+       "repr": "Source    condition\nSS          35.1875\nDF                3\nMS        11.729167\nF          5.686869\np-unc      0.018304\nng2        0.559086\neps        0.457926\nName: 0, dtype: object"
+      },
+      "error": {
+       "type": "Series",
+       "repr": "Source      Error\nSS        18.5625\nDF              9\nMS         2.0625\nF             NaN\np-unc         NaN\nng2           NaN\neps           NaN\nName: 1, dtype: object"
+      }
+     }
+    },
+    {
+     "func": "condition_anova",
+     "file": "../../tools/dispersion_statistics.py",
+     "line": 55,
+     "source": "for k, v in row.items()} for row in aov.to_dict(orient='records')]",
+     "changes": {
+      "row": {
+       "type": "dict",
+       "repr": "{'Source': 'condition', 'SS': 35.1875, 'DF': 3, 'MS': 11.729166666666666, 'F': 5.686868686868687, 'p-unc': 0.018304420994724093, 'ng2': 0.5590863952333665, 'eps': 0.4579264589076297}"
+      }
+     }
+    },
+    {
+     "func": "condition_anova",
+     "file": "../../tools/dispersion_statistics.py",
+     "line": 55,
+     "source": "for k, v in row.items()} for row in aov.to_dict(orient='records')]",
+     "changes": {
+      "k": "Source",
+      "v": "condition"
+     }
+    },
+    {
+     "func": "condition_anova",
+     "file": "../../tools/dispersion_statistics.py",
+     "line": 55,
+     "source": "for k, v in row.items()} for row in aov.to_dict(orient='records')]",
+     "changes": {
+      "k": "SS",
+      "v": 35.1875
+     }
+    },
+    {
+     "func": "condition_anova",
+     "file": "../../tools/dispersion_statistics.py",
+     "line": 55,
+     "source": "for k, v in row.items()} for row in aov.to_dict(orient='records')]",
+     "changes": {
+      "k": "DF",
+      "v": 3
+     }
+    },
+    {
+     "func": "condition_anova",
+     "file": "../../tools/dispersion_statistics.py",
+     "line": 55,
+     "source": "for k, v in row.items()} for row in aov.to_dict(orient='records')]",
+     "changes": {
+      "k": "MS",
+      "v": 11.729166666666666
+     }
+    },
+    {
+     "func": "condition_anova",
+     "file": "../../tools/dispersion_statistics.py",
+     "line": 55,
+     "source": "for k, v in row.items()} for row in aov.to_dict(orient='records')]",
+     "changes": {
+      "k": "F",
+      "v": 5.686868686868687
+     }
+    },
+    {
+     "func": "condition_anova",
+     "file": "../../tools/dispersion_statistics.py",
+     "line": 55,
+     "source": "for k, v in row.items()} for row in aov.to_dict(orient='records')]",
+     "changes": {
+      "k": "p-unc",
+      "v": 0.018304420994724093
+     }
+    },
+    {
+     "func": "condition_anova",
+     "file": "../../tools/dispersion_statistics.py",
+     "line": 55,
+     "source": "for k, v in row.items()} for row in aov.to_dict(orient='records')]",
+     "changes": {
+      "k": "ng2",
+      "v": 0.5590863952333665
+     }
+    },
+    {
+     "func": "condition_anova",
+     "file": "../../tools/dispersion_statistics.py",
+     "line": 55,
+     "source": "for k, v in row.items()} for row in aov.to_dict(orient='records')]",
+     "changes": {
+      "k": "eps",
+      "v": 0.4579264589076297
+     }
+    },
+    {
+     "func": "condition_anova",
+     "file": "../../tools/dispersion_statistics.py",
+     "line": 55,
+     "source": "for k, v in row.items()} for row in aov.to_dict(orient='records')]",
+     "changes": {
+      "row": {
+       "type": "dict",
+       "repr": "{'Source': 'Error', 'SS': 18.5625, 'DF': 9, 'MS': 2.0625, 'F': nan, 'p-unc': nan, 'ng2': nan, 'eps': nan}"
+      }
+     }
+    },
+    {
+     "func": "condition_anova",
+     "file": "../../tools/dispersion_statistics.py",
+     "line": 55,
+     "source": "for k, v in row.items()} for row in aov.to_dict(orient='records')]",
+     "changes": {
+      "k": "Source",
+      "v": "Error"
+     }
+    },
+    {
+     "func": "condition_anova",
+     "file": "../../tools/dispersion_statistics.py",
+     "line": 55,
+     "source": "for k, v in row.items()} for row in aov.to_dict(orient='records')]",
+     "changes": {
+      "k": "SS",
+      "v": 18.5625
+     }
+    },
+    {
+     "func": "condition_anova",
+     "file": "../../tools/dispersion_statistics.py",
+     "line": 55,
+     "source": "for k, v in row.items()} for row in aov.to_dict(orient='records')]",
+     "changes": {
+      "k": "DF",
+      "v": 9
+     }
+    },
+    {
+     "func": "condition_anova",
+     "file": "../../tools/dispersion_statistics.py",
+     "line": 55,
+     "source": "for k, v in row.items()} for row in aov.to_dict(orient='records')]",
+     "changes": {
+      "k": "MS",
+      "v": 2.0625
+     }
+    },
+    {
+     "func": "condition_anova",
+     "file": "../../tools/dispersion_statistics.py",
+     "line": 55,
+     "source": "for k, v in row.items()} for row in aov.to_dict(orient='records')]",
+     "changes": {
+      "k": "F",
+      "v": NaN
+     }
+    },
+    {
+     "func": "condition_anova",
+     "file": "../../tools/dispersion_statistics.py",
+     "line": 55,
+     "source": "for k, v in row.items()} for row in aov.to_dict(orient='records')]",
+     "changes": {
+      "k": "p-unc"
+     }
+    },
+    {
+     "func": "condition_anova",
+     "file": "../../tools/dispersion_statistics.py",
+     "line": 55,
+     "source": "for k, v in row.items()} for row in aov.to_dict(orient='records')]",
+     "changes": {
+      "k": "ng2"
+     }
+    },
+    {
+     "func": "condition_anova",
+     "file": "../../tools/dispersion_statistics.py",
+     "line": 55,
+     "source": "for k, v in row.items()} for row in aov.to_dict(orient='records')]",
+     "changes": {
+      "k": "eps"
+     }
+    },
+    {
+     "func": "condition_anova",
+     "file": "../../tools/dispersion_statistics.py",
+     "line": 54,
+     "source": "rows = [{str(k): (None if pd.isna(v) else v.item() if isinstance(v, np.generic) else v)",
+     "changes": {
+      "rows": [
+       {
+        "type": "dict",
+        "repr": "{'Source': 'condition', 'SS': 35.1875, 'DF': 3, 'MS': 11.729166666666666, 'F': 5.686868686868687, 'p-unc': 0.018304420994724093, 'ng2': 0.5590863952333665, 'eps': 0.4579264589076297}"
+       },
+       {
+        "type": "dict",
+        "repr": "{'Source': 'Error', 'SS': 18.5625, 'DF': 9, 'MS': 2.0625, 'F': None, 'p-unc': None, 'ng2': None, 'eps': None}"
+       }
+      ]
+     }
+    },
+    {
+     "func": "condition_anova",
+     "file": "../../tools/dispersion_statistics.py",
+     "line": 56,
+     "source": "return",
+     "changes": {
+      "<return>": {
+       "n_subjects": 4,
+       "conditions": [
+        "I",
+        "B",
+        "HS",
+        "DA"
+       ],
+       "correction": "none",
+       "effect_size": "ng2",
+       "table": [
+        {
+         "type": "dict",
+         "repr": "{'Source': 'condition', 'SS': 35.1875, 'DF': 3, 'MS': 11.729166666666666, 'F': 5.686868686868687, 'p-unc': 0.018304420994724093, 'ng2': 0.5590863952333665, 'eps': 0.4579264589076297}"
+        },
+        {
+         "type": "dict",
+         "repr": "{'Source': 'Error', 'SS': 18.5625, 'DF': 9, 'MS': 2.0625, 'F': None, 'p-unc': None, 'ng2': None, 'eps': None}"
+        }
+       ],
+       "selected_p": "p-unc"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "name": "invented_paired_comparisons",
+   "steps": [
+    {
+     "func": "paired_comparisons",
+     "file": "../../tools/dispersion_statistics.py",
+     "line": 60,
+     "source": "def paired_comparisons(matrix, conditions, confidence, adjustment, family_size):",
+     "changes": {
+      "matrix": [
+       [
+        5,
+        4,
+        2,
+        1
+       ],
+       [
+        6,
+        4,
+        3,
+        2
+       ],
+       [
+        7,
+        4,
+        1,
+        6
+       ],
+       [
+        8,
+        4,
+        5,
+        3
+       ]
+      ],
+      "conditions": [
+       "I",
+       "B",
+       "HS",
+       "DA"
+      ],
+      "confidence": 0.95,
+      "adjustment": "bonferroni",
+      "family_size": 6
+     }
+    },
+    {
+     "func": "paired_comparisons",
+     "file": "../../tools/dispersion_statistics.py",
+     "line": 61,
+     "source": "matrix = np.asarray(matrix, dtype=float)",
+     "changes": {
+      "matrix": {
+       "type": "ndarray",
+       "shape": [
+        4,
+        4
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 1.0,
+       "max": 8.0
+      }
+     }
+    },
+    {
+     "func": "paired_comparisons",
+     "file": "../../tools/dispersion_statistics.py",
+     "line": 66,
+     "source": "records = []",
+     "changes": {
+      "records": []
+     }
+    },
+    {
+     "func": "paired_comparisons",
+     "file": "../../tools/dispersion_statistics.py",
+     "line": 67,
+     "source": "for a, b in combinations(range(4), 2):",
+     "changes": {
+      "a": 0,
+      "b": 1
+     }
+    },
+    {
+     "func": "paired_comparisons",
+     "file": "../../tools/dispersion_statistics.py",
+     "line": 68,
+     "source": "differences = matrix[:, a] - matrix[:, b]",
+     "changes": {
+      "differences": {
+       "type": "ndarray",
+       "shape": [
+        4
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 1.0,
+       "max": 4.0,
+       "values": [
+        1.0,
+        2.0,
+        3.0,
+        4.0
+       ]
+      }
+     }
+    },
+    {
+     "func": "paired_comparisons",
+     "file": "../../tools/dispersion_statistics.py",
+     "line": 69,
+     "source": "sd = float(np.std(differences, ddof=1))",
+     "changes": {
+      "sd": 1.2909944487358056
+     }
+    },
+    {
+     "func": "paired_comparisons",
+     "file": "../../tools/dispersion_statistics.py",
+     "line": 72,
+     "source": "result = stats.ttest_rel(matrix[:, a], matrix[:, b], alternative='two-sided')",
+     "changes": {
+      "result": [
+       3.872983346207417,
+       0.030466291662170977
+      ]
+     }
+    },
+    {
+     "func": "paired_comparisons",
+     "file": "../../tools/dispersion_statistics.py",
+     "line": 73,
+     "source": "ci = result.confidence_interval(confidence_level=confidence)",
+     "changes": {
+      "ci": [
+       0.4457397432394794,
+       4.554260256760521
+      ]
+     }
+    },
+    {
+     "func": "paired_comparisons",
+     "file": "../../tools/dispersion_statistics.py",
+     "line": 74,
+     "source": "simultaneous = result.confidence_interval(confidence_level=1 - (1 - confidence) / family_size)",
+     "changes": {
+      "simultaneous": [
+       -1.5224440155859975,
+       6.5224440155859975
+      ]
+     }
+    },
+    {
+     "func": "paired_comparisons",
+     "file": "../../tools/dispersion_statistics.py",
+     "line": 75,
+     "source": "mean = float(np.mean(differences))",
+     "changes": {
+      "mean": 2.5
+     }
+    },
+    {
+     "func": "paired_comparisons",
+     "file": "../../tools/dispersion_statistics.py",
+     "line": 76,
+     "source": "records.append(dict(A=conditions[a], B=conditions[b], n=len(matrix), df=int(result.df),",
+     "changes": {
+      "records": [
+       {
+        "type": "dict",
+        "repr": "{'A': 'I', 'B': 'B', 'n': 4, 'df': 3, 'mean_difference': 2.5, 't': 3.872983346207417, 'p_unc': 0.030466291662170977, 'p_bonf': 0.18279774997302586, 'family_size': 6, 'marginal_ci': [0.4457397432394..."
+       }
+      ]
+     }
+    },
+    {
+     "func": "paired_comparisons",
+     "file": "../../tools/dispersion_statistics.py",
+     "line": 67,
+     "source": "for a, b in combinations(range(4), 2):",
+     "changes": {
+      "b": 2
+     }
+    },
+    {
+     "func": "paired_comparisons",
+     "file": "../../tools/dispersion_statistics.py",
+     "line": 68,
+     "source": "differences = matrix[:, a] - matrix[:, b]",
+     "changes": {
+      "differences": {
+       "type": "ndarray",
+       "shape": [
+        4
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 3.0,
+       "max": 6.0,
+       "values": [
+        3.0,
+        3.0,
+        6.0,
+        3.0
+       ]
+      }
+     }
+    },
+    {
+     "func": "paired_comparisons",
+     "file": "../../tools/dispersion_statistics.py",
+     "line": 69,
+     "source": "sd = float(np.std(differences, ddof=1))",
+     "changes": {
+      "sd": 1.5
+     }
+    },
+    {
+     "func": "paired_comparisons",
+     "file": "../../tools/dispersion_statistics.py",
+     "line": 72,
+     "source": "result = stats.ttest_rel(matrix[:, a], matrix[:, b], alternative='two-sided')",
+     "changes": {
+      "result": [
+       5.0,
+       0.015392438073302294
+      ]
+     }
+    },
+    {
+     "func": "paired_comparisons",
+     "file": "../../tools/dispersion_statistics.py",
+     "line": 73,
+     "source": "ci = result.confidence_interval(confidence_level=confidence)",
+     "changes": {
+      "ci": [
+       1.3631652710372193,
+       6.13683472896278
+      ]
+     }
+    },
+    {
+     "func": "paired_comparisons",
+     "file": "../../tools/dispersion_statistics.py",
+     "line": 74,
+     "source": "simultaneous = result.confidence_interval(confidence_level=1 - (1 - confidence) / family_size)",
+     "changes": {
+      "simultaneous": [
+       -0.9236576050248768,
+       8.423657605024877
+      ]
+     }
+    },
+    {
+     "func": "paired_comparisons",
+     "file": "../../tools/dispersion_statistics.py",
+     "line": 75,
+     "source": "mean = float(np.mean(differences))",
+     "changes": {
+      "mean": 3.75
+     }
+    },
+    {
+     "func": "paired_comparisons",
+     "file": "../../tools/dispersion_statistics.py",
+     "line": 76,
+     "source": "records.append(dict(A=conditions[a], B=conditions[b], n=len(matrix), df=int(result.df),",
+     "changes": {
+      "records": [
+       {
+        "type": "dict",
+        "repr": "{'A': 'I', 'B': 'B', 'n': 4, 'df': 3, 'mean_difference': 2.5, 't': 3.872983346207417, 'p_unc': 0.030466291662170977, 'p_bonf': 0.18279774997302586, 'family_size': 6, 'marginal_ci': [0.4457397432394..."
+       },
+       {
+        "type": "dict",
+        "repr": "{'A': 'I', 'B': 'HS', 'n': 4, 'df': 3, 'mean_difference': 3.75, 't': 5.0, 'p_unc': 0.015392438073302294, 'p_bonf': 0.09235462843981376, 'family_size': 6, 'marginal_ci': [1.3631652710372193, 6.13683..."
+       }
+      ]
+     }
+    },
+    {
+     "func": "paired_comparisons",
+     "file": "../../tools/dispersion_statistics.py",
+     "line": 67,
+     "source": "for a, b in combinations(range(4), 2):",
+     "changes": {
+      "b": 3
+     }
+    },
+    {
+     "func": "paired_comparisons",
+     "file": "../../tools/dispersion_statistics.py",
+     "line": 68,
+     "source": "differences = matrix[:, a] - matrix[:, b]",
+     "changes": {
+      "differences": {
+       "type": "ndarray",
+       "shape": [
+        4
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 1.0,
+       "max": 5.0,
+       "values": [
+        4.0,
+        4.0,
+        1.0,
+        5.0
+       ]
+      }
+     }
+    },
+    {
+     "func": "paired_comparisons",
+     "file": "../../tools/dispersion_statistics.py",
+     "line": 69,
+     "source": "sd = float(np.std(differences, ddof=1))",
+     "changes": {
+      "sd": 1.7320508075688772
+     }
+    },
+    {
+     "func": "paired_comparisons",
+     "file": "../../tools/dispersion_statistics.py",
+     "line": 72,
+     "source": "result = stats.ttest_rel(matrix[:, a], matrix[:, b], alternative='two-sided')",
+     "changes": {
+      "result": [
+       4.041451884327381,
+       0.027261854409361318
+      ]
+     }
+    },
+    {
+     "func": "paired_comparisons",
+     "file": "../../tools/dispersion_statistics.py",
+     "line": 73,
+     "source": "ci = result.confidence_interval(confidence_level=confidence)",
+     "changes": {
+      "ci": [
+       0.7439206534443823,
+       6.256079346555618
+      ]
+     }
+    },
+    {
+     "func": "paired_comparisons",
+     "file": "../../tools/dispersion_statistics.py",
+     "line": 74,
+     "source": "simultaneous = result.confidence_interval(confidence_level=1 - (1 - confidence) / family_size)",
+     "changes": {
+      "simultaneous": [
+       -1.896674952722508,
+       8.896674952722508
+      ]
+     }
+    },
+    {
+     "func": "paired_comparisons",
+     "file": "../../tools/dispersion_statistics.py",
+     "line": 75,
+     "source": "mean = float(np.mean(differences))",
+     "changes": {
+      "mean": 3.5
+     }
+    },
+    {
+     "func": "paired_comparisons",
+     "file": "../../tools/dispersion_statistics.py",
+     "line": 76,
+     "source": "records.append(dict(A=conditions[a], B=conditions[b], n=len(matrix), df=int(result.df),",
+     "changes": {
+      "records": [
+       {
+        "type": "dict",
+        "repr": "{'A': 'I', 'B': 'B', 'n': 4, 'df': 3, 'mean_difference': 2.5, 't': 3.872983346207417, 'p_unc': 0.030466291662170977, 'p_bonf': 0.18279774997302586, 'family_size': 6, 'marginal_ci': [0.4457397432394..."
+       },
+       {
+        "type": "dict",
+        "repr": "{'A': 'I', 'B': 'HS', 'n': 4, 'df': 3, 'mean_difference': 3.75, 't': 5.0, 'p_unc': 0.015392438073302294, 'p_bonf': 0.09235462843981376, 'family_size': 6, 'marginal_ci': [1.3631652710372193, 6.13683..."
+       },
+       {
+        "type": "dict",
+        "repr": "{'A': 'I', 'B': 'DA', 'n': 4, 'df': 3, 'mean_difference': 3.5, 't': 4.041451884327381, 'p_unc': 0.027261854409361318, 'p_bonf': 0.1635711264561679, 'family_size': 6, 'marginal_ci': [0.7439206534443..."
+       }
+      ]
+     }
+    },
+    {
+     "func": "paired_comparisons",
+     "file": "../../tools/dispersion_statistics.py",
+     "line": 67,
+     "source": "for a, b in combinations(range(4), 2):",
+     "changes": {
+      "a": 1,
+      "b": 2
+     }
+    },
+    {
+     "func": "paired_comparisons",
+     "file": "../../tools/dispersion_statistics.py",
+     "line": 68,
+     "source": "differences = matrix[:, a] - matrix[:, b]",
+     "changes": {
+      "differences": {
+       "type": "ndarray",
+       "shape": [
+        4
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": -1.0,
+       "max": 3.0,
+       "values": [
+        2.0,
+        1.0,
+        3.0,
+        -1.0
+       ]
+      }
+     }
+    },
+    {
+     "func": "paired_comparisons",
+     "file": "../../tools/dispersion_statistics.py",
+     "line": 69,
+     "source": "sd = float(np.std(differences, ddof=1))",
+     "changes": {
+      "sd": 1.707825127659933
+     }
+    },
+    {
+     "func": "paired_comparisons",
+     "file": "../../tools/dispersion_statistics.py",
+     "line": 72,
+     "source": "result = stats.ttest_rel(matrix[:, a], matrix[:, b], alternative='two-sided')",
+     "changes": {
+      "result": [
+       1.4638501094227998,
+       0.23944259863600298
+      ]
+     }
+    },
+    {
+     "func": "paired_comparisons",
+     "file": "../../tools/dispersion_statistics.py",
+     "line": 73,
+     "source": "ci = result.confidence_interval(confidence_level=confidence)",
+     "changes": {
+      "ci": [
+       -1.467530883796015,
+       3.967530883796015
+      ]
+     }
+    },
+    {
+     "func": "paired_comparisons",
+     "file": "../../tools/dispersion_statistics.py",
+     "line": 74,
+     "source": "simultaneous = result.confidence_interval(confidence_level=1 - (1 - confidence) / family_size)",
+     "changes": {
+      "simultaneous": [
+       -4.071193263960284,
+       6.571193263960284
+      ]
+     }
+    },
+    {
+     "func": "paired_comparisons",
+     "file": "../../tools/dispersion_statistics.py",
+     "line": 75,
+     "source": "mean = float(np.mean(differences))",
+     "changes": {
+      "mean": 1.25
+     }
+    },
+    {
+     "func": "paired_comparisons",
+     "file": "../../tools/dispersion_statistics.py",
+     "line": 76,
+     "source": "records.append(dict(A=conditions[a], B=conditions[b], n=len(matrix), df=int(result.df),",
+     "changes": {
+      "records": [
+       {
+        "type": "dict",
+        "repr": "{'A': 'I', 'B': 'B', 'n': 4, 'df': 3, 'mean_difference': 2.5, 't': 3.872983346207417, 'p_unc': 0.030466291662170977, 'p_bonf': 0.18279774997302586, 'family_size': 6, 'marginal_ci': [0.4457397432394..."
+       },
+       {
+        "type": "dict",
+        "repr": "{'A': 'I', 'B': 'HS', 'n': 4, 'df': 3, 'mean_difference': 3.75, 't': 5.0, 'p_unc': 0.015392438073302294, 'p_bonf': 0.09235462843981376, 'family_size': 6, 'marginal_ci': [1.3631652710372193, 6.13683..."
+       },
+       {
+        "type": "dict",
+        "repr": "{'A': 'I', 'B': 'DA', 'n': 4, 'df': 3, 'mean_difference': 3.5, 't': 4.041451884327381, 'p_unc': 0.027261854409361318, 'p_bonf': 0.1635711264561679, 'family_size': 6, 'marginal_ci': [0.7439206534443..."
+       },
+       {
+        "type": "dict",
+        "repr": "{'A': 'B', 'B': 'HS', 'n': 4, 'df': 3, 'mean_difference': 1.25, 't': 1.4638501094227998, 'p_unc': 0.23944259863600298, 'p_bonf': 1.0, 'family_size': 6, 'marginal_ci': [-1.467530883796015, 3.9675308..."
+       }
+      ]
+     }
+    },
+    {
+     "func": "paired_comparisons",
+     "file": "../../tools/dispersion_statistics.py",
+     "line": 67,
+     "source": "for a, b in combinations(range(4), 2):",
+     "changes": {
+      "b": 3
+     }
+    },
+    {
+     "func": "paired_comparisons",
+     "file": "../../tools/dispersion_statistics.py",
+     "line": 68,
+     "source": "differences = matrix[:, a] - matrix[:, b]",
+     "changes": {
+      "differences": {
+       "type": "ndarray",
+       "shape": [
+        4
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": -2.0,
+       "max": 3.0,
+       "values": [
+        3.0,
+        2.0,
+        -2.0,
+        1.0
+       ]
+      }
+     }
+    },
+    {
+     "func": "paired_comparisons",
+     "file": "../../tools/dispersion_statistics.py",
+     "line": 69,
+     "source": "sd = float(np.std(differences, ddof=1))",
+     "changes": {
+      "sd": 2.160246899469287
+     }
+    },
+    {
+     "func": "paired_comparisons",
+     "file": "../../tools/dispersion_statistics.py",
+     "line": 72,
+     "source": "result = stats.ttest_rel(matrix[:, a], matrix[:, b], alternative='two-sided')",
+     "changes": {
+      "result": [
+       0.9258200997725515,
+       0.4228262617721025
+      ]
+     }
+    },
+    {
+     "func": "paired_comparisons",
+     "file": "../../tools/dispersion_statistics.py",
+     "line": 73,
+     "source": "ci = result.confidence_interval(confidence_level=confidence)",
+     "changes": {
+      "ci": [
+       -2.4374348818583083,
+       4.437434881858309
+      ]
+     }
+    },
+    {
+     "func": "paired_comparisons",
+     "file": "../../tools/dispersion_statistics.py",
+     "line": 74,
+     "source": "simultaneous = result.confidence_interval(confidence_level=1 - (1 - confidence) / family_size)",
+     "changes": {
+      "simultaneous": [
+       -5.730836233624027,
+       7.730836233624027
+      ]
+     }
+    },
+    {
+     "func": "paired_comparisons",
+     "file": "../../tools/dispersion_statistics.py",
+     "line": 75,
+     "source": "mean = float(np.mean(differences))",
+     "changes": {
+      "mean": 1.0
+     }
+    },
+    {
+     "func": "paired_comparisons",
+     "file": "../../tools/dispersion_statistics.py",
+     "line": 76,
+     "source": "records.append(dict(A=conditions[a], B=conditions[b], n=len(matrix), df=int(result.df),",
+     "changes": {
+      "records": [
+       {
+        "type": "dict",
+        "repr": "{'A': 'I', 'B': 'B', 'n': 4, 'df': 3, 'mean_difference': 2.5, 't': 3.872983346207417, 'p_unc': 0.030466291662170977, 'p_bonf': 0.18279774997302586, 'family_size': 6, 'marginal_ci': [0.4457397432394..."
+       },
+       {
+        "type": "dict",
+        "repr": "{'A': 'I', 'B': 'HS', 'n': 4, 'df': 3, 'mean_difference': 3.75, 't': 5.0, 'p_unc': 0.015392438073302294, 'p_bonf': 0.09235462843981376, 'family_size': 6, 'marginal_ci': [1.3631652710372193, 6.13683..."
+       },
+       {
+        "type": "dict",
+        "repr": "{'A': 'I', 'B': 'DA', 'n': 4, 'df': 3, 'mean_difference': 3.5, 't': 4.041451884327381, 'p_unc': 0.027261854409361318, 'p_bonf': 0.1635711264561679, 'family_size': 6, 'marginal_ci': [0.7439206534443..."
+       },
+       {
+        "type": "dict",
+        "repr": "{'A': 'B', 'B': 'HS', 'n': 4, 'df': 3, 'mean_difference': 1.25, 't': 1.4638501094227998, 'p_unc': 0.23944259863600298, 'p_bonf': 1.0, 'family_size': 6, 'marginal_ci': [-1.467530883796015, 3.9675308..."
+       },
+       {
+        "type": "dict",
+        "repr": "{'A': 'B', 'B': 'DA', 'n': 4, 'df': 3, 'mean_difference': 1.0, 't': 0.9258200997725515, 'p_unc': 0.4228262617721025, 'p_bonf': 1.0, 'family_size': 6, 'marginal_ci': [-2.4374348818583083, 4.43743488..."
+       }
+      ]
+     }
+    },
+    {
+     "func": "paired_comparisons",
+     "file": "../../tools/dispersion_statistics.py",
+     "line": 67,
+     "source": "for a, b in combinations(range(4), 2):",
+     "changes": {
+      "a": 2
+     }
+    },
+    {
+     "func": "paired_comparisons",
+     "file": "../../tools/dispersion_statistics.py",
+     "line": 68,
+     "source": "differences = matrix[:, a] - matrix[:, b]",
+     "changes": {
+      "differences": {
+       "type": "ndarray",
+       "shape": [
+        4
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": -5.0,
+       "max": 2.0,
+       "values": [
+        1.0,
+        1.0,
+        -5.0,
+        2.0
+       ]
+      }
+     }
+    },
+    {
+     "func": "paired_comparisons",
+     "file": "../../tools/dispersion_statistics.py",
+     "line": 69,
+     "source": "sd = float(np.std(differences, ddof=1))",
+     "changes": {
+      "sd": 3.2015621187164243
+     }
+    },
+    {
+     "func": "paired_comparisons",
+     "file": "../../tools/dispersion_statistics.py",
+     "line": 72,
+     "source": "result = stats.ttest_rel(matrix[:, a], matrix[:, b], alternative='two-sided')",
+     "changes": {
+      "result": [
+       -0.15617376188860607,
+       0.8858135831331021
+      ]
+     }
+    },
+    {
+     "func": "paired_comparisons",
+     "file": "../../tools/dispersion_statistics.py",
+     "line": 73,
+     "source": "ci = result.confidence_interval(confidence_level=confidence)",
+     "changes": {
+      "ci": [
+       -5.344399767922682,
+       4.844399767922682
+      ]
+     }
+    },
+    {
+     "func": "paired_comparisons",
+     "file": "../../tools/dispersion_statistics.py",
+     "line": 74,
+     "source": "simultaneous = result.confidence_interval(confidence_level=1 - (1 - confidence) / family_size)",
+     "changes": {
+      "simultaneous": [
+       -10.22533676273238,
+       9.72533676273238
+      ]
+     }
+    },
+    {
+     "func": "paired_comparisons",
+     "file": "../../tools/dispersion_statistics.py",
+     "line": 75,
+     "source": "mean = float(np.mean(differences))",
+     "changes": {
+      "mean": -0.25
+     }
+    },
+    {
+     "func": "paired_comparisons",
+     "file": "../../tools/dispersion_statistics.py",
+     "line": 76,
+     "source": "records.append(dict(A=conditions[a], B=conditions[b], n=len(matrix), df=int(result.df),",
+     "changes": {
+      "records": [
+       {
+        "type": "dict",
+        "repr": "{'A': 'I', 'B': 'B', 'n': 4, 'df': 3, 'mean_difference': 2.5, 't': 3.872983346207417, 'p_unc': 0.030466291662170977, 'p_bonf': 0.18279774997302586, 'family_size': 6, 'marginal_ci': [0.4457397432394..."
+       },
+       {
+        "type": "dict",
+        "repr": "{'A': 'I', 'B': 'HS', 'n': 4, 'df': 3, 'mean_difference': 3.75, 't': 5.0, 'p_unc': 0.015392438073302294, 'p_bonf': 0.09235462843981376, 'family_size': 6, 'marginal_ci': [1.3631652710372193, 6.13683..."
+       },
+       {
+        "type": "dict",
+        "repr": "{'A': 'I', 'B': 'DA', 'n': 4, 'df': 3, 'mean_difference': 3.5, 't': 4.041451884327381, 'p_unc': 0.027261854409361318, 'p_bonf': 0.1635711264561679, 'family_size': 6, 'marginal_ci': [0.7439206534443..."
+       },
+       {
+        "type": "dict",
+        "repr": "{'A': 'B', 'B': 'HS', 'n': 4, 'df': 3, 'mean_difference': 1.25, 't': 1.4638501094227998, 'p_unc': 0.23944259863600298, 'p_bonf': 1.0, 'family_size': 6, 'marginal_ci': [-1.467530883796015, 3.9675308..."
+       },
+       {
+        "type": "dict",
+        "repr": "{'A': 'B', 'B': 'DA', 'n': 4, 'df': 3, 'mean_difference': 1.0, 't': 0.9258200997725515, 'p_unc': 0.4228262617721025, 'p_bonf': 1.0, 'family_size': 6, 'marginal_ci': [-2.4374348818583083, 4.43743488..."
+       },
+       {
+        "type": "dict",
+        "repr": "{'A': 'HS', 'B': 'DA', 'n': 4, 'df': 3, 'mean_difference': -0.25, 't': -0.15617376188860607, 'p_unc': 0.8858135831331021, 'p_bonf': 1.0, 'family_size': 6, 'marginal_ci': [-5.344399767922682, 4.8443..."
+       }
+      ]
+     }
+    },
+    {
+     "func": "paired_comparisons",
+     "file": "../../tools/dispersion_statistics.py",
+     "line": 82,
+     "source": "return",
+     "changes": {
+      "<return>": [
+       {
+        "type": "dict",
+        "repr": "{'A': 'I', 'B': 'B', 'n': 4, 'df': 3, 'mean_difference': 2.5, 't': 3.872983346207417, 'p_unc': 0.030466291662170977, 'p_bonf': 0.18279774997302586, 'family_size': 6, 'marginal_ci': [0.4457397432394..."
+       },
+       {
+        "type": "dict",
+        "repr": "{'A': 'I', 'B': 'HS', 'n': 4, 'df': 3, 'mean_difference': 3.75, 't': 5.0, 'p_unc': 0.015392438073302294, 'p_bonf': 0.09235462843981376, 'family_size': 6, 'marginal_ci': [1.3631652710372193, 6.13683..."
+       },
+       {
+        "type": "dict",
+        "repr": "{'A': 'I', 'B': 'DA', 'n': 4, 'df': 3, 'mean_difference': 3.5, 't': 4.041451884327381, 'p_unc': 0.027261854409361318, 'p_bonf': 0.1635711264561679, 'family_size': 6, 'marginal_ci': [0.7439206534443..."
+       },
+       {
+        "type": "dict",
+        "repr": "{'A': 'B', 'B': 'HS', 'n': 4, 'df': 3, 'mean_difference': 1.25, 't': 1.4638501094227998, 'p_unc': 0.23944259863600298, 'p_bonf': 1.0, 'family_size': 6, 'marginal_ci': [-1.467530883796015, 3.9675308..."
+       },
+       {
+        "type": "dict",
+        "repr": "{'A': 'B', 'B': 'DA', 'n': 4, 'df': 3, 'mean_difference': 1.0, 't': 0.9258200997725515, 'p_unc': 0.4228262617721025, 'p_bonf': 1.0, 'family_size': 6, 'marginal_ci': [-2.4374348818583083, 4.43743488..."
+       },
+       {
+        "type": "dict",
+        "repr": "{'A': 'HS', 'B': 'DA', 'n': 4, 'df': 3, 'mean_difference': -0.25, 't': -0.15617376188860607, 'p_unc': 0.8858135831331021, 'p_bonf': 1.0, 'family_size': 6, 'marginal_ci': [-5.344399767922682, 4.8443..."
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

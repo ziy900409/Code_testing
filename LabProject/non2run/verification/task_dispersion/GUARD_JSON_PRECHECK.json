@@ -1,0 +1,13 @@
+{
+  "exit_code": 1,
+  "assertion_failures": 0,
+  "errors": 1,
+  "mutation": false,
+  "findings": [
+    {
+      "path": "verification/dispersion_statistics/trace_synthetic.json",
+      "reason": "NaN"
+    }
+  ],
+  "scope": "Detect raw synthetic trace intermediate nonfinite constants; do not rewrite evidence."
+}

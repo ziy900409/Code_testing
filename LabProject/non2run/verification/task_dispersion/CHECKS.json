@@ -1,0 +1,1201 @@
+{
+  "baseline": {
+    "repo": {
+      "run": 8,
+      "assertions": [],
+      "errors": [],
+      "skipped": 0,
+      "measurements": {
+        "test_task_dispersion.DispersionStatisticsTests.test_anova_hand_answer_and_independent_statsmodels": {},
+        "test_task_dispersion.DispersionStatisticsTests.test_equal_trial_means_subject_pairing_and_complete_set": {},
+        "test_task_dispersion.DispersionStatisticsTests.test_paired_t_ci_and_explicit_family": {},
+        "test_task_dispersion.TaskDispersionTests.test_exact_twenty_seconds_and_no_clipping": {},
+        "test_task_dispersion.TaskDispersionTests.test_filter_relative_signal_and_rerun_consistency": {},
+        "test_task_dispersion.TaskDispersionTests.test_geometry_known_axes_area_and_translation": {},
+        "test_task_dispersion.TaskDispersionTests.test_invalid_residual_is_not_zero_filled_or_dropped": {},
+        "test_task_dispersion.TaskDispersionTests.test_reader_and_batch_agree_and_invalid_expected_trials_block_statistics": {}
+      },
+      "exit_code": 0
+    },
+    "checks": {
+      "run": 5,
+      "assertions": [],
+      "errors": [],
+      "skipped": 0,
+      "measurements": {
+        "new_task_dispersion.Checks.test_covariance_and_geometry_hand_answer": {
+          "eigenvalues": [
+            2.6666666666666665,
+            0.6666666666666666
+          ],
+          "area": 25.143213204230314,
+          "ratio": 2.0
+        },
+        "new_task_dispersion.Checks.test_exact_raw_indices": {
+          "raw_indices": [
+            2,
+            202
+          ],
+          "n": 200
+        },
+        "new_task_dispersion.Checks.test_filter_ba_oracle_and_subtraction": {
+          "max_ba_error": 1.7763568394002505e-15,
+          "reported_area": 18.91185867932975,
+          "geometry_area": 18.951324160713995
+        },
+        "new_dispersion_statistics.Checks.test_anova_ss_f_and_df": {
+          "SS": 35.1875,
+          "F": 5.686868686868687,
+          "p": 0.018304420994724093,
+          "df1": 3,
+          "df2": 9
+        },
+        "new_dispersion_statistics.Checks.test_every_pair_preserves_pairing_family_and_ci": {
+          "A": "I",
+          "B": "B",
+          "n": 4,
+          "df": 3,
+          "mean_difference": 2.5,
+          "t": 3.872983346207417,
+          "p_unc": 0.030466291662170977,
+          "p_bonf": 0.18279774997302586,
+          "family_size": 6,
+          "marginal_ci": [
+            0.4457397432394794,
+            4.554260256760521
+          ],
+          "simultaneous_ci": [
+            -1.5224440155859975,
+            6.5224440155859975
+          ],
+          "confidence": 0.95,
+          "paired_dz": 1.9364916731037085,
+          "paired_dz_ci": null,
+          "effect_definition": "paired dz diagnostic; historical pairwise default hedges is separately retained"
+        }
+      },
+      "exit_code": 0
+    }
+  },
+  "mutants": [
+    {
+      "name": "start_off_by_one",
+      "file": "task_dispersion.py",
+      "repo": {
+        "run": 8,
+        "assertions": [
+          "test_task_dispersion.TaskDispersionTests.test_exact_twenty_seconds_and_no_clipping"
+        ],
+        "errors": [],
+        "skipped": 0,
+        "measurements": {
+          "test_task_dispersion.DispersionStatisticsTests.test_anova_hand_answer_and_independent_statsmodels": {},
+          "test_task_dispersion.DispersionStatisticsTests.test_equal_trial_means_subject_pairing_and_complete_set": {},
+          "test_task_dispersion.DispersionStatisticsTests.test_paired_t_ci_and_explicit_family": {},
+          "test_task_dispersion.TaskDispersionTests.test_exact_twenty_seconds_and_no_clipping": {},
+          "test_task_dispersion.TaskDispersionTests.test_filter_relative_signal_and_rerun_consistency": {},
+          "test_task_dispersion.TaskDispersionTests.test_geometry_known_axes_area_and_translation": {},
+          "test_task_dispersion.TaskDispersionTests.test_invalid_residual_is_not_zero_filled_or_dropped": {},
+          "test_task_dispersion.TaskDispersionTests.test_reader_and_batch_agree_and_invalid_expected_trials_block_statistics": {}
+        },
+        "detail": "...F....\n======================================================================\nFAIL: test_exact_twenty_seconds_and_no_clipping (test_task_dispersion.TaskDispersionTests.test_exact_twenty_seconds_and_no_clipping)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"<unit>\\tests\\test_task_dispersion.py\", line 35, in test_exact_twenty_seconds_and_no_clipping\n    self.assertEqual(w['raw_indices'], [2, 202])\nAssertionError: Lists differ: [3, 203] != [2, 202]\n\nFirst differing element 0:\n3\n2\n\n- [3, 203]\n?  ^    ^\n\n+ [2, 202]\n?  ^    ^\n\n\n----------------------------------------------------------------------\nRan 8 tests in 1.923s\n\nFAILED (failures=1)\n",
+        "exit_code": 1,
+        "new_assertions": [
+          "test_task_dispersion.TaskDispersionTests.test_exact_twenty_seconds_and_no_clipping"
+        ],
+        "new_errors": []
+      },
+      "checks": {
+        "run": 5,
+        "assertions": [
+          "new_task_dispersion.Checks.test_exact_raw_indices"
+        ],
+        "errors": [],
+        "skipped": 0,
+        "measurements": {
+          "new_task_dispersion.Checks.test_covariance_and_geometry_hand_answer": {
+            "eigenvalues": [
+              2.6666666666666665,
+              0.6666666666666666
+            ],
+            "area": 25.143213204230314,
+            "ratio": 2.0
+          },
+          "new_task_dispersion.Checks.test_exact_raw_indices": {},
+          "new_task_dispersion.Checks.test_filter_ba_oracle_and_subtraction": {
+            "max_ba_error": 1.7763568394002505e-15,
+            "reported_area": 18.91188040812484,
+            "geometry_area": 18.95134593485298
+          },
+          "new_dispersion_statistics.Checks.test_anova_ss_f_and_df": {
+            "SS": 35.1875,
+            "F": 5.686868686868687,
+            "p": 0.018304420994724093,
+            "df1": 3,
+            "df2": 9
+          },
+          "new_dispersion_statistics.Checks.test_every_pair_preserves_pairing_family_and_ci": {
+            "A": "I",
+            "B": "B",
+            "n": 4,
+            "df": 3,
+            "mean_difference": 2.5,
+            "t": 3.872983346207417,
+            "p_unc": 0.030466291662170977,
+            "p_bonf": 0.18279774997302586,
+            "family_size": 6,
+            "marginal_ci": [
+              0.4457397432394794,
+              4.554260256760521
+            ],
+            "simultaneous_ci": [
+              -1.5224440155859975,
+              6.5224440155859975
+            ],
+            "confidence": 0.95,
+            "paired_dz": 1.9364916731037085,
+            "paired_dz_ci": null,
+            "effect_definition": "paired dz diagnostic; historical pairwise default hedges is separately retained"
+          }
+        },
+        "detail": ".F...\n======================================================================\nFAIL: test_exact_raw_indices (new_task_dispersion.Checks.test_exact_raw_indices)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"<unit>\\verification\\task_dispersion\\checks.py\", line 17, in test_exact_raw_indices\n    self.assertEqual(w['raw_indices'], [2, 202])\nAssertionError: Lists differ: [3, 203] != [2, 202]\n\nFirst differing element 0:\n3\n2\n\n- [3, 203]\n?  ^    ^\n\n+ [2, 202]\n?  ^    ^\n\n\n----------------------------------------------------------------------\nRan 5 tests in 0.062s\n\nFAILED (failures=1)\n",
+        "exit_code": 1,
+        "new_assertions": [
+          "new_task_dispersion.Checks.test_exact_raw_indices"
+        ],
+        "new_errors": []
+      },
+      "killed_by_assertion": true
+    },
+    {
+      "name": "invalid_residual_ignored",
+      "file": "task_dispersion.py",
+      "repo": {
+        "run": 8,
+        "assertions": [
+          "test_task_dispersion.TaskDispersionTests.test_invalid_residual_is_not_zero_filled_or_dropped"
+        ],
+        "errors": [],
+        "skipped": 0,
+        "measurements": {
+          "test_task_dispersion.DispersionStatisticsTests.test_anova_hand_answer_and_independent_statsmodels": {},
+          "test_task_dispersion.DispersionStatisticsTests.test_equal_trial_means_subject_pairing_and_complete_set": {},
+          "test_task_dispersion.DispersionStatisticsTests.test_paired_t_ci_and_explicit_family": {},
+          "test_task_dispersion.TaskDispersionTests.test_exact_twenty_seconds_and_no_clipping": {},
+          "test_task_dispersion.TaskDispersionTests.test_filter_relative_signal_and_rerun_consistency": {},
+          "test_task_dispersion.TaskDispersionTests.test_geometry_known_axes_area_and_translation": {},
+          "test_task_dispersion.TaskDispersionTests.test_invalid_residual_is_not_zero_filled_or_dropped": {},
+          "test_task_dispersion.TaskDispersionTests.test_reader_and_batch_agree_and_invalid_expected_trials_block_statistics": {}
+        },
+        "detail": "......F.\n======================================================================\nFAIL: test_invalid_residual_is_not_zero_filled_or_dropped (test_task_dispersion.TaskDispersionTests.test_invalid_residual_is_not_zero_filled_or_dropped)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"<unit>\\tests\\test_task_dispersion.py\", line 44, in test_invalid_residual_is_not_zero_filled_or_dropped\n    with self.assertRaises(ReproductionError): marker_window(points, residuals, 100, 1, 20)\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: ReproductionError not raised\n\n----------------------------------------------------------------------\nRan 8 tests in 1.675s\n\nFAILED (failures=1)\n",
+        "exit_code": 1,
+        "new_assertions": [
+          "test_task_dispersion.TaskDispersionTests.test_invalid_residual_is_not_zero_filled_or_dropped"
+        ],
+        "new_errors": []
+      },
+      "checks": {
+        "run": 5,
+        "assertions": [],
+        "errors": [],
+        "skipped": 0,
+        "measurements": {
+          "new_task_dispersion.Checks.test_covariance_and_geometry_hand_answer": {
+            "eigenvalues": [
+              2.6666666666666665,
+              0.6666666666666666
+            ],
+            "area": 25.143213204230314,
+            "ratio": 2.0
+          },
+          "new_task_dispersion.Checks.test_exact_raw_indices": {
+            "raw_indices": [
+              2,
+              202
+            ],
+            "n": 200
+          },
+          "new_task_dispersion.Checks.test_filter_ba_oracle_and_subtraction": {
+            "max_ba_error": 1.7763568394002505e-15,
+            "reported_area": 18.91185867932975,
+            "geometry_area": 18.951324160713995
+          },
+          "new_dispersion_statistics.Checks.test_anova_ss_f_and_df": {
+            "SS": 35.1875,
+            "F": 5.686868686868687,
+            "p": 0.018304420994724093,
+            "df1": 3,
+            "df2": 9
+          },
+          "new_dispersion_statistics.Checks.test_every_pair_preserves_pairing_family_and_ci": {
+            "A": "I",
+            "B": "B",
+            "n": 4,
+            "df": 3,
+            "mean_difference": 2.5,
+            "t": 3.872983346207417,
+            "p_unc": 0.030466291662170977,
+            "p_bonf": 0.18279774997302586,
+            "family_size": 6,
+            "marginal_ci": [
+              0.4457397432394794,
+              4.554260256760521
+            ],
+            "simultaneous_ci": [
+              -1.5224440155859975,
+              6.5224440155859975
+            ],
+            "confidence": 0.95,
+            "paired_dz": 1.9364916731037085,
+            "paired_dz_ci": null,
+            "effect_definition": "paired dz diagnostic; historical pairwise default hedges is separately retained"
+          }
+        },
+        "exit_code": 0,
+        "new_assertions": [],
+        "new_errors": []
+      },
+      "killed_by_assertion": true
+    },
+    {
+      "name": "population_covariance",
+      "file": "task_dispersion.py",
+      "repo": {
+        "run": 8,
+        "assertions": [
+          "test_task_dispersion.TaskDispersionTests.test_filter_relative_signal_and_rerun_consistency",
+          "test_task_dispersion.TaskDispersionTests.test_geometry_known_axes_area_and_translation"
+        ],
+        "errors": [],
+        "skipped": 0,
+        "measurements": {
+          "test_task_dispersion.DispersionStatisticsTests.test_anova_hand_answer_and_independent_statsmodels": {},
+          "test_task_dispersion.DispersionStatisticsTests.test_equal_trial_means_subject_pairing_and_complete_set": {},
+          "test_task_dispersion.DispersionStatisticsTests.test_paired_t_ci_and_explicit_family": {},
+          "test_task_dispersion.TaskDispersionTests.test_exact_twenty_seconds_and_no_clipping": {},
+          "test_task_dispersion.TaskDispersionTests.test_filter_relative_signal_and_rerun_consistency": {},
+          "test_task_dispersion.TaskDispersionTests.test_geometry_known_axes_area_and_translation": {},
+          "test_task_dispersion.TaskDispersionTests.test_invalid_residual_is_not_zero_filled_or_dropped": {},
+          "test_task_dispersion.TaskDispersionTests.test_reader_and_batch_agree_and_invalid_expected_trials_block_statistics": {}
+        },
+        "detail": "....FF..\n======================================================================\nFAIL: test_filter_relative_signal_and_rerun_consistency (test_task_dispersion.TaskDispersionTests.test_filter_relative_signal_and_rerun_consistency)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"<unit>\\tests\\test_task_dispersion.py\", line 72, in test_filter_relative_signal_and_rerun_consistency\n    self.assertAlmostEqual(first['geometric_area'] / first['reported_area'], 2.45 ** 2 / 5.99)\nAssertionError: 1.0015857679465778 != 1.0020868113522539 within 7 places (0.0005010434056760271 difference)\n\n======================================================================\nFAIL: test_geometry_known_axes_area_and_translation (test_task_dispersion.TaskDispersionTests.test_geometry_known_axes_area_and_translation)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"<unit>\\tests\\test_task_dispersion.py\", line 56, in test_geometry_known_axes_area_and_translation\n    np.testing.assert_allclose(g['eigenvalues'], [8 / 3, 2 / 3])\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.venv-analysis\\Lib\\site-packages\\numpy\\testing\\_private\\utils.py\", line 1504, in assert_allclose\n    assert_array_compare(compare, actual, desired, err_msg=str(err_msg),\n  File \"C:\\Users\\Hsin.YH.Yang\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\contextlib.py\", line 81, in inner\n    return func(*args, **kwds)\n           ^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.venv-analysis\\Lib\\site-packages\\numpy\\testing\\_private\\utils.py\", line 797, in assert_array_compare\n    raise AssertionError(msg)\nAssertionError: \nNot equal to tolerance rtol=1e-07, atol=0\n\nMismatched elements: 2 / 2 (100%)\nMax absolute difference: 0.66666667\nMax relative difference: 0.25\n x: array([2. , 0.5])\n y: array([2.666667, 0.666667])\n\n----------------------------------------------------------------------\nRan 8 tests in 1.658s\n\nFAILED (failures=2)\n",
+        "exit_code": 1,
+        "new_assertions": [
+          "test_task_dispersion.TaskDispersionTests.test_filter_relative_signal_and_rerun_consistency",
+          "test_task_dispersion.TaskDispersionTests.test_geometry_known_axes_area_and_translation"
+        ],
+        "new_errors": []
+      },
+      "checks": {
+        "run": 5,
+        "assertions": [
+          "new_task_dispersion.Checks.test_covariance_and_geometry_hand_answer",
+          "new_task_dispersion.Checks.test_filter_ba_oracle_and_subtraction"
+        ],
+        "errors": [],
+        "skipped": 0,
+        "measurements": {
+          "new_task_dispersion.Checks.test_covariance_and_geometry_hand_answer": {},
+          "new_task_dispersion.Checks.test_exact_raw_indices": {
+            "raw_indices": [
+              2,
+              202
+            ],
+            "n": 200
+          },
+          "new_task_dispersion.Checks.test_filter_ba_oracle_and_subtraction": {},
+          "new_dispersion_statistics.Checks.test_anova_ss_f_and_df": {
+            "SS": 35.1875,
+            "F": 5.686868686868687,
+            "p": 0.018304420994724093,
+            "df1": 3,
+            "df2": 9
+          },
+          "new_dispersion_statistics.Checks.test_every_pair_preserves_pairing_family_and_ci": {
+            "A": "I",
+            "B": "B",
+            "n": 4,
+            "df": 3,
+            "mean_difference": 2.5,
+            "t": 3.872983346207417,
+            "p_unc": 0.030466291662170977,
+            "p_bonf": 0.18279774997302586,
+            "family_size": 6,
+            "marginal_ci": [
+              0.4457397432394794,
+              4.554260256760521
+            ],
+            "simultaneous_ci": [
+              -1.5224440155859975,
+              6.5224440155859975
+            ],
+            "confidence": 0.95,
+            "paired_dz": 1.9364916731037085,
+            "paired_dz_ci": null,
+            "effect_definition": "paired dz diagnostic; historical pairwise default hedges is separately retained"
+          }
+        },
+        "detail": "F.F..\n======================================================================\nFAIL: test_covariance_and_geometry_hand_answer (new_task_dispersion.Checks.test_covariance_and_geometry_hand_answer)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"<unit>\\verification\\task_dispersion\\checks.py\", line 24, in test_covariance_and_geometry_hand_answer\n    np.testing.assert_allclose(result['eigenvalues'], [8/3, 2/3])\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.venv-analysis\\Lib\\site-packages\\numpy\\testing\\_private\\utils.py\", line 1504, in assert_allclose\n    assert_array_compare(compare, actual, desired, err_msg=str(err_msg),\n  File \"C:\\Users\\Hsin.YH.Yang\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\contextlib.py\", line 81, in inner\n    return func(*args, **kwds)\n           ^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.venv-analysis\\Lib\\site-packages\\numpy\\testing\\_private\\utils.py\", line 797, in assert_array_compare\n    raise AssertionError(msg)\nAssertionError: \nNot equal to tolerance rtol=1e-07, atol=0\n\nMismatched elements: 2 / 2 (100%)\nMax absolute difference: 0.66666667\nMax relative difference: 0.25\n x: array([2. , 0.5])\n y: array([2.666667, 0.666667])\n\n======================================================================\nFAIL: test_filter_ba_oracle_and_subtraction (new_task_dispersion.Checks.test_filter_ba_oracle_and_subtraction)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"<unit>\\verification\\task_dispersion\\checks.py\", line 42, in test_filter_ba_oracle_and_subtraction\n    self.assertAlmostEqual(result['geometric_area']/result['reported_area'],2.45**2/5.99)\nAssertionError: 1.0015857679465778 != 1.0020868113522539 within 7 places (0.0005010434056760271 difference)\n\n----------------------------------------------------------------------\nRan 5 tests in 0.050s\n\nFAILED (failures=2)\n",
+        "exit_code": 1,
+        "new_assertions": [
+          "new_task_dispersion.Checks.test_covariance_and_geometry_hand_answer",
+          "new_task_dispersion.Checks.test_filter_ba_oracle_and_subtraction"
+        ],
+        "new_errors": []
+      },
+      "killed_by_assertion": true
+    },
+    {
+      "name": "inverse_axis_ratio",
+      "file": "task_dispersion.py",
+      "repo": {
+        "run": 8,
+        "assertions": [
+          "test_task_dispersion.TaskDispersionTests.test_geometry_known_axes_area_and_translation"
+        ],
+        "errors": [],
+        "skipped": 0,
+        "measurements": {
+          "test_task_dispersion.DispersionStatisticsTests.test_anova_hand_answer_and_independent_statsmodels": {},
+          "test_task_dispersion.DispersionStatisticsTests.test_equal_trial_means_subject_pairing_and_complete_set": {},
+          "test_task_dispersion.DispersionStatisticsTests.test_paired_t_ci_and_explicit_family": {},
+          "test_task_dispersion.TaskDispersionTests.test_exact_twenty_seconds_and_no_clipping": {},
+          "test_task_dispersion.TaskDispersionTests.test_filter_relative_signal_and_rerun_consistency": {},
+          "test_task_dispersion.TaskDispersionTests.test_geometry_known_axes_area_and_translation": {},
+          "test_task_dispersion.TaskDispersionTests.test_invalid_residual_is_not_zero_filled_or_dropped": {},
+          "test_task_dispersion.TaskDispersionTests.test_reader_and_batch_agree_and_invalid_expected_trials_block_statistics": {}
+        },
+        "detail": ".....F..\n======================================================================\nFAIL: test_geometry_known_axes_area_and_translation (test_task_dispersion.TaskDispersionTests.test_geometry_known_axes_area_and_translation)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"<unit>\\tests\\test_task_dispersion.py\", line 57, in test_geometry_known_axes_area_and_translation\n    self.assertAlmostEqual(g['axis_ratio'], 2)\nAssertionError: 0.5 != 2 within 7 places (1.5 difference)\n\n----------------------------------------------------------------------\nRan 8 tests in 1.872s\n\nFAILED (failures=1)\n",
+        "exit_code": 1,
+        "new_assertions": [
+          "test_task_dispersion.TaskDispersionTests.test_geometry_known_axes_area_and_translation"
+        ],
+        "new_errors": []
+      },
+      "checks": {
+        "run": 5,
+        "assertions": [
+          "new_task_dispersion.Checks.test_covariance_and_geometry_hand_answer"
+        ],
+        "errors": [],
+        "skipped": 0,
+        "measurements": {
+          "new_task_dispersion.Checks.test_covariance_and_geometry_hand_answer": {},
+          "new_task_dispersion.Checks.test_exact_raw_indices": {
+            "raw_indices": [
+              2,
+              202
+            ],
+            "n": 200
+          },
+          "new_task_dispersion.Checks.test_filter_ba_oracle_and_subtraction": {
+            "max_ba_error": 1.7763568394002505e-15,
+            "reported_area": 18.91185867932975,
+            "geometry_area": 18.951324160713995
+          },
+          "new_dispersion_statistics.Checks.test_anova_ss_f_and_df": {
+            "SS": 35.1875,
+            "F": 5.686868686868687,
+            "p": 0.018304420994724093,
+            "df1": 3,
+            "df2": 9
+          },
+          "new_dispersion_statistics.Checks.test_every_pair_preserves_pairing_family_and_ci": {
+            "A": "I",
+            "B": "B",
+            "n": 4,
+            "df": 3,
+            "mean_difference": 2.5,
+            "t": 3.872983346207417,
+            "p_unc": 0.030466291662170977,
+            "p_bonf": 0.18279774997302586,
+            "family_size": 6,
+            "marginal_ci": [
+              0.4457397432394794,
+              4.554260256760521
+            ],
+            "simultaneous_ci": [
+              -1.5224440155859975,
+              6.5224440155859975
+            ],
+            "confidence": 0.95,
+            "paired_dz": 1.9364916731037085,
+            "paired_dz_ci": null,
+            "effect_definition": "paired dz diagnostic; historical pairwise default hedges is separately retained"
+          }
+        },
+        "detail": "F....\n======================================================================\nFAIL: test_covariance_and_geometry_hand_answer (new_task_dispersion.Checks.test_covariance_and_geometry_hand_answer)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"<unit>\\verification\\task_dispersion\\checks.py\", line 26, in test_covariance_and_geometry_hand_answer\n    self.assertAlmostEqual(result['axis_ratio'], 2)\nAssertionError: 0.5 != 2 within 7 places (1.5 difference)\n\n----------------------------------------------------------------------\nRan 5 tests in 0.041s\n\nFAILED (failures=1)\n",
+        "exit_code": 1,
+        "new_assertions": [
+          "new_task_dispersion.Checks.test_covariance_and_geometry_hand_answer"
+        ],
+        "new_errors": []
+      },
+      "killed_by_assertion": true
+    },
+    {
+      "name": "filter_cutoff_not_forwarded",
+      "file": "task_dispersion.py",
+      "repo": {
+        "run": 8,
+        "assertions": [],
+        "errors": [],
+        "skipped": 0,
+        "measurements": {
+          "test_task_dispersion.DispersionStatisticsTests.test_anova_hand_answer_and_independent_statsmodels": {},
+          "test_task_dispersion.DispersionStatisticsTests.test_equal_trial_means_subject_pairing_and_complete_set": {},
+          "test_task_dispersion.DispersionStatisticsTests.test_paired_t_ci_and_explicit_family": {},
+          "test_task_dispersion.TaskDispersionTests.test_exact_twenty_seconds_and_no_clipping": {},
+          "test_task_dispersion.TaskDispersionTests.test_filter_relative_signal_and_rerun_consistency": {},
+          "test_task_dispersion.TaskDispersionTests.test_geometry_known_axes_area_and_translation": {},
+          "test_task_dispersion.TaskDispersionTests.test_invalid_residual_is_not_zero_filled_or_dropped": {},
+          "test_task_dispersion.TaskDispersionTests.test_reader_and_batch_agree_and_invalid_expected_trials_block_statistics": {}
+        },
+        "exit_code": 0,
+        "new_assertions": [],
+        "new_errors": []
+      },
+      "checks": {
+        "run": 5,
+        "assertions": [
+          "new_task_dispersion.Checks.test_filter_ba_oracle_and_subtraction"
+        ],
+        "errors": [],
+        "skipped": 0,
+        "measurements": {
+          "new_task_dispersion.Checks.test_covariance_and_geometry_hand_answer": {
+            "eigenvalues": [
+              2.6666666666666665,
+              0.6666666666666666
+            ],
+            "area": 25.143213204230314,
+            "ratio": 2.0
+          },
+          "new_task_dispersion.Checks.test_exact_raw_indices": {
+            "raw_indices": [
+              2,
+              202
+            ],
+            "n": 200
+          },
+          "new_task_dispersion.Checks.test_filter_ba_oracle_and_subtraction": {},
+          "new_dispersion_statistics.Checks.test_anova_ss_f_and_df": {
+            "SS": 35.1875,
+            "F": 5.686868686868687,
+            "p": 0.018304420994724093,
+            "df1": 3,
+            "df2": 9
+          },
+          "new_dispersion_statistics.Checks.test_every_pair_preserves_pairing_family_and_ci": {
+            "A": "I",
+            "B": "B",
+            "n": 4,
+            "df": 3,
+            "mean_difference": 2.5,
+            "t": 3.872983346207417,
+            "p_unc": 0.030466291662170977,
+            "p_bonf": 0.18279774997302586,
+            "family_size": 6,
+            "marginal_ci": [
+              0.4457397432394794,
+              4.554260256760521
+            ],
+            "simultaneous_ci": [
+              -1.5224440155859975,
+              6.5224440155859975
+            ],
+            "confidence": 0.95,
+            "paired_dz": 1.9364916731037085,
+            "paired_dz_ci": null,
+            "effect_definition": "paired dz diagnostic; historical pairwise default hedges is separately retained"
+          }
+        },
+        "detail": "..F..\n======================================================================\nFAIL: test_filter_ba_oracle_and_subtraction (new_task_dispersion.Checks.test_filter_ba_oracle_and_subtraction)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"<unit>\\verification\\task_dispersion\\checks.py\", line 41, in test_filter_ba_oracle_and_subtraction\n    self.assertLess(error,1e-10)\nAssertionError: 0.12823402987272203 not less than 1e-10\n\n----------------------------------------------------------------------\nRan 5 tests in 0.054s\n\nFAILED (failures=1)\n",
+        "exit_code": 1,
+        "new_assertions": [
+          "new_task_dispersion.Checks.test_filter_ba_oracle_and_subtraction"
+        ],
+        "new_errors": []
+      },
+      "killed_by_assertion": true
+    },
+    {
+      "name": "relative_addition",
+      "file": "task_dispersion.py",
+      "repo": {
+        "run": 8,
+        "assertions": [
+          "test_task_dispersion.TaskDispersionTests.test_filter_relative_signal_and_rerun_consistency"
+        ],
+        "errors": [],
+        "skipped": 0,
+        "measurements": {
+          "test_task_dispersion.DispersionStatisticsTests.test_anova_hand_answer_and_independent_statsmodels": {},
+          "test_task_dispersion.DispersionStatisticsTests.test_equal_trial_means_subject_pairing_and_complete_set": {},
+          "test_task_dispersion.DispersionStatisticsTests.test_paired_t_ci_and_explicit_family": {},
+          "test_task_dispersion.TaskDispersionTests.test_exact_twenty_seconds_and_no_clipping": {},
+          "test_task_dispersion.TaskDispersionTests.test_filter_relative_signal_and_rerun_consistency": {},
+          "test_task_dispersion.TaskDispersionTests.test_geometry_known_axes_area_and_translation": {},
+          "test_task_dispersion.TaskDispersionTests.test_invalid_residual_is_not_zero_filled_or_dropped": {},
+          "test_task_dispersion.TaskDispersionTests.test_reader_and_batch_agree_and_invalid_expected_trials_block_statistics": {}
+        },
+        "detail": "....F...\n======================================================================\nFAIL: test_filter_relative_signal_and_rerun_consistency (test_task_dispersion.TaskDispersionTests.test_filter_relative_signal_and_rerun_consistency)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"<unit>\\tests\\test_task_dispersion.py\", line 71, in test_filter_relative_signal_and_rerun_consistency\n    np.testing.assert_allclose(first['relative_xyz'], first['filtered'][:, 0] - first['filtered'][:, 1])\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.venv-analysis\\Lib\\site-packages\\numpy\\testing\\_private\\utils.py\", line 1504, in assert_allclose\n    assert_array_compare(compare, actual, desired, err_msg=str(err_msg),\n  File \"C:\\Users\\Hsin.YH.Yang\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\contextlib.py\", line 81, in inner\n    return func(*args, **kwds)\n           ^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.venv-analysis\\Lib\\site-packages\\numpy\\testing\\_private\\utils.py\", line 797, in assert_array_compare\n    raise AssertionError(msg)\nAssertionError: \nNot equal to tolerance rtol=1e-07, atol=0\n\nMismatched elements: 6000 / 6000 (100%)\nMax absolute difference: 20.\nMax relative difference: 2.49997906\n x: array([[11.936747,  5.248867,  3.      ],\n       [11.898158,  5.308618,  3.      ],\n       [11.855931,  5.367682,  3.      ],...\n y: array([[-8.063253, -4.751133, -3.      ],\n       [-8.101842, -4.691382, -3.      ],\n       [-8.144069, -4.632318, -3.      ],...\n\n----------------------------------------------------------------------\nRan 8 tests in 1.565s\n\nFAILED (failures=1)\n",
+        "exit_code": 1,
+        "new_assertions": [
+          "test_task_dispersion.TaskDispersionTests.test_filter_relative_signal_and_rerun_consistency"
+        ],
+        "new_errors": []
+      },
+      "checks": {
+        "run": 5,
+        "assertions": [
+          "new_task_dispersion.Checks.test_filter_ba_oracle_and_subtraction"
+        ],
+        "errors": [],
+        "skipped": 0,
+        "measurements": {
+          "new_task_dispersion.Checks.test_covariance_and_geometry_hand_answer": {
+            "eigenvalues": [
+              2.6666666666666665,
+              0.6666666666666666
+            ],
+            "area": 25.143213204230314,
+            "ratio": 2.0
+          },
+          "new_task_dispersion.Checks.test_exact_raw_indices": {
+            "raw_indices": [
+              2,
+              202
+            ],
+            "n": 200
+          },
+          "new_task_dispersion.Checks.test_filter_ba_oracle_and_subtraction": {},
+          "new_dispersion_statistics.Checks.test_anova_ss_f_and_df": {
+            "SS": 35.1875,
+            "F": 5.686868686868687,
+            "p": 0.018304420994724093,
+            "df1": 3,
+            "df2": 9
+          },
+          "new_dispersion_statistics.Checks.test_every_pair_preserves_pairing_family_and_ci": {
+            "A": "I",
+            "B": "B",
+            "n": 4,
+            "df": 3,
+            "mean_difference": 2.5,
+            "t": 3.872983346207417,
+            "p_unc": 0.030466291662170977,
+            "p_bonf": 0.18279774997302586,
+            "family_size": 6,
+            "marginal_ci": [
+              0.4457397432394794,
+              4.554260256760521
+            ],
+            "simultaneous_ci": [
+              -1.5224440155859975,
+              6.5224440155859975
+            ],
+            "confidence": 0.95,
+            "paired_dz": 1.9364916731037085,
+            "paired_dz_ci": null,
+            "effect_definition": "paired dz diagnostic; historical pairwise default hedges is separately retained"
+          }
+        },
+        "detail": "..F..\n======================================================================\nFAIL: test_filter_ba_oracle_and_subtraction (new_task_dispersion.Checks.test_filter_ba_oracle_and_subtraction)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"<unit>\\verification\\task_dispersion\\checks.py\", line 41, in test_filter_ba_oracle_and_subtraction\n    self.assertLess(error,1e-10)\nAssertionError: 20.0 not less than 1e-10\n\n----------------------------------------------------------------------\nRan 5 tests in 0.056s\n\nFAILED (failures=1)\n",
+        "exit_code": 1,
+        "new_assertions": [
+          "new_task_dispersion.Checks.test_filter_ba_oracle_and_subtraction"
+        ],
+        "new_errors": []
+      },
+      "killed_by_assertion": true
+    },
+    {
+      "name": "lost_failed_expected_job",
+      "file": "task_dispersion_run.py",
+      "repo": {
+        "run": 8,
+        "assertions": [
+          "test_task_dispersion.TaskDispersionTests.test_reader_and_batch_agree_and_invalid_expected_trials_block_statistics"
+        ],
+        "errors": [],
+        "skipped": 0,
+        "measurements": {
+          "test_task_dispersion.DispersionStatisticsTests.test_anova_hand_answer_and_independent_statsmodels": {},
+          "test_task_dispersion.DispersionStatisticsTests.test_equal_trial_means_subject_pairing_and_complete_set": {},
+          "test_task_dispersion.DispersionStatisticsTests.test_paired_t_ci_and_explicit_family": {},
+          "test_task_dispersion.TaskDispersionTests.test_exact_twenty_seconds_and_no_clipping": {},
+          "test_task_dispersion.TaskDispersionTests.test_filter_relative_signal_and_rerun_consistency": {},
+          "test_task_dispersion.TaskDispersionTests.test_geometry_known_axes_area_and_translation": {},
+          "test_task_dispersion.TaskDispersionTests.test_invalid_residual_is_not_zero_filled_or_dropped": {},
+          "test_task_dispersion.TaskDispersionTests.test_reader_and_batch_agree_and_invalid_expected_trials_block_statistics": {}
+        },
+        "detail": ".......F\n======================================================================\nFAIL: test_reader_and_batch_agree_and_invalid_expected_trials_block_statistics (test_task_dispersion.TaskDispersionTests.test_reader_and_batch_agree_and_invalid_expected_trials_block_statistics)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"<unit>\\tests\\test_task_dispersion.py\", line 116, in test_reader_and_batch_agree_and_invalid_expected_trials_block_statistics\n    self.assertTrue(rejected['cases'][0]['selected'])\nAssertionError: False is not true\n\n----------------------------------------------------------------------\nRan 8 tests in 1.649s\n\nFAILED (failures=1)\n",
+        "exit_code": 1,
+        "new_assertions": [
+          "test_task_dispersion.TaskDispersionTests.test_reader_and_batch_agree_and_invalid_expected_trials_block_statistics"
+        ],
+        "new_errors": []
+      },
+      "checks": {
+        "run": 5,
+        "assertions": [],
+        "errors": [],
+        "skipped": 0,
+        "measurements": {
+          "new_task_dispersion.Checks.test_covariance_and_geometry_hand_answer": {
+            "eigenvalues": [
+              2.6666666666666665,
+              0.6666666666666666
+            ],
+            "area": 25.143213204230314,
+            "ratio": 2.0
+          },
+          "new_task_dispersion.Checks.test_exact_raw_indices": {
+            "raw_indices": [
+              2,
+              202
+            ],
+            "n": 200
+          },
+          "new_task_dispersion.Checks.test_filter_ba_oracle_and_subtraction": {
+            "max_ba_error": 1.7763568394002505e-15,
+            "reported_area": 18.91185867932975,
+            "geometry_area": 18.951324160713995
+          },
+          "new_dispersion_statistics.Checks.test_anova_ss_f_and_df": {
+            "SS": 35.1875,
+            "F": 5.686868686868687,
+            "p": 0.018304420994724093,
+            "df1": 3,
+            "df2": 9
+          },
+          "new_dispersion_statistics.Checks.test_every_pair_preserves_pairing_family_and_ci": {
+            "A": "I",
+            "B": "B",
+            "n": 4,
+            "df": 3,
+            "mean_difference": 2.5,
+            "t": 3.872983346207417,
+            "p_unc": 0.030466291662170977,
+            "p_bonf": 0.18279774997302586,
+            "family_size": 6,
+            "marginal_ci": [
+              0.4457397432394794,
+              4.554260256760521
+            ],
+            "simultaneous_ci": [
+              -1.5224440155859975,
+              6.5224440155859975
+            ],
+            "confidence": 0.95,
+            "paired_dz": 1.9364916731037085,
+            "paired_dz_ci": null,
+            "effect_definition": "paired dz diagnostic; historical pairwise default hedges is separately retained"
+          }
+        },
+        "exit_code": 0,
+        "new_assertions": [],
+        "new_errors": []
+      },
+      "killed_by_assertion": true
+    },
+    {
+      "name": "trial_sum_not_mean",
+      "file": "dispersion_statistics.py",
+      "repo": {
+        "run": 8,
+        "assertions": [
+          "test_task_dispersion.DispersionStatisticsTests.test_equal_trial_means_subject_pairing_and_complete_set"
+        ],
+        "errors": [],
+        "skipped": 0,
+        "measurements": {
+          "test_task_dispersion.DispersionStatisticsTests.test_anova_hand_answer_and_independent_statsmodels": {},
+          "test_task_dispersion.DispersionStatisticsTests.test_equal_trial_means_subject_pairing_and_complete_set": {},
+          "test_task_dispersion.DispersionStatisticsTests.test_paired_t_ci_and_explicit_family": {},
+          "test_task_dispersion.TaskDispersionTests.test_exact_twenty_seconds_and_no_clipping": {},
+          "test_task_dispersion.TaskDispersionTests.test_filter_relative_signal_and_rerun_consistency": {},
+          "test_task_dispersion.TaskDispersionTests.test_geometry_known_axes_area_and_translation": {},
+          "test_task_dispersion.TaskDispersionTests.test_invalid_residual_is_not_zero_filled_or_dropped": {},
+          "test_task_dispersion.TaskDispersionTests.test_reader_and_batch_agree_and_invalid_expected_trials_block_statistics": {}
+        },
+        "detail": ".F......\n======================================================================\nFAIL: test_equal_trial_means_subject_pairing_and_complete_set (test_task_dispersion.DispersionStatisticsTests.test_equal_trial_means_subject_pairing_and_complete_set)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"<unit>\\tests\\test_task_dispersion.py\", line 133, in test_equal_trial_means_subject_pairing_and_complete_set\n    np.testing.assert_array_equal(table['matrix'], np.full((3, 4), 3))\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.venv-analysis\\Lib\\site-packages\\numpy\\testing\\_private\\utils.py\", line 920, in assert_array_equal\n    assert_array_compare(operator.__eq__, x, y, err_msg=err_msg,\n  File \"C:\\Users\\Hsin.YH.Yang\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\contextlib.py\", line 81, in inner\n    return func(*args, **kwds)\n           ^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.venv-analysis\\Lib\\site-packages\\numpy\\testing\\_private\\utils.py\", line 797, in assert_array_compare\n    raise AssertionError(msg)\nAssertionError: \nArrays are not equal\n\nMismatched elements: 12 / 12 (100%)\nMax absolute difference: 3.\nMax relative difference: 1.\n x: array([[6., 6., 6., 6.],\n       [6., 6., 6., 6.],\n       [6., 6., 6., 6.]])\n y: array([[3, 3, 3, 3],\n       [3, 3, 3, 3],\n       [3, 3, 3, 3]])\n\n----------------------------------------------------------------------\nRan 8 tests in 1.734s\n\nFAILED (failures=1)\n",
+        "exit_code": 1,
+        "new_assertions": [
+          "test_task_dispersion.DispersionStatisticsTests.test_equal_trial_means_subject_pairing_and_complete_set"
+        ],
+        "new_errors": []
+      },
+      "checks": {
+        "run": 5,
+        "assertions": [],
+        "errors": [],
+        "skipped": 0,
+        "measurements": {
+          "new_task_dispersion.Checks.test_covariance_and_geometry_hand_answer": {
+            "eigenvalues": [
+              2.6666666666666665,
+              0.6666666666666666
+            ],
+            "area": 25.143213204230314,
+            "ratio": 2.0
+          },
+          "new_task_dispersion.Checks.test_exact_raw_indices": {
+            "raw_indices": [
+              2,
+              202
+            ],
+            "n": 200
+          },
+          "new_task_dispersion.Checks.test_filter_ba_oracle_and_subtraction": {
+            "max_ba_error": 1.7763568394002505e-15,
+            "reported_area": 18.91185867932975,
+            "geometry_area": 18.951324160713995
+          },
+          "new_dispersion_statistics.Checks.test_anova_ss_f_and_df": {
+            "SS": 35.1875,
+            "F": 5.686868686868687,
+            "p": 0.018304420994724093,
+            "df1": 3,
+            "df2": 9
+          },
+          "new_dispersion_statistics.Checks.test_every_pair_preserves_pairing_family_and_ci": {
+            "A": "I",
+            "B": "B",
+            "n": 4,
+            "df": 3,
+            "mean_difference": 2.5,
+            "t": 3.872983346207417,
+            "p_unc": 0.030466291662170977,
+            "p_bonf": 0.18279774997302586,
+            "family_size": 6,
+            "marginal_ci": [
+              0.4457397432394794,
+              4.554260256760521
+            ],
+            "simultaneous_ci": [
+              -1.5224440155859975,
+              6.5224440155859975
+            ],
+            "confidence": 0.95,
+            "paired_dz": 1.9364916731037085,
+            "paired_dz_ci": null,
+            "effect_definition": "paired dz diagnostic; historical pairwise default hedges is separately retained"
+          }
+        },
+        "exit_code": 0,
+        "new_assertions": [],
+        "new_errors": []
+      },
+      "killed_by_assertion": true
+    },
+    {
+      "name": "missing_trial_silently_allowed",
+      "file": "dispersion_statistics.py",
+      "repo": {
+        "run": 8,
+        "assertions": [
+          "test_task_dispersion.DispersionStatisticsTests.test_equal_trial_means_subject_pairing_and_complete_set"
+        ],
+        "errors": [],
+        "skipped": 0,
+        "measurements": {
+          "test_task_dispersion.DispersionStatisticsTests.test_anova_hand_answer_and_independent_statsmodels": {},
+          "test_task_dispersion.DispersionStatisticsTests.test_equal_trial_means_subject_pairing_and_complete_set": {},
+          "test_task_dispersion.DispersionStatisticsTests.test_paired_t_ci_and_explicit_family": {},
+          "test_task_dispersion.TaskDispersionTests.test_exact_twenty_seconds_and_no_clipping": {},
+          "test_task_dispersion.TaskDispersionTests.test_filter_relative_signal_and_rerun_consistency": {},
+          "test_task_dispersion.TaskDispersionTests.test_geometry_known_axes_area_and_translation": {},
+          "test_task_dispersion.TaskDispersionTests.test_invalid_residual_is_not_zero_filled_or_dropped": {},
+          "test_task_dispersion.TaskDispersionTests.test_reader_and_batch_agree_and_invalid_expected_trials_block_statistics": {}
+        },
+        "detail": ".F......\n======================================================================\nFAIL: test_equal_trial_means_subject_pairing_and_complete_set (test_task_dispersion.DispersionStatisticsTests.test_equal_trial_means_subject_pairing_and_complete_set)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"<unit>\\tests\\test_task_dispersion.py\", line 134, in test_equal_trial_means_subject_pairing_and_complete_set\n    with self.assertRaises(ReproductionError): subject_condition_table(rows[:-1], rows)\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: ReproductionError not raised\n\n----------------------------------------------------------------------\nRan 8 tests in 1.943s\n\nFAILED (failures=1)\n",
+        "exit_code": 1,
+        "new_assertions": [
+          "test_task_dispersion.DispersionStatisticsTests.test_equal_trial_means_subject_pairing_and_complete_set"
+        ],
+        "new_errors": []
+      },
+      "checks": {
+        "run": 5,
+        "assertions": [],
+        "errors": [],
+        "skipped": 0,
+        "measurements": {
+          "new_task_dispersion.Checks.test_covariance_and_geometry_hand_answer": {
+            "eigenvalues": [
+              2.6666666666666665,
+              0.6666666666666666
+            ],
+            "area": 25.143213204230314,
+            "ratio": 2.0
+          },
+          "new_task_dispersion.Checks.test_exact_raw_indices": {
+            "raw_indices": [
+              2,
+              202
+            ],
+            "n": 200
+          },
+          "new_task_dispersion.Checks.test_filter_ba_oracle_and_subtraction": {
+            "max_ba_error": 1.7763568394002505e-15,
+            "reported_area": 18.91185867932975,
+            "geometry_area": 18.951324160713995
+          },
+          "new_dispersion_statistics.Checks.test_anova_ss_f_and_df": {
+            "SS": 35.1875,
+            "F": 5.686868686868687,
+            "p": 0.018304420994724093,
+            "df1": 3,
+            "df2": 9
+          },
+          "new_dispersion_statistics.Checks.test_every_pair_preserves_pairing_family_and_ci": {
+            "A": "I",
+            "B": "B",
+            "n": 4,
+            "df": 3,
+            "mean_difference": 2.5,
+            "t": 3.872983346207417,
+            "p_unc": 0.030466291662170977,
+            "p_bonf": 0.18279774997302586,
+            "family_size": 6,
+            "marginal_ci": [
+              0.4457397432394794,
+              4.554260256760521
+            ],
+            "simultaneous_ci": [
+              -1.5224440155859975,
+              6.5224440155859975
+            ],
+            "confidence": 0.95,
+            "paired_dz": 1.9364916731037085,
+            "paired_dz_ci": null,
+            "effect_definition": "paired dz diagnostic; historical pairwise default hedges is separately retained"
+          }
+        },
+        "exit_code": 0,
+        "new_assertions": [],
+        "new_errors": []
+      },
+      "killed_by_assertion": true
+    },
+    {
+      "name": "subjects_conditions_exchanged",
+      "file": "dispersion_statistics.py",
+      "repo": {
+        "run": 8,
+        "assertions": [
+          "test_task_dispersion.DispersionStatisticsTests.test_anova_hand_answer_and_independent_statsmodels"
+        ],
+        "errors": [],
+        "skipped": 0,
+        "measurements": {
+          "test_task_dispersion.DispersionStatisticsTests.test_anova_hand_answer_and_independent_statsmodels": {},
+          "test_task_dispersion.DispersionStatisticsTests.test_equal_trial_means_subject_pairing_and_complete_set": {},
+          "test_task_dispersion.DispersionStatisticsTests.test_paired_t_ci_and_explicit_family": {},
+          "test_task_dispersion.TaskDispersionTests.test_exact_twenty_seconds_and_no_clipping": {},
+          "test_task_dispersion.TaskDispersionTests.test_filter_relative_signal_and_rerun_consistency": {},
+          "test_task_dispersion.TaskDispersionTests.test_geometry_known_axes_area_and_translation": {},
+          "test_task_dispersion.TaskDispersionTests.test_invalid_residual_is_not_zero_filled_or_dropped": {},
+          "test_task_dispersion.TaskDispersionTests.test_reader_and_batch_agree_and_invalid_expected_trials_block_statistics": {}
+        },
+        "detail": "F.......\n======================================================================\nFAIL: test_anova_hand_answer_and_independent_statsmodels (test_task_dispersion.DispersionStatisticsTests.test_anova_hand_answer_and_independent_statsmodels)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"<unit>\\tests\\test_task_dispersion.py\", line 142, in test_anova_hand_answer_and_independent_statsmodels\n    self.assertAlmostEqual(row['SS'], 563 / 16)\nAssertionError: 9.1875 != 35.1875 within 7 places (26.0 difference)\n\n----------------------------------------------------------------------\nRan 8 tests in 1.853s\n\nFAILED (failures=1)\n",
+        "exit_code": 1,
+        "new_assertions": [
+          "test_task_dispersion.DispersionStatisticsTests.test_anova_hand_answer_and_independent_statsmodels"
+        ],
+        "new_errors": []
+      },
+      "checks": {
+        "run": 5,
+        "assertions": [
+          "new_dispersion_statistics.Checks.test_anova_ss_f_and_df"
+        ],
+        "errors": [],
+        "skipped": 0,
+        "measurements": {
+          "new_task_dispersion.Checks.test_covariance_and_geometry_hand_answer": {
+            "eigenvalues": [
+              2.6666666666666665,
+              0.6666666666666666
+            ],
+            "area": 25.143213204230314,
+            "ratio": 2.0
+          },
+          "new_task_dispersion.Checks.test_exact_raw_indices": {
+            "raw_indices": [
+              2,
+              202
+            ],
+            "n": 200
+          },
+          "new_task_dispersion.Checks.test_filter_ba_oracle_and_subtraction": {
+            "max_ba_error": 1.7763568394002505e-15,
+            "reported_area": 18.91185867932975,
+            "geometry_area": 18.951324160713995
+          },
+          "new_dispersion_statistics.Checks.test_anova_ss_f_and_df": {},
+          "new_dispersion_statistics.Checks.test_every_pair_preserves_pairing_family_and_ci": {
+            "A": "I",
+            "B": "B",
+            "n": 4,
+            "df": 3,
+            "mean_difference": 2.5,
+            "t": 3.872983346207417,
+            "p_unc": 0.030466291662170977,
+            "p_bonf": 0.18279774997302586,
+            "family_size": 6,
+            "marginal_ci": [
+              0.4457397432394794,
+              4.554260256760521
+            ],
+            "simultaneous_ci": [
+              -1.5224440155859975,
+              6.5224440155859975
+            ],
+            "confidence": 0.95,
+            "paired_dz": 1.9364916731037085,
+            "paired_dz_ci": null,
+            "effect_definition": "paired dz diagnostic; historical pairwise default hedges is separately retained"
+          }
+        },
+        "detail": "...F.\n======================================================================\nFAIL: test_anova_ss_f_and_df (new_dispersion_statistics.Checks.test_anova_ss_f_and_df)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"<unit>\\verification\\dispersion_statistics\\checks.py\", line 19, in test_anova_ss_f_and_df\n    self.assertAlmostEqual(row['SS'],563/16)\nAssertionError: 9.1875 != 35.1875 within 7 places (26.0 difference)\n\n----------------------------------------------------------------------\nRan 5 tests in 0.034s\n\nFAILED (failures=1)\n",
+        "exit_code": 1,
+        "new_assertions": [
+          "new_dispersion_statistics.Checks.test_anova_ss_f_and_df"
+        ],
+        "new_errors": []
+      },
+      "killed_by_assertion": true
+    },
+    {
+      "name": "paired_test_as_independent",
+      "file": "dispersion_statistics.py",
+      "repo": {
+        "run": 8,
+        "assertions": [
+          "test_task_dispersion.DispersionStatisticsTests.test_paired_t_ci_and_explicit_family"
+        ],
+        "errors": [],
+        "skipped": 0,
+        "measurements": {
+          "test_task_dispersion.DispersionStatisticsTests.test_anova_hand_answer_and_independent_statsmodels": {},
+          "test_task_dispersion.DispersionStatisticsTests.test_equal_trial_means_subject_pairing_and_complete_set": {},
+          "test_task_dispersion.DispersionStatisticsTests.test_paired_t_ci_and_explicit_family": {},
+          "test_task_dispersion.TaskDispersionTests.test_exact_twenty_seconds_and_no_clipping": {},
+          "test_task_dispersion.TaskDispersionTests.test_filter_relative_signal_and_rerun_consistency": {},
+          "test_task_dispersion.TaskDispersionTests.test_geometry_known_axes_area_and_translation": {},
+          "test_task_dispersion.TaskDispersionTests.test_invalid_residual_is_not_zero_filled_or_dropped": {},
+          "test_task_dispersion.TaskDispersionTests.test_reader_and_batch_agree_and_invalid_expected_trials_block_statistics": {}
+        },
+        "detail": "..F.....\n======================================================================\nFAIL: test_paired_t_ci_and_explicit_family (test_task_dispersion.DispersionStatisticsTests.test_paired_t_ci_and_explicit_family)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"<unit>\\tests\\test_task_dispersion.py\", line 158, in test_paired_t_ci_and_explicit_family\n    self.assertEqual(first['df'], 3)\nAssertionError: 6 != 3\n\n----------------------------------------------------------------------\nRan 8 tests in 1.531s\n\nFAILED (failures=1)\n",
+        "exit_code": 1,
+        "new_assertions": [
+          "test_task_dispersion.DispersionStatisticsTests.test_paired_t_ci_and_explicit_family"
+        ],
+        "new_errors": []
+      },
+      "checks": {
+        "run": 5,
+        "assertions": [
+          "new_dispersion_statistics.Checks.test_every_pair_preserves_pairing_family_and_ci"
+        ],
+        "errors": [],
+        "skipped": 0,
+        "measurements": {
+          "new_task_dispersion.Checks.test_covariance_and_geometry_hand_answer": {
+            "eigenvalues": [
+              2.6666666666666665,
+              0.6666666666666666
+            ],
+            "area": 25.143213204230314,
+            "ratio": 2.0
+          },
+          "new_task_dispersion.Checks.test_exact_raw_indices": {
+            "raw_indices": [
+              2,
+              202
+            ],
+            "n": 200
+          },
+          "new_task_dispersion.Checks.test_filter_ba_oracle_and_subtraction": {
+            "max_ba_error": 1.7763568394002505e-15,
+            "reported_area": 18.91185867932975,
+            "geometry_area": 18.951324160713995
+          },
+          "new_dispersion_statistics.Checks.test_anova_ss_f_and_df": {
+            "SS": 35.1875,
+            "F": 5.686868686868687,
+            "p": 0.018304420994724093,
+            "df1": 3,
+            "df2": 9
+          },
+          "new_dispersion_statistics.Checks.test_every_pair_preserves_pairing_family_and_ci": {}
+        },
+        "detail": "....F\n======================================================================\nFAIL: test_every_pair_preserves_pairing_family_and_ci (new_dispersion_statistics.Checks.test_every_pair_preserves_pairing_family_and_ci)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"<unit>\\verification\\dispersion_statistics\\checks.py\", line 32, in test_every_pair_preserves_pairing_family_and_ci\n    self.assertAlmostEqual(r['p_unc'],oracle.pvalue)\nAssertionError: 0.008237354145108098 != 0.030466291662170977 within 7 places (0.02222893751706288 difference)\n\n----------------------------------------------------------------------\nRan 5 tests in 0.042s\n\nFAILED (failures=1)\n",
+        "exit_code": 1,
+        "new_assertions": [
+          "new_dispersion_statistics.Checks.test_every_pair_preserves_pairing_family_and_ci"
+        ],
+        "new_errors": []
+      },
+      "killed_by_assertion": true
+    },
+    {
+      "name": "bonferroni_omitted",
+      "file": "dispersion_statistics.py",
+      "repo": {
+        "run": 8,
+        "assertions": [
+          "test_task_dispersion.DispersionStatisticsTests.test_paired_t_ci_and_explicit_family"
+        ],
+        "errors": [],
+        "skipped": 0,
+        "measurements": {
+          "test_task_dispersion.DispersionStatisticsTests.test_anova_hand_answer_and_independent_statsmodels": {},
+          "test_task_dispersion.DispersionStatisticsTests.test_equal_trial_means_subject_pairing_and_complete_set": {},
+          "test_task_dispersion.DispersionStatisticsTests.test_paired_t_ci_and_explicit_family": {},
+          "test_task_dispersion.TaskDispersionTests.test_exact_twenty_seconds_and_no_clipping": {},
+          "test_task_dispersion.TaskDispersionTests.test_filter_relative_signal_and_rerun_consistency": {},
+          "test_task_dispersion.TaskDispersionTests.test_geometry_known_axes_area_and_translation": {},
+          "test_task_dispersion.TaskDispersionTests.test_invalid_residual_is_not_zero_filled_or_dropped": {},
+          "test_task_dispersion.TaskDispersionTests.test_reader_and_batch_agree_and_invalid_expected_trials_block_statistics": {}
+        },
+        "detail": "..F.....\n======================================================================\nFAIL: test_paired_t_ci_and_explicit_family (test_task_dispersion.DispersionStatisticsTests.test_paired_t_ci_and_explicit_family)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"<unit>\\tests\\test_task_dispersion.py\", line 159, in test_paired_t_ci_and_explicit_family\n    self.assertAlmostEqual(first['p_bonf'], min(6 * first['p_unc'], 1))\nAssertionError: 0.030466291662170977 != 0.18279774997302586 within 7 places (0.15233145831085487 difference)\n\n----------------------------------------------------------------------\nRan 8 tests in 1.405s\n\nFAILED (failures=1)\n",
+        "exit_code": 1,
+        "new_assertions": [
+          "test_task_dispersion.DispersionStatisticsTests.test_paired_t_ci_and_explicit_family"
+        ],
+        "new_errors": []
+      },
+      "checks": {
+        "run": 5,
+        "assertions": [
+          "new_dispersion_statistics.Checks.test_every_pair_preserves_pairing_family_and_ci"
+        ],
+        "errors": [],
+        "skipped": 0,
+        "measurements": {
+          "new_task_dispersion.Checks.test_covariance_and_geometry_hand_answer": {
+            "eigenvalues": [
+              2.6666666666666665,
+              0.6666666666666666
+            ],
+            "area": 25.143213204230314,
+            "ratio": 2.0
+          },
+          "new_task_dispersion.Checks.test_exact_raw_indices": {
+            "raw_indices": [
+              2,
+              202
+            ],
+            "n": 200
+          },
+          "new_task_dispersion.Checks.test_filter_ba_oracle_and_subtraction": {
+            "max_ba_error": 1.7763568394002505e-15,
+            "reported_area": 18.91185867932975,
+            "geometry_area": 18.951324160713995
+          },
+          "new_dispersion_statistics.Checks.test_anova_ss_f_and_df": {
+            "SS": 35.1875,
+            "F": 5.686868686868687,
+            "p": 0.018304420994724093,
+            "df1": 3,
+            "df2": 9
+          },
+          "new_dispersion_statistics.Checks.test_every_pair_preserves_pairing_family_and_ci": {}
+        },
+        "detail": "....F\n======================================================================\nFAIL: test_every_pair_preserves_pairing_family_and_ci (new_dispersion_statistics.Checks.test_every_pair_preserves_pairing_family_and_ci)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"<unit>\\verification\\dispersion_statistics\\checks.py\", line 33, in test_every_pair_preserves_pairing_family_and_ci\n    self.assertAlmostEqual(r['p_bonf'],min(6*oracle.pvalue,1))\nAssertionError: 0.030466291662170977 != 0.18279774997302586 within 7 places (0.15233145831085487 difference)\n\n----------------------------------------------------------------------\nRan 5 tests in 0.049s\n\nFAILED (failures=1)\n",
+        "exit_code": 1,
+        "new_assertions": [
+          "new_dispersion_statistics.Checks.test_every_pair_preserves_pairing_family_and_ci"
+        ],
+        "new_errors": []
+      },
+      "killed_by_assertion": true
+    },
+    {
+      "name": "subject_pairing_reversed",
+      "file": "dispersion_statistics.py",
+      "repo": {
+        "run": 8,
+        "assertions": [],
+        "errors": [],
+        "skipped": 0,
+        "measurements": {
+          "test_task_dispersion.DispersionStatisticsTests.test_anova_hand_answer_and_independent_statsmodels": {},
+          "test_task_dispersion.DispersionStatisticsTests.test_equal_trial_means_subject_pairing_and_complete_set": {},
+          "test_task_dispersion.DispersionStatisticsTests.test_paired_t_ci_and_explicit_family": {},
+          "test_task_dispersion.TaskDispersionTests.test_exact_twenty_seconds_and_no_clipping": {},
+          "test_task_dispersion.TaskDispersionTests.test_filter_relative_signal_and_rerun_consistency": {},
+          "test_task_dispersion.TaskDispersionTests.test_geometry_known_axes_area_and_translation": {},
+          "test_task_dispersion.TaskDispersionTests.test_invalid_residual_is_not_zero_filled_or_dropped": {},
+          "test_task_dispersion.TaskDispersionTests.test_reader_and_batch_agree_and_invalid_expected_trials_block_statistics": {}
+        },
+        "exit_code": 0,
+        "new_assertions": [],
+        "new_errors": []
+      },
+      "checks": {
+        "run": 5,
+        "assertions": [
+          "new_dispersion_statistics.Checks.test_every_pair_preserves_pairing_family_and_ci"
+        ],
+        "errors": [],
+        "skipped": 0,
+        "measurements": {
+          "new_task_dispersion.Checks.test_covariance_and_geometry_hand_answer": {
+            "eigenvalues": [
+              2.6666666666666665,
+              0.6666666666666666
+            ],
+            "area": 25.143213204230314,
+            "ratio": 2.0
+          },
+          "new_task_dispersion.Checks.test_exact_raw_indices": {
+            "raw_indices": [
+              2,
+              202
+            ],
+            "n": 200
+          },
+          "new_task_dispersion.Checks.test_filter_ba_oracle_and_subtraction": {
+            "max_ba_error": 1.7763568394002505e-15,
+            "reported_area": 18.91185867932975,
+            "geometry_area": 18.951324160713995
+          },
+          "new_dispersion_statistics.Checks.test_anova_ss_f_and_df": {
+            "SS": 35.1875,
+            "F": 5.686868686868687,
+            "p": 0.018304420994724093,
+            "df1": 3,
+            "df2": 9
+          },
+          "new_dispersion_statistics.Checks.test_every_pair_preserves_pairing_family_and_ci": {}
+        },
+        "detail": "....F\n======================================================================\nFAIL: test_every_pair_preserves_pairing_family_and_ci (new_dispersion_statistics.Checks.test_every_pair_preserves_pairing_family_and_ci)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"<unit>\\verification\\dispersion_statistics\\checks.py\", line 31, in test_every_pair_preserves_pairing_family_and_ci\n    self.assertAlmostEqual(r['t'],oracle.statistic)\nAssertionError: 2.851759127360151 != 5.0 within 7 places (2.148240872639849 difference)\n\n----------------------------------------------------------------------\nRan 5 tests in 0.044s\n\nFAILED (failures=1)\n",
+        "exit_code": 1,
+        "new_assertions": [
+          "new_dispersion_statistics.Checks.test_every_pair_preserves_pairing_family_and_ci"
+        ],
+        "new_errors": []
+      },
+      "killed_by_assertion": true
+    }
+  ],
+  "sources": {
+    "tools/task_dispersion.py": "a6581039d8d49313af1a3051d41d5f6e3bda5a132e783e76d417626c81c507c5",
+    "tools/task_dispersion_run.py": "a901a4a8cf5775a5775b0751a443871507c301985dd3e991e32f942bc0d69a14",
+    "tools/dispersion_statistics.py": "63e776f1360e5367ed42f339614a49dac5ad4ad216d4f5418d152ea983ab3175",
+    "tools/dispersion_plotting.py": "d5df1ddaef85196577eac32030521900353fea8e5277954d8bce3d13772937ac",
+    "tests/test_task_dispersion.py": "904d9417ac77d3dd56d26814244d190ea1f02c55563346892d26c19c12f869e2",
+    "verification/task_dispersion/IMPLEMENTATION_SPEC.md": "f00f56e9270e0162b7af8da878cc6f1ac116ed5fd15f1f3342c71fc981775f8c",
+    "verification/dispersion_statistics/SPEC.md": "92ad8a43dc63fbfdef5a2489b2ebbbbe50a178bf479f52e431deae39fdf2e3e4",
+    "verification/task_dispersion/checks.py": "7a30f9ee51dae4116ee9b8c56d2d3eddb7d309ac1c7beb8d99856aafb9e1754e",
+    "verification/dispersion_statistics/checks.py": "d1469c45227ac55c75d8c0d4d1507b455d49f24238d5751acdf9bdd03cdfb11e"
+  },
+  "m0_reds_subtracted": true,
+  "sources_stable": true,
+  "all_discriminated": true
+}

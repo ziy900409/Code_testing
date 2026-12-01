@@ -1,0 +1,10 @@
+{
+  "tools/task_dispersion_run.py": {
+    "baseline_copy": "verification/task_dispersion/label_mapping_01/baseline/task_dispersion_run.py",
+    "sha256": "a901a4a8cf5775a5775b0751a443871507c301985dd3e991e32f942bc0d69a14"
+  },
+  "tests/test_task_dispersion.py": {
+    "baseline_copy": "verification/task_dispersion/label_mapping_01/baseline/test_task_dispersion.py",
+    "sha256": "904d9417ac77d3dd56d26814244d190ea1f02c55563346892d26c19c12f869e2"
+  }
+}

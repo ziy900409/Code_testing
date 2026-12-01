@@ -1,0 +1,17 @@
+{
+  "baseline": "89a4afaac5a20986b9acee53bbafef8f418d7a74",
+  "utf8": true,
+  "scope_only_non2run": true,
+  "old_scientific_evidence_preserved": true,
+  "old_study_seals_checked": 28,
+  "old_five_not_run_preserved": true,
+  "original_and_incremental_sources_match": true,
+  "mathematical_units_not_modified_by_label_fix": true,
+  "source_and_intermediate_oracles": true,
+  "statistical_oracles": true,
+  "single_batch_replay": true,
+  "study_seal_sha256": "fafb419b92f190f18897236d20c629aab78c10de5c645a9c6c4bf1c8017310e8",
+  "privacy": "All subject directory identities and aliases checked; review confirms synthetic-only repo artifacts. Not a universal disclosure proof.",
+  "method_judge": "PROVISIONAL_HISTORICAL_DEFINITION",
+  "code_commit_bytes": "Run index check then commit check."
+}

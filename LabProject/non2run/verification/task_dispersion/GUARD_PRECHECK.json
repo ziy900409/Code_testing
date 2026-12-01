@@ -1,0 +1,23 @@
+{
+  "exit_code": 1,
+  "assertion_failures": 1,
+  "mutation": false,
+  "scope": "Prior general-document amendments omitted from old-seal exception set; preserve baseline/scientific checks.",
+  "findings": [
+    {
+      "file": "CORTEX_TIMING_DECISIONS.md",
+      "unchanged_since_phase_start": true,
+      "recorded_in": "computation_inventory"
+    },
+    {
+      "file": "CORTEX_TIMING_DECISIONS.md",
+      "unchanged_since_phase_start": true,
+      "recorded_in": "integration"
+    },
+    {
+      "file": "CORTEX_TIMING_DECISIONS.md",
+      "unchanged_since_phase_start": true,
+      "recorded_in": "mvc_reference_loading"
+    }
+  ]
+}

@@ -1,0 +1,565 @@
+{
+ "targets": [
+  "task_dispersion_run:prepare_manifest"
+ ],
+ "inputs": "LabProject\\non2run\\verification\\task_dispersion\\label_mapping_01\\inputs.py",
+ "cases": [
+  {
+   "name": "invented_native_vicon_labels",
+   "steps": [
+    {
+     "func": "prepare_manifest",
+     "file": "../../../tools/task_dispersion_run.py",
+     "line": 51,
+     "source": "def prepare_manifest(root, cohort, out):",
+     "changes": {
+      "root": {
+       "type": "WindowsPath",
+       "repr": "WindowsPath('C:/Users/HSINYH~1.YAN/AppData/Local/Temp/tmpljhiluj0')"
+      },
+      "cohort": {
+       "type": "WindowsPath",
+       "repr": "WindowsPath('C:/Users/HSINYH~1.YAN/AppData/Local/Temp/tmpljhiluj0/cohort.json')"
+      },
+      "out": {
+       "type": "WindowsPath",
+       "repr": "WindowsPath('C:/Users/HSINYH~1.YAN/AppData/Local/Temp/tmpljhiluj0/out')"
+      }
+     }
+    },
+    {
+     "func": "prepare_manifest",
+     "file": "../../../tools/task_dispersion_run.py",
+     "line": 52,
+     "source": "old = load(cohort)",
+     "changes": {
+      "old": {
+       "jobs": [
+        {
+         "type": "dict",
+         "repr": "{'job_id': 'invented', 'source_identity': 'invented_subject', 'system': 'Vicon', 'task': 'LargeFlick', 'condition': 'I', 'capture_trial': '1', 'staging_trial': None, 'staging_links': [], 'sources':..."
+        }
+       ],
+       "source_identities": [
+        {
+         "canonical_id": "invented_subject"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "func": "prepare_manifest",
+     "file": "../../../tools/task_dispersion_run.py",
+     "line": 53,
+     "source": "cases, inputs = [], {}",
+     "changes": {
+      "cases": [],
+      "inputs": {}
+     }
+    },
+    {
+     "func": "prepare_manifest",
+     "file": "../../../tools/task_dispersion_run.py",
+     "line": 54,
+     "source": "for original in old['jobs']:",
+     "changes": {
+      "original": {
+       "type": "dict",
+       "repr": "{'job_id': 'invented', 'source_identity': 'invented_subject', 'system': 'Vicon', 'task': 'LargeFlick', 'condition': 'I', 'capture_trial': '1', 'staging_trial': None, 'staging_links': [], 'sources':..."
+      }
+     }
+    },
+    {
+     "func": "prepare_manifest",
+     "file": "../../../tools/task_dispersion_run.py",
+     "line": 57,
+     "source": "case = dict(job_id=original['job_id'], subject=original['source_identity'],",
+     "changes": {
+      "case": {
+       "type": "dict",
+       "repr": "{'job_id': 'invented', 'subject': 'invented_subject', 'system': 'Vicon', 'task': 'LargeFlick', 'condition': 'I', 'capture_trial': '1', 'staging_trial': None, 'trial': 'invented', 'selected': True, ..."
+      }
+     }
+    },
+    {
+     "func": "prepare_manifest",
+     "file": "../../../tools/task_dispersion_run.py",
+     "line": 62,
+     "source": "motion = [s for s in original['sources'] if s['role'] == 'motion']",
+     "changes": {
+      "s": {
+       "role": "motion",
+       "path": "invented.c3d",
+       "sha256": "2c0b02f58e1769a1e06e4863264850848893985f80a19c89290dea721cbdb742"
+      }
+     }
+    },
+    {
+     "func": "prepare_manifest",
+     "file": "../../../tools/task_dispersion_run.py",
+     "line": 62,
+     "source": "motion = [s for s in original['sources'] if s['role'] == 'motion']",
+     "changes": {
+      "motion": [
+       {
+        "role": "motion",
+        "path": "invented.c3d",
+        "sha256": "2c0b02f58e1769a1e06e4863264850848893985f80a19c89290dea721cbdb742"
+       }
+      ]
+     }
+    },
+    {
+     "func": "prepare_manifest",
+     "file": "../../../tools/task_dispersion_run.py",
+     "line": 66,
+     "source": "name = motion[0]['path']",
+     "changes": {
+      "name": "invented.c3d"
+     }
+    },
+    {
+     "func": "prepare_manifest",
+     "file": "../../../tools/task_dispersion_run.py",
+     "line": 68,
+     "source": "p = source(root, name)",
+     "changes": {
+      "p": {
+       "type": "WindowsPath",
+       "repr": "WindowsPath('C:/Users/HSINYH~1.YAN/AppData/Local/Temp/tmpljhiluj0/invented.c3d')"
+      }
+     }
+    },
+    {
+     "func": "prepare_manifest",
+     "file": "../../../tools/task_dispersion_run.py",
+     "line": 69,
+     "source": "inputs[name] = snapshot(p)",
+     "changes": {
+      "inputs": {
+       "invented.c3d": {
+        "sha256": "2c0b02f58e1769a1e06e4863264850848893985f80a19c89290dea721cbdb742",
+        "size": 38,
+        "mtime_ns": 1796138964677145400
+       }
+      }
+     }
+    },
+    {
+     "func": "prepare_manifest",
+     "file": "../../../tools/task_dispersion_run.py",
+     "line": 74,
+     "source": "start = 1",
+     "changes": {
+      "start": 1
+     }
+    },
+    {
+     "func": "prepare_manifest",
+     "file": "../../../tools/task_dispersion_run.py",
+     "line": 87,
+     "source": "c = ezc3d.c3d(str(p))",
+     "changes": {
+      "c": {
+       "parameters": {
+        "POINT": {
+         "LABELS": {
+          "type": "dict",
+          "repr": "{'value': ['MOS2', 'RMD1']}"
+         },
+         "UNITS": {
+          "type": "dict",
+          "repr": "{'value': ['invented_length']}"
+         },
+         "RATE": {
+          "type": "dict",
+          "repr": "{'value': [10]}"
+         }
+        }
+       },
+       "header": {
+        "points": {
+         "frame_rate": 10,
+         "first_frame": 41
+        }
+       },
+       "data": {
+        "points": {
+         "type": "ndarray",
+         "shape": [
+          4,
+          2,
+          250
+         ],
+         "dtype": "float64",
+         "nan": 0,
+         "min": 0.0,
+         "max": 0.0
+        },
+        "meta_points": {
+         "residuals": {
+          "type": "ndarray",
+          "shape": [
+           1,
+           2,
+           250
+          ],
+          "dtype": "float64",
+          "nan": 0,
+          "min": 0.0,
+          "max": 0.0
+         }
+        }
+       }
+      }
+     }
+    },
+    {
+     "func": "prepare_manifest",
+     "file": "../../../tools/task_dispersion_run.py",
+     "line": 88,
+     "source": "labels = list(c['parameters']['POINT']['LABELS']['value'])",
+     "changes": {
+      "labels": [
+       "MOS2",
+       "RMD1"
+      ]
+     }
+    },
+    {
+     "func": "prepare_manifest",
+     "file": "../../../tools/task_dispersion_run.py",
+     "line": 89,
+     "source": "units = list(c['parameters']['POINT']['UNITS']['value'])",
+     "changes": {
+      "units": [
+       "invented_length"
+      ]
+     }
+    },
+    {
+     "func": "prepare_manifest",
+     "file": "../../../tools/task_dispersion_run.py",
+     "line": 90,
+     "source": "fs = float(c['header']['points']['frame_rate'])",
+     "changes": {
+      "fs": 10.0
+     }
+    },
+    {
+     "func": "prepare_manifest",
+     "file": "../../../tools/task_dispersion_run.py",
+     "line": 91,
+     "source": "parameter_fs = float(c['parameters']['POINT']['RATE']['value'][0])",
+     "changes": {
+      "parameter_fs": 10.0
+     }
+    },
+    {
+     "func": "prepare_manifest",
+     "file": "../../../tools/task_dispersion_run.py",
+     "line": 92,
+     "source": "count = c['data']['points'].shape[2]",
+     "changes": {
+      "count": 250
+     }
+    },
+    {
+     "func": "prepare_manifest",
+     "file": "../../../tools/task_dispersion_run.py",
+     "line": 95,
+     "source": "roles = {}",
+     "changes": {
+      "roles": {}
+     }
+    },
+    {
+     "func": "prepare_manifest",
+     "file": "../../../tools/task_dispersion_run.py",
+     "line": 96,
+     "source": "for role in ('M2', 'R.M.Finger1'):",
+     "changes": {
+      "role": "M2"
+     }
+    },
+    {
+     "func": "prepare_manifest",
+     "file": "../../../tools/task_dispersion_run.py",
+     "line": 97,
+     "source": "allowed = {role, VICON_ROLE_NAMES[role]} if case['system']=='Vicon' else {role}",
+     "changes": {
+      "allowed": {
+       "type": "set",
+       "repr": "{'M2', 'MOS2'}"
+      }
+     }
+    },
+    {
+     "func": "prepare_manifest",
+     "file": "../../../tools/task_dispersion_run.py",
+     "line": 98,
+     "source": "found = [i for i, label in enumerate(labels) if label.split(':')[-1] in allowed]",
+     "changes": {
+      "i": 0,
+      "label": "MOS2"
+     }
+    },
+    {
+     "func": "prepare_manifest",
+     "file": "../../../tools/task_dispersion_run.py",
+     "line": 98,
+     "source": "found = [i for i, label in enumerate(labels) if label.split(':')[-1] in allowed]",
+     "changes": {
+      "i": 1,
+      "label": "RMD1"
+     }
+    },
+    {
+     "func": "prepare_manifest",
+     "file": "../../../tools/task_dispersion_run.py",
+     "line": 98,
+     "source": "found = [i for i, label in enumerate(labels) if label.split(':')[-1] in allowed]",
+     "changes": {
+      "found": [
+       0
+      ]
+     }
+    },
+    {
+     "func": "prepare_manifest",
+     "file": "../../../tools/task_dispersion_run.py",
+     "line": 101,
+     "source": "roles[role] = found[0]",
+     "changes": {
+      "roles": {
+       "M2": 0
+      }
+     }
+    },
+    {
+     "func": "prepare_manifest",
+     "file": "../../../tools/task_dispersion_run.py",
+     "line": 96,
+     "source": "for role in ('M2', 'R.M.Finger1'):",
+     "changes": {
+      "role": "R.M.Finger1"
+     }
+    },
+    {
+     "func": "prepare_manifest",
+     "file": "../../../tools/task_dispersion_run.py",
+     "line": 97,
+     "source": "allowed = {role, VICON_ROLE_NAMES[role]} if case['system']=='Vicon' else {role}",
+     "changes": {
+      "allowed": {
+       "type": "set",
+       "repr": "{'RMD1', 'R.M.Finger1'}"
+      }
+     }
+    },
+    {
+     "func": "prepare_manifest",
+     "file": "../../../tools/task_dispersion_run.py",
+     "line": 98,
+     "source": "found = [i for i, label in enumerate(labels) if label.split(':')[-1] in allowed]",
+     "changes": {
+      "i": 0,
+      "label": "MOS2"
+     }
+    },
+    {
+     "func": "prepare_manifest",
+     "file": "../../../tools/task_dispersion_run.py",
+     "line": 98,
+     "source": "found = [i for i, label in enumerate(labels) if label.split(':')[-1] in allowed]",
+     "changes": {
+      "i": 1,
+      "label": "RMD1"
+     }
+    },
+    {
+     "func": "prepare_manifest",
+     "file": "../../../tools/task_dispersion_run.py",
+     "line": 98,
+     "source": "found = [i for i, label in enumerate(labels) if label.split(':')[-1] in allowed]",
+     "changes": {
+      "found": [
+       1
+      ]
+     }
+    },
+    {
+     "func": "prepare_manifest",
+     "file": "../../../tools/task_dispersion_run.py",
+     "line": 101,
+     "source": "roles[role] = found[0]",
+     "changes": {
+      "roles": {
+       "M2": 0,
+       "R.M.Finger1": 1
+      }
+     }
+    },
+    {
+     "func": "prepare_manifest",
+     "file": "../../../tools/task_dispersion_run.py",
+     "line": 102,
+     "source": "bounds = interval(SampleAxis(fs, count), (start - 1) / fs, (start - 1) / fs + 20)",
+     "changes": {
+      "bounds": [
+       0,
+       200
+      ]
+     }
+    },
+    {
+     "func": "prepare_manifest",
+     "file": "../../../tools/task_dispersion_run.py",
+     "line": 103,
+     "source": "residual_shape = list(c['data']['meta_points']['residuals'].shape)",
+     "changes": {
+      "residual_shape": [
+       1,
+       2,
+       250
+      ]
+     }
+    },
+    {
+     "func": "prepare_manifest",
+     "file": "../../../tools/task_dispersion_run.py",
+     "line": 106,
+     "source": "marker_indices=list(roles.values()), marker_labels=[labels[i] for i in roles.values()],",
+     "changes": {
+      "i": 0
+     }
+    },
+    {
+     "func": "prepare_manifest",
+     "file": "../../../tools/task_dispersion_run.py",
+     "line": 106,
+     "source": "marker_indices=list(roles.values()), marker_labels=[labels[i] for i in roles.values()],",
+     "changes": {
+      "i": 1
+     }
+    },
+    {
+     "func": "prepare_manifest",
+     "file": "../../../tools/task_dispersion_run.py",
+     "line": 113,
+     "source": "cases.append(case)",
+     "changes": {
+      "cases": [
+       {
+        "type": "dict",
+        "repr": "{'job_id': 'invented', 'subject': 'invented_subject', 'system': 'Vicon', 'task': 'LargeFlick', 'condition': 'I', 'capture_trial': '1', 'staging_trial': None, 'trial': 'invented', 'selected': True, ..."
+       }
+      ]
+     }
+    },
+    {
+     "func": "prepare_manifest",
+     "file": "../../../tools/task_dispersion_run.py",
+     "line": 116,
+     "source": "groups = Counter((c['subject'], c['task'], c['condition'], c['capture_trial']) for c in cases if c['selected'])",
+     "changes": {
+      "groups": {
+       "('invented_subject', 'LargeFlick', 'I', '1')": 1
+      }
+     }
+    },
+    {
+     "func": "prepare_manifest",
+     "file": "../../../tools/task_dispersion_run.py",
+     "line": 117,
+     "source": "for c in cases:",
+     "changes": {
+      "c": {
+       "type": "dict",
+       "repr": "{'job_id': 'invented', 'subject': 'invented_subject', 'system': 'Vicon', 'task': 'LargeFlick', 'condition': 'I', 'capture_trial': '1', 'staging_trial': None, 'trial': 'invented', 'selected': True, ..."
+      }
+     }
+    },
+    {
+     "func": "prepare_manifest",
+     "file": "../../../tools/task_dispersion_run.py",
+     "line": 120,
+     "source": "audit = root / '6.Reproducibility/audit_20261130_02/staging_links.csv'",
+     "changes": {
+      "audit": {
+       "type": "WindowsPath",
+       "repr": "WindowsPath('C:/Users/HSINYH~1.YAN/AppData/Local/Temp/tmpljhiluj0/6.Reproducibility/audit_20261130_02/staging_links.csv')"
+      }
+     }
+    },
+    {
+     "func": "prepare_manifest",
+     "file": "../../../tools/task_dispersion_run.py",
+     "line": 121,
+     "source": "with audit.open(encoding='utf-8-sig', newline='') as stream:",
+     "changes": {
+      "stream": {
+       "type": "TextIOWrapper",
+       "repr": "<_io.TextIOWrapper name='C:\\\\Users\\\\HSINYH~1.YAN\\\\AppData\\\\Local\\\\Temp\\\\tmpljhiluj0\\\\6.Reproducibility\\\\audit_20261130_02\\\\staging_links.csv' mode='r' encoding='utf-8-sig'>"
+      }
+     }
+    },
+    {
+     "func": "prepare_manifest",
+     "file": "../../../tools/task_dispersion_run.py",
+     "line": 122,
+     "source": "stage_rows = list(csv.DictReader(stream))",
+     "changes": {
+      "stage_rows": []
+     }
+    },
+    {
+     "func": "prepare_manifest",
+     "file": "../../../tools/task_dispersion_run.py",
+     "line": 123,
+     "source": "represented = {(c['subject'], row['staging_row']) for c in cases for row in c['original']['staging_links']}",
+     "changes": {
+      "represented": {
+       "type": "set",
+       "repr": "set()"
+      }
+     }
+    },
+    {
+     "func": "prepare_manifest",
+     "file": "../../../tools/task_dispersion_run.py",
+     "line": 131,
+     "source": "result = dict(schema_version=1, config=historical_config(), source_identities=old['source_identities'],",
+     "changes": {
+      "result": {
+       "type": "dict",
+       "repr": "{'schema_version': 1, 'config': {'method': 'historical_definition_20s', 'seconds': 20, 'filter': {'order': 2, 'cutoff_hz': 12.468827930174562, 'padtype': 'odd', 'padlen': 9}, 'ellipse': {'area_fact..."
+      }
+     }
+    },
+    {
+     "func": "prepare_manifest",
+     "file": "../../../tools/task_dispersion_run.py",
+     "line": 137,
+     "source": "return",
+     "changes": {
+      "<return>": [
+       {
+        "type": "dict",
+        "repr": "{'schema_version': 1, 'config': {'method': 'historical_definition_20s', 'seconds': 20, 'filter': {'order': 2, 'cutoff_hz': 12.468827930174562, 'padtype': 'odd', 'padlen': 9}, 'ellipse': {'area_fact..."
+       },
+       {
+        "invented.c3d": {
+         "sha256": "2c0b02f58e1769a1e06e4863264850848893985f80a19c89290dea721cbdb742",
+         "size": 38,
+         "mtime_ns": 1796138964677145400
+        }
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}
