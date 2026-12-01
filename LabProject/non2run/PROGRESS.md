@@ -200,3 +200,5 @@ KB 已 fetch，origin/main 仍 a5cb69a；相關 judge=null／未建立，學習�
 正式任務起訖／實際 task 標籤、橢圓參數與主要指標、聚合／納入及統計方法仍未核可。已詢問實際任務與整段起訖依據，不沿用舊碼固定窗或由檔名猜任務。
 這條動作標記支線不需 EMG／MVC／重取樣／峰窗；不把完整研究的其他缺件當成它的永久先決條件。自身來源／窗／時鐘單位／前處理／指標與方法仍要驗收。
 本次僅增量規格與進度更新；舊 SPEC／VERIFY／CHECKS／trace 及全部研究封存保持。沒有修改計算、產生真實數值或執行統計，也沒有新增研究者 judge 核可。
+
+研究者後續已確認實際任務為 LargeFlick 與 SmallFlick；文字補充見 verification/task_dispersion/TASK_SCOPE.md，取代「實際任務未確認」。兩任務分開整理 I／B／HS／DA，不混合軌跡；正式起訖與分開／聯合統計設計仍待確認。原 task_dispersion SPEC 與 DOCUMENT_CHECKS 不覆寫，新增 DOCUMENT_CHECKS_TASKS 保存本次文件差異。

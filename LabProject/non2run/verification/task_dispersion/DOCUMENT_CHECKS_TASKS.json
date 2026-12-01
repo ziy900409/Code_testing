@@ -1,0 +1,22 @@
+{
+  "baseline": "3eeb50b3d4f1c7f478d32533f95205d1f81b9d0f",
+  "documentation_only": true,
+  "prior_scope_spec_and_evidence_preserved": true,
+  "tasks": [
+    "LargeFlick",
+    "SmallFlick"
+  ],
+  "conditions": [
+    "I",
+    "B",
+    "HS",
+    "DA"
+  ],
+  "formal_window_approved": false,
+  "statistical_method_approved": false,
+  "scientific_code_changed": false,
+  "source_hashes": {
+    "PROGRESS.md": "4c9742a3b60cd7968777ba25ef33b31e02ecd1ba654170ff06a8665d7b941644",
+    "verification/task_dispersion/TASK_SCOPE.md": "abd140ce0a617f92bb48efb6d676ee1fbbd43e3af74192445208f65d041b5857"
+  }
+}
