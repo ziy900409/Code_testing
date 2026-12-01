@@ -79,3 +79,11 @@ CAL 格式版本、CAL writer、目前安裝軟體版本及當年 HPF/CSV export
 現行證據：研究資料根目錄 `6.Reproducibility/native_origin_20261130_02/` 的 REPORT、SUPPLEMENT、cortex_settings_evidence 與 FINAL_HASHES。
 本次沒有改 start-1、analog 相對 index/fs 或 t_EMG=t_C3D-T；不重扣 first_frame，不改正式窗、重取樣或目標頻率。
 trigger 實際接線、極性、門檻、持續時間、多事件規則、延遲與漂移保持未決；新檔案證據沒有新增方法核可。
+
+## 官方入口與設定來源鏈續查（2026-12-01）
+
+本次官方工具可進入 main／Review；歷史啟動失敗未重現，沒有根因修復結論。已核對的匯入格式不含 legacy HPF，仍未取得官方重新匯出，五項比較全部 NOT_RUN。
+CAP 引用設定與 backup 原文／writer／檔案時間及相關提案方法頁已補查；未證明為同試次不可變設定、接線或硬體時鐘證據。
+真實證據：研究根目錄 `6.Reproducibility/official_reexport_20261201_01/`；一般驗收：`verification/official_reexport`。
+這次只做來源與程序觀測；仍用 start-1、analog 相對 index/fs、t_EMG=t_C3D-T，不重扣 first_frame。
+正式窗、trigger 參數、延遲／漂移、missing 處理、重取樣與頻率的判定完全維持既有範圍；通道間 fs 不同不構成異常。

@@ -124,3 +124,28 @@ reader 僅支援明列的單 group／Float 格式；不支援格式明確失敗�
 `vendor_api_inspect.cs` 只讀 public metadata，不建立廠商物件、不轉檔；編譯暫存及命令資訊保存在本階段工具紀錄。
 `finalize_report.py` 適用本次已具備文件、GUI 嘗試紀錄的新報告，追加 SUPPLEMENT／來源核對及 FINAL_HASHES，不覆寫任何先前階段產物。
 重新執行需全新階段目錄並重做當次介面證據；不能將舊 GUI 狀態或已封存的補充報告重新當作新執行。
+
+## 官方啟動診斷與採集來源鏈（2026-12-01）
+
+新驗收單元 `verification/official_reexport`；程式與合成證據獨立於既有科學流程。未安裝或更新任何依賴。
+`prepare.py` 先核對舊封存及同一 HPF 副本，拒絕既有輸出。`official_startup_probe.ps1` 必須經 GUI／研究目錄權限機制執行，僅一次無參數啟動並記錄環境、程序觀測、stdout/stderr 及精確事件時間窗。
+`official_ui_step.ps1` 僅控制由該新階段自行啟動、PID／開始時間／正規化完整路徑均相符的程序，每一步另存操作與控制項。既有使用者程序不接管。
+本次 main／Review 可用，歷史失敗未重現；Import File 清單沒有 legacy HPF 入口。沒有執行匯入／轉換、內部 API、採集或啟用；正常關閉自有視窗的退出碼另存，不能代替歷史自發退出碼。
+`acquisition_chain_review.py` 使用現有本機 Python／pypdf／Pillow，保存 CAP 引用、backup、文件 locator 與原 hash。liteparse 未安裝，依本次約束不安裝。
+`render_selected_pdf.ps1` 使用 Windows.Data.Pdf；只建立 process 內的 WinRT async 轉接，不修改系統設定。檔案原 hash 與所選實體頁、已檢視／未讀頁分列；pypdf tiles 不作整頁排版證據。
+
+```powershell
+# 以下只寫新的 official_reexport 驗證單元；不重跑舊 CHECKS 產生器。
+& $py -B LabProject/non2run/verification/official_reexport/mutate.py
+& $py -B LabProject/non2run/verification/official_reexport/impact.py
+& $py -B '<sci-code-verify 技能目錄>/scripts/trace.py' run --target official_reexport:launch_verdict --inputs LabProject/non2run/verification/official_reexport/inputs.py --out LabProject/non2run/verification/official_reexport/trace_synthetic.json --path LabProject/non2run/tools
+& $py -B LabProject/non2run/verification/official_reexport/write_verification.py --trace-tool '<sci-code-verify 技能目錄>/scripts/trace.py'
+# 新研究階段完成全部當次觀測後，僅能封存一次：
+& $py -B LabProject/non2run/verification/official_reexport/finalize.py --data-root $dataRoot --report $newOutput
+& $py -B LabProject/non2run/verification/official_reexport/guards.py --data-root $dataRoot --report $newOutput
+```
+
+本次現存報告為研究目錄 `6.Reproducibility/official_reexport_20261201_01/`。封存後不得追加或重跑覆寫；新的嘗試另建階段。
+`finalize.py` 沿用既有兩個只讀 scalar／bytes oracle，核對 source 前後、工具與所有封存；新 CHECKS／GUARDS 只記一般或合成資訊。
+若外部文件與舊擷取 hash 不同，本階段保留原完整 verifier 的失敗，建立明示範圍的 native_core_view；只複製原核心 manifest 逐 bytes 證據，不含補充文件 guard。核心 pass 不等於完整舊文件來源 pass；新文件擷取的 hash 鏈分開核對。
+GUI 控制項／設定／版本／操作紀錄／圖片／差異與真實報告只在研究目錄；沒有研究數值輸出到 repo，也沒有新科學分析結果。

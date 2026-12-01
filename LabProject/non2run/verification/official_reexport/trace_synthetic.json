@@ -1,0 +1,71 @@
+{
+ "targets": [
+  "official_reexport:launch_verdict"
+ ],
+ "inputs": "LabProject/non2run/verification/official_reexport/inputs.py",
+ "cases": [
+  {
+   "name": "nonzero_exit",
+   "steps": [
+    {
+     "func": "launch_verdict",
+     "file": "../../tools/official_reexport.py",
+     "line": 34,
+     "source": "def launch_verdict(record):",
+     "changes": {
+      "record": {
+       "launched": true,
+       "has_exited": true,
+       "exit_code": 7
+      }
+     }
+    },
+    {
+     "func": "launch_verdict",
+     "file": "../../tools/official_reexport.py",
+     "line": 39,
+     "source": "code = record.get('exit_code')",
+     "changes": {
+      "code": 7
+     }
+    },
+    {
+     "func": "launch_verdict",
+     "file": "../../tools/official_reexport.py",
+     "line": 43,
+     "source": "return",
+     "changes": {
+      "<return>": "observed_nonzero_exit"
+     }
+    }
+   ]
+  },
+  {
+   "name": "live_process",
+   "steps": [
+    {
+     "func": "launch_verdict",
+     "file": "../../tools/official_reexport.py",
+     "line": 34,
+     "source": "def launch_verdict(record):",
+     "changes": {
+      "record": {
+       "launched": true,
+       "has_exited": false,
+       "exit_code": null
+      }
+     }
+    },
+    {
+     "func": "launch_verdict",
+     "file": "../../tools/official_reexport.py",
+     "line": 38,
+     "source": "return",
+     "changes": {
+      "<return>": "still_running_or_exit_unknown"
+     }
+    }
+   ]
+  }
+ ]
+}

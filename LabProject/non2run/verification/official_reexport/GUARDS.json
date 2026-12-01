@@ -1,0 +1,12 @@
+{
+  "utf8_strict": true,
+  "changed_files_under_non2run_only": true,
+  "selected_names_absent": true,
+  "no_real_artifact_extensions": true,
+  "real_and_old_seals_verified": true,
+  "source_hashes_current": true,
+  "sources_before_after_equal": true,
+  "legacy_science_and_verification_unchanged": true,
+  "official_comparisons_explicitly_not_run": true,
+  "scope": "Selected identifier checks plus manual review; not a universal proof against numeric disclosure. All actual operations/settings/diffs/images remain in research root."
+}

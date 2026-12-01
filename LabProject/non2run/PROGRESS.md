@@ -1,6 +1,6 @@
 # 專案進度
 
-更新日期：2026-11-30（Europe/Amsterdam）。本文件不保存受試者識別、來源資料檔名或衍生數值。
+更新日期：2026-12-01（Europe/Amsterdam）。本文件不保存受試者識別、來源資料檔名或衍生數值。
 
 | 階段 | 狀態 | 證據／下一步 |
 |---|---|---|
@@ -17,6 +17,7 @@
 | 階段 D：Cortex 同步入口與逐通道診斷 | 已實作並完成同一來源局部核對 | `verification/timing_cortex`；真實報告 `6.Reproducibility/timing_20261130_04/REPORT.md`；局部通過不代表整段時鐘通過 |
 | 階段 E：HPF／CSV 匯出與 trigger 證據 | 已完成同一試次檔案核對，方法仍未決 | `verification/clock_export`；真實報告 `6.Reproducibility/export_clock_20261130_01/REPORT.md` |
 | 階段 F：空白時間與 native 零值來源 | 儲存／reader 層已核對；官方重新匯出未取得，成因未決 | `verification/native_origin`；現行真實報告 `6.Reproducibility/native_origin_20261130_02/REPORT.md` 及 `SUPPLEMENT.md` |
+| 階段 G：官方啟動診斷與採集來源鏈 | 本次可啟動；已核對入口格式限制；重新匯出未取得 | `verification/official_reexport`；真實報告 `6.Reproducibility/official_reexport_20261201_01/REPORT.md` |
 
 ## 驗證紀錄
 
@@ -86,3 +87,24 @@ HPF trigger 字段、C3D analog 單位／縮放與 CAP 的 analog 來源鏈已�
 需要可運行的官方 HPF-to-CSV 入口，或同一 HPF 的既存官方重新匯出，附實際版本、全選項／操作紀錄與來源／輸出 hash。
 再取得採集狀態／封包或裝置計數器／凍結設定及接線證據，分辨 zero／blank 的生成層。不要要求研究者憑記憶猜測。
 一手 HPF index/event 格式及對應版本未取得前不解碼；正式窗、缺失處理、延遲／漂移與後續科學單元仍待確認。
+
+## 最新交接：official_reexport
+
+- 起始 HEAD 為預期 `d3fc62ba1b0fe75db1d9cfe8e0e3984d799cbf94`；首次檢查無既有工作區變更。沒有切換歷史分支或執行主科學流程。
+- 先寫 `verification/official_reexport/SPEC.md`；舊 FINAL_HASHES、工具程式 hash 與同一 selection 的 HPF 新副本核對通過。真實證據仍只存研究目錄。
+- 本次有時間戳的單次啟動可進入 main／Review，歷史「啟動畫面後程序消失」未重現；身分、session／desktop、cwd、runtime、捷徑、stdout／stderr 與精確事件時間窗均保存。
+- 沒有提出歷史根因已修復的結論；目前 runtime 不缺、互動桌面可用只適用本次。沒有正面的授權錯誤證據，歷史原因保持未決。
+- 官方 Import File 實際清單僅 DELSYS／SHPF；官方資料庫文件一致。沒有驗證可接受 legacy HPF 的入口；已核對安裝範圍沒有獨立 EMGworks File Utility。公開 DLL 不作支持入口。
+- 沒有匯入、改副檔名、連接、採集或啟用授權；只正常關閉本次自行啟動的程序。正常關閉退出碼不是歷史啟動退出碼。
+- 未取得官方重新匯出；時間原點、精度／token、blank／nonfinite、樣本數／identity、值與原 bytes 五項比較全部 NOT_RUN。選項保留 UNKNOWN_NOT_REACHED。
+- CAP → CAL／marker 原文、writer、ctime／mtime、hash 及既有 backup 的逐行差異保存。它們是現存檔案證據，未證明哪份為不可變的當年錄製設定。
+- 補做提案相關方法頁的本機視覺檢視；實體 PDF 頁碼與投影片編號分列。所查頁支持貼點／研究計畫／分析示意，未新增同試次接線或採集狀態證據；未讀圖片與未解析資料仍明列。
+- pypdf 影像遮罩警告與 WinRT 呈現失敗輪次保留；成功的 Windows.Data.Pdf 呈現才用於指定視覺發現。沒有安裝軟體；不從擷取失敗判定文件沒有證據。
+- 合成 M0、已知答案、錯誤注入與來源 hash 見新 CHECKS／VERIFY；初次 symlink mock 的短路徑比對 assertion 失敗留 PRECHECK，正規化 fixture 後重驗。errors／崩潰不當 assertion 通過。
+- 獨立 native 原 bytes／CSV token 與舊 clock_export 完整 scalar／float32 表示法重讀，以及新舊封存核對，見真實 independent_verification 與 repo GUARDS；舊 CHECKS／trace 不覆寫。
+- 注意：一份現存研究簡報與舊擷取 hash 不同，原完整 verifier 在文件 hash assertion 失敗；traceback 與舊／新 hash 保留。核心重驗以逐 bytes 相同的舊核心 manifest view 排除補充文件 guard，不能稱完整舊文件來源通過；本階段重新擷取文件前後 hash 另驗。未回復或覆寫他人文件。
+- 實作、檔案、因果與研究方法四層保持分開；新來源不改同步、正式窗、EMG 重取樣或目標頻率，不解碼 event/index/ANB，不增加方法核可。
+
+下一步：使用已授權且已有可用獨立 HPF 官方轉換工具的機器，或取得同一 HPF 的既存官方重新匯出，附完整版本／操作／選項與來源及輸出 hash。
+若需安裝工具，必須另獲安裝授權；本次沒有安裝。取得當年採集狀態／封包或裝置 counter、凍結設定及接線紀錄，不能要求研究者猜測。
+trigger 極性、門檻、持續時間、多事件規則、延遲／漂移、缺失處理與正式分析窗仍未決；完整 12 人分析仍未執行。

@@ -1,0 +1,12 @@
+{
+  "basis": "Synthetic assumed states; no laboratory values or causal prevalence.",
+  "observations": [
+    "still_running_or_exit_unknown",
+    "observed_zero_exit_not_export_success",
+    "observed_nonzero_exit"
+  ],
+  "false_success_if_launch_equals_export": 3,
+  "false_success_if_zero_exit_equals_export": 1,
+  "official_export_evidence_in_fixture": 0,
+  "scientific_computation_changed": false
+}
