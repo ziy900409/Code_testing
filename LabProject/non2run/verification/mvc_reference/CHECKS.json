@@ -1,0 +1,247 @@
+{
+  "baseline": {
+    "name": "M0",
+    "repo": {
+      "run": 76,
+      "failures": [],
+      "errors": [],
+      "skipped": 1,
+      "exit_code": 0
+    },
+    "known_answers": {
+      "run": 3,
+      "failures": [],
+      "errors": [],
+      "skipped": 0,
+      "exit_code": 0
+    }
+  },
+  "mutants": [
+    {
+      "name": "last_row",
+      "repo": {
+        "run": 76,
+        "failures": [
+          "test_mvc_reference.ReferenceTests.test_summary_middle_and_permutation"
+        ],
+        "errors": [],
+        "skipped": 1,
+        "exit_code": 1,
+        "output": ".............................F...............................s..............\n======================================================================\nFAIL: test_summary_middle_and_permutation (test_mvc_reference.ReferenceTests.test_summary_middle_and_permutation)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\HSINYH~1.YAN\\AppData\\Local\\Temp\\mvc_formal_synthetic_ivqsq0nq\\tests\\test_mvc_reference.py\", line 11, in test_summary_middle_and_permutation\n    self.assertTrue(r['passed']);self.assertEqual(r['summary_row_index'],1)\n    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: False is not true\n\n----------------------------------------------------------------------\nRan 76 tests in 0.990s\n\nFAILED (failures=1, skipped=1)\n",
+        "new_failures": [
+          "test_mvc_reference.ReferenceTests.test_summary_middle_and_permutation"
+        ],
+        "new_errors": []
+      },
+      "known_answers": {
+        "run": 3,
+        "failures": [
+          "<run_path>.KnownAnswers.test_summary_is_labelled_and_channel_ordered"
+        ],
+        "errors": [],
+        "skipped": 0,
+        "exit_code": 1,
+        "output": "..F\n======================================================================\nFAIL: test_summary_is_labelled_and_channel_ordered (<run_path>.KnownAnswers.test_summary_is_labelled_and_channel_ordered)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"verification/mvc_reference/checks.py\", line 14, in test_summary_is_labelled_and_channel_ordered\n    self.assertTrue(r['passed'])\nAssertionError: False is not true\n\n----------------------------------------------------------------------\nRan 3 tests in 0.001s\n\nFAILED (failures=1)\n",
+        "new_failures": [
+          "<run_path>.KnownAnswers.test_summary_is_labelled_and_channel_ordered"
+        ],
+        "new_errors": []
+      }
+    },
+    {
+      "name": "shared_denominator",
+      "repo": {
+        "run": 76,
+        "failures": [
+          "test_mvc_reference.ReferenceTests.test_summary_middle_and_permutation"
+        ],
+        "errors": [],
+        "skipped": 1,
+        "exit_code": 1,
+        "output": ".............................F...............................s..............\n======================================================================\nFAIL: test_summary_middle_and_permutation (test_mvc_reference.ReferenceTests.test_summary_middle_and_permutation)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\HSINYH~1.YAN\\AppData\\Local\\Temp\\mvc_formal_synthetic_qjmxnuje\\tests\\test_mvc_reference.py\", line 12, in test_summary_middle_and_permutation\n    self.assertEqual(align_reference(r,['a','b'])['denominators'],[4,20])\nAssertionError: Lists differ: [20.0, 20.0] != [4, 20]\n\nFirst differing element 0:\n20.0\n4\n\n- [20.0, 20.0]\n+ [4, 20]\n\n----------------------------------------------------------------------\nRan 76 tests in 0.986s\n\nFAILED (failures=1, skipped=1)\n",
+        "new_failures": [
+          "test_mvc_reference.ReferenceTests.test_summary_middle_and_permutation"
+        ],
+        "new_errors": []
+      },
+      "known_answers": {
+        "run": 3,
+        "failures": [
+          "<run_path>.KnownAnswers.test_summary_is_labelled_and_channel_ordered"
+        ],
+        "errors": [],
+        "skipped": 0,
+        "exit_code": 1,
+        "output": "..F\n======================================================================\nFAIL: test_summary_is_labelled_and_channel_ordered (<run_path>.KnownAnswers.test_summary_is_labelled_and_channel_ordered)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"verification/mvc_reference/checks.py\", line 16, in test_summary_is_labelled_and_channel_ordered\n    self.assertEqual(align_reference(r,['a','b'])['denominators'],[4.0,20.0])\nAssertionError: Lists differ: [20.0, 20.0] != [4.0, 20.0]\n\nFirst differing element 0:\n20.0\n4.0\n\n- [20.0, 20.0]\n?  ^^\n\n+ [4.0, 20.0]\n?  ^\n\n\n----------------------------------------------------------------------\nRan 3 tests in 0.001s\n\nFAILED (failures=1)\n",
+        "new_failures": [
+          "<run_path>.KnownAnswers.test_summary_is_labelled_and_channel_ordered"
+        ],
+        "new_errors": []
+      }
+    },
+    {
+      "name": "positional_mapping",
+      "repo": {
+        "run": 76,
+        "failures": [
+          "test_mvc_reference.ReferenceTests.test_summary_middle_and_permutation"
+        ],
+        "errors": [],
+        "skipped": 1,
+        "exit_code": 1,
+        "output": ".............................F...............................s..............\n======================================================================\nFAIL: test_summary_middle_and_permutation (test_mvc_reference.ReferenceTests.test_summary_middle_and_permutation)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\HSINYH~1.YAN\\AppData\\Local\\Temp\\mvc_formal_synthetic_4a9xkayu\\tests\\test_mvc_reference.py\", line 12, in test_summary_middle_and_permutation\n    self.assertEqual(align_reference(r,['a','b'])['denominators'],[4,20])\nAssertionError: Lists differ: [20.0, 4.0] != [4, 20]\n\nFirst differing element 0:\n20.0\n4\n\n- [20.0, 4.0]\n+ [4, 20]\n\n----------------------------------------------------------------------\nRan 76 tests in 1.087s\n\nFAILED (failures=1, skipped=1)\n",
+        "new_failures": [
+          "test_mvc_reference.ReferenceTests.test_summary_middle_and_permutation"
+        ],
+        "new_errors": []
+      },
+      "known_answers": {
+        "run": 3,
+        "failures": [
+          "<run_path>.KnownAnswers.test_summary_is_labelled_and_channel_ordered"
+        ],
+        "errors": [],
+        "skipped": 0,
+        "exit_code": 1,
+        "output": "..F\n======================================================================\nFAIL: test_summary_is_labelled_and_channel_ordered (<run_path>.KnownAnswers.test_summary_is_labelled_and_channel_ordered)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"verification/mvc_reference/checks.py\", line 16, in test_summary_is_labelled_and_channel_ordered\n    self.assertEqual(align_reference(r,['a','b'])['denominators'],[4.0,20.0])\nAssertionError: Lists differ: [20.0, 4.0] != [4.0, 20.0]\n\nFirst differing element 0:\n20.0\n4.0\n\n- [20.0, 4.0]\n+ [4.0, 20.0]\n\n----------------------------------------------------------------------\nRan 3 tests in 0.001s\n\nFAILED (failures=1)\n",
+        "new_failures": [
+          "<run_path>.KnownAnswers.test_summary_is_labelled_and_channel_ordered"
+        ],
+        "new_errors": []
+      }
+    },
+    {
+      "name": "ignore_mismatch",
+      "repo": {
+        "run": 76,
+        "failures": [
+          "test_mvc_reference.ReferenceTests.test_wrong_summary_not_accepted"
+        ],
+        "errors": [],
+        "skipped": 1,
+        "exit_code": 1,
+        "output": "..............................F..............................s..............\n======================================================================\nFAIL: test_wrong_summary_not_accepted (test_mvc_reference.ReferenceTests.test_wrong_summary_not_accepted)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\HSINYH~1.YAN\\AppData\\Local\\Temp\\mvc_formal_synthetic_xselus4p\\tests\\test_mvc_reference.py\", line 16, in test_wrong_summary_not_accepted\n    self.assertFalse(r['passed']);self.assertEqual(r['maxima'],{'a':3})\n    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: True is not false\n\n----------------------------------------------------------------------\nRan 76 tests in 0.968s\n\nFAILED (failures=1, skipped=1)\n",
+        "new_failures": [
+          "test_mvc_reference.ReferenceTests.test_wrong_summary_not_accepted"
+        ],
+        "new_errors": []
+      },
+      "known_answers": {
+        "run": 3,
+        "failures": [
+          "<run_path>.KnownAnswers.test_bad_maximum_and_zero_and_missing"
+        ],
+        "errors": [],
+        "skipped": 0,
+        "exit_code": 1,
+        "output": "F..\n======================================================================\nFAIL: test_bad_maximum_and_zero_and_missing (<run_path>.KnownAnswers.test_bad_maximum_and_zero_and_missing)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"verification/mvc_reference/checks.py\", line 23, in test_bad_maximum_and_zero_and_missing\n    self.assertFalse(r['passed']);self.assertIn(reason,[e['reason'] for e in r['errors']])\n    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: True is not false\n\n----------------------------------------------------------------------\nRan 3 tests in 0.001s\n\nFAILED (failures=1)\n",
+        "new_failures": [
+          "<run_path>.KnownAnswers.test_bad_maximum_and_zero_and_missing"
+        ],
+        "new_errors": []
+      }
+    },
+    {
+      "name": "zero_accepted",
+      "repo": {
+        "run": 76,
+        "failures": [
+          "test_mvc_reference.ReferenceTests.test_nonpositive_or_invalid_denominators"
+        ],
+        "errors": [],
+        "skipped": 1,
+        "exit_code": 1,
+        "output": "...........................F.................................s..............\n======================================================================\nFAIL: test_nonpositive_or_invalid_denominators (test_mvc_reference.ReferenceTests.test_nonpositive_or_invalid_denominators)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\HSINYH~1.YAN\\AppData\\Local\\Temp\\mvc_formal_synthetic_vokpbflb\\tests\\test_mvc_reference.py\", line 21, in test_nonpositive_or_invalid_denominators\n    self.assertFalse(audit_reference(['FileName','a'],[['one',value],['Max value',value]])['passed'])\nAssertionError: True is not false\n\n----------------------------------------------------------------------\nRan 76 tests in 0.950s\n\nFAILED (failures=1, skipped=1)\n",
+        "new_failures": [
+          "test_mvc_reference.ReferenceTests.test_nonpositive_or_invalid_denominators"
+        ],
+        "new_errors": []
+      },
+      "known_answers": {
+        "run": 3,
+        "failures": [
+          "<run_path>.KnownAnswers.test_bad_maximum_and_zero_and_missing"
+        ],
+        "errors": [],
+        "skipped": 0,
+        "exit_code": 1,
+        "output": "F..\n======================================================================\nFAIL: test_bad_maximum_and_zero_and_missing (<run_path>.KnownAnswers.test_bad_maximum_and_zero_and_missing)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"verification/mvc_reference/checks.py\", line 23, in test_bad_maximum_and_zero_and_missing\n    self.assertFalse(r['passed']);self.assertIn(reason,[e['reason'] for e in r['errors']])\n    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: True is not false\n\n----------------------------------------------------------------------\nRan 3 tests in 0.001s\n\nFAILED (failures=1)\n",
+        "new_failures": [
+          "<run_path>.KnownAnswers.test_bad_maximum_and_zero_and_missing"
+        ],
+        "new_errors": []
+      }
+    },
+    {
+      "name": "missing_skipped",
+      "repo": {
+        "run": 76,
+        "failures": [
+          "test_mvc_reference.ReferenceTests.test_invalid_source_not_skipped"
+        ],
+        "errors": [],
+        "skipped": 1,
+        "exit_code": 1,
+        "output": ".........................F...................................s..............\n======================================================================\nFAIL: test_invalid_source_not_skipped (test_mvc_reference.ReferenceTests.test_invalid_source_not_skipped)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\HSINYH~1.YAN\\AppData\\Local\\Temp\\mvc_formal_synthetic_ixvxbhwd\\tests\\test_mvc_reference.py\", line 26, in test_invalid_source_not_skipped\n    self.assertFalse(r['passed']);self.assertIn('invalid_source_value',[e['reason'] for e in r['errors']])\n    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: True is not false\n\n----------------------------------------------------------------------\nRan 76 tests in 1.165s\n\nFAILED (failures=1, skipped=1)\n",
+        "new_failures": [
+          "test_mvc_reference.ReferenceTests.test_invalid_source_not_skipped"
+        ],
+        "new_errors": []
+      },
+      "known_answers": {
+        "run": 3,
+        "failures": [
+          "<run_path>.KnownAnswers.test_bad_maximum_and_zero_and_missing"
+        ],
+        "errors": [],
+        "skipped": 0,
+        "exit_code": 1,
+        "output": "F..\n======================================================================\nFAIL: test_bad_maximum_and_zero_and_missing (<run_path>.KnownAnswers.test_bad_maximum_and_zero_and_missing)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"verification/mvc_reference/checks.py\", line 23, in test_bad_maximum_and_zero_and_missing\n    self.assertFalse(r['passed']);self.assertIn(reason,[e['reason'] for e in r['errors']])\n    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: True is not false\n\n----------------------------------------------------------------------\nRan 3 tests in 0.001s\n\nFAILED (failures=1)\n",
+        "new_failures": [
+          "<run_path>.KnownAnswers.test_bad_maximum_and_zero_and_missing"
+        ],
+        "new_errors": []
+      }
+    }
+  ],
+  "all_discriminated": true,
+  "sources_stable": true,
+  "sources": {
+    "tests\\test_cortex_timing.py": "50e47075ec50c90e7bdf5f707e916f07b6fb111ebd576602f52b0a800ef7e2e1",
+    "tests\\test_hpf_export.py": "0bc1581eef07ac6448e728739a43063a63a0cad6a99a3547c6bcf236509c7f1b",
+    "tests\\test_mvc_reference.py": "d617f01c89367fae2d9279b98f08b221a52297e42d9f5f65b95b40829c322fb4",
+    "tests\\test_mvc_reference_xml.py": "a5cc8a0122997a1a9703ad585f98dbc70c102b179b0753b6c8ccd33308c6edd7",
+    "tests\\test_native_origin.py": "78389424c04205ed5e4bb057810a50e521a5f0d5bdd9fd54fb90f71fca0e9170",
+    "tests\\test_official_reexport.py": "66d3e9be8da00ac8237d7977c49ff25d8804cfad53aba762d22160899fcb9cfb",
+    "tests\\test_repro_audit.py": "838bab91f595bd9798caaccad6228bc28b6a2a211c481bca59f74d008d133fe9",
+    "tests\\test_timing.py": "0622d274fb0702bb91ef957781c44a6327a7f917173f03601c2e8b5d7f62b07d",
+    "tests\\test_timing_probe.py": "ce14a92b8203ca8d5b2bdd0990b9b7a4eae0eb3944c1bcf9dc63ea3f8404085e",
+    "tools\\acquisition_chain_review.py": "bd9a9914ce0b29dbbd7b237240d6319ed3a21ff75049d1c32796df593c6eb85f",
+    "tools\\candidate.py": "a90b683217236b691a847a1687b135a70b09f6953b32167e71d999a94f48781f",
+    "tools\\clock_export_probe.py": "0ffaacc04fd3798436aa9ac2d329ab97a7cb6b69705180b7bf849196ea7a8cf7",
+    "tools\\cortex_timing.py": "bee8b9a630083f2734dd0667eee70133a602123d102c398fb9c1933bdaa59cc0",
+    "tools\\hpf_export.py": "2708bc056e6e7f60083f907dccb134ab03f801c9d4bb8c836a513e9cbfc6a9d9",
+    "tools\\mvc_reference.py": "f0c42ce14db3ef74ea5ea06f29c5ee64bff216f54d153af9248420938d557fdd",
+    "tools\\mvc_reference_probe.py": "7054333981ee0c65aa6c9472a05e6ece68338a30161e8055d3f0464895a5a3f4",
+    "tools\\native_origin.py": "efd2154d4f6ce3ca299590d38e9cca7fd12ce8268ad85eebe771967a111a16be",
+    "tools\\native_origin_probe.py": "756d97fa03526ef9e716104967fc5ae1bcc03e54dc32d71099d259ab181c7d9c",
+    "tools\\native_origin_records.py": "6c6bf238c823d06ed7803eb1668a3e058cb9808d639485bcbbf52da774f4af49",
+    "tools\\official_reexport.py": "cabaa6b9a29622fa6a7c4daa1cab329faeb94004653f815710a590968af6cbaa",
+    "tools\\repro_audit.py": "847579df9f511266d5bba5c8c91e57fa77c160bf24e48a438091711bc85d98c6",
+    "tools\\timing.py": "f7fc9a7ade11871e782f8781d0f0f5d664dd12b46b40e046a2cdcbceef9673f2",
+    "tools\\timing_evidence.py": "a2da2d7f968af3250135959f30b02458d70fcfd9991d451bd37ddf4a8e14810d",
+    "tools\\timing_probe.py": "21ed6dedc96854db878cebce0b1b2bb8d66a52d83b24b72e69f8638fd8f30024",
+    "verification\\mvc_reference\\checks.py": "2c723bef68f4b20e4e704790515b3ccdc2b91f8a8916cf2e60e3cd6c7eb5f39c",
+    "verification\\mvc_reference\\guards.py": "7a8bc1f93212fea40e2350ece71af2fb7aac2278cc30b11e59a36229c132a3b1",
+    "verification\\mvc_reference\\impact.py": "c5e5f3f60756cb28d2d88bf0aa4bbdb8c9f102415f7cde108cb44b4eb1207b07",
+    "verification\\mvc_reference\\inputs.py": "c1d1f15187ff25e088da0f6b089d16a73fbb6962c7872982a86e1fd05f1a61fb",
+    "verification\\mvc_reference\\inspect_baseline.py": "dc8976dedf84190c1cc48b846ca9fb0b2f1632ab976aff95d6adeef4d4f913d0",
+    "verification\\mvc_reference\\mutate.py": "935671b321806b9da5cfae1254db06d5fc49dbfdff268d9b9c15e8ce05c79ed2",
+    "verification\\mvc_reference\\regression.py": "394fa931eca96265a3fe76a8bfd6cef2c58750556ff8ef3abac8c50651940323",
+    "verification\\mvc_reference\\SPEC.md": "f0a6eebee864897a47510b466cdd1de9b2389d93584b5d84db686755bee9e250",
+    "verification\\mvc_reference\\verify_report.py": "95dbbcb1f89427754b21c2acefd084c6108ec27564961af7f1fb6d4473c6bcae",
+    "verification\\mvc_reference\\write_verification.py": "e9866dedf60a4db4f14248b36844c06377b5babaf3999ca57ac899f03ca8e2a8"
+  },
+  "m0_reds_subtracted": true,
+  "scope": "Formal mvc_reference module; full repo suite and original independent checks, synthetic only."
+}

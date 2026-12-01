@@ -1,0 +1,20 @@
+{
+  "CHECKS.json": "9caf68c61ffa9e2a66bab24cb008c0febc95e25b786619f4bf8999f8eec044f1",
+  "checks.py": "2c723bef68f4b20e4e704790515b3ccdc2b91f8a8916cf2e60e3cd6c7eb5f39c",
+  "ENVIRONMENT.json": "09a3c296b5f3558bb09ece1f6113381269f778e1e4e3e102418f2a265a680f62",
+  "GUARDS.json": "ea8f8b394b8c20371d1ca0687be80d2d41212cbbfde8ebbd60429d255b852ecf",
+  "guards.py": "7a8bc1f93212fea40e2350ece71af2fb7aac2278cc30b11e59a36229c132a3b1",
+  "IMPACT.json": "0240974a6223651b50af0959381a1d4c6010951d6cf5b94a305c886807b76a74",
+  "impact.py": "c5e5f3f60756cb28d2d88bf0aa4bbdb8c9f102415f7cde108cb44b4eb1207b07",
+  "inputs.py": "c1d1f15187ff25e088da0f6b089d16a73fbb6962c7872982a86e1fd05f1a61fb",
+  "inspect_baseline.py": "dc8976dedf84190c1cc48b846ca9fb0b2f1632ab976aff95d6adeef4d4f913d0",
+  "mutate.py": "935671b321806b9da5cfae1254db06d5fc49dbfdff268d9b9c15e8ce05c79ed2",
+  "REGRESSION.json": "0bc1398580874da8eaef57996b178b1de0bca42ebaa730e3ae8eb59c80ce8807",
+  "regression.py": "394fa931eca96265a3fe76a8bfd6cef2c58750556ff8ef3abac8c50651940323",
+  "SPEC.md": "f0a6eebee864897a47510b466cdd1de9b2389d93584b5d84db686755bee9e250",
+  "SPEC_CHECKS.json": "01c5651d4d2157a638a9e86de341a29624c93fb6a98991bbc874a8e24beda1b6",
+  "trace_synthetic.json": "56d683bfc73c0c34f3e97975c27dff92e9db3869cc31dcf5c3b8cb1694d8e082",
+  "VERIFY.md": "f98eb737950b3956be00fcaab18fdb9a42058b031336b66e992403ff82262275",
+  "verify_report.py": "95dbbcb1f89427754b21c2acefd084c6108ec27564961af7f1fb6d4473c6bcae",
+  "write_verification.py": "e9866dedf60a4db4f14248b36844c06377b5babaf3999ca57ac899f03ca8e2a8"
+}

@@ -148,4 +148,33 @@ reader 僅支援明列的單 group／Float 格式；不支援格式明確失敗�
 本次現存報告為研究目錄 `6.Reproducibility/official_reexport_20261201_01/`。封存後不得追加或重跑覆寫；新的嘗試另建階段。
 `finalize.py` 沿用既有兩個只讀 scalar／bytes oracle，核對 source 前後、工具與所有封存；新 CHECKS／GUARDS 只記一般或合成資訊。
 若外部文件與舊擷取 hash 不同，本階段保留原完整 verifier 的失敗，建立明示範圍的 native_core_view；只複製原核心 manifest 逐 bytes 證據，不含補充文件 guard。核心 pass 不等於完整舊文件來源 pass；新文件擷取的 hash 鏈分開核對。
+
+## MVC 參考表驗收與獨立 XML 診斷
+
+使用同一 `.venv-analysis`，沒有安裝／更新依賴；只用既有 openpyxl、pandas 與標準庫。環境實測見 `verification/mvc_reference/ENVIRONMENT.json`。
+`tools/mvc_reference.py` 與 `tools/mvc_reference_probe.py` 為本單元入口；不匯入歷史驅動、不濾波、不重取樣、不產生真實 iMVC。
+現行真實診斷在研究根目錄 `6.Reproducibility/mvc_reference_20261201_04/`；`_01` 原 probe、`_02` INCOMPLETE、`_03` 前版成功封存均保留，禁止追加／覆寫。
+`verify_report.py` 直接讀 XLSX ZIP/XML，按 relationships 取得第一工作表，保留原 shared formula 屬性並僅展開受限同列 MAX；Decimal、cache、pandas 比較為檔案診斷，公式仍被正式模組拒絕。
+
+```powershell
+# $py 沿用本文件的專案 Python；$dataRoot 為指定研究根目錄。
+$baseline = Join-Path $dataRoot '6.Reproducibility/mvc_reference_20261201_01'
+$report = Join-Path $dataRoot '6.Reproducibility/mvc_reference_20261201_04'
+& $py -B LabProject/non2run/verification/mvc_reference/inspect_baseline.py --data-root $dataRoot --baseline $baseline
+# 新計算只能指定不存在的新階段；以下不可填既有 $report。
+& $py -B LabProject/non2run/verification/mvc_reference/verify_report.py --data-root $dataRoot --baseline $baseline --output $newOutput
+& $py -B LabProject/non2run/verification/mvc_reference/regression.py
+& $py -B LabProject/non2run/verification/mvc_reference/mutate.py
+& $py -B LabProject/non2run/verification/mvc_reference/impact.py
+& $py -B '<sci-code-verify 技能目錄>/scripts/trace.py' run --target mvc_reference:audit_reference --target mvc_reference:align_reference --inputs LabProject/non2run/verification/mvc_reference/inputs.py --out LabProject/non2run/verification/mvc_reference/trace_synthetic.json --path LabProject/non2run/tools
+& $py -B LabProject/non2run/verification/mvc_reference/write_verification.py --trace-tool '<sci-code-verify 技能目錄>/scripts/trace.py'
+& $py -B LabProject/non2run/verification/mvc_reference/guards.py --data-root $dataRoot --baseline $baseline --report $report
+```
+
+`guards.py` 為此次基線提交前的驗收，固定起始 HEAD；不是後續任意提交的通用 guard。只產生本單元新 GUARDS／EVIDENCE_HASHES，不重跑舊證據產生器。
+新舊 artifact seal 通過不撤銷前階段外部補充文件來源 hash 失敗；兩者範圍分列。
+本單元合成產物以產生時的 bytes（含 CRLF）封存；提交前以 `git -c core.autocrlf=false add --renormalize LabProject/non2run/verification/mvc_reference` 避免換行轉換，並核對 index bytes 與 EVIDENCE_HASHES／CHECKS source hashes。這是單次選項，未改全域設定。
+含 CRLF 產物的 whitespace 驗收使用 `git -c core.whitespace=cr-at-eol diff --cached --check`；其他行尾空白仍照常拒絕。
+本輪已 fetch 並讀 KB `origin/main a5cb69a`；MVC 概念未取得 judge。既有 KB 佇列限定另一專案，需求只留本專案 `verification/kb-drafts/KB-WRITES.md`。
+實作、檔案、因果與方法分開；官方轉換來源已接受，版本／選項、缺失成因、硬體完整性及 MVC 方法仍未決。五項重新匯出比較維持 NOT_RUN。
 GUI 控制項／設定／版本／操作紀錄／圖片／差異與真實報告只在研究目錄；沒有研究數值輸出到 repo，也沒有新科學分析結果。

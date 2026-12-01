@@ -1,0 +1,2705 @@
+{
+ "targets": [
+  "mvc_reference:audit_reference",
+  "mvc_reference:align_reference"
+ ],
+ "inputs": "LabProject/non2run/verification/mvc_reference/inputs.py",
+ "cases": [
+  {
+   "name": "summary_middle",
+   "steps": [
+    {
+     "func": "audit_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 9,
+     "source": "def audit_reference(headers, rows):",
+     "changes": {
+      "headers": [
+       "FileName",
+       "b",
+       "a"
+      ],
+      "rows": [
+       [
+        "one",
+        20,
+        2
+       ],
+       [
+        "Max value",
+        20,
+        4
+       ],
+       [
+        "two",
+        10,
+        4
+       ]
+      ]
+     }
+    },
+    {
+     "func": "audit_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 10,
+     "source": "headers=list(headers);rows=[list(row) for row in rows]",
+     "changes": {
+      "row": [
+       "one",
+       20,
+       2
+      ]
+     }
+    },
+    {
+     "func": "audit_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 10,
+     "source": "headers=list(headers);rows=[list(row) for row in rows]",
+     "changes": {
+      "row": [
+       "Max value",
+       20,
+       4
+      ]
+     }
+    },
+    {
+     "func": "audit_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 10,
+     "source": "headers=list(headers);rows=[list(row) for row in rows]",
+     "changes": {
+      "row": [
+       "two",
+       10,
+       4
+      ]
+     }
+    },
+    {
+     "func": "audit_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 11,
+     "source": "errors=[]",
+     "changes": {
+      "errors": []
+     }
+    },
+    {
+     "func": "audit_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 12,
+     "source": "result=dict(passed=False,errors=errors,channels=[],denominators={},maxima={},summary_row_index=None)",
+     "changes": {
+      "result": {
+       "passed": false,
+       "errors": [],
+       "channels": [],
+       "denominators": {},
+       "maxima": {},
+       "summary_row_index": null
+      }
+     }
+    },
+    {
+     "func": "audit_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 17,
+     "source": "channels=[name for name in headers if name not in {'FileName','time'}]",
+     "changes": {
+      "name": "FileName"
+     }
+    },
+    {
+     "func": "audit_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 17,
+     "source": "channels=[name for name in headers if name not in {'FileName','time'}]",
+     "changes": {
+      "name": "b"
+     }
+    },
+    {
+     "func": "audit_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 17,
+     "source": "channels=[name for name in headers if name not in {'FileName','time'}]",
+     "changes": {
+      "name": "a"
+     }
+    },
+    {
+     "func": "audit_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 17,
+     "source": "channels=[name for name in headers if name not in {'FileName','time'}]",
+     "changes": {
+      "channels": [
+       "b",
+       "a"
+      ]
+     }
+    },
+    {
+     "func": "audit_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 18,
+     "source": "result['channels']=channels",
+     "changes": {
+      "result": {
+       "passed": false,
+       "errors": [],
+       "channels": [
+        "b",
+        "a"
+       ],
+       "denominators": {},
+       "maxima": {},
+       "summary_row_index": null
+      }
+     }
+    },
+    {
+     "func": "audit_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 21,
+     "source": "label_column=headers.index('FileName')",
+     "changes": {
+      "label_column": 0
+     }
+    },
+    {
+     "func": "audit_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 22,
+     "source": "summaries=[i for i,row in enumerate(rows) if row[label_column]=='Max value']",
+     "changes": {
+      "row": [
+       "one",
+       20,
+       2
+      ],
+      "i": 0
+     }
+    },
+    {
+     "func": "audit_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 22,
+     "source": "summaries=[i for i,row in enumerate(rows) if row[label_column]=='Max value']",
+     "changes": {
+      "row": [
+       "Max value",
+       20,
+       4
+      ],
+      "i": 1
+     }
+    },
+    {
+     "func": "audit_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 22,
+     "source": "summaries=[i for i,row in enumerate(rows) if row[label_column]=='Max value']",
+     "changes": {
+      "row": [
+       "two",
+       10,
+       4
+      ],
+      "i": 2
+     }
+    },
+    {
+     "func": "audit_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 22,
+     "source": "summaries=[i for i,row in enumerate(rows) if row[label_column]=='Max value']",
+     "changes": {
+      "summaries": [
+       1
+      ]
+     }
+    },
+    {
+     "func": "audit_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 25,
+     "source": "summary_index=summaries[0]",
+     "changes": {
+      "summary_index": 1
+     }
+    },
+    {
+     "func": "audit_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 26,
+     "source": "result['summary_row_index']=summary_index",
+     "changes": {
+      "result": {
+       "passed": false,
+       "errors": [],
+       "channels": [
+        "b",
+        "a"
+       ],
+       "denominators": {},
+       "maxima": {},
+       "summary_row_index": 1
+      }
+     }
+    },
+    {
+     "func": "audit_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 27,
+     "source": "source=[(i,row) for i,row in enumerate(rows) if i!=summary_index]",
+     "changes": {
+      "row": [
+       "one",
+       20,
+       2
+      ],
+      "i": 0
+     }
+    },
+    {
+     "func": "audit_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 27,
+     "source": "source=[(i,row) for i,row in enumerate(rows) if i!=summary_index]",
+     "changes": {
+      "row": [
+       "Max value",
+       20,
+       4
+      ],
+      "i": 1
+     }
+    },
+    {
+     "func": "audit_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 27,
+     "source": "source=[(i,row) for i,row in enumerate(rows) if i!=summary_index]",
+     "changes": {
+      "row": [
+       "two",
+       10,
+       4
+      ],
+      "i": 2
+     }
+    },
+    {
+     "func": "audit_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 27,
+     "source": "source=[(i,row) for i,row in enumerate(rows) if i!=summary_index]",
+     "changes": {
+      "source": [
+       [
+        0,
+        [
+         "one",
+         20,
+         2
+        ]
+       ],
+       [
+        2,
+        [
+         "two",
+         10,
+         4
+        ]
+       ]
+      ]
+     }
+    },
+    {
+     "func": "audit_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 30,
+     "source": "labels=[row[label_column] for _,row in source]",
+     "changes": {
+      "row": [
+       "one",
+       20,
+       2
+      ],
+      "_": 0
+     }
+    },
+    {
+     "func": "audit_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 30,
+     "source": "labels=[row[label_column] for _,row in source]",
+     "changes": {
+      "row": [
+       "two",
+       10,
+       4
+      ],
+      "_": 2
+     }
+    },
+    {
+     "func": "audit_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 30,
+     "source": "labels=[row[label_column] for _,row in source]",
+     "changes": {
+      "labels": [
+       "one",
+       "two"
+      ]
+     }
+    },
+    {
+     "func": "audit_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 33,
+     "source": "for channel in channels:",
+     "changes": {
+      "channel": "b"
+     }
+    },
+    {
+     "func": "audit_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 34,
+     "source": "column=headers.index(channel)",
+     "changes": {
+      "column": 1
+     }
+    },
+    {
+     "func": "audit_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 35,
+     "source": "denominator=rows[summary_index][column]",
+     "changes": {
+      "denominator": 20
+     }
+    },
+    {
+     "func": "audit_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 38,
+     "source": "result['denominators'][channel]=float(denominator)",
+     "changes": {
+      "result": {
+       "passed": false,
+       "errors": [],
+       "channels": [
+        "b",
+        "a"
+       ],
+       "denominators": {
+        "b": 20.0
+       },
+       "maxima": {},
+       "summary_row_index": 1
+      }
+     }
+    },
+    {
+     "func": "audit_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 41,
+     "source": "values=[row[column] for _,row in source]",
+     "changes": {
+      "row": [
+       "one",
+       20,
+       2
+      ],
+      "_": 0
+     }
+    },
+    {
+     "func": "audit_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 41,
+     "source": "values=[row[column] for _,row in source]",
+     "changes": {
+      "row": [
+       "two",
+       10,
+       4
+      ],
+      "_": 2
+     }
+    },
+    {
+     "func": "audit_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 41,
+     "source": "values=[row[column] for _,row in source]",
+     "changes": {
+      "values": [
+       20,
+       10
+      ]
+     }
+    },
+    {
+     "func": "audit_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 42,
+     "source": "bad=[i for i,row in source if not finite_number(row[column])]",
+     "changes": {
+      "row": [
+       "one",
+       20,
+       2
+      ],
+      "i": 0
+     }
+    },
+    {
+     "func": "audit_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 42,
+     "source": "bad=[i for i,row in source if not finite_number(row[column])]",
+     "changes": {
+      "row": [
+       "two",
+       10,
+       4
+      ],
+      "i": 2
+     }
+    },
+    {
+     "func": "audit_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 42,
+     "source": "bad=[i for i,row in source if not finite_number(row[column])]",
+     "changes": {
+      "bad": []
+     }
+    },
+    {
+     "func": "audit_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 45,
+     "source": "maximum=max(values)",
+     "changes": {
+      "maximum": 20
+     }
+    },
+    {
+     "func": "audit_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 46,
+     "source": "result['maxima'][channel]=float(maximum)",
+     "changes": {
+      "result": {
+       "passed": false,
+       "errors": [],
+       "channels": [
+        "b",
+        "a"
+       ],
+       "denominators": {
+        "b": 20.0
+       },
+       "maxima": {
+        "b": 20.0
+       },
+       "summary_row_index": 1
+      }
+     }
+    },
+    {
+     "func": "audit_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 33,
+     "source": "for channel in channels:",
+     "changes": {
+      "channel": "a"
+     }
+    },
+    {
+     "func": "audit_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 34,
+     "source": "column=headers.index(channel)",
+     "changes": {
+      "column": 2
+     }
+    },
+    {
+     "func": "audit_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 35,
+     "source": "denominator=rows[summary_index][column]",
+     "changes": {
+      "denominator": 4
+     }
+    },
+    {
+     "func": "audit_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 38,
+     "source": "result['denominators'][channel]=float(denominator)",
+     "changes": {
+      "result": {
+       "passed": false,
+       "errors": [],
+       "channels": [
+        "b",
+        "a"
+       ],
+       "denominators": {
+        "b": 20.0,
+        "a": 4.0
+       },
+       "maxima": {
+        "b": 20.0
+       },
+       "summary_row_index": 1
+      }
+     }
+    },
+    {
+     "func": "audit_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 41,
+     "source": "values=[row[column] for _,row in source]",
+     "changes": {
+      "row": [
+       "one",
+       20,
+       2
+      ],
+      "_": 0
+     }
+    },
+    {
+     "func": "audit_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 41,
+     "source": "values=[row[column] for _,row in source]",
+     "changes": {
+      "row": [
+       "two",
+       10,
+       4
+      ],
+      "_": 2
+     }
+    },
+    {
+     "func": "audit_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 41,
+     "source": "values=[row[column] for _,row in source]",
+     "changes": {
+      "values": [
+       2,
+       4
+      ]
+     }
+    },
+    {
+     "func": "audit_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 42,
+     "source": "bad=[i for i,row in source if not finite_number(row[column])]",
+     "changes": {
+      "row": [
+       "one",
+       20,
+       2
+      ],
+      "i": 0
+     }
+    },
+    {
+     "func": "audit_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 42,
+     "source": "bad=[i for i,row in source if not finite_number(row[column])]",
+     "changes": {
+      "row": [
+       "two",
+       10,
+       4
+      ],
+      "i": 2
+     }
+    },
+    {
+     "func": "audit_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 45,
+     "source": "maximum=max(values)",
+     "changes": {
+      "maximum": 4
+     }
+    },
+    {
+     "func": "audit_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 46,
+     "source": "result['maxima'][channel]=float(maximum)",
+     "changes": {
+      "result": {
+       "passed": false,
+       "errors": [],
+       "channels": [
+        "b",
+        "a"
+       ],
+       "denominators": {
+        "b": 20.0,
+        "a": 4.0
+       },
+       "maxima": {
+        "b": 20.0,
+        "a": 4.0
+       },
+       "summary_row_index": 1
+      }
+     }
+    },
+    {
+     "func": "audit_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 49,
+     "source": "result['passed']=not errors",
+     "changes": {
+      "result": {
+       "passed": true,
+       "errors": [],
+       "channels": [
+        "b",
+        "a"
+       ],
+       "denominators": {
+        "b": 20.0,
+        "a": 4.0
+       },
+       "maxima": {
+        "b": 20.0,
+        "a": 4.0
+       },
+       "summary_row_index": 1
+      }
+     }
+    },
+    {
+     "func": "audit_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 50,
+     "source": "return",
+     "changes": {
+      "<return>": {
+       "passed": true,
+       "errors": [],
+       "channels": [
+        "b",
+        "a"
+       ],
+       "denominators": {
+        "b": 20.0,
+        "a": 4.0
+       },
+       "maxima": {
+        "b": 20.0,
+        "a": 4.0
+       },
+       "summary_row_index": 1
+      }
+     }
+    }
+   ]
+  },
+  {
+   "name": "reordered_request",
+   "steps": [
+    {
+     "func": "audit_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 9,
+     "source": "def audit_reference(headers, rows):",
+     "changes": {
+      "headers": [
+       "FileName",
+       "b",
+       "a"
+      ],
+      "rows": [
+       [
+        "one",
+        20,
+        2
+       ],
+       [
+        "Max value",
+        20,
+        4
+       ],
+       [
+        "two",
+        10,
+        4
+       ]
+      ]
+     }
+    },
+    {
+     "func": "audit_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 10,
+     "source": "headers=list(headers);rows=[list(row) for row in rows]",
+     "changes": {
+      "row": [
+       "one",
+       20,
+       2
+      ]
+     }
+    },
+    {
+     "func": "audit_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 10,
+     "source": "headers=list(headers);rows=[list(row) for row in rows]",
+     "changes": {
+      "row": [
+       "Max value",
+       20,
+       4
+      ]
+     }
+    },
+    {
+     "func": "audit_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 10,
+     "source": "headers=list(headers);rows=[list(row) for row in rows]",
+     "changes": {
+      "row": [
+       "two",
+       10,
+       4
+      ]
+     }
+    },
+    {
+     "func": "audit_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 11,
+     "source": "errors=[]",
+     "changes": {
+      "errors": []
+     }
+    },
+    {
+     "func": "audit_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 12,
+     "source": "result=dict(passed=False,errors=errors,channels=[],denominators={},maxima={},summary_row_index=None)",
+     "changes": {
+      "result": {
+       "passed": false,
+       "errors": [],
+       "channels": [],
+       "denominators": {},
+       "maxima": {},
+       "summary_row_index": null
+      }
+     }
+    },
+    {
+     "func": "audit_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 17,
+     "source": "channels=[name for name in headers if name not in {'FileName','time'}]",
+     "changes": {
+      "name": "FileName"
+     }
+    },
+    {
+     "func": "audit_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 17,
+     "source": "channels=[name for name in headers if name not in {'FileName','time'}]",
+     "changes": {
+      "name": "b"
+     }
+    },
+    {
+     "func": "audit_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 17,
+     "source": "channels=[name for name in headers if name not in {'FileName','time'}]",
+     "changes": {
+      "name": "a"
+     }
+    },
+    {
+     "func": "audit_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 17,
+     "source": "channels=[name for name in headers if name not in {'FileName','time'}]",
+     "changes": {
+      "channels": [
+       "b",
+       "a"
+      ]
+     }
+    },
+    {
+     "func": "audit_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 18,
+     "source": "result['channels']=channels",
+     "changes": {
+      "result": {
+       "passed": false,
+       "errors": [],
+       "channels": [
+        "b",
+        "a"
+       ],
+       "denominators": {},
+       "maxima": {},
+       "summary_row_index": null
+      }
+     }
+    },
+    {
+     "func": "audit_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 21,
+     "source": "label_column=headers.index('FileName')",
+     "changes": {
+      "label_column": 0
+     }
+    },
+    {
+     "func": "audit_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 22,
+     "source": "summaries=[i for i,row in enumerate(rows) if row[label_column]=='Max value']",
+     "changes": {
+      "row": [
+       "one",
+       20,
+       2
+      ],
+      "i": 0
+     }
+    },
+    {
+     "func": "audit_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 22,
+     "source": "summaries=[i for i,row in enumerate(rows) if row[label_column]=='Max value']",
+     "changes": {
+      "row": [
+       "Max value",
+       20,
+       4
+      ],
+      "i": 1
+     }
+    },
+    {
+     "func": "audit_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 22,
+     "source": "summaries=[i for i,row in enumerate(rows) if row[label_column]=='Max value']",
+     "changes": {
+      "row": [
+       "two",
+       10,
+       4
+      ],
+      "i": 2
+     }
+    },
+    {
+     "func": "audit_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 22,
+     "source": "summaries=[i for i,row in enumerate(rows) if row[label_column]=='Max value']",
+     "changes": {
+      "summaries": [
+       1
+      ]
+     }
+    },
+    {
+     "func": "audit_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 25,
+     "source": "summary_index=summaries[0]",
+     "changes": {
+      "summary_index": 1
+     }
+    },
+    {
+     "func": "audit_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 26,
+     "source": "result['summary_row_index']=summary_index",
+     "changes": {
+      "result": {
+       "passed": false,
+       "errors": [],
+       "channels": [
+        "b",
+        "a"
+       ],
+       "denominators": {},
+       "maxima": {},
+       "summary_row_index": 1
+      }
+     }
+    },
+    {
+     "func": "audit_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 27,
+     "source": "source=[(i,row) for i,row in enumerate(rows) if i!=summary_index]",
+     "changes": {
+      "row": [
+       "one",
+       20,
+       2
+      ],
+      "i": 0
+     }
+    },
+    {
+     "func": "audit_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 27,
+     "source": "source=[(i,row) for i,row in enumerate(rows) if i!=summary_index]",
+     "changes": {
+      "row": [
+       "Max value",
+       20,
+       4
+      ],
+      "i": 1
+     }
+    },
+    {
+     "func": "audit_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 27,
+     "source": "source=[(i,row) for i,row in enumerate(rows) if i!=summary_index]",
+     "changes": {
+      "row": [
+       "two",
+       10,
+       4
+      ],
+      "i": 2
+     }
+    },
+    {
+     "func": "audit_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 27,
+     "source": "source=[(i,row) for i,row in enumerate(rows) if i!=summary_index]",
+     "changes": {
+      "source": [
+       [
+        0,
+        [
+         "one",
+         20,
+         2
+        ]
+       ],
+       [
+        2,
+        [
+         "two",
+         10,
+         4
+        ]
+       ]
+      ]
+     }
+    },
+    {
+     "func": "audit_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 30,
+     "source": "labels=[row[label_column] for _,row in source]",
+     "changes": {
+      "row": [
+       "one",
+       20,
+       2
+      ],
+      "_": 0
+     }
+    },
+    {
+     "func": "audit_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 30,
+     "source": "labels=[row[label_column] for _,row in source]",
+     "changes": {
+      "row": [
+       "two",
+       10,
+       4
+      ],
+      "_": 2
+     }
+    },
+    {
+     "func": "audit_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 30,
+     "source": "labels=[row[label_column] for _,row in source]",
+     "changes": {
+      "labels": [
+       "one",
+       "two"
+      ]
+     }
+    },
+    {
+     "func": "audit_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 33,
+     "source": "for channel in channels:",
+     "changes": {
+      "channel": "b"
+     }
+    },
+    {
+     "func": "audit_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 34,
+     "source": "column=headers.index(channel)",
+     "changes": {
+      "column": 1
+     }
+    },
+    {
+     "func": "audit_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 35,
+     "source": "denominator=rows[summary_index][column]",
+     "changes": {
+      "denominator": 20
+     }
+    },
+    {
+     "func": "audit_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 38,
+     "source": "result['denominators'][channel]=float(denominator)",
+     "changes": {
+      "result": {
+       "passed": false,
+       "errors": [],
+       "channels": [
+        "b",
+        "a"
+       ],
+       "denominators": {
+        "b": 20.0
+       },
+       "maxima": {},
+       "summary_row_index": 1
+      }
+     }
+    },
+    {
+     "func": "audit_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 41,
+     "source": "values=[row[column] for _,row in source]",
+     "changes": {
+      "row": [
+       "one",
+       20,
+       2
+      ],
+      "_": 0
+     }
+    },
+    {
+     "func": "audit_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 41,
+     "source": "values=[row[column] for _,row in source]",
+     "changes": {
+      "row": [
+       "two",
+       10,
+       4
+      ],
+      "_": 2
+     }
+    },
+    {
+     "func": "audit_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 41,
+     "source": "values=[row[column] for _,row in source]",
+     "changes": {
+      "values": [
+       20,
+       10
+      ]
+     }
+    },
+    {
+     "func": "audit_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 42,
+     "source": "bad=[i for i,row in source if not finite_number(row[column])]",
+     "changes": {
+      "row": [
+       "one",
+       20,
+       2
+      ],
+      "i": 0
+     }
+    },
+    {
+     "func": "audit_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 42,
+     "source": "bad=[i for i,row in source if not finite_number(row[column])]",
+     "changes": {
+      "row": [
+       "two",
+       10,
+       4
+      ],
+      "i": 2
+     }
+    },
+    {
+     "func": "audit_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 42,
+     "source": "bad=[i for i,row in source if not finite_number(row[column])]",
+     "changes": {
+      "bad": []
+     }
+    },
+    {
+     "func": "audit_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 45,
+     "source": "maximum=max(values)",
+     "changes": {
+      "maximum": 20
+     }
+    },
+    {
+     "func": "audit_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 46,
+     "source": "result['maxima'][channel]=float(maximum)",
+     "changes": {
+      "result": {
+       "passed": false,
+       "errors": [],
+       "channels": [
+        "b",
+        "a"
+       ],
+       "denominators": {
+        "b": 20.0
+       },
+       "maxima": {
+        "b": 20.0
+       },
+       "summary_row_index": 1
+      }
+     }
+    },
+    {
+     "func": "audit_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 33,
+     "source": "for channel in channels:",
+     "changes": {
+      "channel": "a"
+     }
+    },
+    {
+     "func": "audit_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 34,
+     "source": "column=headers.index(channel)",
+     "changes": {
+      "column": 2
+     }
+    },
+    {
+     "func": "audit_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 35,
+     "source": "denominator=rows[summary_index][column]",
+     "changes": {
+      "denominator": 4
+     }
+    },
+    {
+     "func": "audit_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 38,
+     "source": "result['denominators'][channel]=float(denominator)",
+     "changes": {
+      "result": {
+       "passed": false,
+       "errors": [],
+       "channels": [
+        "b",
+        "a"
+       ],
+       "denominators": {
+        "b": 20.0,
+        "a": 4.0
+       },
+       "maxima": {
+        "b": 20.0
+       },
+       "summary_row_index": 1
+      }
+     }
+    },
+    {
+     "func": "audit_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 41,
+     "source": "values=[row[column] for _,row in source]",
+     "changes": {
+      "row": [
+       "one",
+       20,
+       2
+      ],
+      "_": 0
+     }
+    },
+    {
+     "func": "audit_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 41,
+     "source": "values=[row[column] for _,row in source]",
+     "changes": {
+      "row": [
+       "two",
+       10,
+       4
+      ],
+      "_": 2
+     }
+    },
+    {
+     "func": "audit_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 41,
+     "source": "values=[row[column] for _,row in source]",
+     "changes": {
+      "values": [
+       2,
+       4
+      ]
+     }
+    },
+    {
+     "func": "audit_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 42,
+     "source": "bad=[i for i,row in source if not finite_number(row[column])]",
+     "changes": {
+      "row": [
+       "one",
+       20,
+       2
+      ],
+      "i": 0
+     }
+    },
+    {
+     "func": "audit_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 42,
+     "source": "bad=[i for i,row in source if not finite_number(row[column])]",
+     "changes": {
+      "row": [
+       "two",
+       10,
+       4
+      ],
+      "i": 2
+     }
+    },
+    {
+     "func": "audit_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 45,
+     "source": "maximum=max(values)",
+     "changes": {
+      "maximum": 4
+     }
+    },
+    {
+     "func": "audit_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 46,
+     "source": "result['maxima'][channel]=float(maximum)",
+     "changes": {
+      "result": {
+       "passed": false,
+       "errors": [],
+       "channels": [
+        "b",
+        "a"
+       ],
+       "denominators": {
+        "b": 20.0,
+        "a": 4.0
+       },
+       "maxima": {
+        "b": 20.0,
+        "a": 4.0
+       },
+       "summary_row_index": 1
+      }
+     }
+    },
+    {
+     "func": "audit_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 49,
+     "source": "result['passed']=not errors",
+     "changes": {
+      "result": {
+       "passed": true,
+       "errors": [],
+       "channels": [
+        "b",
+        "a"
+       ],
+       "denominators": {
+        "b": 20.0,
+        "a": 4.0
+       },
+       "maxima": {
+        "b": 20.0,
+        "a": 4.0
+       },
+       "summary_row_index": 1
+      }
+     }
+    },
+    {
+     "func": "audit_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 50,
+     "source": "return",
+     "changes": {
+      "<return>": {
+       "passed": true,
+       "errors": [],
+       "channels": [
+        "b",
+        "a"
+       ],
+       "denominators": {
+        "b": 20.0,
+        "a": 4.0
+       },
+       "maxima": {
+        "b": 20.0,
+        "a": 4.0
+       },
+       "summary_row_index": 1
+      }
+     }
+    },
+    {
+     "func": "align_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 53,
+     "source": "def align_reference(reference, requested):",
+     "changes": {
+      "reference": {
+       "passed": true,
+       "errors": [],
+       "channels": [
+        "b",
+        "a"
+       ],
+       "denominators": {
+        "b": 20.0,
+        "a": 4.0
+       },
+       "maxima": {
+        "b": 20.0,
+        "a": 4.0
+       },
+       "summary_row_index": 1
+      },
+      "requested": [
+       "a",
+       "b"
+      ]
+     }
+    },
+    {
+     "func": "align_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 59,
+     "source": "missing=[c for c in requested if c not in reference['denominators']]",
+     "changes": {
+      "c": "a"
+     }
+    },
+    {
+     "func": "align_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 59,
+     "source": "missing=[c for c in requested if c not in reference['denominators']]",
+     "changes": {
+      "c": "b"
+     }
+    },
+    {
+     "func": "align_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 59,
+     "source": "missing=[c for c in requested if c not in reference['denominators']]",
+     "changes": {
+      "missing": []
+     }
+    },
+    {
+     "func": "align_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 62,
+     "source": "denominators=[reference['denominators'][channel] for channel in requested]",
+     "changes": {
+      "channel": "a"
+     }
+    },
+    {
+     "func": "align_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 62,
+     "source": "denominators=[reference['denominators'][channel] for channel in requested]",
+     "changes": {
+      "channel": "b"
+     }
+    },
+    {
+     "func": "align_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 62,
+     "source": "denominators=[reference['denominators'][channel] for channel in requested]",
+     "changes": {
+      "denominators": [
+       4.0,
+       20.0
+      ]
+     }
+    },
+    {
+     "func": "align_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 63,
+     "source": "return",
+     "changes": {
+      "<return>": {
+       "passed": true,
+       "reason": "exact_names_only",
+       "channels": [
+        "a",
+        "b"
+       ],
+       "denominators": [
+        4.0,
+        20.0
+       ]
+      }
+     }
+    }
+   ]
+  },
+  {
+   "name": "formula_rejected",
+   "steps": [
+    {
+     "func": "audit_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 9,
+     "source": "def audit_reference(headers, rows):",
+     "changes": {
+      "headers": [
+       "FileName",
+       "a"
+      ],
+      "rows": [
+       [
+        "one",
+        2
+       ],
+       [
+        "Max value",
+        "=MAX(B2:B2)"
+       ]
+      ]
+     }
+    },
+    {
+     "func": "audit_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 10,
+     "source": "headers=list(headers);rows=[list(row) for row in rows]",
+     "changes": {
+      "row": [
+       "one",
+       2
+      ]
+     }
+    },
+    {
+     "func": "audit_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 10,
+     "source": "headers=list(headers);rows=[list(row) for row in rows]",
+     "changes": {
+      "row": [
+       "Max value",
+       "=MAX(B2:B2)"
+      ]
+     }
+    },
+    {
+     "func": "audit_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 11,
+     "source": "errors=[]",
+     "changes": {
+      "errors": []
+     }
+    },
+    {
+     "func": "audit_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 12,
+     "source": "result=dict(passed=False,errors=errors,channels=[],denominators={},maxima={},summary_row_index=None)",
+     "changes": {
+      "result": {
+       "passed": false,
+       "errors": [],
+       "channels": [],
+       "denominators": {},
+       "maxima": {},
+       "summary_row_index": null
+      }
+     }
+    },
+    {
+     "func": "audit_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 17,
+     "source": "channels=[name for name in headers if name not in {'FileName','time'}]",
+     "changes": {
+      "name": "FileName"
+     }
+    },
+    {
+     "func": "audit_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 17,
+     "source": "channels=[name for name in headers if name not in {'FileName','time'}]",
+     "changes": {
+      "name": "a"
+     }
+    },
+    {
+     "func": "audit_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 17,
+     "source": "channels=[name for name in headers if name not in {'FileName','time'}]",
+     "changes": {
+      "channels": [
+       "a"
+      ]
+     }
+    },
+    {
+     "func": "audit_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 18,
+     "source": "result['channels']=channels",
+     "changes": {
+      "result": {
+       "passed": false,
+       "errors": [],
+       "channels": [
+        "a"
+       ],
+       "denominators": {},
+       "maxima": {},
+       "summary_row_index": null
+      }
+     }
+    },
+    {
+     "func": "audit_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 21,
+     "source": "label_column=headers.index('FileName')",
+     "changes": {
+      "label_column": 0
+     }
+    },
+    {
+     "func": "audit_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 22,
+     "source": "summaries=[i for i,row in enumerate(rows) if row[label_column]=='Max value']",
+     "changes": {
+      "row": [
+       "one",
+       2
+      ],
+      "i": 0
+     }
+    },
+    {
+     "func": "audit_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 22,
+     "source": "summaries=[i for i,row in enumerate(rows) if row[label_column]=='Max value']",
+     "changes": {
+      "row": [
+       "Max value",
+       "=MAX(B2:B2)"
+      ],
+      "i": 1
+     }
+    },
+    {
+     "func": "audit_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 22,
+     "source": "summaries=[i for i,row in enumerate(rows) if row[label_column]=='Max value']",
+     "changes": {
+      "summaries": [
+       1
+      ]
+     }
+    },
+    {
+     "func": "audit_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 25,
+     "source": "summary_index=summaries[0]",
+     "changes": {
+      "summary_index": 1
+     }
+    },
+    {
+     "func": "audit_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 26,
+     "source": "result['summary_row_index']=summary_index",
+     "changes": {
+      "result": {
+       "passed": false,
+       "errors": [],
+       "channels": [
+        "a"
+       ],
+       "denominators": {},
+       "maxima": {},
+       "summary_row_index": 1
+      }
+     }
+    },
+    {
+     "func": "audit_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 27,
+     "source": "source=[(i,row) for i,row in enumerate(rows) if i!=summary_index]",
+     "changes": {
+      "row": [
+       "one",
+       2
+      ],
+      "i": 0
+     }
+    },
+    {
+     "func": "audit_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 27,
+     "source": "source=[(i,row) for i,row in enumerate(rows) if i!=summary_index]",
+     "changes": {
+      "row": [
+       "Max value",
+       "=MAX(B2:B2)"
+      ],
+      "i": 1
+     }
+    },
+    {
+     "func": "audit_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 27,
+     "source": "source=[(i,row) for i,row in enumerate(rows) if i!=summary_index]",
+     "changes": {
+      "source": [
+       [
+        0,
+        [
+         "one",
+         2
+        ]
+       ]
+      ]
+     }
+    },
+    {
+     "func": "audit_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 30,
+     "source": "labels=[row[label_column] for _,row in source]",
+     "changes": {
+      "row": [
+       "one",
+       2
+      ],
+      "_": 0
+     }
+    },
+    {
+     "func": "audit_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 30,
+     "source": "labels=[row[label_column] for _,row in source]",
+     "changes": {
+      "labels": [
+       "one"
+      ]
+     }
+    },
+    {
+     "func": "audit_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 33,
+     "source": "for channel in channels:",
+     "changes": {
+      "channel": "a"
+     }
+    },
+    {
+     "func": "audit_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 34,
+     "source": "column=headers.index(channel)",
+     "changes": {
+      "column": 1
+     }
+    },
+    {
+     "func": "audit_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 35,
+     "source": "denominator=rows[summary_index][column]",
+     "changes": {
+      "denominator": "=MAX(B2:B2)"
+     }
+    },
+    {
+     "func": "audit_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 37,
+     "source": "errors.append(dict(channel=channel,reason='invalid_denominator'));continue",
+     "changes": {
+      "errors": [
+       {
+        "channel": "a",
+        "reason": "invalid_denominator"
+       }
+      ],
+      "result": {
+       "passed": false,
+       "errors": [
+        {
+         "channel": "a",
+         "reason": "invalid_denominator"
+        }
+       ],
+       "channels": [
+        "a"
+       ],
+       "denominators": {},
+       "maxima": {},
+       "summary_row_index": 1
+      }
+     }
+    },
+    {
+     "func": "audit_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 50,
+     "source": "return",
+     "changes": {
+      "<return>": {
+       "passed": false,
+       "errors": [
+        {
+         "channel": "a",
+         "reason": "invalid_denominator"
+        }
+       ],
+       "channels": [
+        "a"
+       ],
+       "denominators": {},
+       "maxima": {},
+       "summary_row_index": 1
+      }
+     }
+    },
+    {
+     "func": "align_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 53,
+     "source": "def align_reference(reference, requested):",
+     "changes": {
+      "reference": {
+       "passed": false,
+       "errors": [
+        {
+         "channel": "a",
+         "reason": "invalid_denominator"
+        }
+       ],
+       "channels": [
+        "a"
+       ],
+       "denominators": {},
+       "maxima": {},
+       "summary_row_index": 1
+      },
+      "requested": [
+       "a"
+      ]
+     }
+    },
+    {
+     "func": "align_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 56,
+     "source": "return",
+     "changes": {
+      "<return>": {
+       "passed": false,
+       "reason": "invalid_reference",
+       "denominators": []
+      }
+     }
+    }
+   ]
+  },
+  {
+   "name": "unresolved_request",
+   "steps": [
+    {
+     "func": "audit_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 9,
+     "source": "def audit_reference(headers, rows):",
+     "changes": {
+      "headers": [
+       "FileName",
+       "b",
+       "a"
+      ],
+      "rows": [
+       [
+        "one",
+        20,
+        2
+       ],
+       [
+        "Max value",
+        20,
+        4
+       ],
+       [
+        "two",
+        10,
+        4
+       ]
+      ]
+     }
+    },
+    {
+     "func": "audit_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 10,
+     "source": "headers=list(headers);rows=[list(row) for row in rows]",
+     "changes": {
+      "row": [
+       "one",
+       20,
+       2
+      ]
+     }
+    },
+    {
+     "func": "audit_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 10,
+     "source": "headers=list(headers);rows=[list(row) for row in rows]",
+     "changes": {
+      "row": [
+       "Max value",
+       20,
+       4
+      ]
+     }
+    },
+    {
+     "func": "audit_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 10,
+     "source": "headers=list(headers);rows=[list(row) for row in rows]",
+     "changes": {
+      "row": [
+       "two",
+       10,
+       4
+      ]
+     }
+    },
+    {
+     "func": "audit_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 11,
+     "source": "errors=[]",
+     "changes": {
+      "errors": []
+     }
+    },
+    {
+     "func": "audit_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 12,
+     "source": "result=dict(passed=False,errors=errors,channels=[],denominators={},maxima={},summary_row_index=None)",
+     "changes": {
+      "result": {
+       "passed": false,
+       "errors": [],
+       "channels": [],
+       "denominators": {},
+       "maxima": {},
+       "summary_row_index": null
+      }
+     }
+    },
+    {
+     "func": "audit_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 17,
+     "source": "channels=[name for name in headers if name not in {'FileName','time'}]",
+     "changes": {
+      "name": "FileName"
+     }
+    },
+    {
+     "func": "audit_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 17,
+     "source": "channels=[name for name in headers if name not in {'FileName','time'}]",
+     "changes": {
+      "name": "b"
+     }
+    },
+    {
+     "func": "audit_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 17,
+     "source": "channels=[name for name in headers if name not in {'FileName','time'}]",
+     "changes": {
+      "name": "a"
+     }
+    },
+    {
+     "func": "audit_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 17,
+     "source": "channels=[name for name in headers if name not in {'FileName','time'}]",
+     "changes": {
+      "channels": [
+       "b",
+       "a"
+      ]
+     }
+    },
+    {
+     "func": "audit_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 18,
+     "source": "result['channels']=channels",
+     "changes": {
+      "result": {
+       "passed": false,
+       "errors": [],
+       "channels": [
+        "b",
+        "a"
+       ],
+       "denominators": {},
+       "maxima": {},
+       "summary_row_index": null
+      }
+     }
+    },
+    {
+     "func": "audit_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 21,
+     "source": "label_column=headers.index('FileName')",
+     "changes": {
+      "label_column": 0
+     }
+    },
+    {
+     "func": "audit_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 22,
+     "source": "summaries=[i for i,row in enumerate(rows) if row[label_column]=='Max value']",
+     "changes": {
+      "row": [
+       "one",
+       20,
+       2
+      ],
+      "i": 0
+     }
+    },
+    {
+     "func": "audit_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 22,
+     "source": "summaries=[i for i,row in enumerate(rows) if row[label_column]=='Max value']",
+     "changes": {
+      "row": [
+       "Max value",
+       20,
+       4
+      ],
+      "i": 1
+     }
+    },
+    {
+     "func": "audit_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 22,
+     "source": "summaries=[i for i,row in enumerate(rows) if row[label_column]=='Max value']",
+     "changes": {
+      "row": [
+       "two",
+       10,
+       4
+      ],
+      "i": 2
+     }
+    },
+    {
+     "func": "audit_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 22,
+     "source": "summaries=[i for i,row in enumerate(rows) if row[label_column]=='Max value']",
+     "changes": {
+      "summaries": [
+       1
+      ]
+     }
+    },
+    {
+     "func": "audit_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 25,
+     "source": "summary_index=summaries[0]",
+     "changes": {
+      "summary_index": 1
+     }
+    },
+    {
+     "func": "audit_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 26,
+     "source": "result['summary_row_index']=summary_index",
+     "changes": {
+      "result": {
+       "passed": false,
+       "errors": [],
+       "channels": [
+        "b",
+        "a"
+       ],
+       "denominators": {},
+       "maxima": {},
+       "summary_row_index": 1
+      }
+     }
+    },
+    {
+     "func": "audit_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 27,
+     "source": "source=[(i,row) for i,row in enumerate(rows) if i!=summary_index]",
+     "changes": {
+      "row": [
+       "one",
+       20,
+       2
+      ],
+      "i": 0
+     }
+    },
+    {
+     "func": "audit_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 27,
+     "source": "source=[(i,row) for i,row in enumerate(rows) if i!=summary_index]",
+     "changes": {
+      "row": [
+       "Max value",
+       20,
+       4
+      ],
+      "i": 1
+     }
+    },
+    {
+     "func": "audit_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 27,
+     "source": "source=[(i,row) for i,row in enumerate(rows) if i!=summary_index]",
+     "changes": {
+      "row": [
+       "two",
+       10,
+       4
+      ],
+      "i": 2
+     }
+    },
+    {
+     "func": "audit_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 27,
+     "source": "source=[(i,row) for i,row in enumerate(rows) if i!=summary_index]",
+     "changes": {
+      "source": [
+       [
+        0,
+        [
+         "one",
+         20,
+         2
+        ]
+       ],
+       [
+        2,
+        [
+         "two",
+         10,
+         4
+        ]
+       ]
+      ]
+     }
+    },
+    {
+     "func": "audit_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 30,
+     "source": "labels=[row[label_column] for _,row in source]",
+     "changes": {
+      "row": [
+       "one",
+       20,
+       2
+      ],
+      "_": 0
+     }
+    },
+    {
+     "func": "audit_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 30,
+     "source": "labels=[row[label_column] for _,row in source]",
+     "changes": {
+      "row": [
+       "two",
+       10,
+       4
+      ],
+      "_": 2
+     }
+    },
+    {
+     "func": "audit_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 30,
+     "source": "labels=[row[label_column] for _,row in source]",
+     "changes": {
+      "labels": [
+       "one",
+       "two"
+      ]
+     }
+    },
+    {
+     "func": "audit_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 33,
+     "source": "for channel in channels:",
+     "changes": {
+      "channel": "b"
+     }
+    },
+    {
+     "func": "audit_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 34,
+     "source": "column=headers.index(channel)",
+     "changes": {
+      "column": 1
+     }
+    },
+    {
+     "func": "audit_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 35,
+     "source": "denominator=rows[summary_index][column]",
+     "changes": {
+      "denominator": 20
+     }
+    },
+    {
+     "func": "audit_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 38,
+     "source": "result['denominators'][channel]=float(denominator)",
+     "changes": {
+      "result": {
+       "passed": false,
+       "errors": [],
+       "channels": [
+        "b",
+        "a"
+       ],
+       "denominators": {
+        "b": 20.0
+       },
+       "maxima": {},
+       "summary_row_index": 1
+      }
+     }
+    },
+    {
+     "func": "audit_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 41,
+     "source": "values=[row[column] for _,row in source]",
+     "changes": {
+      "row": [
+       "one",
+       20,
+       2
+      ],
+      "_": 0
+     }
+    },
+    {
+     "func": "audit_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 41,
+     "source": "values=[row[column] for _,row in source]",
+     "changes": {
+      "row": [
+       "two",
+       10,
+       4
+      ],
+      "_": 2
+     }
+    },
+    {
+     "func": "audit_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 41,
+     "source": "values=[row[column] for _,row in source]",
+     "changes": {
+      "values": [
+       20,
+       10
+      ]
+     }
+    },
+    {
+     "func": "audit_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 42,
+     "source": "bad=[i for i,row in source if not finite_number(row[column])]",
+     "changes": {
+      "row": [
+       "one",
+       20,
+       2
+      ],
+      "i": 0
+     }
+    },
+    {
+     "func": "audit_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 42,
+     "source": "bad=[i for i,row in source if not finite_number(row[column])]",
+     "changes": {
+      "row": [
+       "two",
+       10,
+       4
+      ],
+      "i": 2
+     }
+    },
+    {
+     "func": "audit_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 42,
+     "source": "bad=[i for i,row in source if not finite_number(row[column])]",
+     "changes": {
+      "bad": []
+     }
+    },
+    {
+     "func": "audit_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 45,
+     "source": "maximum=max(values)",
+     "changes": {
+      "maximum": 20
+     }
+    },
+    {
+     "func": "audit_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 46,
+     "source": "result['maxima'][channel]=float(maximum)",
+     "changes": {
+      "result": {
+       "passed": false,
+       "errors": [],
+       "channels": [
+        "b",
+        "a"
+       ],
+       "denominators": {
+        "b": 20.0
+       },
+       "maxima": {
+        "b": 20.0
+       },
+       "summary_row_index": 1
+      }
+     }
+    },
+    {
+     "func": "audit_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 33,
+     "source": "for channel in channels:",
+     "changes": {
+      "channel": "a"
+     }
+    },
+    {
+     "func": "audit_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 34,
+     "source": "column=headers.index(channel)",
+     "changes": {
+      "column": 2
+     }
+    },
+    {
+     "func": "audit_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 35,
+     "source": "denominator=rows[summary_index][column]",
+     "changes": {
+      "denominator": 4
+     }
+    },
+    {
+     "func": "audit_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 38,
+     "source": "result['denominators'][channel]=float(denominator)",
+     "changes": {
+      "result": {
+       "passed": false,
+       "errors": [],
+       "channels": [
+        "b",
+        "a"
+       ],
+       "denominators": {
+        "b": 20.0,
+        "a": 4.0
+       },
+       "maxima": {
+        "b": 20.0
+       },
+       "summary_row_index": 1
+      }
+     }
+    },
+    {
+     "func": "audit_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 41,
+     "source": "values=[row[column] for _,row in source]",
+     "changes": {
+      "row": [
+       "one",
+       20,
+       2
+      ],
+      "_": 0
+     }
+    },
+    {
+     "func": "audit_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 41,
+     "source": "values=[row[column] for _,row in source]",
+     "changes": {
+      "row": [
+       "two",
+       10,
+       4
+      ],
+      "_": 2
+     }
+    },
+    {
+     "func": "audit_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 41,
+     "source": "values=[row[column] for _,row in source]",
+     "changes": {
+      "values": [
+       2,
+       4
+      ]
+     }
+    },
+    {
+     "func": "audit_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 42,
+     "source": "bad=[i for i,row in source if not finite_number(row[column])]",
+     "changes": {
+      "row": [
+       "one",
+       20,
+       2
+      ],
+      "i": 0
+     }
+    },
+    {
+     "func": "audit_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 42,
+     "source": "bad=[i for i,row in source if not finite_number(row[column])]",
+     "changes": {
+      "row": [
+       "two",
+       10,
+       4
+      ],
+      "i": 2
+     }
+    },
+    {
+     "func": "audit_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 45,
+     "source": "maximum=max(values)",
+     "changes": {
+      "maximum": 4
+     }
+    },
+    {
+     "func": "audit_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 46,
+     "source": "result['maxima'][channel]=float(maximum)",
+     "changes": {
+      "result": {
+       "passed": false,
+       "errors": [],
+       "channels": [
+        "b",
+        "a"
+       ],
+       "denominators": {
+        "b": 20.0,
+        "a": 4.0
+       },
+       "maxima": {
+        "b": 20.0,
+        "a": 4.0
+       },
+       "summary_row_index": 1
+      }
+     }
+    },
+    {
+     "func": "audit_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 49,
+     "source": "result['passed']=not errors",
+     "changes": {
+      "result": {
+       "passed": true,
+       "errors": [],
+       "channels": [
+        "b",
+        "a"
+       ],
+       "denominators": {
+        "b": 20.0,
+        "a": 4.0
+       },
+       "maxima": {
+        "b": 20.0,
+        "a": 4.0
+       },
+       "summary_row_index": 1
+      }
+     }
+    },
+    {
+     "func": "audit_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 50,
+     "source": "return",
+     "changes": {
+      "<return>": {
+       "passed": true,
+       "errors": [],
+       "channels": [
+        "b",
+        "a"
+       ],
+       "denominators": {
+        "b": 20.0,
+        "a": 4.0
+       },
+       "maxima": {
+        "b": 20.0,
+        "a": 4.0
+       },
+       "summary_row_index": 1
+      }
+     }
+    },
+    {
+     "func": "align_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 53,
+     "source": "def align_reference(reference, requested):",
+     "changes": {
+      "reference": {
+       "passed": true,
+       "errors": [],
+       "channels": [
+        "b",
+        "a"
+       ],
+       "denominators": {
+        "b": 20.0,
+        "a": 4.0
+       },
+       "maxima": {
+        "b": 20.0,
+        "a": 4.0
+       },
+       "summary_row_index": 1
+      },
+      "requested": [
+       "other"
+      ]
+     }
+    },
+    {
+     "func": "align_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 59,
+     "source": "missing=[c for c in requested if c not in reference['denominators']]",
+     "changes": {
+      "c": "other"
+     }
+    },
+    {
+     "func": "align_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 59,
+     "source": "missing=[c for c in requested if c not in reference['denominators']]",
+     "changes": {
+      "missing": [
+       "other"
+      ]
+     }
+    },
+    {
+     "func": "align_reference",
+     "file": "../../tools/mvc_reference.py",
+     "line": 61,
+     "source": "return",
+     "changes": {
+      "<return>": {
+       "passed": false,
+       "reason": "exact_mapping_unresolved",
+       "missing": [
+        "other"
+       ],
+       "denominators": []
+      }
+     }
+    }
+   ]
+  }
+ ]
+}

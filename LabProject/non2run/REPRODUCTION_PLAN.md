@@ -56,3 +56,15 @@ HPF／CSV 匯出核對見 `verification/clock_export/` 與資料根目錄 `6.Rep
 | 2026-11-30 | Cortex EMG 各通道分開計算取樣率；正式分析窗稍後確認 | 研究者確認／窗長待決 |
 | 2026-11-30 | Cortex start 是影格編號，錄製內第一格記為 1；相對索引為 start - 1 | 研究者確認；已在 dbb7ba8 套入入口 |
 | 2026-11-30 | HPF fs 原字段與浮點表示法只作新診斷證據，不自動補時間或裁資料 | 已實作／合成與真實來源核對；缺失策略仍待決 |
+| 2026-12-01 | 既有轉換全部使用 Delsys 官方工具 | 研究者確認來源；當年版本／選項、缺失成因及硬體完整性未決 |
+| 2026-12-01 | 受控重新匯出保留為匯出成因補充比較，不再阻擋獨立科學單元 | 依本次研究者指示；舊五項 NOT_RUN 原狀保留 |
+| 2026-12-01 | MVC 現存表算術、精確名稱與方法適用性分層 | 實作驗收見 verification/mvc_reference；不重算真實 iMVC，方法暫定 |
+
+## MVC 參考表的獨立驗收
+
+`audit_reference` 核對唯一精確摘要、所有來源列最大值與有限正分母；`align_reference` 依唯一精確名稱保留要求順序。
+公式／缺值維持嚴格拒絕；`invalid_denominator` 須回查原 cell 型態，不自動解讀為 cache 數值無效。無效 reference 下的 `invalid_reference` 不證明通道錯配。
+候選命名字典只由固定 blob AST 保存；不核可實際貼點，不套進正式訊號。原 cell／公式/cache／數值及完整報告只存研究根目錄。
+現行診斷為 `6.Reproducibility/mvc_reference_20261201_04/`；前面失敗與成功輪次保留。獨立 XML、Decimal 與 pandas 的一致只證明現存檔案算術，不核可原 MVC 訊號處理或 cache 使用策略。
+正式模組 mutation 的 repo／checks assertion、errors 與 M0 分欄，配合合成 trace／impact 及資料隔離 guards；不將參考實作 mutation 代替正式實作驗收。
+後續需取得 MVC 試次、通道／肌群對應、濾波／包絡／最大窗與公式/cache 更新／使用證據。尚無研究者 judge，方法保持暫定；未接正式 iMVC、完整十二人或統計。

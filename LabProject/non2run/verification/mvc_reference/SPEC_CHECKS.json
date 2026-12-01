@@ -1,0 +1,67 @@
+{
+  "reference_kept_in_scratch_only": true,
+  "results": [
+    {
+      "name": "M0",
+      "run": 3,
+      "failures": [],
+      "errors": [],
+      "exit_code": 0
+    },
+    {
+      "name": "last_row",
+      "run": 3,
+      "failures": [
+        "<run_path>.KnownAnswers.test_summary_is_labelled_and_channel_ordered"
+      ],
+      "errors": [],
+      "exit_code": 1
+    },
+    {
+      "name": "shared_denominator",
+      "run": 3,
+      "failures": [
+        "<run_path>.KnownAnswers.test_summary_is_labelled_and_channel_ordered"
+      ],
+      "errors": [],
+      "exit_code": 1
+    },
+    {
+      "name": "positional_mapping",
+      "run": 3,
+      "failures": [
+        "<run_path>.KnownAnswers.test_summary_is_labelled_and_channel_ordered"
+      ],
+      "errors": [],
+      "exit_code": 1
+    },
+    {
+      "name": "ignore_mismatch",
+      "run": 3,
+      "failures": [
+        "<run_path>.KnownAnswers.test_bad_maximum_and_zero_and_missing"
+      ],
+      "errors": [],
+      "exit_code": 1
+    },
+    {
+      "name": "zero_accepted",
+      "run": 3,
+      "failures": [
+        "<run_path>.KnownAnswers.test_bad_maximum_and_zero_and_missing"
+      ],
+      "errors": [],
+      "exit_code": 1
+    },
+    {
+      "name": "missing_skipped",
+      "run": 3,
+      "failures": [
+        "<run_path>.KnownAnswers.test_bad_maximum_and_zero_and_missing"
+      ],
+      "errors": [],
+      "exit_code": 1
+    }
+  ],
+  "all_discriminated": true
+}

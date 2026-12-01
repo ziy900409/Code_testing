@@ -1,0 +1,24 @@
+{
+  "assumptions": "Invented a/b channels, source values and cache; no laboratory observations.",
+  "labelled_order": [
+    4.0,
+    20.0
+  ],
+  "positional_order": [
+    20.0,
+    4.0
+  ],
+  "positional_changed_denominators": 2,
+  "shared_maximum_order": [
+    20.0,
+    20.0
+  ],
+  "shared_changed_denominators": 1,
+  "last_source_vs_labelled_summary_changed": 1,
+  "strict_formula_passed": false,
+  "assumed_cache_replacement_passed": true,
+  "formula_alignment_reason": "invalid_reference",
+  "missing_source_passed": false,
+  "after_dropping_missing_passed": true,
+  "real_normalizations_computed": 0
+}

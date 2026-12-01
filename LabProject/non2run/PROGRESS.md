@@ -18,6 +18,7 @@
 | 階段 E：HPF／CSV 匯出與 trigger 證據 | 已完成同一試次檔案核對，方法仍未決 | `verification/clock_export`；真實報告 `6.Reproducibility/export_clock_20261130_01/REPORT.md` |
 | 階段 F：空白時間與 native 零值來源 | 儲存／reader 層已核對；官方重新匯出未取得，成因未決 | `verification/native_origin`；現行真實報告 `6.Reproducibility/native_origin_20261130_02/REPORT.md` 及 `SUPPLEMENT.md` |
 | 階段 G：官方啟動診斷與採集來源鏈 | 本次可啟動；已核對入口格式限制；重新匯出未取得 | `verification/official_reexport`；真實報告 `6.Reproducibility/official_reexport_20261201_01/REPORT.md` |
+| 階段 H：MVC 參考表驗證 | 實作驗收與獨立檔案診斷完成；方法暫定 | `verification/mvc_reference/VERIFY.md`；真實報告 `6.Reproducibility/mvc_reference_20261201_04/REPORT.md`；嚴格拒絕保持 |
 
 ## 驗證紀錄
 
@@ -108,3 +109,19 @@ HPF trigger 字段、C3D analog 單位／縮放與 CAP 的 analog 來源鏈已�
 下一步：使用已授權且已有可用獨立 HPF 官方轉換工具的機器，或取得同一 HPF 的既存官方重新匯出，附完整版本／操作／選項與來源及輸出 hash。
 若需安裝工具，必須另獲安裝授權；本次沒有安裝。取得當年採集狀態／封包或裝置 counter、凍結設定及接線紀錄，不能要求研究者猜測。
 trigger 極性、門檻、持續時間、多事件規則、延遲／漂移、缺失處理與正式分析窗仍未決；完整 12 人分析仍未執行。
+
+## 最新交接：mvc_reference
+
+研究者新確認：所有既有轉換均使用 Delsys 官方工具。接受為來源事實；當年版本／選項、zero／blank 成因、硬體及研究方法仍未決。
+受控重新匯出保留為匯出成因的補充比較，不再阻擋獨立科學單元。既有五項 NOT_RUN 不因這個來源確認改成 PASS。
+續接起始 HEAD 為預期 `3e86dd6cc0dce62d72a11921422858e485000097`；原有 PROGRESS 變更與所有未追蹤檔案均保留，沒有執行歷史主程式。
+同一 selection 的 MVC 參考表算術／精確通道對齊已完成實作驗收，不重算真實 iMVC。原 SPEC_CHECKS 與正式模組 mutation 分開保存；最終計數由 CHECKS、REGRESSION 及 VERIFY 腳本產生。
+原 `_01` seal／工具 hash／來源 hash、size、mtime 續接核對通過；未通過 reference 的拒絕保持，未修表、猜分母或略過缺值。
+獨立 XML／Decimal／pandas 逐格、公式/cache、範圍、摘要及候選 AST 核對在 `_04` 封存；invalid_denominator 的檔案層判讀與數值有效性分開，invalid_reference 不作通道錯配證據。
+`_02` 保留 reader 尚未支援 shared formula 的 INCOMPLETE；`_03` 為補上受限共用公式後的成功封存；`_04` 再加入空公式／shared master 拒絕驗收。既有階段不追加或覆寫。
+合成 trace／impact、VERIFY、UTF-8／隔離／新舊封存 guards 見 `verification/mvc_reference`；舊 CHECKS／trace 與同步程式未改。
+本輪已 fetch 既有 KB 並讀 `origin/main a5cb69a`；MVC 概念未建立／judge 未取得，需求留 `verification/kb-drafts/KB-WRITES.md`，沒有擴寫限定其他研究專案的 KB 佇列。
+本輪僅 commit 程式、合成證據與一般文件，不 push；歷史啟動交接仍保留於 [HANDOFF_20261201_MVC_REFERENCE.md](HANDOFF_20261201_MVC_REFERENCE.md)。
+
+下一步先讀本單元 SPEC／VERIFY 與研究根目錄 `_04` 的 REPORT／independent_verification／FINAL_HASHES。取得實際通道／肌群 mapping、原 MVC 計算與公式/cache 的使用／重算來源證據後，再決定可否建立正式 reference。
+MVC 試次、濾波／包絡／最大窗與方法判定未完成前，不接正式 iMVC；正式窗、EMG 重取樣與目標頻率均保持不變，完整十二人與統計仍未執行。

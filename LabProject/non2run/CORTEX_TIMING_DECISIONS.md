@@ -87,3 +87,12 @@ CAP 引用設定與 backup 原文／writer／檔案時間及相關提案方法�
 真實證據：研究根目錄 `6.Reproducibility/official_reexport_20261201_01/`；一般驗收：`verification/official_reexport`。
 這次只做來源與程序觀測；仍用 start-1、analog 相對 index/fs、t_EMG=t_C3D-T，不重扣 first_frame。
 正式窗、trigger 參數、延遲／漂移、missing 處理、重取樣與頻率的判定完全維持既有範圍；通道間 fs 不同不構成異常。
+
+## 官方來源確認與獨立 MVC 表驗收（2026-12-01）
+
+研究者確認既有轉換全部使用 Delsys 官方工具；接受來源事實，不推定當年版本／選項、blank／zero 成因或硬體時鐘完整性。
+受控重新匯出保留為匯出成因補充比較，不再阻擋獨立 MVC 表驗收；前階段五項 NOT_RUN 不變。
+MVC 只驗證現存表算術及精確唯一名稱，並回查公式／cache 原 cell；無效 reference 的 alignment 拒絕不作通道錯配結論。
+完整檔案證據在研究根目錄 `6.Reproducibility/mvc_reference_20261201_04/`；實作驗收在 `verification/mvc_reference`。公式拒絕規則保持，診斷 cache 一致不新增方法核可。
+沒有修改 start-1、analog 相對 index/fs、t_EMG=t_C3D-T 或 first_frame 處理；正式窗、EMG 重取樣、目標頻率、缺失策略與延遲／漂移仍沿用既有狀態。
+MVC 方法、通道／肌群與真實 iMVC 尚未核可；沒有執行歷史科學主程式、完整十二人或統計。

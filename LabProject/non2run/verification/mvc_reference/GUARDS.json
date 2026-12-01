@@ -1,0 +1,15 @@
+{
+  "utf8_strict": true,
+  "changes_under_non2run": true,
+  "allowed_extensions_only": true,
+  "selected_identifiers_and_exact_numeric_tokens_absent": true,
+  "legacy_tracked_code_and_evidence_unchanged": true,
+  "current_source_hashes": true,
+  "study_seals_checked": 12,
+  "source_hash_size_mtime_unchanged": true,
+  "strict_reference_rejection_preserved": true,
+  "no_method_approval": true,
+  "official_five_comparisons_still_not_run": true,
+  "privacy_scope": "Selected names and exact saved numeric tokens plus manual review; not a universal proof against disclosure.",
+  "seal_scope": "Stored artifact manifests only; known historical external-document source failure remains unresolved."
+}

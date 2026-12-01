@@ -1,0 +1,18 @@
+{
+  "python": "3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]",
+  "interpreter": "LabProject/non2run/.venv-analysis/Scripts/python.exe",
+  "packages": {
+    "openpyxl": "3.1.5",
+    "pandas": "2.3.3",
+    "numpy": "1.26.4",
+    "scipy": "1.17.1",
+    "ezc3d": "1.7.0"
+  },
+  "lock_sha256": {
+    "requirements-analysis.lock": "a0029cd393bd455981bc9128fd51be64017556808ec1265751f238541e726e0f",
+    "requirements-analysis.in": "80ee89934927a94ecd972e3683be53d3b4c8919b8597bdd297c1f5dfe8edd2e0"
+  },
+  "kb_origin_main": "a5cb69ab9edaba5d951831fd12896ad221bfeb51",
+  "new_packages_installed": false,
+  "historical_environment_restored": false
+}
