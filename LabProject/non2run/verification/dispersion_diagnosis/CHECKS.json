@@ -1,0 +1,807 @@
+{
+  "baseline": {
+    "repo": {
+      "run": 3,
+      "assertions": [],
+      "errors": [],
+      "skipped": 0,
+      "measurements": {
+        "test_dispersion_diagnostics.DiagnosticTests.test_body_rotation_removal_without_changing_norm": {},
+        "test_dispersion_diagnostics.DiagnosticTests.test_covariance_partition_hand_answer": {},
+        "test_dispersion_diagnostics.DiagnosticTests.test_steps_and_rigid_distances": {}
+      },
+      "exit_code": 0
+    },
+    "checks": {
+      "run": 3,
+      "assertions": [],
+      "errors": [],
+      "skipped": 0,
+      "measurements": {
+        "checks.Checks.test_covariance_known_answer": {
+          "total": [
+            [
+              1.3333333333333333,
+              0.0
+            ],
+            [
+              0.0,
+              5.333333333333333
+            ]
+          ],
+          "within": [
+            [
+              1.3333333333333333,
+              0.0
+            ],
+            [
+              0.0,
+              0.0
+            ]
+          ],
+          "between": [
+            [
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              5.333333333333333
+            ]
+          ],
+          "between_trace_share": 0.8,
+          "groups": [
+            0,
+            1
+          ],
+          "counts": [
+            2,
+            2
+          ]
+        },
+        "checks.Checks.test_distances_known_answer": {
+          "step_lengths": [
+            5,
+            5
+          ],
+          "rigid_length": 5
+        },
+        "checks.Checks.test_known_local_vector_under_rotation": {
+          "local": [
+            [
+              1.5,
+              0.0,
+              -1.0
+            ],
+            [
+              1.5,
+              0.0,
+              -1.0
+            ],
+            [
+              1.5,
+              0.0,
+              -1.0000000000000002
+            ],
+            [
+              1.5,
+              0.0,
+              -0.9999999999999999
+            ]
+          ],
+          "global_trace": 1.3010420521836201,
+          "body_trace": 2.0543252740130514e-32
+        }
+      },
+      "exit_code": 0
+    }
+  },
+  "mutants": [
+    {
+      "name": "population_denominator",
+      "repo": {
+        "run": 3,
+        "assertions": [
+          "test_dispersion_diagnostics.DiagnosticTests.test_covariance_partition_hand_answer"
+        ],
+        "errors": [],
+        "skipped": 0,
+        "measurements": {
+          "test_dispersion_diagnostics.DiagnosticTests.test_body_rotation_removal_without_changing_norm": {},
+          "test_dispersion_diagnostics.DiagnosticTests.test_covariance_partition_hand_answer": {},
+          "test_dispersion_diagnostics.DiagnosticTests.test_steps_and_rigid_distances": {}
+        },
+        "detail": ".F.\n======================================================================\nFAIL: test_covariance_partition_hand_answer (test_dispersion_diagnostics.DiagnosticTests.test_covariance_partition_hand_answer)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"<unit>\\tests\\test_dispersion_diagnostics.py\", line 17, in test_covariance_partition_hand_answer\n    np.testing.assert_allclose(r['total'],np.diag([4/3,4/3]))\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.venv-analysis\\Lib\\site-packages\\numpy\\testing\\_private\\utils.py\", line 1504, in assert_allclose\n    assert_array_compare(compare, actual, desired, err_msg=str(err_msg),\n  File \"C:\\Users\\Hsin.YH.Yang\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\contextlib.py\", line 81, in inner\n    return func(*args, **kwds)\n           ^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.venv-analysis\\Lib\\site-packages\\numpy\\testing\\_private\\utils.py\", line 797, in assert_array_compare\n    raise AssertionError(msg)\nAssertionError: \nNot equal to tolerance rtol=1e-07, atol=0\n\nMismatched elements: 2 / 4 (50%)\nMax absolute difference: 0.33333333\nMax relative difference: 0.25\n x: array([[1., 0.],\n       [0., 1.]])\n y: array([[1.333333, 0.      ],\n       [0.      , 1.333333]])\n\n----------------------------------------------------------------------\nRan 3 tests in 0.008s\n\nFAILED (failures=1)\n",
+        "exit_code": 1,
+        "new_assertions": [
+          "test_dispersion_diagnostics.DiagnosticTests.test_covariance_partition_hand_answer"
+        ],
+        "new_errors": []
+      },
+      "checks": {
+        "run": 3,
+        "assertions": [
+          "checks.Checks.test_covariance_known_answer"
+        ],
+        "errors": [],
+        "skipped": 0,
+        "measurements": {
+          "checks.Checks.test_covariance_known_answer": {},
+          "checks.Checks.test_distances_known_answer": {
+            "step_lengths": [
+              5,
+              5
+            ],
+            "rigid_length": 5
+          },
+          "checks.Checks.test_known_local_vector_under_rotation": {
+            "local": [
+              [
+                1.5,
+                0.0,
+                -1.0
+              ],
+              [
+                1.5,
+                0.0,
+                -1.0
+              ],
+              [
+                1.5,
+                0.0,
+                -1.0000000000000002
+              ],
+              [
+                1.5,
+                0.0,
+                -0.9999999999999999
+              ]
+            ],
+            "global_trace": 1.3010420521836201,
+            "body_trace": 2.0543252740130514e-32
+          }
+        },
+        "detail": "F..\n======================================================================\nFAIL: test_covariance_known_answer (checks.Checks.test_covariance_known_answer)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"<unit>\\verification\\dispersion_diagnosis\\checks.py\", line 17, in test_covariance_known_answer\n    np.testing.assert_allclose(r['total'],np.cov(p,rowvar=False,ddof=1))\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.venv-analysis\\Lib\\site-packages\\numpy\\testing\\_private\\utils.py\", line 1504, in assert_allclose\n    assert_array_compare(compare, actual, desired, err_msg=str(err_msg),\n  File \"C:\\Users\\Hsin.YH.Yang\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\contextlib.py\", line 81, in inner\n    return func(*args, **kwds)\n           ^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.venv-analysis\\Lib\\site-packages\\numpy\\testing\\_private\\utils.py\", line 797, in assert_array_compare\n    raise AssertionError(msg)\nAssertionError: \nNot equal to tolerance rtol=1e-07, atol=0\n\nMismatched elements: 2 / 4 (50%)\nMax absolute difference: 1.33333333\nMax relative difference: 0.25\n x: array([[1., 0.],\n       [0., 4.]])\n y: array([[1.333333, 0.      ],\n       [0.      , 5.333333]])\n\n----------------------------------------------------------------------\nRan 3 tests in 0.008s\n\nFAILED (failures=1)\n",
+        "exit_code": 1,
+        "new_assertions": [
+          "checks.Checks.test_covariance_known_answer"
+        ],
+        "new_errors": []
+      },
+      "killed_by_assertion": true
+    },
+    {
+      "name": "missing_centroid_weight",
+      "repo": {
+        "run": 3,
+        "assertions": [
+          "test_dispersion_diagnostics.DiagnosticTests.test_covariance_partition_hand_answer"
+        ],
+        "errors": [],
+        "skipped": 0,
+        "measurements": {
+          "test_dispersion_diagnostics.DiagnosticTests.test_body_rotation_removal_without_changing_norm": {},
+          "test_dispersion_diagnostics.DiagnosticTests.test_covariance_partition_hand_answer": {},
+          "test_dispersion_diagnostics.DiagnosticTests.test_steps_and_rigid_distances": {}
+        },
+        "detail": ".F.\n======================================================================\nFAIL: test_covariance_partition_hand_answer (test_dispersion_diagnostics.DiagnosticTests.test_covariance_partition_hand_answer)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"<unit>\\tests\\test_dispersion_diagnostics.py\", line 19, in test_covariance_partition_hand_answer\n    np.testing.assert_allclose(r['between'],np.diag([0,4/3]))\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.venv-analysis\\Lib\\site-packages\\numpy\\testing\\_private\\utils.py\", line 1504, in assert_allclose\n    assert_array_compare(compare, actual, desired, err_msg=str(err_msg),\n  File \"C:\\Users\\Hsin.YH.Yang\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\contextlib.py\", line 81, in inner\n    return func(*args, **kwds)\n           ^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.venv-analysis\\Lib\\site-packages\\numpy\\testing\\_private\\utils.py\", line 797, in assert_array_compare\n    raise AssertionError(msg)\nAssertionError: \nNot equal to tolerance rtol=1e-07, atol=0\n\nMismatched elements: 1 / 4 (25%)\nMax absolute difference: 0.66666667\nMax relative difference: 0.5\n x: array([[0.      , 0.      ],\n       [0.      , 0.666667]])\n y: array([[0.      , 0.      ],\n       [0.      , 1.333333]])\n\n----------------------------------------------------------------------\nRan 3 tests in 0.004s\n\nFAILED (failures=1)\n",
+        "exit_code": 1,
+        "new_assertions": [
+          "test_dispersion_diagnostics.DiagnosticTests.test_covariance_partition_hand_answer"
+        ],
+        "new_errors": []
+      },
+      "checks": {
+        "run": 3,
+        "assertions": [
+          "checks.Checks.test_covariance_known_answer"
+        ],
+        "errors": [],
+        "skipped": 0,
+        "measurements": {
+          "checks.Checks.test_covariance_known_answer": {},
+          "checks.Checks.test_distances_known_answer": {
+            "step_lengths": [
+              5,
+              5
+            ],
+            "rigid_length": 5
+          },
+          "checks.Checks.test_known_local_vector_under_rotation": {
+            "local": [
+              [
+                1.5,
+                0.0,
+                -1.0
+              ],
+              [
+                1.5,
+                0.0,
+                -1.0
+              ],
+              [
+                1.5,
+                0.0,
+                -1.0000000000000002
+              ],
+              [
+                1.5,
+                0.0,
+                -0.9999999999999999
+              ]
+            ],
+            "global_trace": 1.3010420521836201,
+            "body_trace": 2.0543252740130514e-32
+          }
+        },
+        "detail": "F..\n======================================================================\nFAIL: test_covariance_known_answer (checks.Checks.test_covariance_known_answer)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"<unit>\\verification\\dispersion_diagnosis\\checks.py\", line 18, in test_covariance_known_answer\n    np.testing.assert_allclose(r['between'],np.diag([0,16/3]))\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.venv-analysis\\Lib\\site-packages\\numpy\\testing\\_private\\utils.py\", line 1504, in assert_allclose\n    assert_array_compare(compare, actual, desired, err_msg=str(err_msg),\n  File \"C:\\Users\\Hsin.YH.Yang\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\contextlib.py\", line 81, in inner\n    return func(*args, **kwds)\n           ^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.venv-analysis\\Lib\\site-packages\\numpy\\testing\\_private\\utils.py\", line 797, in assert_array_compare\n    raise AssertionError(msg)\nAssertionError: \nNot equal to tolerance rtol=1e-07, atol=0\n\nMismatched elements: 1 / 4 (25%)\nMax absolute difference: 2.66666667\nMax relative difference: 0.5\n x: array([[0.      , 0.      ],\n       [0.      , 2.666667]])\n y: array([[0.      , 0.      ],\n       [0.      , 5.333333]])\n\n----------------------------------------------------------------------\nRan 3 tests in 0.004s\n\nFAILED (failures=1)\n",
+        "exit_code": 1,
+        "new_assertions": [
+          "checks.Checks.test_covariance_known_answer"
+        ],
+        "new_errors": []
+      },
+      "killed_by_assertion": true
+    },
+    {
+      "name": "wrong_variance_share",
+      "repo": {
+        "run": 3,
+        "assertions": [
+          "test_dispersion_diagnostics.DiagnosticTests.test_covariance_partition_hand_answer"
+        ],
+        "errors": [],
+        "skipped": 0,
+        "measurements": {
+          "test_dispersion_diagnostics.DiagnosticTests.test_body_rotation_removal_without_changing_norm": {},
+          "test_dispersion_diagnostics.DiagnosticTests.test_covariance_partition_hand_answer": {},
+          "test_dispersion_diagnostics.DiagnosticTests.test_steps_and_rigid_distances": {}
+        },
+        "detail": ".F.\n======================================================================\nFAIL: test_covariance_partition_hand_answer (test_dispersion_diagnostics.DiagnosticTests.test_covariance_partition_hand_answer)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"<unit>\\tests\\test_dispersion_diagnostics.py\", line 22, in test_covariance_partition_hand_answer\n    self.assertAlmostEqual(covariance_partition(p*[1,2],[0,0,1,1])['between_trace_share'],.8)\nAssertionError: 0.2 != 0.8 within 7 places (0.6000000000000001 difference)\n\n----------------------------------------------------------------------\nRan 3 tests in 0.003s\n\nFAILED (failures=1)\n",
+        "exit_code": 1,
+        "new_assertions": [
+          "test_dispersion_diagnostics.DiagnosticTests.test_covariance_partition_hand_answer"
+        ],
+        "new_errors": []
+      },
+      "checks": {
+        "run": 3,
+        "assertions": [
+          "checks.Checks.test_covariance_known_answer"
+        ],
+        "errors": [],
+        "skipped": 0,
+        "measurements": {
+          "checks.Checks.test_covariance_known_answer": {},
+          "checks.Checks.test_distances_known_answer": {
+            "step_lengths": [
+              5,
+              5
+            ],
+            "rigid_length": 5
+          },
+          "checks.Checks.test_known_local_vector_under_rotation": {
+            "local": [
+              [
+                1.5,
+                0.0,
+                -1.0
+              ],
+              [
+                1.5,
+                0.0,
+                -1.0
+              ],
+              [
+                1.5,
+                0.0,
+                -1.0000000000000002
+              ],
+              [
+                1.5,
+                0.0,
+                -0.9999999999999999
+              ]
+            ],
+            "global_trace": 1.3010420521836201,
+            "body_trace": 2.0543252740130514e-32
+          }
+        },
+        "detail": "F..\n======================================================================\nFAIL: test_covariance_known_answer (checks.Checks.test_covariance_known_answer)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"<unit>\\verification\\dispersion_diagnosis\\checks.py\", line 19, in test_covariance_known_answer\n    self.assertAlmostEqual(r['between_trace_share'],.8)\nAssertionError: 0.2 != 0.8 within 7 places (0.6000000000000001 difference)\n\n----------------------------------------------------------------------\nRan 3 tests in 0.003s\n\nFAILED (failures=1)\n",
+        "exit_code": 1,
+        "new_assertions": [
+          "checks.Checks.test_covariance_known_answer"
+        ],
+        "new_errors": []
+      },
+      "killed_by_assertion": true
+    },
+    {
+      "name": "steps_l1_not_euclidean",
+      "repo": {
+        "run": 3,
+        "assertions": [
+          "test_dispersion_diagnostics.DiagnosticTests.test_steps_and_rigid_distances"
+        ],
+        "errors": [],
+        "skipped": 0,
+        "measurements": {
+          "test_dispersion_diagnostics.DiagnosticTests.test_body_rotation_removal_without_changing_norm": {},
+          "test_dispersion_diagnostics.DiagnosticTests.test_covariance_partition_hand_answer": {},
+          "test_dispersion_diagnostics.DiagnosticTests.test_steps_and_rigid_distances": {}
+        },
+        "detail": "..F\n======================================================================\nFAIL: test_steps_and_rigid_distances (test_dispersion_diagnostics.DiagnosticTests.test_steps_and_rigid_distances)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"<unit>\\tests\\test_dispersion_diagnostics.py\", line 29, in test_steps_and_rigid_distances\n    np.testing.assert_allclose(step_lengths(p),[5,5])\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.venv-analysis\\Lib\\site-packages\\numpy\\testing\\_private\\utils.py\", line 1504, in assert_allclose\n    assert_array_compare(compare, actual, desired, err_msg=str(err_msg),\n  File \"C:\\Users\\Hsin.YH.Yang\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\contextlib.py\", line 81, in inner\n    return func(*args, **kwds)\n           ^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.venv-analysis\\Lib\\site-packages\\numpy\\testing\\_private\\utils.py\", line 797, in assert_array_compare\n    raise AssertionError(msg)\nAssertionError: \nNot equal to tolerance rtol=1e-07, atol=0\n\nMismatched elements: 2 / 2 (100%)\nMax absolute difference: 2.\nMax relative difference: 0.4\n x: array([7., 7.])\n y: array([5, 5])\n\n----------------------------------------------------------------------\nRan 3 tests in 0.005s\n\nFAILED (failures=1)\n",
+        "exit_code": 1,
+        "new_assertions": [
+          "test_dispersion_diagnostics.DiagnosticTests.test_steps_and_rigid_distances"
+        ],
+        "new_errors": []
+      },
+      "checks": {
+        "run": 3,
+        "assertions": [
+          "checks.Checks.test_distances_known_answer"
+        ],
+        "errors": [],
+        "skipped": 0,
+        "measurements": {
+          "checks.Checks.test_covariance_known_answer": {
+            "total": [
+              [
+                1.3333333333333333,
+                0.0
+              ],
+              [
+                0.0,
+                5.333333333333333
+              ]
+            ],
+            "within": [
+              [
+                1.3333333333333333,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ],
+            "between": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                5.333333333333333
+              ]
+            ],
+            "between_trace_share": 0.8,
+            "groups": [
+              0,
+              1
+            ],
+            "counts": [
+              2,
+              2
+            ]
+          },
+          "checks.Checks.test_distances_known_answer": {},
+          "checks.Checks.test_known_local_vector_under_rotation": {
+            "local": [
+              [
+                1.5,
+                0.0,
+                -1.0
+              ],
+              [
+                1.5,
+                0.0,
+                -1.0
+              ],
+              [
+                1.5,
+                0.0,
+                -1.0000000000000002
+              ],
+              [
+                1.5,
+                0.0,
+                -0.9999999999999999
+              ]
+            ],
+            "global_trace": 1.3010420521836201,
+            "body_trace": 2.0543252740130514e-32
+          }
+        },
+        "detail": ".F.\n======================================================================\nFAIL: test_distances_known_answer (checks.Checks.test_distances_known_answer)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"<unit>\\verification\\dispersion_diagnosis\\checks.py\", line 23, in test_distances_known_answer\n    np.testing.assert_allclose(step_lengths([[0,0,0],[3,4,0],[6,8,0]]),[5,5])\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.venv-analysis\\Lib\\site-packages\\numpy\\testing\\_private\\utils.py\", line 1504, in assert_allclose\n    assert_array_compare(compare, actual, desired, err_msg=str(err_msg),\n  File \"C:\\Users\\Hsin.YH.Yang\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\contextlib.py\", line 81, in inner\n    return func(*args, **kwds)\n           ^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.venv-analysis\\Lib\\site-packages\\numpy\\testing\\_private\\utils.py\", line 797, in assert_array_compare\n    raise AssertionError(msg)\nAssertionError: \nNot equal to tolerance rtol=1e-07, atol=0\n\nMismatched elements: 2 / 2 (100%)\nMax absolute difference: 2.\nMax relative difference: 0.4\n x: array([7., 7.])\n y: array([5, 5])\n\n----------------------------------------------------------------------\nRan 3 tests in 0.004s\n\nFAILED (failures=1)\n",
+        "exit_code": 1,
+        "new_assertions": [
+          "checks.Checks.test_distances_known_answer"
+        ],
+        "new_errors": []
+      },
+      "killed_by_assertion": true
+    },
+    {
+      "name": "squared_pair_distance",
+      "repo": {
+        "run": 3,
+        "assertions": [
+          "test_dispersion_diagnostics.DiagnosticTests.test_steps_and_rigid_distances"
+        ],
+        "errors": [],
+        "skipped": 0,
+        "measurements": {
+          "test_dispersion_diagnostics.DiagnosticTests.test_body_rotation_removal_without_changing_norm": {},
+          "test_dispersion_diagnostics.DiagnosticTests.test_covariance_partition_hand_answer": {},
+          "test_dispersion_diagnostics.DiagnosticTests.test_steps_and_rigid_distances": {}
+        },
+        "detail": "..F\n======================================================================\nFAIL: test_steps_and_rigid_distances (test_dispersion_diagnostics.DiagnosticTests.test_steps_and_rigid_distances)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"<unit>\\tests\\test_dispersion_diagnostics.py\", line 32, in test_steps_and_rigid_distances\n    np.testing.assert_allclose(base,[[5,2]]*3)\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.venv-analysis\\Lib\\site-packages\\numpy\\testing\\_private\\utils.py\", line 1504, in assert_allclose\n    assert_array_compare(compare, actual, desired, err_msg=str(err_msg),\n  File \"C:\\Users\\Hsin.YH.Yang\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\contextlib.py\", line 81, in inner\n    return func(*args, **kwds)\n           ^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.venv-analysis\\Lib\\site-packages\\numpy\\testing\\_private\\utils.py\", line 797, in assert_array_compare\n    raise AssertionError(msg)\nAssertionError: \nNot equal to tolerance rtol=1e-07, atol=0\n\nMismatched elements: 6 / 6 (100%)\nMax absolute difference: 20.\nMax relative difference: 4.\n x: array([[25.,  4.],\n       [25.,  4.],\n       [25.,  4.]])\n y: array([[5, 2],\n       [5, 2],\n       [5, 2]])\n\n----------------------------------------------------------------------\nRan 3 tests in 0.005s\n\nFAILED (failures=1)\n",
+        "exit_code": 1,
+        "new_assertions": [
+          "test_dispersion_diagnostics.DiagnosticTests.test_steps_and_rigid_distances"
+        ],
+        "new_errors": []
+      },
+      "checks": {
+        "run": 3,
+        "assertions": [
+          "checks.Checks.test_distances_known_answer"
+        ],
+        "errors": [],
+        "skipped": 0,
+        "measurements": {
+          "checks.Checks.test_covariance_known_answer": {
+            "total": [
+              [
+                1.3333333333333333,
+                0.0
+              ],
+              [
+                0.0,
+                5.333333333333333
+              ]
+            ],
+            "within": [
+              [
+                1.3333333333333333,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ],
+            "between": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                5.333333333333333
+              ]
+            ],
+            "between_trace_share": 0.8,
+            "groups": [
+              0,
+              1
+            ],
+            "counts": [
+              2,
+              2
+            ]
+          },
+          "checks.Checks.test_distances_known_answer": {},
+          "checks.Checks.test_known_local_vector_under_rotation": {
+            "local": [
+              [
+                1.5,
+                0.0,
+                -1.0
+              ],
+              [
+                1.5,
+                0.0,
+                -1.0
+              ],
+              [
+                1.5,
+                0.0,
+                -1.0000000000000002
+              ],
+              [
+                1.5,
+                0.0,
+                -0.9999999999999999
+              ]
+            ],
+            "global_trace": 1.3010420521836201,
+            "body_trace": 2.0543252740130514e-32
+          }
+        },
+        "detail": ".F.\n======================================================================\nFAIL: test_distances_known_answer (checks.Checks.test_distances_known_answer)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"<unit>\\verification\\dispersion_diagnosis\\checks.py\", line 25, in test_distances_known_answer\n    np.testing.assert_allclose(d,[[5]])\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.venv-analysis\\Lib\\site-packages\\numpy\\testing\\_private\\utils.py\", line 1504, in assert_allclose\n    assert_array_compare(compare, actual, desired, err_msg=str(err_msg),\n  File \"C:\\Users\\Hsin.YH.Yang\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\contextlib.py\", line 81, in inner\n    return func(*args, **kwds)\n           ^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.venv-analysis\\Lib\\site-packages\\numpy\\testing\\_private\\utils.py\", line 797, in assert_array_compare\n    raise AssertionError(msg)\nAssertionError: \nNot equal to tolerance rtol=1e-07, atol=0\n\nMismatched elements: 1 / 1 (100%)\nMax absolute difference: 20.\nMax relative difference: 4.\n x: array([[25.]])\n y: array([[5]])\n\n----------------------------------------------------------------------\nRan 3 tests in 0.004s\n\nFAILED (failures=1)\n",
+        "exit_code": 1,
+        "new_assertions": [
+          "checks.Checks.test_distances_known_answer"
+        ],
+        "new_errors": []
+      },
+      "killed_by_assertion": true
+    },
+    {
+      "name": "inverse_frame_transform",
+      "repo": {
+        "run": 3,
+        "assertions": [
+          "test_dispersion_diagnostics.DiagnosticTests.test_body_rotation_removal_without_changing_norm"
+        ],
+        "errors": [],
+        "skipped": 0,
+        "measurements": {
+          "test_dispersion_diagnostics.DiagnosticTests.test_body_rotation_removal_without_changing_norm": {},
+          "test_dispersion_diagnostics.DiagnosticTests.test_covariance_partition_hand_answer": {},
+          "test_dispersion_diagnostics.DiagnosticTests.test_steps_and_rigid_distances": {}
+        },
+        "detail": "F..\n======================================================================\nFAIL: test_body_rotation_removal_without_changing_norm (test_dispersion_diagnostics.DiagnosticTests.test_body_rotation_removal_without_changing_norm)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"<unit>\\tests\\test_dispersion_diagnostics.py\", line 43, in test_body_rotation_removal_without_changing_norm\n    np.testing.assert_allclose(result,[[1.5,0,-1]]*4,atol=1e-10)\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.venv-analysis\\Lib\\site-packages\\numpy\\testing\\_private\\utils.py\", line 1504, in assert_allclose\n    assert_array_compare(compare, actual, desired, err_msg=str(err_msg),\n  File \"C:\\Users\\Hsin.YH.Yang\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\contextlib.py\", line 81, in inner\n    return func(*args, **kwds)\n           ^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.venv-analysis\\Lib\\site-packages\\numpy\\testing\\_private\\utils.py\", line 797, in assert_array_compare\n    raise AssertionError(msg)\nAssertionError: \nNot equal to tolerance rtol=1e-07, atol=1e-10\n\nMismatched elements: 10 / 12 (83.3%)\nMax absolute difference: 2.79903811\nMax relative difference: 2.79903811\n x: array([[ 1.5     ,  0.      ,  1.      ],\n       [ 0.691987,  0.399519,  1.616025],\n       [-0.058013, -0.100481,  1.799038],\n       [ 0.      , -1.      ,  1.5     ]])\n y: array([[ 1.5,  0. , -1. ],\n       [ 1.5,  0. , -1. ],\n       [ 1.5,  0. , -1. ],\n       [ 1.5,  0. , -1. ]])\n\n----------------------------------------------------------------------\nRan 3 tests in 0.004s\n\nFAILED (failures=1)\n",
+        "exit_code": 1,
+        "new_assertions": [
+          "test_dispersion_diagnostics.DiagnosticTests.test_body_rotation_removal_without_changing_norm"
+        ],
+        "new_errors": []
+      },
+      "checks": {
+        "run": 3,
+        "assertions": [
+          "checks.Checks.test_known_local_vector_under_rotation"
+        ],
+        "errors": [],
+        "skipped": 0,
+        "measurements": {
+          "checks.Checks.test_covariance_known_answer": {
+            "total": [
+              [
+                1.3333333333333333,
+                0.0
+              ],
+              [
+                0.0,
+                5.333333333333333
+              ]
+            ],
+            "within": [
+              [
+                1.3333333333333333,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ],
+            "between": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                5.333333333333333
+              ]
+            ],
+            "between_trace_share": 0.8,
+            "groups": [
+              0,
+              1
+            ],
+            "counts": [
+              2,
+              2
+            ]
+          },
+          "checks.Checks.test_distances_known_answer": {
+            "step_lengths": [
+              5,
+              5
+            ],
+            "rigid_length": 5
+          },
+          "checks.Checks.test_known_local_vector_under_rotation": {}
+        },
+        "detail": "..F\n======================================================================\nFAIL: test_known_local_vector_under_rotation (checks.Checks.test_known_local_vector_under_rotation)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"<unit>\\verification\\dispersion_diagnosis\\checks.py\", line 32, in test_known_local_vector_under_rotation\n    np.testing.assert_allclose(local,[[1.5,0,-1]]*4,atol=1e-10)\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.venv-analysis\\Lib\\site-packages\\numpy\\testing\\_private\\utils.py\", line 1504, in assert_allclose\n    assert_array_compare(compare, actual, desired, err_msg=str(err_msg),\n  File \"C:\\Users\\Hsin.YH.Yang\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\contextlib.py\", line 81, in inner\n    return func(*args, **kwds)\n           ^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.venv-analysis\\Lib\\site-packages\\numpy\\testing\\_private\\utils.py\", line 797, in assert_array_compare\n    raise AssertionError(msg)\nAssertionError: \nNot equal to tolerance rtol=1e-07, atol=1e-10\n\nMismatched elements: 10 / 12 (83.3%)\nMax absolute difference: 2.79903811\nMax relative difference: 2.79903811\n x: array([[ 1.500000e+00,  0.000000e+00,  1.000000e+00],\n       [ 6.919873e-01,  3.995191e-01,  1.616025e+00],\n       [-5.801270e-02, -1.004809e-01,  1.799038e+00],\n       [-2.220446e-16, -1.000000e+00,  1.500000e+00]])\n y: array([[ 1.5,  0. , -1. ],\n       [ 1.5,  0. , -1. ],\n       [ 1.5,  0. , -1. ],\n       [ 1.5,  0. , -1. ]])\n\n----------------------------------------------------------------------\nRan 3 tests in 0.003s\n\nFAILED (failures=1)\n",
+        "exit_code": 1,
+        "new_assertions": [
+          "checks.Checks.test_known_local_vector_under_rotation"
+        ],
+        "new_errors": []
+      },
+      "killed_by_assertion": true
+    },
+    {
+      "name": "wrong_mouse_anchor",
+      "repo": {
+        "run": 3,
+        "assertions": [
+          "test_dispersion_diagnostics.DiagnosticTests.test_body_rotation_removal_without_changing_norm"
+        ],
+        "errors": [],
+        "skipped": 0,
+        "measurements": {
+          "test_dispersion_diagnostics.DiagnosticTests.test_body_rotation_removal_without_changing_norm": {},
+          "test_dispersion_diagnostics.DiagnosticTests.test_covariance_partition_hand_answer": {},
+          "test_dispersion_diagnostics.DiagnosticTests.test_steps_and_rigid_distances": {}
+        },
+        "detail": "F..\n======================================================================\nFAIL: test_body_rotation_removal_without_changing_norm (test_dispersion_diagnostics.DiagnosticTests.test_body_rotation_removal_without_changing_norm)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"<unit>\\tests\\test_dispersion_diagnostics.py\", line 43, in test_body_rotation_removal_without_changing_norm\n    np.testing.assert_allclose(result,[[1.5,0,-1]]*4,atol=1e-10)\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.venv-analysis\\Lib\\site-packages\\numpy\\testing\\_private\\utils.py\", line 1504, in assert_allclose\n    assert_array_compare(compare, actual, desired, err_msg=str(err_msg),\n  File \"C:\\Users\\Hsin.YH.Yang\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\contextlib.py\", line 81, in inner\n    return func(*args, **kwds)\n           ^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.venv-analysis\\Lib\\site-packages\\numpy\\testing\\_private\\utils.py\", line 797, in assert_array_compare\n    raise AssertionError(msg)\nAssertionError: \nNot equal to tolerance rtol=1e-07, atol=1e-10\n\nMismatched elements: 4 / 12 (33.3%)\nMax absolute difference: 2.\nMax relative difference: 1.33333333\n x: array([[-0.5,  0. , -1. ],\n       [-0.5,  0. , -1. ],\n       [-0.5,  0. , -1. ],\n       [-0.5,  0. , -1. ]])\n y: array([[ 1.5,  0. , -1. ],\n       [ 1.5,  0. , -1. ],\n       [ 1.5,  0. , -1. ],\n       [ 1.5,  0. , -1. ]])\n\n----------------------------------------------------------------------\nRan 3 tests in 0.004s\n\nFAILED (failures=1)\n",
+        "exit_code": 1,
+        "new_assertions": [
+          "test_dispersion_diagnostics.DiagnosticTests.test_body_rotation_removal_without_changing_norm"
+        ],
+        "new_errors": []
+      },
+      "checks": {
+        "run": 3,
+        "assertions": [
+          "checks.Checks.test_known_local_vector_under_rotation"
+        ],
+        "errors": [],
+        "skipped": 0,
+        "measurements": {
+          "checks.Checks.test_covariance_known_answer": {
+            "total": [
+              [
+                1.3333333333333333,
+                0.0
+              ],
+              [
+                0.0,
+                5.333333333333333
+              ]
+            ],
+            "within": [
+              [
+                1.3333333333333333,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ],
+            "between": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                5.333333333333333
+              ]
+            ],
+            "between_trace_share": 0.8,
+            "groups": [
+              0,
+              1
+            ],
+            "counts": [
+              2,
+              2
+            ]
+          },
+          "checks.Checks.test_distances_known_answer": {
+            "step_lengths": [
+              5,
+              5
+            ],
+            "rigid_length": 5
+          },
+          "checks.Checks.test_known_local_vector_under_rotation": {}
+        },
+        "detail": "..F\n======================================================================\nFAIL: test_known_local_vector_under_rotation (checks.Checks.test_known_local_vector_under_rotation)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"<unit>\\verification\\dispersion_diagnosis\\checks.py\", line 32, in test_known_local_vector_under_rotation\n    np.testing.assert_allclose(local,[[1.5,0,-1]]*4,atol=1e-10)\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.venv-analysis\\Lib\\site-packages\\numpy\\testing\\_private\\utils.py\", line 1504, in assert_allclose\n    assert_array_compare(compare, actual, desired, err_msg=str(err_msg),\n  File \"C:\\Users\\Hsin.YH.Yang\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\contextlib.py\", line 81, in inner\n    return func(*args, **kwds)\n           ^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.venv-analysis\\Lib\\site-packages\\numpy\\testing\\_private\\utils.py\", line 797, in assert_array_compare\n    raise AssertionError(msg)\nAssertionError: \nNot equal to tolerance rtol=1e-07, atol=1e-10\n\nMismatched elements: 4 / 12 (33.3%)\nMax absolute difference: 2.\nMax relative difference: 1.33333333\n x: array([[-0.5,  0. , -1. ],\n       [-0.5,  0. , -1. ],\n       [-0.5,  0. , -1. ],\n       [-0.5,  0. , -1. ]])\n y: array([[ 1.5,  0. , -1. ],\n       [ 1.5,  0. , -1. ],\n       [ 1.5,  0. , -1. ],\n       [ 1.5,  0. , -1. ]])\n\n----------------------------------------------------------------------\nRan 3 tests in 0.004s\n\nFAILED (failures=1)\n",
+        "exit_code": 1,
+        "new_assertions": [
+          "checks.Checks.test_known_local_vector_under_rotation"
+        ],
+        "new_errors": []
+      },
+      "killed_by_assertion": true
+    },
+    {
+      "name": "omit_frame_transform",
+      "repo": {
+        "run": 3,
+        "assertions": [
+          "test_dispersion_diagnostics.DiagnosticTests.test_body_rotation_removal_without_changing_norm"
+        ],
+        "errors": [],
+        "skipped": 0,
+        "measurements": {
+          "test_dispersion_diagnostics.DiagnosticTests.test_body_rotation_removal_without_changing_norm": {},
+          "test_dispersion_diagnostics.DiagnosticTests.test_covariance_partition_hand_answer": {},
+          "test_dispersion_diagnostics.DiagnosticTests.test_steps_and_rigid_distances": {}
+        },
+        "detail": "F..\n======================================================================\nFAIL: test_body_rotation_removal_without_changing_norm (test_dispersion_diagnostics.DiagnosticTests.test_body_rotation_removal_without_changing_norm)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"<unit>\\tests\\test_dispersion_diagnostics.py\", line 43, in test_body_rotation_removal_without_changing_norm\n    np.testing.assert_allclose(result,[[1.5,0,-1]]*4,atol=1e-10)\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.venv-analysis\\Lib\\site-packages\\numpy\\testing\\_private\\utils.py\", line 1504, in assert_allclose\n    assert_array_compare(compare, actual, desired, err_msg=str(err_msg),\n  File \"C:\\Users\\Hsin.YH.Yang\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\contextlib.py\", line 81, in inner\n    return func(*args, **kwds)\n           ^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.venv-analysis\\Lib\\site-packages\\numpy\\testing\\_private\\utils.py\", line 797, in assert_array_compare\n    raise AssertionError(msg)\nAssertionError: \nNot equal to tolerance rtol=1e-07, atol=1e-10\n\nMismatched elements: 11 / 12 (91.7%)\nMax absolute difference: 2.5\nMax relative difference: 1.66666667\n x: array([[ 1.5     ,  1.      ,  0.      ],\n       [ 0.799038,  1.616025,  0.      ],\n       [-0.116025,  1.799038,  0.      ],\n       [-1.      ,  1.5     ,  0.      ]])\n y: array([[ 1.5,  0. , -1. ],\n       [ 1.5,  0. , -1. ],\n       [ 1.5,  0. , -1. ],\n       [ 1.5,  0. , -1. ]])\n\n----------------------------------------------------------------------\nRan 3 tests in 0.004s\n\nFAILED (failures=1)\n",
+        "exit_code": 1,
+        "new_assertions": [
+          "test_dispersion_diagnostics.DiagnosticTests.test_body_rotation_removal_without_changing_norm"
+        ],
+        "new_errors": []
+      },
+      "checks": {
+        "run": 3,
+        "assertions": [
+          "checks.Checks.test_known_local_vector_under_rotation"
+        ],
+        "errors": [],
+        "skipped": 0,
+        "measurements": {
+          "checks.Checks.test_covariance_known_answer": {
+            "total": [
+              [
+                1.3333333333333333,
+                0.0
+              ],
+              [
+                0.0,
+                5.333333333333333
+              ]
+            ],
+            "within": [
+              [
+                1.3333333333333333,
+                0.0
+              ],
+              [
+                0.0,
+                0.0
+              ]
+            ],
+            "between": [
+              [
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                5.333333333333333
+              ]
+            ],
+            "between_trace_share": 0.8,
+            "groups": [
+              0,
+              1
+            ],
+            "counts": [
+              2,
+              2
+            ]
+          },
+          "checks.Checks.test_distances_known_answer": {
+            "step_lengths": [
+              5,
+              5
+            ],
+            "rigid_length": 5
+          },
+          "checks.Checks.test_known_local_vector_under_rotation": {}
+        },
+        "detail": "..F\n======================================================================\nFAIL: test_known_local_vector_under_rotation (checks.Checks.test_known_local_vector_under_rotation)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"<unit>\\verification\\dispersion_diagnosis\\checks.py\", line 32, in test_known_local_vector_under_rotation\n    np.testing.assert_allclose(local,[[1.5,0,-1]]*4,atol=1e-10)\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.venv-analysis\\Lib\\site-packages\\numpy\\testing\\_private\\utils.py\", line 1504, in assert_allclose\n    assert_array_compare(compare, actual, desired, err_msg=str(err_msg),\n  File \"C:\\Users\\Hsin.YH.Yang\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\contextlib.py\", line 81, in inner\n    return func(*args, **kwds)\n           ^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.venv-analysis\\Lib\\site-packages\\numpy\\testing\\_private\\utils.py\", line 797, in assert_array_compare\n    raise AssertionError(msg)\nAssertionError: \nNot equal to tolerance rtol=1e-07, atol=1e-10\n\nMismatched elements: 11 / 12 (91.7%)\nMax absolute difference: 2.5\nMax relative difference: 1.66666667\n x: array([[ 1.5     ,  1.      ,  0.      ],\n       [ 0.799038,  1.616025,  0.      ],\n       [-0.116025,  1.799038,  0.      ],\n       [-1.      ,  1.5     ,  0.      ]])\n y: array([[ 1.5,  0. , -1. ],\n       [ 1.5,  0. , -1. ],\n       [ 1.5,  0. , -1. ],\n       [ 1.5,  0. , -1. ]])\n\n----------------------------------------------------------------------\nRan 3 tests in 0.003s\n\nFAILED (failures=1)\n",
+        "exit_code": 1,
+        "new_assertions": [
+          "checks.Checks.test_known_local_vector_under_rotation"
+        ],
+        "new_errors": []
+      },
+      "killed_by_assertion": true
+    }
+  ],
+  "sources": {
+    "tools/dispersion_diagnostics.py": "7b8aeb22fe8807da176ff0b76105bef2740b7f7bc2964029a48cade3842d5ff0",
+    "tests/test_dispersion_diagnostics.py": "1c73d8dd9e8050362e3835e2b35df0e0a3f7703a7e84be3de2d9d08d90e08f84",
+    "verification/dispersion_diagnosis/SPEC.md": "de55c10e2f651e5b97f1eb18ae239d80211de047d9b2dffff4164082fae79948",
+    "verification/dispersion_diagnosis/checks.py": "59fe359c5be5be912a1b7b9fa5065cea23a944df7c0ef5d87a2909b7f74a6a61"
+  },
+  "m0_reds_subtracted": true,
+  "sources_stable": true,
+  "all_discriminated": true
+}

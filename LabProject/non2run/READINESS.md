@@ -1,5 +1,16 @@
 # Asymmetry 完整重現 readiness
 
+## 高面積診斷的分層判定（2026-12-01）
+
+| 項目 | 實作 | 檔案證據 | 方法／因果 |
+|---|---|---|---|
+| 等權平均與正式面積 | 重算一致 | 只讀既存batch與原C3D；逐來源hash核對 | 不更動既定歷史重現範圍 |
+| 時間／追蹤／座標診斷 | 新已知答案、M0與mutation通過 | 研究區新診斷封存與獨立核對 | 只判數學／訊號貢獻；實際動作與硬體原因未定 |
+| mouse-frame與短區塊探針 | 合成與實際計算獨立核對 | 與正式結果分欄保存 | PROVISIONAL_DIAGNOSTIC_ONLY；不替代正式研究指標 |
+| 既有正式統計與缺失 | 未修改 | 原成功、INCOMPLETE與SmallFlick阻擋保留 | 不新增排除／補值／納入規則或KB judge |
+
+規格與VERIFY在 `verification/dispersion_diagnosis`；真實數字、身分與圖表僅存研究根目錄 `dispersion_diagnosis_20261201_01` 及 `_02`。
+
 2026-12-01（Europe/Amsterdam）；起始 HEAD `ce558a873bb8554a8a90b549c1e05885f664365a`，首次工作樹乾淨。
 本階段已獲授權：門檻滿足後依序單試次、十二人、統計與比對；不再要求重複授權。
 PASS_SYNTHETIC 是實作證據；充分檔案證據與研究者方法核可各自判定。未取得 judge 不要求憑記憶猜參數。

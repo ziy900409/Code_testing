@@ -1,0 +1,1407 @@
+{
+ "targets": [
+  "dispersion_diagnostics:covariance_partition",
+  "dispersion_diagnostics:step_lengths",
+  "dispersion_diagnostics:pair_distances",
+  "dispersion_diagnostics:body_relative"
+ ],
+ "inputs": "LabProject/non2run/verification/dispersion_diagnosis/inputs.py",
+ "cases": [
+  {
+   "name": "invented_two_groups",
+   "steps": [
+    {
+     "func": "covariance_partition",
+     "file": "../../tools/dispersion_diagnostics.py",
+     "line": 7,
+     "source": "def covariance_partition(data, groups):",
+     "changes": {
+      "data": {
+       "type": "ndarray",
+       "shape": [
+        4,
+        2
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 0.0,
+       "max": 4.0
+      },
+      "groups": [
+       0,
+       0,
+       1,
+       1
+      ]
+     }
+    },
+    {
+     "func": "covariance_partition",
+     "file": "../../tools/dispersion_diagnostics.py",
+     "line": 12,
+     "source": "keys = list(dict.fromkeys(groups))",
+     "changes": {
+      "keys": [
+       0,
+       1
+      ]
+     }
+    },
+    {
+     "func": "covariance_partition",
+     "file": "../../tools/dispersion_diagnostics.py",
+     "line": 13,
+     "source": "center = np.mean(data, axis=0)",
+     "changes": {
+      "center": {
+       "type": "ndarray",
+       "shape": [
+        2
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 1.0,
+       "max": 2.0,
+       "values": [
+        1.0,
+        2.0
+       ]
+      }
+     }
+    },
+    {
+     "func": "covariance_partition",
+     "file": "../../tools/dispersion_diagnostics.py",
+     "line": 14,
+     "source": "centered = data - center",
+     "changes": {
+      "centered": {
+       "type": "ndarray",
+       "shape": [
+        4,
+        2
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": -2.0,
+       "max": 2.0
+      }
+     }
+    },
+    {
+     "func": "covariance_partition",
+     "file": "../../tools/dispersion_diagnostics.py",
+     "line": 15,
+     "source": "total = centered.T @ centered / (len(data) - 1)",
+     "changes": {
+      "total": {
+       "type": "ndarray",
+       "shape": [
+        2,
+        2
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 0.0,
+       "max": 5.333333333333333,
+       "values": [
+        [
+         1.3333333333333333,
+         0.0
+        ],
+        [
+         0.0,
+         5.333333333333333
+        ]
+       ]
+      }
+     }
+    },
+    {
+     "func": "covariance_partition",
+     "file": "../../tools/dispersion_diagnostics.py",
+     "line": 16,
+     "source": "within = np.zeros_like(total)",
+     "changes": {
+      "within": {
+       "type": "ndarray",
+       "shape": [
+        2,
+        2
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 0.0,
+       "max": 0.0,
+       "values": [
+        [
+         0.0,
+         0.0
+        ],
+        [
+         0.0,
+         0.0
+        ]
+       ]
+      }
+     }
+    },
+    {
+     "func": "covariance_partition",
+     "file": "../../tools/dispersion_diagnostics.py",
+     "line": 17,
+     "source": "between = np.zeros_like(total)",
+     "changes": {
+      "between": {
+       "type": "ndarray",
+       "shape": [
+        2,
+        2
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 0.0,
+       "max": 0.0,
+       "values": [
+        [
+         0.0,
+         0.0
+        ],
+        [
+         0.0,
+         0.0
+        ]
+       ]
+      }
+     }
+    },
+    {
+     "func": "covariance_partition",
+     "file": "../../tools/dispersion_diagnostics.py",
+     "line": 18,
+     "source": "for key in keys:",
+     "changes": {
+      "key": 0
+     }
+    },
+    {
+     "func": "covariance_partition",
+     "file": "../../tools/dispersion_diagnostics.py",
+     "line": 19,
+     "source": "members = data[[g == key for g in groups]]",
+     "changes": {
+      "g": 0
+     }
+    },
+    {
+     "func": "covariance_partition",
+     "file": "../../tools/dispersion_diagnostics.py",
+     "line": 19,
+     "source": "members = data[[g == key for g in groups]]",
+     "changes": {
+      "g": 1
+     }
+    },
+    {
+     "func": "covariance_partition",
+     "file": "../../tools/dispersion_diagnostics.py",
+     "line": 19,
+     "source": "members = data[[g == key for g in groups]]",
+     "changes": {
+      "members": {
+       "type": "ndarray",
+       "shape": [
+        2,
+        2
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 0.0,
+       "max": 2.0,
+       "values": [
+        [
+         0.0,
+         0.0
+        ],
+        [
+         2.0,
+         0.0
+        ]
+       ]
+      }
+     }
+    },
+    {
+     "func": "covariance_partition",
+     "file": "../../tools/dispersion_diagnostics.py",
+     "line": 20,
+     "source": "local_center = np.mean(members, axis=0)",
+     "changes": {
+      "local_center": {
+       "type": "ndarray",
+       "shape": [
+        2
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 0.0,
+       "max": 1.0,
+       "values": [
+        1.0,
+        0.0
+       ]
+      }
+     }
+    },
+    {
+     "func": "covariance_partition",
+     "file": "../../tools/dispersion_diagnostics.py",
+     "line": 21,
+     "source": "residual = members - local_center",
+     "changes": {
+      "residual": {
+       "type": "ndarray",
+       "shape": [
+        2,
+        2
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": -1.0,
+       "max": 1.0,
+       "values": [
+        [
+         -1.0,
+         0.0
+        ],
+        [
+         1.0,
+         0.0
+        ]
+       ]
+      }
+     }
+    },
+    {
+     "func": "covariance_partition",
+     "file": "../../tools/dispersion_diagnostics.py",
+     "line": 22,
+     "source": "within += residual.T @ residual",
+     "changes": {
+      "within": {
+       "type": "ndarray",
+       "shape": [
+        2,
+        2
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 0.0,
+       "max": 2.0,
+       "values": [
+        [
+         2.0,
+         0.0
+        ],
+        [
+         0.0,
+         0.0
+        ]
+       ]
+      }
+     }
+    },
+    {
+     "func": "covariance_partition",
+     "file": "../../tools/dispersion_diagnostics.py",
+     "line": 23,
+     "source": "delta = local_center - center",
+     "changes": {
+      "delta": {
+       "type": "ndarray",
+       "shape": [
+        2
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": -2.0,
+       "max": 0.0,
+       "values": [
+        0.0,
+        -2.0
+       ]
+      }
+     }
+    },
+    {
+     "func": "covariance_partition",
+     "file": "../../tools/dispersion_diagnostics.py",
+     "line": 24,
+     "source": "between += len(members) * np.outer(delta, delta)",
+     "changes": {
+      "between": {
+       "type": "ndarray",
+       "shape": [
+        2,
+        2
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 0.0,
+       "max": 8.0,
+       "values": [
+        [
+         0.0,
+         0.0
+        ],
+        [
+         0.0,
+         8.0
+        ]
+       ]
+      }
+     }
+    },
+    {
+     "func": "covariance_partition",
+     "file": "../../tools/dispersion_diagnostics.py",
+     "line": 18,
+     "source": "for key in keys:",
+     "changes": {
+      "key": 1
+     }
+    },
+    {
+     "func": "covariance_partition",
+     "file": "../../tools/dispersion_diagnostics.py",
+     "line": 19,
+     "source": "members = data[[g == key for g in groups]]",
+     "changes": {
+      "g": 0
+     }
+    },
+    {
+     "func": "covariance_partition",
+     "file": "../../tools/dispersion_diagnostics.py",
+     "line": 19,
+     "source": "members = data[[g == key for g in groups]]",
+     "changes": {
+      "g": 1
+     }
+    },
+    {
+     "func": "covariance_partition",
+     "file": "../../tools/dispersion_diagnostics.py",
+     "line": 19,
+     "source": "members = data[[g == key for g in groups]]",
+     "changes": {
+      "members": {
+       "type": "ndarray",
+       "shape": [
+        2,
+        2
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 0.0,
+       "max": 4.0,
+       "values": [
+        [
+         0.0,
+         4.0
+        ],
+        [
+         2.0,
+         4.0
+        ]
+       ]
+      }
+     }
+    },
+    {
+     "func": "covariance_partition",
+     "file": "../../tools/dispersion_diagnostics.py",
+     "line": 20,
+     "source": "local_center = np.mean(members, axis=0)",
+     "changes": {
+      "local_center": {
+       "type": "ndarray",
+       "shape": [
+        2
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 1.0,
+       "max": 4.0,
+       "values": [
+        1.0,
+        4.0
+       ]
+      }
+     }
+    },
+    {
+     "func": "covariance_partition",
+     "file": "../../tools/dispersion_diagnostics.py",
+     "line": 22,
+     "source": "within += residual.T @ residual",
+     "changes": {
+      "within": {
+       "type": "ndarray",
+       "shape": [
+        2,
+        2
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 0.0,
+       "max": 4.0,
+       "values": [
+        [
+         4.0,
+         0.0
+        ],
+        [
+         0.0,
+         0.0
+        ]
+       ]
+      }
+     }
+    },
+    {
+     "func": "covariance_partition",
+     "file": "../../tools/dispersion_diagnostics.py",
+     "line": 23,
+     "source": "delta = local_center - center",
+     "changes": {
+      "delta": {
+       "type": "ndarray",
+       "shape": [
+        2
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 0.0,
+       "max": 2.0,
+       "values": [
+        0.0,
+        2.0
+       ]
+      }
+     }
+    },
+    {
+     "func": "covariance_partition",
+     "file": "../../tools/dispersion_diagnostics.py",
+     "line": 24,
+     "source": "between += len(members) * np.outer(delta, delta)",
+     "changes": {
+      "between": {
+       "type": "ndarray",
+       "shape": [
+        2,
+        2
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 0.0,
+       "max": 16.0,
+       "values": [
+        [
+         0.0,
+         0.0
+        ],
+        [
+         0.0,
+         16.0
+        ]
+       ]
+      }
+     }
+    },
+    {
+     "func": "covariance_partition",
+     "file": "../../tools/dispersion_diagnostics.py",
+     "line": 25,
+     "source": "within /= len(data) - 1",
+     "changes": {
+      "within": {
+       "type": "ndarray",
+       "shape": [
+        2,
+        2
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 0.0,
+       "max": 1.3333333333333333,
+       "values": [
+        [
+         1.3333333333333333,
+         0.0
+        ],
+        [
+         0.0,
+         0.0
+        ]
+       ]
+      }
+     }
+    },
+    {
+     "func": "covariance_partition",
+     "file": "../../tools/dispersion_diagnostics.py",
+     "line": 26,
+     "source": "between /= len(data) - 1",
+     "changes": {
+      "between": {
+       "type": "ndarray",
+       "shape": [
+        2,
+        2
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 0.0,
+       "max": 5.333333333333333,
+       "values": [
+        [
+         0.0,
+         0.0
+        ],
+        [
+         0.0,
+         5.333333333333333
+        ]
+       ]
+      }
+     }
+    },
+    {
+     "func": "covariance_partition",
+     "file": "../../tools/dispersion_diagnostics.py",
+     "line": 27,
+     "source": "trace = float(np.trace(total))",
+     "changes": {
+      "trace": 6.666666666666666
+     }
+    },
+    {
+     "func": "covariance_partition",
+     "file": "../../tools/dispersion_diagnostics.py",
+     "line": 30,
+     "source": "groups=keys, counts=[groups.count(k) for k in keys])",
+     "changes": {
+      "k": 0
+     }
+    },
+    {
+     "func": "covariance_partition",
+     "file": "../../tools/dispersion_diagnostics.py",
+     "line": 30,
+     "source": "groups=keys, counts=[groups.count(k) for k in keys])",
+     "changes": {
+      "k": 1
+     }
+    },
+    {
+     "func": "covariance_partition",
+     "file": "../../tools/dispersion_diagnostics.py",
+     "line": 28,
+     "source": "return",
+     "changes": {
+      "<return>": {
+       "total": {
+        "type": "ndarray",
+        "shape": [
+         2,
+         2
+        ],
+        "dtype": "float64",
+        "nan": 0,
+        "min": 0.0,
+        "max": 5.333333333333333,
+        "values": [
+         [
+          1.3333333333333333,
+          0.0
+         ],
+         [
+          0.0,
+          5.333333333333333
+         ]
+        ]
+       },
+       "within": {
+        "type": "ndarray",
+        "shape": [
+         2,
+         2
+        ],
+        "dtype": "float64",
+        "nan": 0,
+        "min": 0.0,
+        "max": 1.3333333333333333,
+        "values": [
+         [
+          1.3333333333333333,
+          0.0
+         ],
+         [
+          0.0,
+          0.0
+         ]
+        ]
+       },
+       "between": {
+        "type": "ndarray",
+        "shape": [
+         2,
+         2
+        ],
+        "dtype": "float64",
+        "nan": 0,
+        "min": 0.0,
+        "max": 5.333333333333333,
+        "values": [
+         [
+          0.0,
+          0.0
+         ],
+         [
+          0.0,
+          5.333333333333333
+         ]
+        ]
+       },
+       "between_trace_share": 0.8,
+       "groups": [
+        0,
+        1
+       ],
+       "counts": [
+        2,
+        2
+       ]
+      }
+     }
+    }
+   ]
+  },
+  {
+   "name": "invented_step",
+   "steps": [
+    {
+     "func": "step_lengths",
+     "file": "../../tools/dispersion_diagnostics.py",
+     "line": 33,
+     "source": "def step_lengths(points):",
+     "changes": {
+      "points": [
+       [
+        0,
+        0,
+        0
+       ],
+       [
+        3,
+        4,
+        0
+       ],
+       [
+        6,
+        8,
+        0
+       ]
+      ]
+     }
+    },
+    {
+     "func": "step_lengths",
+     "file": "../../tools/dispersion_diagnostics.py",
+     "line": 34,
+     "source": "points = np.asarray(points, dtype=float)",
+     "changes": {
+      "points": {
+       "type": "ndarray",
+       "shape": [
+        3,
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 0.0,
+       "max": 8.0
+      }
+     }
+    },
+    {
+     "func": "step_lengths",
+     "file": "../../tools/dispersion_diagnostics.py",
+     "line": 37,
+     "source": "return",
+     "changes": {
+      "<return>": {
+       "type": "ndarray",
+       "shape": [
+        2
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 5.0,
+       "max": 5.0,
+       "values": [
+        5.0,
+        5.0
+       ]
+      }
+     }
+    }
+   ]
+  },
+  {
+   "name": "invented_pairs",
+   "steps": [
+    {
+     "func": "pair_distances",
+     "file": "../../tools/dispersion_diagnostics.py",
+     "line": 40,
+     "source": "def pair_distances(points, pairs):",
+     "changes": {
+      "points": {
+       "type": "ndarray",
+       "shape": [
+        4,
+        4,
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": -1.0,
+       "max": 2.0
+      },
+      "pairs": [
+       [
+        0,
+        1
+       ],
+       [
+        0,
+        2
+       ]
+      ]
+     }
+    },
+    {
+     "func": "pair_distances",
+     "file": "../../tools/dispersion_diagnostics.py",
+     "line": 47,
+     "source": "return np.column_stack([np.linalg.norm(points[:, a] - points[:, b], axis=1) for a, b in pairs])",
+     "changes": {
+      "a": 0,
+      "b": 1
+     }
+    },
+    {
+     "func": "pair_distances",
+     "file": "../../tools/dispersion_diagnostics.py",
+     "line": 47,
+     "source": "return np.column_stack([np.linalg.norm(points[:, a] - points[:, b], axis=1) for a, b in pairs])",
+     "changes": {
+      "b": 2
+     }
+    },
+    {
+     "func": "pair_distances",
+     "file": "../../tools/dispersion_diagnostics.py",
+     "line": 47,
+     "source": "return",
+     "changes": {
+      "<return>": {
+       "type": "ndarray",
+       "shape": [
+        4,
+        2
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 1.0,
+       "max": 2.0
+      }
+     }
+    }
+   ]
+  },
+  {
+   "name": "invented_rotation",
+   "steps": [
+    {
+     "func": "body_relative",
+     "file": "../../tools/dispersion_diagnostics.py",
+     "line": 50,
+     "source": "def body_relative(mouse1, mouse2, mouse3, finger):",
+     "changes": {
+      "mouse1": {
+       "type": "ndarray",
+       "shape": [
+        4,
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 0.0,
+       "max": 0.0
+      },
+      "mouse2": {
+       "type": "ndarray",
+       "shape": [
+        4,
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 0.0,
+       "max": 2.0
+      },
+      "mouse3": {
+       "type": "ndarray",
+       "shape": [
+        4,
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": -1.0,
+       "max": 1.0
+      },
+      "finger": {
+       "type": "ndarray",
+       "shape": [
+        4,
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": -1.0,
+       "max": 1.1160254037844388
+      }
+     }
+    },
+    {
+     "func": "body_relative",
+     "file": "../../tools/dispersion_diagnostics.py",
+     "line": 51,
+     "source": "arrays = [np.asarray(p, dtype=float) for p in (mouse1, mouse2, mouse3, finger)]",
+     "changes": {
+      "p": {
+       "type": "ndarray",
+       "shape": [
+        4,
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 0.0,
+       "max": 0.0
+      }
+     }
+    },
+    {
+     "func": "body_relative",
+     "file": "../../tools/dispersion_diagnostics.py",
+     "line": 51,
+     "source": "arrays = [np.asarray(p, dtype=float) for p in (mouse1, mouse2, mouse3, finger)]",
+     "changes": {
+      "p": {
+       "type": "ndarray",
+       "shape": [
+        4,
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 0.0,
+       "max": 2.0
+      }
+     }
+    },
+    {
+     "func": "body_relative",
+     "file": "../../tools/dispersion_diagnostics.py",
+     "line": 51,
+     "source": "arrays = [np.asarray(p, dtype=float) for p in (mouse1, mouse2, mouse3, finger)]",
+     "changes": {
+      "p": {
+       "type": "ndarray",
+       "shape": [
+        4,
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": -1.0,
+       "max": 1.0
+      }
+     }
+    },
+    {
+     "func": "body_relative",
+     "file": "../../tools/dispersion_diagnostics.py",
+     "line": 51,
+     "source": "arrays = [np.asarray(p, dtype=float) for p in (mouse1, mouse2, mouse3, finger)]",
+     "changes": {
+      "p": {
+       "type": "ndarray",
+       "shape": [
+        4,
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": -1.0,
+       "max": 1.1160254037844388
+      }
+     }
+    },
+    {
+     "func": "body_relative",
+     "file": "../../tools/dispersion_diagnostics.py",
+     "line": 51,
+     "source": "arrays = [np.asarray(p, dtype=float) for p in (mouse1, mouse2, mouse3, finger)]",
+     "changes": {
+      "arrays": [
+       {
+        "type": "ndarray",
+        "shape": [
+         4,
+         3
+        ],
+        "dtype": "float64",
+        "nan": 0,
+        "min": 0.0,
+        "max": 0.0
+       },
+       {
+        "type": "ndarray",
+        "shape": [
+         4,
+         3
+        ],
+        "dtype": "float64",
+        "nan": 0,
+        "min": 0.0,
+        "max": 2.0
+       },
+       {
+        "type": "ndarray",
+        "shape": [
+         4,
+         3
+        ],
+        "dtype": "float64",
+        "nan": 0,
+        "min": -1.0,
+        "max": 1.0
+       },
+       {
+        "type": "ndarray",
+        "shape": [
+         4,
+         3
+        ],
+        "dtype": "float64",
+        "nan": 0,
+        "min": -1.0,
+        "max": 1.1160254037844388
+       }
+      ]
+     }
+    },
+    {
+     "func": "body_relative",
+     "file": "../../tools/dispersion_diagnostics.py",
+     "line": 54,
+     "source": "output = np.empty_like(arrays[0])",
+     "changes": {
+      "output": {
+       "type": "ndarray",
+       "shape": [
+        4,
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": -1.0,
+       "max": 1.1160254037844388
+      }
+     }
+    },
+    {
+     "func": "body_relative",
+     "file": "../../tools/dispersion_diagnostics.py",
+     "line": 55,
+     "source": "for i, (origin, first, plane, tip) in enumerate(zip(*arrays)):",
+     "changes": {
+      "i": 0,
+      "origin": {
+       "type": "ndarray",
+       "shape": [
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 0.0,
+       "max": 0.0,
+       "values": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      "first": {
+       "type": "ndarray",
+       "shape": [
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 0.0,
+       "max": 2.0,
+       "values": [
+        2.0,
+        0.0,
+        0.0
+       ]
+      },
+      "plane": {
+       "type": "ndarray",
+       "shape": [
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 0.0,
+       "max": 1.0,
+       "values": [
+        0.0,
+        1.0,
+        0.0
+       ]
+      },
+      "tip": {
+       "type": "ndarray",
+       "shape": [
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": -1.0,
+       "max": 0.5,
+       "values": [
+        0.5,
+        -1.0,
+        0.0
+       ]
+      }
+     }
+    },
+    {
+     "func": "body_relative",
+     "file": "../../tools/dispersion_diagnostics.py",
+     "line": 56,
+     "source": "basis = cluster_basis(origin, first, plane)",
+     "changes": {
+      "basis": {
+       "type": "ndarray",
+       "shape": [
+        3,
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": -1.0,
+       "max": 1.0
+      }
+     }
+    },
+    {
+     "func": "body_relative",
+     "file": "../../tools/dispersion_diagnostics.py",
+     "line": 57,
+     "source": "output[i] = basis @ (first - tip)",
+     "changes": {
+      "output": {
+       "type": "ndarray",
+       "shape": [
+        4,
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": -1.0,
+       "max": 1.5
+      }
+     }
+    },
+    {
+     "func": "body_relative",
+     "file": "../../tools/dispersion_diagnostics.py",
+     "line": 55,
+     "source": "for i, (origin, first, plane, tip) in enumerate(zip(*arrays)):",
+     "changes": {
+      "i": 1,
+      "first": {
+       "type": "ndarray",
+       "shape": [
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 0.0,
+       "max": 1.7320508075688774,
+       "values": [
+        1.7320508075688774,
+        0.9999999999999999,
+        0.0
+       ]
+      },
+      "plane": {
+       "type": "ndarray",
+       "shape": [
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": -0.49999999999999994,
+       "max": 0.8660254037844387,
+       "values": [
+        -0.49999999999999994,
+        0.8660254037844387,
+        0.0
+       ]
+      },
+      "tip": {
+       "type": "ndarray",
+       "shape": [
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": -0.6160254037844387,
+       "max": 0.9330127018922193,
+       "values": [
+        0.9330127018922193,
+        -0.6160254037844387,
+        0.0
+       ]
+      }
+     }
+    },
+    {
+     "func": "body_relative",
+     "file": "../../tools/dispersion_diagnostics.py",
+     "line": 56,
+     "source": "basis = cluster_basis(origin, first, plane)",
+     "changes": {
+      "basis": {
+       "type": "ndarray",
+       "shape": [
+        3,
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": -0.8660254037844387,
+       "max": 1.0
+      }
+     }
+    },
+    {
+     "func": "body_relative",
+     "file": "../../tools/dispersion_diagnostics.py",
+     "line": 55,
+     "source": "for i, (origin, first, plane, tip) in enumerate(zip(*arrays)):",
+     "changes": {
+      "i": 2,
+      "first": {
+       "type": "ndarray",
+       "shape": [
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 0.0,
+       "max": 1.7320508075688772,
+       "values": [
+        1.0000000000000004,
+        1.7320508075688772,
+        0.0
+       ]
+      },
+      "plane": {
+       "type": "ndarray",
+       "shape": [
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": -0.8660254037844386,
+       "max": 0.5000000000000002,
+       "values": [
+        -0.8660254037844386,
+        0.5000000000000002,
+        0.0
+       ]
+      },
+      "tip": {
+       "type": "ndarray",
+       "shape": [
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": -0.06698729810778092,
+       "max": 1.1160254037844388,
+       "values": [
+        1.1160254037844388,
+        -0.06698729810778092,
+        0.0
+       ]
+      }
+     }
+    },
+    {
+     "func": "body_relative",
+     "file": "../../tools/dispersion_diagnostics.py",
+     "line": 56,
+     "source": "basis = cluster_basis(origin, first, plane)",
+     "changes": {
+      "basis": {
+       "type": "ndarray",
+       "shape": [
+        3,
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": -0.5000000000000002,
+       "max": 1.0
+      }
+     }
+    },
+    {
+     "func": "body_relative",
+     "file": "../../tools/dispersion_diagnostics.py",
+     "line": 57,
+     "source": "output[i] = basis @ (first - tip)",
+     "changes": {
+      "output": {
+       "type": "ndarray",
+       "shape": [
+        4,
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": -1.0000000000000002,
+       "max": 1.5
+      }
+     }
+    },
+    {
+     "func": "body_relative",
+     "file": "../../tools/dispersion_diagnostics.py",
+     "line": 55,
+     "source": "for i, (origin, first, plane, tip) in enumerate(zip(*arrays)):",
+     "changes": {
+      "i": 3,
+      "first": {
+       "type": "ndarray",
+       "shape": [
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 0.0,
+       "max": 2.0,
+       "values": [
+        4.440892098500626e-16,
+        2.0,
+        0.0
+       ]
+      },
+      "plane": {
+       "type": "ndarray",
+       "shape": [
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": -1.0,
+       "max": 2.220446049250313e-16,
+       "values": [
+        -1.0,
+        2.220446049250313e-16,
+        0.0
+       ]
+      },
+      "tip": {
+       "type": "ndarray",
+       "shape": [
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 0.0,
+       "max": 1.0,
+       "values": [
+        1.0,
+        0.4999999999999998,
+        0.0
+       ]
+      }
+     }
+    },
+    {
+     "func": "body_relative",
+     "file": "../../tools/dispersion_diagnostics.py",
+     "line": 56,
+     "source": "basis = cluster_basis(origin, first, plane)",
+     "changes": {
+      "basis": {
+       "type": "ndarray",
+       "shape": [
+        3,
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": -2.220446049250313e-16,
+       "max": 1.0
+      }
+     }
+    },
+    {
+     "func": "body_relative",
+     "file": "../../tools/dispersion_diagnostics.py",
+     "line": 58,
+     "source": "return",
+     "changes": {
+      "<return>": {
+       "type": "ndarray",
+       "shape": [
+        4,
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": -1.0000000000000002,
+       "max": 1.5
+      }
+     }
+    }
+   ]
+  }
+ ]
+}

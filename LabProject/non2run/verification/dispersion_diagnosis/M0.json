@@ -1,0 +1,97 @@
+{
+  "repo": {
+    "run": 3,
+    "assertions": [],
+    "errors": [],
+    "skipped": 0,
+    "measurements": {
+      "test_dispersion_diagnostics.DiagnosticTests.test_body_rotation_removal_without_changing_norm": {},
+      "test_dispersion_diagnostics.DiagnosticTests.test_covariance_partition_hand_answer": {},
+      "test_dispersion_diagnostics.DiagnosticTests.test_steps_and_rigid_distances": {}
+    },
+    "exit_code": 0
+  },
+  "checks": {
+    "run": 3,
+    "assertions": [],
+    "errors": [],
+    "skipped": 0,
+    "measurements": {
+      "checks.Checks.test_covariance_known_answer": {
+        "total": [
+          [
+            1.3333333333333333,
+            0.0
+          ],
+          [
+            0.0,
+            5.333333333333333
+          ]
+        ],
+        "within": [
+          [
+            1.3333333333333333,
+            0.0
+          ],
+          [
+            0.0,
+            0.0
+          ]
+        ],
+        "between": [
+          [
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            5.333333333333333
+          ]
+        ],
+        "between_trace_share": 0.8,
+        "groups": [
+          0,
+          1
+        ],
+        "counts": [
+          2,
+          2
+        ]
+      },
+      "checks.Checks.test_distances_known_answer": {
+        "step_lengths": [
+          5,
+          5
+        ],
+        "rigid_length": 5
+      },
+      "checks.Checks.test_known_local_vector_under_rotation": {
+        "local": [
+          [
+            1.5,
+            0.0,
+            -1.0
+          ],
+          [
+            1.5,
+            0.0,
+            -1.0
+          ],
+          [
+            1.5,
+            0.0,
+            -1.0000000000000002
+          ],
+          [
+            1.5,
+            0.0,
+            -0.9999999999999999
+          ]
+        ],
+        "global_trace": 1.3010420521836201,
+        "body_trace": 2.0543252740130514e-32
+      }
+    },
+    "exit_code": 0
+  }
+}

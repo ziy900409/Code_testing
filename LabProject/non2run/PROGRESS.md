@@ -1,5 +1,12 @@
 # 專案進度
 
+## 高面積來源診斷（2026-12-01）
+
+研究者指定三個條件組，已由封存指標重算等權平均，固定檢查這兩人的四條件及相同條件既存群組。新入口 `tools/dispersion_diagnosis_run.py`、規格與合成證據 `verification/dispersion_diagnosis`；原主程式與正式科學單元未改。
+真實逐試次六面板圖／訊號與來源鏈另封存研究根目錄 `6.Reproducibility/dispersion_diagnosis_20261201_01`，獨立 scalar area／分段 trace／向量化 body frame 核對與結論另存 `_02/REPORT.html`，不追加既有封存。
+指定組均非單次試次拉高；量測顯示全域方向／座標表達是重要貢獻，濾波並未造成放大。這是訊號與數學層的診斷，實際動作、握持、錯標及硬體成因仍不可單靠這些資料判定；正式窗、權重、納入與統計完全保留。
+mouse-frame與去除短區塊均值只作診斷，不核可替代指標或填寫KB judge；SmallFlick及原五項NOT_RUN維持原狀。
+
 更新日期：2026-12-01（Europe/Amsterdam）。本文件不保存受試者識別、來源資料檔名或衍生數值。
 
 | 階段 | 狀態 | 證據／下一步 |

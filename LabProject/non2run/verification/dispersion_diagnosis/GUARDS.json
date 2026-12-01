@@ -1,0 +1,19 @@
+{
+  "baseline": "b2baac34446cdd4b203c9a5019a52ae12d8288cf",
+  "utf8": true,
+  "scope_only_non2run": true,
+  "scientific_baselines_preserved": true,
+  "prior_implementation_sha256": "5ca85f026ee478ead5b068e300bfc22269b2c3876247365f4dc2cdb05ff90bbc",
+  "all_study_seals_verified": 32,
+  "source_snapshots_current": true,
+  "formal_statistics_unchanged": true,
+  "old_incomplete_preserved": true,
+  "old_five_not_run_preserved": true,
+  "all_scoped_trials_independently_checked": true,
+  "diagnostic_seal_sha256": "1de2771c3bc5189ede68886e121b2ef74253d945f15fb7db5c66c7ef2b05591e",
+  "interpretation_seal_sha256": "c3e269c051c8e19bf384e4180bde60ffcf8e9e9596d36bb0f1d8a788207f4ac8",
+  "independent_runner_sha256": "9e632e0f102b522418f243f87ce90cb76c5f7a6dbc9c1e2f378fd5ddf55e01e3",
+  "privacy": "Exact source identities/aliases checked; synthetic evidence reviewed. Not a universal disclosure proof.",
+  "method_judge": "PROVISIONAL_DIAGNOSTIC_ONLY",
+  "bytes": "Index and commit checks required."
+}

@@ -40,3 +40,5 @@ origin/main 仍 a5cb69a；既有三份相關概念 judge=null，aggregation-leve
 整合已知答案與合成 impact 只證明工程／算術；不代寫研究者的定義、理解或方法核可。
 
 task_dispersion 實作：使用者已明確選歷史定義重現並提供Vicon起點與十二資料夾各為不同人的來源事實；不將此記成ellipse／filter／repeated-measures概念judge通過。真實數值與方法限制留研究目錄，KB queue仍不擴寫其他專案。
+
+高面積診斷：`ellipse-covariance-definition` 尚待建立／`rigid-body-cluster-tracking` judge=null；需判定全域向量分散、隨物體轉動座標與幾何／追蹤誤差各代表的研究量。新計算只提供trace／known-answer／impact及研究區探針，不提升judge，不將mouse-frame或短區塊去均值變成正式方法。閱讀起點沿用固定候選的ellipse函式、現有calibration及本次SPEC，外部KB queue不擴寫。

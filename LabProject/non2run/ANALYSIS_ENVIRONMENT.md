@@ -1,5 +1,10 @@
 # 階段 B：環境與入口
 
+## 高面積診斷入口（2026-12-01）
+
+沿用 `.venv-analysis` 與鎖定依賴，沒有安裝／更新。`tools/dispersion_diagnosis_run.py` 需要明示研究根目錄、既存batch封存、新目的地與研究區限定的targets參數；通用原始診斷及獨立核對入口見 `verification/dispersion_diagnosis`。所有例外內容只寫研究階段，console只回一般狀態。
+新增四個純診斷函式使用獨立已知答案、M0、assertion／error／exit分欄mutation、合成trace及impact。既有科學工具與舊證據產生器未改未重跑；新回歸及來源hash見該單元REGRESSION／CHECKS。診斷不建立統計上的新納入集合。
+
 本階段恢復的是可重建的驗證執行環境；原作者當年的套件環境無鎖定檔，未證明與歷史產出一致。
 工作目錄保留原分支，科學主程式與共用函式均未覆寫。候選固定為 `2ec841e6373529f807b6a1c1b56a57ead5189eef`。
 

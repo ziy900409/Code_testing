@@ -1,0 +1,7 @@
+{
+  "real_inputs": false,
+  "source_sha256": "7b8aeb22fe8807da176ff0b76105bef2740b7f7bc2964029a48cade3842d5ff0",
+  "tracer_sha256": "ff95c16e607d63132711eafcffe4f0924819fafa5afd5eda6b224ee5b06ded50",
+  "raw_trace_sha256": "b4694db2f20297f5296bc3028289410b6bf9117cf87ef8029accc0500b5eef42",
+  "omitted_from_render": "Uninitialised/partial np.empty output; raw trace retained."
+}

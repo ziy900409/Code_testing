@@ -1,0 +1,8 @@
+{
+  "input_type": "SYNTHETIC_ASSUMPTIONS_NOT_LAB_DATA",
+  "grouping_fine_between_trace_share": 0.8,
+  "grouping_whole_between_trace_share": 0.0,
+  "same_total_covariance": true,
+  "body_known_vector_max_error": 2.220446049250313e-16,
+  "role": "Sensitivity of grouping and coordinate probe only; neither replaces formal global XY ellipse."
+}
