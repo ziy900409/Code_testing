@@ -1,0 +1,27 @@
+{
+  "assumptions": "All amplitudes, rates, landmarks, windows, thresholds and grouping keys below are synthetic assumptions, not study observations or formal defaults.",
+  "alternatives": {
+    "four_point_degrees": [
+      90.0
+    ],
+    "historical_fourth_ignored": [
+      45.00000000000001
+    ],
+    "intrinsic": [
+      [
+        19.999999999999996,
+        29.999999999999993,
+        -10.0
+      ]
+    ],
+    "extrinsic": [
+      [
+        17.413295244070103,
+        31.473185030993157,
+        0.3517594513993721
+      ]
+    ]
+  },
+  "method_approval": "NONE",
+  "real_imvc_computed": false
+}

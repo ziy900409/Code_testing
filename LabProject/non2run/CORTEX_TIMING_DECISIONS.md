@@ -105,3 +105,10 @@ MVC 方法、通道／肌群與真實 iMVC 尚未核可；沒有執行歷史科�
 新介面嚴格讀公式原值並經 audit／align；缺證據／歧義返回 unresolved。既有 cache 算術只作 diagnostic_only，不能自動提升成正式 reference。
 Delsys 官方轉換來源確認繼續接受；舊五項 NOT_RUN、start-1、analog 相對 index/fs、t_EMG=t_C3D-T、正式窗、EMG 重取樣與目標頻率均不變。
 真實完整來源鏈及操作僅存研究根目錄新 `6.Reproducibility/mvc_reference_loading_20261201_03/`；本輪 `_01` 的 verifier assertion／INCOMPLETE、`_02` 前版成功封存保留。有效檔案候選仍可有 mapping_unresolved，不誤標為 invalid_reference；沒有真實 iMVC、完整十二人或統計。
+
+## 科學單元及峰秒窗界線（2026-12-01）
+
+新增 peak_windows 僅接收已同步的秒數與各通道原時間／fs，明確驗完整支撐及半開端點，不自行換算或尋找同步錨點。
+motion 峰要轉成 EMG peak_times 時仍須 t_EMG=t_C3D-T；分期依 start-1，analog trigger 依相對 index/fs，不重扣 first_frame。此次沒有修改任何同步實作或舊 trace。
+歷史 emg_table 固定 ×10／±50 點與 plot_arm_angular 的可傳比例不一致，新 API 不以任一數字當正式秒窗。正式主窗、頻譜窗、峰前／峰後窗、缺失策略、EMG 重取樣與目標頻率均未新增核可。
+各單元僅用合成資料，沒有真實訊號截窗、重算 iMVC 或新的研究階段。官方 Delsys 來源事實繼續接受，舊五項 NOT_RUN 不變；硬體完整性、版本／選項、缺失成因與延遲／漂移仍未決。

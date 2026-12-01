@@ -1,0 +1,346 @@
+{
+ "targets": [
+  "peak_detection:local_peaks"
+ ],
+ "inputs": "C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\verification\\peak_detection\\inputs.py",
+ "cases": [
+  {
+   "name": "ties_plateau_signed_peaks",
+   "steps": [
+    {
+     "func": "local_peaks",
+     "file": "../../tools/peak_detection.py",
+     "line": 7,
+     "source": "def local_peaks(data, search, polarity, height):",
+     "changes": {
+      "data": [
+       0,
+       3,
+       0,
+       3,
+       3,
+       0,
+       -4,
+       0
+      ],
+      "search": [
+       0,
+       8
+      ],
+      "polarity": "positive",
+      "height": 3
+     }
+    },
+    {
+     "func": "local_peaks",
+     "file": "../../tools/peak_detection.py",
+     "line": 8,
+     "source": "data = finite_array(data, 1)",
+     "changes": {
+      "data": {
+       "type": "ndarray",
+       "shape": [
+        8
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": -4.0,
+       "max": 3.0,
+       "values": [
+        0.0,
+        3.0,
+        0.0,
+        3.0,
+        3.0,
+        0.0,
+        -4.0,
+        0.0
+       ]
+      }
+     }
+    },
+    {
+     "func": "local_peaks",
+     "file": "../../tools/peak_detection.py",
+     "line": 11,
+     "source": "lo, hi = [integer(v, minimum=0) for v in search]",
+     "changes": {
+      "v": 0
+     }
+    },
+    {
+     "func": "local_peaks",
+     "file": "../../tools/peak_detection.py",
+     "line": 11,
+     "source": "lo, hi = [integer(v, minimum=0) for v in search]",
+     "changes": {
+      "v": 8
+     }
+    },
+    {
+     "func": "local_peaks",
+     "file": "../../tools/peak_detection.py",
+     "line": 11,
+     "source": "lo, hi = [integer(v, minimum=0) for v in search]",
+     "changes": {
+      "lo": 0,
+      "hi": 8
+     }
+    },
+    {
+     "func": "local_peaks",
+     "file": "../../tools/peak_detection.py",
+     "line": 16,
+     "source": "search_data = data[lo:hi] if polarity == 'positive' else -data[lo:hi]",
+     "changes": {
+      "search_data": {
+       "type": "ndarray",
+       "shape": [
+        8
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": -4.0,
+       "max": 3.0,
+       "values": [
+        0.0,
+        3.0,
+        0.0,
+        3.0,
+        3.0,
+        0.0,
+        -4.0,
+        0.0
+       ]
+      }
+     }
+    },
+    {
+     "func": "local_peaks",
+     "file": "../../tools/peak_detection.py",
+     "line": 17,
+     "source": "indices, _ = find_peaks(search_data, height=height)",
+     "changes": {
+      "indices": {
+       "type": "ndarray",
+       "shape": [
+        2
+       ],
+       "dtype": "int64",
+       "nan": 0,
+       "min": 1.0,
+       "max": 3.0,
+       "values": [
+        1,
+        3
+       ]
+      },
+      "_": {
+       "peak_heights": {
+        "type": "ndarray",
+        "shape": [
+         2
+        ],
+        "dtype": "float64",
+        "nan": 0,
+        "min": 3.0,
+        "max": 3.0,
+        "values": [
+         3.0,
+         3.0
+        ]
+       }
+      }
+     }
+    },
+    {
+     "func": "local_peaks",
+     "file": "../../tools/peak_detection.py",
+     "line": 18,
+     "source": "return",
+     "changes": {
+      "<return>": {
+       "type": "ndarray",
+       "shape": [
+        2
+       ],
+       "dtype": "int64",
+       "nan": 0,
+       "min": 1.0,
+       "max": 3.0,
+       "values": [
+        1,
+        3
+       ]
+      }
+     }
+    },
+    {
+     "func": "local_peaks",
+     "file": "../../tools/peak_detection.py",
+     "line": 7,
+     "source": "def local_peaks(data, search, polarity, height):",
+     "changes": {
+      "data": [
+       0,
+       3,
+       0,
+       3,
+       3,
+       0,
+       -4,
+       0
+      ],
+      "search": [
+       0,
+       8
+      ],
+      "polarity": "negative",
+      "height": 4
+     }
+    },
+    {
+     "func": "local_peaks",
+     "file": "../../tools/peak_detection.py",
+     "line": 8,
+     "source": "data = finite_array(data, 1)",
+     "changes": {
+      "data": {
+       "type": "ndarray",
+       "shape": [
+        8
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": -4.0,
+       "max": 3.0,
+       "values": [
+        0.0,
+        3.0,
+        0.0,
+        3.0,
+        3.0,
+        0.0,
+        -4.0,
+        0.0
+       ]
+      }
+     }
+    },
+    {
+     "func": "local_peaks",
+     "file": "../../tools/peak_detection.py",
+     "line": 11,
+     "source": "lo, hi = [integer(v, minimum=0) for v in search]",
+     "changes": {
+      "v": 0
+     }
+    },
+    {
+     "func": "local_peaks",
+     "file": "../../tools/peak_detection.py",
+     "line": 11,
+     "source": "lo, hi = [integer(v, minimum=0) for v in search]",
+     "changes": {
+      "v": 8
+     }
+    },
+    {
+     "func": "local_peaks",
+     "file": "../../tools/peak_detection.py",
+     "line": 11,
+     "source": "lo, hi = [integer(v, minimum=0) for v in search]",
+     "changes": {
+      "lo": 0,
+      "hi": 8
+     }
+    },
+    {
+     "func": "local_peaks",
+     "file": "../../tools/peak_detection.py",
+     "line": 16,
+     "source": "search_data = data[lo:hi] if polarity == 'positive' else -data[lo:hi]",
+     "changes": {
+      "search_data": {
+       "type": "ndarray",
+       "shape": [
+        8
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": -3.0,
+       "max": 4.0,
+       "values": [
+        -0.0,
+        -3.0,
+        -0.0,
+        -3.0,
+        -3.0,
+        -0.0,
+        4.0,
+        -0.0
+       ]
+      }
+     }
+    },
+    {
+     "func": "local_peaks",
+     "file": "../../tools/peak_detection.py",
+     "line": 17,
+     "source": "indices, _ = find_peaks(search_data, height=height)",
+     "changes": {
+      "indices": {
+       "type": "ndarray",
+       "shape": [
+        1
+       ],
+       "dtype": "int64",
+       "nan": 0,
+       "min": 6.0,
+       "max": 6.0,
+       "values": [
+        6
+       ]
+      },
+      "_": {
+       "peak_heights": {
+        "type": "ndarray",
+        "shape": [
+         1
+        ],
+        "dtype": "float64",
+        "nan": 0,
+        "min": 4.0,
+        "max": 4.0,
+        "values": [
+         4.0
+        ]
+       }
+      }
+     }
+    },
+    {
+     "func": "local_peaks",
+     "file": "../../tools/peak_detection.py",
+     "line": 18,
+     "source": "return",
+     "changes": {
+      "<return>": {
+       "type": "ndarray",
+       "shape": [
+        1
+       ],
+       "dtype": "int64",
+       "nan": 0,
+       "min": 6.0,
+       "max": 6.0,
+       "values": [
+        6
+       ]
+      }
+     }
+    }
+   ]
+  }
+ ]
+}

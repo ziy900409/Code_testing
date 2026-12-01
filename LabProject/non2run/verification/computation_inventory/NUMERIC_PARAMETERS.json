@@ -1,0 +1,323 @@
+{
+  "candidate": "2ec841e6373529f807b6a1c1b56a57ead5189eef",
+  "scope": "Top-level literal numeric parameters only; no inference of formal study settings or selected task window.",
+  "parameters": [
+    {
+      "path": "LabProject/function/EMG_function.py",
+      "symbol": "down_freq",
+      "line": 26,
+      "expression": "2000",
+      "value": 2000,
+      "blob_hash": "3c6420a3803b046e2ff3ee7369b45429140b2a77"
+    },
+    {
+      "path": "LabProject/function/EMG_function.py",
+      "symbol": "c",
+      "line": 27,
+      "expression": "0.802",
+      "value": 0.802,
+      "blob_hash": "3c6420a3803b046e2ff3ee7369b45429140b2a77"
+    },
+    {
+      "path": "LabProject/function/EMG_function.py",
+      "symbol": "bandpass_cutoff",
+      "line": 29,
+      "expression": "[20 / 0.802, 450 / 0.802]",
+      "value": [
+        24.937655860349125,
+        561.0972568578553
+      ],
+      "blob_hash": "3c6420a3803b046e2ff3ee7369b45429140b2a77"
+    },
+    {
+      "path": "LabProject/function/EMG_function.py",
+      "symbol": "lowpass_freq",
+      "line": 31,
+      "expression": "10 / c",
+      "value": 12.468827930174562,
+      "blob_hash": "3c6420a3803b046e2ff3ee7369b45429140b2a77"
+    },
+    {
+      "path": "LabProject/function/EMG_function.py",
+      "symbol": "overlap_len",
+      "line": 35,
+      "expression": "0.5",
+      "value": 0.5,
+      "blob_hash": "3c6420a3803b046e2ff3ee7369b45429140b2a77"
+    },
+    {
+      "path": "LabProject/function/EMG_function.py",
+      "symbol": "csv_notch_cutoff_list",
+      "line": 38,
+      "expression": "[[59, 61], [295.5, 296.5], [369.5, 370.5], [179, 181], [299, 301], [419, 421], [479, 481]]",
+      "value": [
+        [
+          59,
+          61
+        ],
+        [
+          295.5,
+          296.5
+        ],
+        [
+          369.5,
+          370.5
+        ],
+        [
+          179,
+          181
+        ],
+        [
+          299,
+          301
+        ],
+        [
+          419,
+          421
+        ],
+        [
+          479,
+          481
+        ]
+      ],
+      "blob_hash": "3c6420a3803b046e2ff3ee7369b45429140b2a77"
+    },
+    {
+      "path": "LabProject/function/EMG_function.py",
+      "symbol": "c3d_notch_cutoff_list",
+      "line": 47,
+      "expression": "[[49, 51], [99.5, 100.5], [149.5, 150.5], [199.5, 200.5], [249.5, 250.5], [299.5, 300.5], [349.5, 350.5], [295, 297], [369, 371], [73, 75], [399, 401], [449, 450], [549, 550]]",
+      "value": [
+        [
+          49,
+          51
+        ],
+        [
+          99.5,
+          100.5
+        ],
+        [
+          149.5,
+          150.5
+        ],
+        [
+          199.5,
+          200.5
+        ],
+        [
+          249.5,
+          250.5
+        ],
+        [
+          299.5,
+          300.5
+        ],
+        [
+          349.5,
+          350.5
+        ],
+        [
+          295,
+          297
+        ],
+        [
+          369,
+          371
+        ],
+        [
+          73,
+          75
+        ],
+        [
+          399,
+          401
+        ],
+        [
+          449,
+          450
+        ],
+        [
+          549,
+          550
+        ]
+      ],
+      "blob_hash": "3c6420a3803b046e2ff3ee7369b45429140b2a77"
+    },
+    {
+      "path": "LabProject/non2run/non3run_LargeFlick.py",
+      "symbol": "c",
+      "line": 92,
+      "expression": "0.802",
+      "value": 0.802,
+      "blob_hash": "bc480f48d6e2ed7be914da2a15b675bcfe01d8a8"
+    },
+    {
+      "path": "LabProject/non2run/non3run_LargeFlick.py",
+      "symbol": "lowpass_cutoff",
+      "line": 93,
+      "expression": "10 / c",
+      "value": 12.468827930174562,
+      "blob_hash": "bc480f48d6e2ed7be914da2a15b675bcfe01d8a8"
+    },
+    {
+      "path": "LabProject/non2run/non3run_LargeFlick.py",
+      "symbol": "duration",
+      "line": 94,
+      "expression": "1",
+      "value": 1,
+      "blob_hash": "bc480f48d6e2ed7be914da2a15b675bcfe01d8a8"
+    },
+    {
+      "path": "LabProject/non2run/non3run_LargeFlick.py",
+      "symbol": "start_time",
+      "line": 95,
+      "expression": "0",
+      "value": 0,
+      "blob_hash": "bc480f48d6e2ed7be914da2a15b675bcfe01d8a8"
+    },
+    {
+      "path": "LabProject/non2run/non3run_LargeFlick.py",
+      "symbol": "end_time",
+      "line": 96,
+      "expression": "20",
+      "value": 20,
+      "blob_hash": "bc480f48d6e2ed7be914da2a15b675bcfe01d8a8"
+    },
+    {
+      "path": "LabProject/non2run/non3run_LargeFlick.py",
+      "symbol": "ana_threshold",
+      "line": 114,
+      "expression": "4",
+      "value": 4,
+      "blob_hash": "bc480f48d6e2ed7be914da2a15b675bcfe01d8a8"
+    },
+    {
+      "path": "LabProject/non2run/non3run_LargeFlick.py",
+      "symbol": "joint_threshold",
+      "line": 117,
+      "expression": "0.4",
+      "value": 0.4,
+      "blob_hash": "bc480f48d6e2ed7be914da2a15b675bcfe01d8a8"
+    },
+    {
+      "path": "LabProject/non2run/non2run_LargeFlick_main.py",
+      "symbol": "c",
+      "line": 93,
+      "expression": "0.802",
+      "value": 0.802,
+      "blob_hash": "b63f2c4b9a50ce678c16e691f437b7ef0fd9223d"
+    },
+    {
+      "path": "LabProject/non2run/non2run_LargeFlick_main.py",
+      "symbol": "lowpass_cutoff",
+      "line": 94,
+      "expression": "10 / c",
+      "value": 12.468827930174562,
+      "blob_hash": "b63f2c4b9a50ce678c16e691f437b7ef0fd9223d"
+    },
+    {
+      "path": "LabProject/non2run/non2run_LargeFlick_main.py",
+      "symbol": "duration",
+      "line": 95,
+      "expression": "1",
+      "value": 1,
+      "blob_hash": "b63f2c4b9a50ce678c16e691f437b7ef0fd9223d"
+    },
+    {
+      "path": "LabProject/non2run/non2run_LargeFlick_main.py",
+      "symbol": "ana_threshold",
+      "line": 111,
+      "expression": "4",
+      "value": 4,
+      "blob_hash": "b63f2c4b9a50ce678c16e691f437b7ef0fd9223d"
+    },
+    {
+      "path": "LabProject/non2run/non2run_LargeFlick_main.py",
+      "symbol": "joint_threshold",
+      "line": 114,
+      "expression": "0.5",
+      "value": 0.5,
+      "blob_hash": "b63f2c4b9a50ce678c16e691f437b7ef0fd9223d"
+    },
+    {
+      "path": "LabProject/non2run/non2run_SmallFlick_main.py",
+      "symbol": "c",
+      "line": 95,
+      "expression": "0.802",
+      "value": 0.802,
+      "blob_hash": "f202588a07b93bca8e58b161474a18c66e67aaf3"
+    },
+    {
+      "path": "LabProject/non2run/non2run_SmallFlick_main.py",
+      "symbol": "lowpass_cutoff",
+      "line": 96,
+      "expression": "10 / c",
+      "value": 12.468827930174562,
+      "blob_hash": "f202588a07b93bca8e58b161474a18c66e67aaf3"
+    },
+    {
+      "path": "LabProject/non2run/non2run_SmallFlick_main.py",
+      "symbol": "duration",
+      "line": 97,
+      "expression": "1",
+      "value": 1,
+      "blob_hash": "f202588a07b93bca8e58b161474a18c66e67aaf3"
+    },
+    {
+      "path": "LabProject/non2run/non2run_SmallFlick_main.py",
+      "symbol": "ana_threshold",
+      "line": 114,
+      "expression": "4",
+      "value": 4,
+      "blob_hash": "f202588a07b93bca8e58b161474a18c66e67aaf3"
+    },
+    {
+      "path": "LabProject/non2run/non2run_SmallFlick_main.py",
+      "symbol": "joint_threshold",
+      "line": 117,
+      "expression": "0.5",
+      "value": 0.5,
+      "blob_hash": "f202588a07b93bca8e58b161474a18c66e67aaf3"
+    },
+    {
+      "path": "LabProject/non2run/non2run_Spider_main.py",
+      "symbol": "c",
+      "line": 80,
+      "expression": "0.802",
+      "value": 0.802,
+      "blob_hash": "f4ff6d8d4eb1bee439ca5cd27932e0663ac68d7d"
+    },
+    {
+      "path": "LabProject/non2run/non2run_Spider_main.py",
+      "symbol": "lowpass_cutoff",
+      "line": 81,
+      "expression": "10 / c",
+      "value": 12.468827930174562,
+      "blob_hash": "f4ff6d8d4eb1bee439ca5cd27932e0663ac68d7d"
+    },
+    {
+      "path": "LabProject/non2run/non2run_Spider_main.py",
+      "symbol": "duration",
+      "line": 82,
+      "expression": "1",
+      "value": 1,
+      "blob_hash": "f4ff6d8d4eb1bee439ca5cd27932e0663ac68d7d"
+    },
+    {
+      "path": "LabProject/non2run/non2run_Spider_main.py",
+      "symbol": "ana_threshold",
+      "line": 99,
+      "expression": "4",
+      "value": 4,
+      "blob_hash": "f4ff6d8d4eb1bee439ca5cd27932e0663ac68d7d"
+    },
+    {
+      "path": "LabProject/non2run/non2run_Spider_main.py",
+      "symbol": "joint_threshold",
+      "line": 102,
+      "expression": "0.4",
+      "value": 0.4,
+      "blob_hash": "f4ff6d8d4eb1bee439ca5cd27932e0663ac68d7d"
+    }
+  ]
+}

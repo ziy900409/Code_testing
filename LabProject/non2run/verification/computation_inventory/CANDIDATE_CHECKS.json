@@ -1,0 +1,210 @@
+{
+  "scope": "Candidate behavior only, not corrected implementation or method approval.",
+  "historical_module_executed": false,
+  "allowlist": [
+    "DefCoordArm",
+    "DefCoordForearm",
+    "DefCoordHand",
+    "EMG_processing.calculate_moving_stats",
+    "Rot2EulerAngle",
+    "included_angle",
+    "joint_angle_rot",
+    "transformation_matrix"
+  ],
+  "sources": [
+    {
+      "path": "LabProject/function/Kinematic_function.py",
+      "commit": "2ec841e6373529f807b6a1c1b56a57ead5189eef",
+      "blob_hash": "c2a3e4e106312b8adfdb47b8bdff9b91be0a07d2",
+      "sha256": "5a2aff4a93db3496ec4d544fd29c7c8efe024455273b907fafe3bcc7c0a4cdee",
+      "functions": [
+        {
+          "symbol": "DefCoordArm",
+          "line": 47,
+          "end_line": 85,
+          "calls": [
+            "np.array",
+            "np.cross",
+            "np.linalg.norm"
+          ]
+        },
+        {
+          "symbol": "DefCoordForearm",
+          "line": 87,
+          "end_line": 147,
+          "calls": [
+            "np.array",
+            "np.cross",
+            "np.linalg.norm"
+          ]
+        },
+        {
+          "symbol": "DefCoordHand",
+          "line": 150,
+          "end_line": 191,
+          "calls": [
+            "np.array",
+            "np.cross",
+            "np.linalg.norm"
+          ]
+        },
+        {
+          "symbol": "Rot2EulerAngle",
+          "line": 235,
+          "end_line": 343,
+          "calls": [
+            "np.arctan2",
+            "np.degrees",
+            "np.degreesnp.arctan2",
+            "np.empty",
+            "np.radians",
+            "np.shape",
+            "range"
+          ]
+        },
+        {
+          "symbol": "included_angle",
+          "line": 796,
+          "end_line": 858,
+          "calls": [
+            "np.arccos",
+            "np.array",
+            "np.clip",
+            "np.degrees",
+            "np.linalg.norm",
+            "np.sum"
+          ]
+        },
+        {
+          "symbol": "joint_angle_rot",
+          "line": 193,
+          "end_line": 232,
+          "calls": [
+            "np.dot",
+            "np.zeros",
+            "range"
+          ]
+        },
+        {
+          "symbol": "transformation_matrix",
+          "line": 555,
+          "end_line": 596,
+          "calls": [
+            "np.array",
+            "np.cross",
+            "np.linalg.norm",
+            "np.matmul",
+            "np.transpose"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "LabProject/function/EMG_function.py",
+      "commit": "2ec841e6373529f807b6a1c1b56a57ead5189eef",
+      "blob_hash": "3c6420a3803b046e2ff3ee7369b45429140b2a77",
+      "sha256": "ddbeb2374c45bcf4b3951cee00701bcc4c7ced7354892ff8701efaa0233066e5",
+      "functions": [
+        {
+          "symbol": "EMG_processing.calculate_moving_stats",
+          "line": 131,
+          "end_line": 227,
+          "calls": [
+            "TypeError",
+            "ValueError",
+            "abs_data.reshape",
+            "abs_data.to_frame",
+            "int",
+            "isinstance",
+            "np.mean",
+            "np.sqrt",
+            "np.square",
+            "pd.DataFrame",
+            "range"
+          ]
+        }
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "check": "arm_rank_defect",
+      "passed": true,
+      "determinants": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gram_error": 1.4142135623730951
+    },
+    {
+      "check": "fourth_point_ignored",
+      "passed": true,
+      "output_degrees": [
+        45.0
+      ],
+      "fourth_point_changed_output": false,
+      "independent_segment_angle_degrees": 90
+    },
+    {
+      "check": "proximal_only_offset_returns_zero",
+      "passed": true,
+      "output_norm": 0.0,
+      "neutral_error": 0.0
+    },
+    {
+      "check": "candidate_transform_known_answer",
+      "passed": true,
+      "local": [
+        1.0,
+        3.0,
+        -2.0
+      ]
+    },
+    {
+      "check": "nested_moving_window_definition",
+      "passed": true,
+      "mean": [
+        [
+          3.5
+        ],
+        [
+          2.0
+        ],
+        [
+          6.0
+        ]
+      ],
+      "rms": [
+        [
+          3.5355339059327378
+        ],
+        [
+          2.8284271247461903
+        ],
+        [
+          8.48528137423857
+        ]
+      ]
+    },
+    {
+      "check": "candidate_zyx_output_order",
+      "passed": true,
+      "candidate": [
+        [
+          0.0,
+          -0.0,
+          29.999999999999996
+        ]
+      ],
+      "scipy_intrinsic_zyx": [
+        29.999999999999996,
+        0.0,
+        0.0
+      ],
+      "historical_convention_approved": false
+    }
+  ],
+  "all_passed": true,
+  "diagnose": "Reproduce with deterministic synthetic seams; vary rigid pose / fourth point / offset branch. Nondegenerate geometry and float rounding do not remove arm rank loss; fourth-point overwrite and unset offset branch are directly distinguished. Historical files not patched."
+}

@@ -1,0 +1,14 @@
+{
+  "assumptions": "All amplitudes, rates, landmarks, windows, thresholds and grouping keys below are synthetic assumptions, not study observations or formal defaults.",
+  "alternatives": {
+    "equal_trial_mean": 3.0,
+    "equal_group_mean": 4.5,
+    "signed_negative_max": [
+      -2.0
+    ],
+    "negative_amplitude_max": 4,
+    "explicit_tail_discarded": 1
+  },
+  "method_approval": "NONE",
+  "real_imvc_computed": false
+}

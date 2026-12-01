@@ -1,0 +1,45 @@
+{
+  "run": 3,
+  "failures": [],
+  "errors": [],
+  "skipped": 0,
+  "measurements": {
+    "checks_catalog.MvcPreprocess.test_pulse_plateau_sine_and_order": {
+      "single_point": 8.0,
+      "pulse_window_max": 4.0,
+      "sine_rms": 0.7071067811865476,
+      "rectify_before": 1.0,
+      "rectify_after": 0.0
+    },
+    "checks_catalog.MvcPreprocess.test_small_arrays": {
+      "mean": [
+        [
+          3.5
+        ],
+        [
+          2.0
+        ],
+        [
+          6.0
+        ]
+      ],
+      "rms": [
+        [
+          3.5355339059327378
+        ],
+        [
+          2.8284271247461903
+        ],
+        [
+          8.48528137423857
+        ]
+      ],
+      "width": 2,
+      "step": 1
+    },
+    "checks_catalog.MvcPreprocess.test_tail_and_invalid": {
+      "discarded": 1
+    }
+  },
+  "exit_code": 0
+}

@@ -1,0 +1,14 @@
+{
+  "assumptions": "All amplitudes, rates, landmarks, windows, thresholds and grouping keys below are synthetic assumptions, not study observations or formal defaults.",
+  "alternatives": {
+    "one_way_rms": 0.49999999999999983,
+    "two_way_rms": 0.3535533905932736,
+    "padding_max_difference": 0.6384441454609938,
+    "uncorrected_vs_candidate_cutoff_gain": [
+      0.4999999999999996,
+      0.7111771893017064
+    ]
+  },
+  "method_approval": "NONE",
+  "real_imvc_computed": false
+}

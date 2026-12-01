@@ -78,3 +78,14 @@ HPF／CSV 匯出核對見 `verification/clock_export/` 與資料根目錄 `6.Rep
 合成含重排、缺對應、重複／碰撞、無效 reference、公式有無 cache、過期 cache、錯誤範圍與缺值；新正式邏輯先 M0 再 mutation，errors／crash 不算 kill。
 獨立研究來源核對在新 `mvc_reference_loading_20261201_03`，完整報告只在研究根目錄；本輪 `_01` 的獨立 verifier 原因碼 assertion／INCOMPLETE、`_02` 前版成功封存保留。有效檔案候選但 mapping 未決不得誤標 invalid_reference。前後來源 hash／size／mtime、舊封存與新證據 bytes 分別驗證。
 當年實際產出版本、依賴／engine／sheet／cache 使用、同試次通道到電極、MVC 處理與公式更新依據仍未決；方法暫定，不接真實 iMVC。
+
+## 科學計算單元續接（2026-12-01）
+
+本次授權建立純計算介面及合成驗收，不修改正式研究方法。[計算清單](COMPUTATION_INVENTORY.md) 固定候選來源、task 使用、依賴與缺口；十二單元的 SPEC 先於實作固定。
+順序為 filtering → MVC elementary／calibration → segment_frames → joint_rotation／kinematic_angles → peak_detection／peak_windows；normalization 只作合成診斷；spectrum、summary、ellipse 可獨立驗證。
+MVC 原路徑是帶通→各格式 notch→abs→原 fs 低通→歷史 Fourier resample→每試次單點 max→跨試次 max。新驗收不替歷史補時間、不承接路徑覆蓋或外層錯誤預配，不改重取樣。
+上臂軸、四點角、offset 分支與頻譜 grid 的候選行為核對另存；提議修正與已確認方法分開。固定 height 選峰介面不冒稱重現 adaptive15 selector，正式峰窗仍未決。
+實作驗收以獨立已知答案、line trace、合成 impact、M0 後正式 mutation 及 repo 回歸為準；errors 不算 mutation kill。舊 timing／MVC 証據逐 bytes 保留。
+所有方法 status.judge 仍未取得或 null。需要取得：實際產出版本與同名模組解析、原 MVC／校正姿勢來源、通道貼點與正式 reference、濾波／窗／峰／頻譜定義及群組納入／權重。
+完整單試次前還須決定完整時鐘／缺失政策、正式主窗／頻譜窗、延遲／漂移評估與 EMG 重取樣／目標頻率；依原同步定義逐通道接入新驅動並逐中間量核對。函式通過不能代替這些條件。
+每套完整單試次來源、方法與輸出驗收後，才可另獲範圍授權進入十二人與統計。原官方匯出五項 NOT_RUN、受控再匯出的非阻擋地位及所有成功／INCOMPLETE 封存不變。

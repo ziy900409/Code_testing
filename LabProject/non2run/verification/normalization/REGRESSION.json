@@ -1,0 +1,25 @@
+{
+  "run": 2,
+  "failures": [],
+  "errors": [],
+  "skipped": 0,
+  "measurements": {
+    "checks_catalog.Normalization.test_exact_names_and_abs": {
+      "percent": [
+        [
+          50.0,
+          50.0
+        ],
+        [
+          200.0,
+          200.0
+        ]
+      ],
+      "formal_usable": false
+    },
+    "checks_catalog.Normalization.test_invalid_reference": {
+      "rejections": 4
+    }
+  },
+  "exit_code": 0
+}

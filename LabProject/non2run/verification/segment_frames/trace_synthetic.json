@@ -1,0 +1,1309 @@
+{
+ "targets": [
+  "segment_frames:arm_frame",
+  "segment_frames:forearm_frame",
+  "segment_frames:hand_frame",
+  "segment_frames:_triad"
+ ],
+ "inputs": "C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\verification\\segment_frames\\inputs.py",
+ "cases": [
+  {
+   "name": "synthetic_landmarks",
+   "steps": [
+    {
+     "func": "arm_frame",
+     "file": "../../tools/segment_frames.py",
+     "line": 21,
+     "source": "def arm_frame(shoulder, lateral, medial, arm_rule):",
+     "changes": {
+      "shoulder": [
+       0,
+       2,
+       0
+      ],
+      "lateral": [
+       1,
+       0,
+       0
+      ],
+      "medial": [
+       -1,
+       0,
+       0
+      ],
+      "arm_rule": "cross_product_proposal"
+     }
+    },
+    {
+     "func": "arm_frame",
+     "file": "../../tools/segment_frames.py",
+     "line": 22,
+     "source": "shoulder, lateral, medial = [finite_array(v, 1, last=3) for v in (shoulder, lateral, medial)]",
+     "changes": {
+      "v": [
+       0,
+       2,
+       0
+      ]
+     }
+    },
+    {
+     "func": "arm_frame",
+     "file": "../../tools/segment_frames.py",
+     "line": 22,
+     "source": "shoulder, lateral, medial = [finite_array(v, 1, last=3) for v in (shoulder, lateral, medial)]",
+     "changes": {
+      "v": [
+       1,
+       0,
+       0
+      ]
+     }
+    },
+    {
+     "func": "arm_frame",
+     "file": "../../tools/segment_frames.py",
+     "line": 22,
+     "source": "shoulder, lateral, medial = [finite_array(v, 1, last=3) for v in (shoulder, lateral, medial)]",
+     "changes": {
+      "v": [
+       -1,
+       0,
+       0
+      ]
+     }
+    },
+    {
+     "func": "arm_frame",
+     "file": "../../tools/segment_frames.py",
+     "line": 22,
+     "source": "shoulder, lateral, medial = [finite_array(v, 1, last=3) for v in (shoulder, lateral, medial)]",
+     "changes": {
+      "shoulder": {
+       "type": "ndarray",
+       "shape": [
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 0.0,
+       "max": 2.0,
+       "values": [
+        0.0,
+        2.0,
+        0.0
+       ]
+      },
+      "lateral": {
+       "type": "ndarray",
+       "shape": [
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 0.0,
+       "max": 1.0,
+       "values": [
+        1.0,
+        0.0,
+        0.0
+       ]
+      },
+      "medial": {
+       "type": "ndarray",
+       "shape": [
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": -1.0,
+       "max": 0.0,
+       "values": [
+        -1.0,
+        0.0,
+        0.0
+       ]
+      }
+     }
+    },
+    {
+     "func": "_triad",
+     "file": "../../tools/segment_frames.py",
+     "line": 6,
+     "source": "def _triad(y, cross_seed):",
+     "changes": {
+      "y": {
+       "type": "ndarray",
+       "shape": [
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 0.0,
+       "max": 2.0,
+       "values": [
+        0.0,
+        2.0,
+        0.0
+       ]
+      },
+      "cross_seed": {
+       "type": "ndarray",
+       "shape": [
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 0.0,
+       "max": 2.0,
+       "values": [
+        2.0,
+        0.0,
+        0.0
+       ]
+      }
+     }
+    },
+    {
+     "func": "_triad",
+     "file": "../../tools/segment_frames.py",
+     "line": 9,
+     "source": "lengths = np.linalg.norm(y), np.linalg.norm(cross_seed)",
+     "changes": {
+      "lengths": [
+       2.0,
+       2.0
+      ]
+     }
+    },
+    {
+     "func": "_triad",
+     "file": "../../tools/segment_frames.py",
+     "line": 12,
+     "source": "y = y / lengths[0]",
+     "changes": {
+      "y": {
+       "type": "ndarray",
+       "shape": [
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 0.0,
+       "max": 1.0,
+       "values": [
+        0.0,
+        1.0,
+        0.0
+       ]
+      }
+     }
+    },
+    {
+     "func": "_triad",
+     "file": "../../tools/segment_frames.py",
+     "line": 13,
+     "source": "x = np.cross(y, cross_seed / lengths[1])",
+     "changes": {
+      "x": {
+       "type": "ndarray",
+       "shape": [
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": -1.0,
+       "max": 0.0,
+       "values": [
+        0.0,
+        0.0,
+        -1.0
+       ]
+      }
+     }
+    },
+    {
+     "func": "_triad",
+     "file": "../../tools/segment_frames.py",
+     "line": 17,
+     "source": "z = np.cross(x, y)",
+     "changes": {
+      "z": {
+       "type": "ndarray",
+       "shape": [
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 0.0,
+       "max": 1.0,
+       "values": [
+        1.0,
+        -0.0,
+        0.0
+       ]
+      }
+     }
+    },
+    {
+     "func": "_triad",
+     "file": "../../tools/segment_frames.py",
+     "line": 18,
+     "source": "return",
+     "changes": {
+      "<return>": {
+       "type": "ndarray",
+       "shape": [
+        3,
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": -1.0,
+       "max": 1.0,
+       "values": [
+        [
+         0.0,
+         0.0,
+         -1.0
+        ],
+        [
+         0.0,
+         1.0,
+         0.0
+        ],
+        [
+         1.0,
+         -0.0,
+         0.0
+        ]
+       ]
+      }
+     }
+    },
+    {
+     "func": "arm_frame",
+     "file": "../../tools/segment_frames.py",
+     "line": 25,
+     "source": "return",
+     "changes": {
+      "<return>": {
+       "type": "ndarray",
+       "shape": [
+        3,
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": -1.0,
+       "max": 1.0,
+       "values": [
+        [
+         0.0,
+         0.0,
+         -1.0
+        ],
+        [
+         0.0,
+         1.0,
+         0.0
+        ],
+        [
+         1.0,
+         -0.0,
+         0.0
+        ]
+       ]
+      }
+     }
+    },
+    {
+     "func": "forearm_frame",
+     "file": "../../tools/segment_frames.py",
+     "line": 28,
+     "source": "def forearm_frame(lateral, medial, ulnar, radial, side):",
+     "changes": {
+      "lateral": [
+       1,
+       2,
+       0
+      ],
+      "medial": [
+       -1,
+       2,
+       0
+      ],
+      "ulnar": [
+       0,
+       0,
+       0
+      ],
+      "radial": [
+       1,
+       0,
+       0
+      ],
+      "side": "right"
+     }
+    },
+    {
+     "func": "forearm_frame",
+     "file": "../../tools/segment_frames.py",
+     "line": 29,
+     "source": "lateral, medial, ulnar, radial = [finite_array(v, 1, last=3) for v in (lateral, medial, ulnar, radial)]",
+     "changes": {
+      "v": [
+       1,
+       2,
+       0
+      ]
+     }
+    },
+    {
+     "func": "forearm_frame",
+     "file": "../../tools/segment_frames.py",
+     "line": 29,
+     "source": "lateral, medial, ulnar, radial = [finite_array(v, 1, last=3) for v in (lateral, medial, ulnar, radial)]",
+     "changes": {
+      "v": [
+       -1,
+       2,
+       0
+      ]
+     }
+    },
+    {
+     "func": "forearm_frame",
+     "file": "../../tools/segment_frames.py",
+     "line": 29,
+     "source": "lateral, medial, ulnar, radial = [finite_array(v, 1, last=3) for v in (lateral, medial, ulnar, radial)]",
+     "changes": {
+      "v": [
+       0,
+       0,
+       0
+      ]
+     }
+    },
+    {
+     "func": "forearm_frame",
+     "file": "../../tools/segment_frames.py",
+     "line": 29,
+     "source": "lateral, medial, ulnar, radial = [finite_array(v, 1, last=3) for v in (lateral, medial, ulnar, radial)]",
+     "changes": {
+      "v": [
+       1,
+       0,
+       0
+      ]
+     }
+    },
+    {
+     "func": "forearm_frame",
+     "file": "../../tools/segment_frames.py",
+     "line": 29,
+     "source": "lateral, medial, ulnar, radial = [finite_array(v, 1, last=3) for v in (lateral, medial, ulnar, radial)]",
+     "changes": {
+      "lateral": {
+       "type": "ndarray",
+       "shape": [
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 0.0,
+       "max": 2.0,
+       "values": [
+        1.0,
+        2.0,
+        0.0
+       ]
+      },
+      "medial": {
+       "type": "ndarray",
+       "shape": [
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": -1.0,
+       "max": 2.0,
+       "values": [
+        -1.0,
+        2.0,
+        0.0
+       ]
+      },
+      "ulnar": {
+       "type": "ndarray",
+       "shape": [
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 0.0,
+       "max": 0.0,
+       "values": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      "radial": {
+       "type": "ndarray",
+       "shape": [
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 0.0,
+       "max": 1.0,
+       "values": [
+        1.0,
+        0.0,
+        0.0
+       ]
+      }
+     }
+    },
+    {
+     "func": "_triad",
+     "file": "../../tools/segment_frames.py",
+     "line": 6,
+     "source": "def _triad(y, cross_seed):",
+     "changes": {
+      "y": {
+       "type": "ndarray",
+       "shape": [
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 0.0,
+       "max": 2.0,
+       "values": [
+        0.0,
+        2.0,
+        0.0
+       ]
+      },
+      "cross_seed": {
+       "type": "ndarray",
+       "shape": [
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 0.0,
+       "max": 1.0,
+       "values": [
+        1.0,
+        0.0,
+        0.0
+       ]
+      }
+     }
+    },
+    {
+     "func": "_triad",
+     "file": "../../tools/segment_frames.py",
+     "line": 9,
+     "source": "lengths = np.linalg.norm(y), np.linalg.norm(cross_seed)",
+     "changes": {
+      "lengths": [
+       2.0,
+       1.0
+      ]
+     }
+    },
+    {
+     "func": "_triad",
+     "file": "../../tools/segment_frames.py",
+     "line": 12,
+     "source": "y = y / lengths[0]",
+     "changes": {
+      "y": {
+       "type": "ndarray",
+       "shape": [
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 0.0,
+       "max": 1.0,
+       "values": [
+        0.0,
+        1.0,
+        0.0
+       ]
+      }
+     }
+    },
+    {
+     "func": "_triad",
+     "file": "../../tools/segment_frames.py",
+     "line": 13,
+     "source": "x = np.cross(y, cross_seed / lengths[1])",
+     "changes": {
+      "x": {
+       "type": "ndarray",
+       "shape": [
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": -1.0,
+       "max": 0.0,
+       "values": [
+        0.0,
+        0.0,
+        -1.0
+       ]
+      }
+     }
+    },
+    {
+     "func": "_triad",
+     "file": "../../tools/segment_frames.py",
+     "line": 17,
+     "source": "z = np.cross(x, y)",
+     "changes": {
+      "z": {
+       "type": "ndarray",
+       "shape": [
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 0.0,
+       "max": 1.0,
+       "values": [
+        1.0,
+        -0.0,
+        0.0
+       ]
+      }
+     }
+    },
+    {
+     "func": "_triad",
+     "file": "../../tools/segment_frames.py",
+     "line": 18,
+     "source": "return",
+     "changes": {
+      "<return>": {
+       "type": "ndarray",
+       "shape": [
+        3,
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": -1.0,
+       "max": 1.0,
+       "values": [
+        [
+         0.0,
+         0.0,
+         -1.0
+        ],
+        [
+         0.0,
+         1.0,
+         0.0
+        ],
+        [
+         1.0,
+         -0.0,
+         0.0
+        ]
+       ]
+      }
+     }
+    },
+    {
+     "func": "forearm_frame",
+     "file": "../../tools/segment_frames.py",
+     "line": 31,
+     "source": "return",
+     "changes": {
+      "<return>": {
+       "type": "ndarray",
+       "shape": [
+        3,
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": -1.0,
+       "max": 1.0,
+       "values": [
+        [
+         0.0,
+         0.0,
+         -1.0
+        ],
+        [
+         0.0,
+         1.0,
+         0.0
+        ],
+        [
+         1.0,
+         -0.0,
+         0.0
+        ]
+       ]
+      }
+     }
+    },
+    {
+     "func": "forearm_frame",
+     "file": "../../tools/segment_frames.py",
+     "line": 28,
+     "source": "def forearm_frame(lateral, medial, ulnar, radial, side):",
+     "changes": {
+      "lateral": [
+       1,
+       2,
+       0
+      ],
+      "medial": [
+       -1,
+       2,
+       0
+      ],
+      "ulnar": [
+       0,
+       0,
+       0
+      ],
+      "radial": [
+       1,
+       0,
+       0
+      ],
+      "side": "left"
+     }
+    },
+    {
+     "func": "forearm_frame",
+     "file": "../../tools/segment_frames.py",
+     "line": 29,
+     "source": "lateral, medial, ulnar, radial = [finite_array(v, 1, last=3) for v in (lateral, medial, ulnar, radial)]",
+     "changes": {
+      "v": [
+       1,
+       2,
+       0
+      ]
+     }
+    },
+    {
+     "func": "forearm_frame",
+     "file": "../../tools/segment_frames.py",
+     "line": 29,
+     "source": "lateral, medial, ulnar, radial = [finite_array(v, 1, last=3) for v in (lateral, medial, ulnar, radial)]",
+     "changes": {
+      "v": [
+       -1,
+       2,
+       0
+      ]
+     }
+    },
+    {
+     "func": "forearm_frame",
+     "file": "../../tools/segment_frames.py",
+     "line": 29,
+     "source": "lateral, medial, ulnar, radial = [finite_array(v, 1, last=3) for v in (lateral, medial, ulnar, radial)]",
+     "changes": {
+      "v": [
+       0,
+       0,
+       0
+      ]
+     }
+    },
+    {
+     "func": "forearm_frame",
+     "file": "../../tools/segment_frames.py",
+     "line": 29,
+     "source": "lateral, medial, ulnar, radial = [finite_array(v, 1, last=3) for v in (lateral, medial, ulnar, radial)]",
+     "changes": {
+      "v": [
+       1,
+       0,
+       0
+      ]
+     }
+    },
+    {
+     "func": "forearm_frame",
+     "file": "../../tools/segment_frames.py",
+     "line": 29,
+     "source": "lateral, medial, ulnar, radial = [finite_array(v, 1, last=3) for v in (lateral, medial, ulnar, radial)]",
+     "changes": {
+      "lateral": {
+       "type": "ndarray",
+       "shape": [
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 0.0,
+       "max": 2.0,
+       "values": [
+        1.0,
+        2.0,
+        0.0
+       ]
+      },
+      "medial": {
+       "type": "ndarray",
+       "shape": [
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": -1.0,
+       "max": 2.0,
+       "values": [
+        -1.0,
+        2.0,
+        0.0
+       ]
+      },
+      "ulnar": {
+       "type": "ndarray",
+       "shape": [
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 0.0,
+       "max": 0.0,
+       "values": [
+        0.0,
+        0.0,
+        0.0
+       ]
+      },
+      "radial": {
+       "type": "ndarray",
+       "shape": [
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 0.0,
+       "max": 1.0,
+       "values": [
+        1.0,
+        0.0,
+        0.0
+       ]
+      }
+     }
+    },
+    {
+     "func": "_triad",
+     "file": "../../tools/segment_frames.py",
+     "line": 6,
+     "source": "def _triad(y, cross_seed):",
+     "changes": {
+      "y": {
+       "type": "ndarray",
+       "shape": [
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": -2.0,
+       "max": 0.0,
+       "values": [
+        0.0,
+        -2.0,
+        0.0
+       ]
+      },
+      "cross_seed": {
+       "type": "ndarray",
+       "shape": [
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": -1.0,
+       "max": 0.0,
+       "values": [
+        -1.0,
+        0.0,
+        0.0
+       ]
+      }
+     }
+    },
+    {
+     "func": "_triad",
+     "file": "../../tools/segment_frames.py",
+     "line": 9,
+     "source": "lengths = np.linalg.norm(y), np.linalg.norm(cross_seed)",
+     "changes": {
+      "lengths": [
+       2.0,
+       1.0
+      ]
+     }
+    },
+    {
+     "func": "_triad",
+     "file": "../../tools/segment_frames.py",
+     "line": 12,
+     "source": "y = y / lengths[0]",
+     "changes": {
+      "y": {
+       "type": "ndarray",
+       "shape": [
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": -1.0,
+       "max": 0.0,
+       "values": [
+        0.0,
+        -1.0,
+        0.0
+       ]
+      }
+     }
+    },
+    {
+     "func": "_triad",
+     "file": "../../tools/segment_frames.py",
+     "line": 13,
+     "source": "x = np.cross(y, cross_seed / lengths[1])",
+     "changes": {
+      "x": {
+       "type": "ndarray",
+       "shape": [
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": -1.0,
+       "max": -0.0,
+       "values": [
+        -0.0,
+        -0.0,
+        -1.0
+       ]
+      }
+     }
+    },
+    {
+     "func": "_triad",
+     "file": "../../tools/segment_frames.py",
+     "line": 17,
+     "source": "z = np.cross(x, y)",
+     "changes": {
+      "z": {
+       "type": "ndarray",
+       "shape": [
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": -1.0,
+       "max": 0.0,
+       "values": [
+        -1.0,
+        0.0,
+        0.0
+       ]
+      }
+     }
+    },
+    {
+     "func": "_triad",
+     "file": "../../tools/segment_frames.py",
+     "line": 18,
+     "source": "return",
+     "changes": {
+      "<return>": {
+       "type": "ndarray",
+       "shape": [
+        3,
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": -1.0,
+       "max": 0.0,
+       "values": [
+        [
+         -0.0,
+         -0.0,
+         -1.0
+        ],
+        [
+         0.0,
+         -1.0,
+         0.0
+        ],
+        [
+         -1.0,
+         0.0,
+         0.0
+        ]
+       ]
+      }
+     }
+    },
+    {
+     "func": "forearm_frame",
+     "file": "../../tools/segment_frames.py",
+     "line": 33,
+     "source": "return",
+     "changes": {
+      "<return>": {
+       "type": "ndarray",
+       "shape": [
+        3,
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": -1.0,
+       "max": 0.0,
+       "values": [
+        [
+         -0.0,
+         -0.0,
+         -1.0
+        ],
+        [
+         0.0,
+         -1.0,
+         0.0
+        ],
+        [
+         -1.0,
+         0.0,
+         0.0
+        ]
+       ]
+      }
+     }
+    },
+    {
+     "func": "hand_frame",
+     "file": "../../tools/segment_frames.py",
+     "line": 37,
+     "source": "def hand_frame(ulnar, radial, finger):",
+     "changes": {
+      "ulnar": [
+       -1,
+       0,
+       0
+      ],
+      "radial": [
+       1,
+       0,
+       0
+      ],
+      "finger": [
+       0,
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "func": "hand_frame",
+     "file": "../../tools/segment_frames.py",
+     "line": 38,
+     "source": "ulnar, radial, finger = [finite_array(v, 1, last=3) for v in (ulnar, radial, finger)]",
+     "changes": {
+      "v": [
+       -1,
+       0,
+       0
+      ]
+     }
+    },
+    {
+     "func": "hand_frame",
+     "file": "../../tools/segment_frames.py",
+     "line": 38,
+     "source": "ulnar, radial, finger = [finite_array(v, 1, last=3) for v in (ulnar, radial, finger)]",
+     "changes": {
+      "v": [
+       1,
+       0,
+       0
+      ]
+     }
+    },
+    {
+     "func": "hand_frame",
+     "file": "../../tools/segment_frames.py",
+     "line": 38,
+     "source": "ulnar, radial, finger = [finite_array(v, 1, last=3) for v in (ulnar, radial, finger)]",
+     "changes": {
+      "v": [
+       0,
+       -1,
+       0
+      ]
+     }
+    },
+    {
+     "func": "hand_frame",
+     "file": "../../tools/segment_frames.py",
+     "line": 38,
+     "source": "ulnar, radial, finger = [finite_array(v, 1, last=3) for v in (ulnar, radial, finger)]",
+     "changes": {
+      "ulnar": {
+       "type": "ndarray",
+       "shape": [
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": -1.0,
+       "max": 0.0,
+       "values": [
+        -1.0,
+        0.0,
+        0.0
+       ]
+      },
+      "radial": {
+       "type": "ndarray",
+       "shape": [
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 0.0,
+       "max": 1.0,
+       "values": [
+        1.0,
+        0.0,
+        0.0
+       ]
+      },
+      "finger": {
+       "type": "ndarray",
+       "shape": [
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": -1.0,
+       "max": 0.0,
+       "values": [
+        0.0,
+        -1.0,
+        0.0
+       ]
+      }
+     }
+    },
+    {
+     "func": "_triad",
+     "file": "../../tools/segment_frames.py",
+     "line": 6,
+     "source": "def _triad(y, cross_seed):",
+     "changes": {
+      "y": {
+       "type": "ndarray",
+       "shape": [
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 0.0,
+       "max": 1.0,
+       "values": [
+        0.0,
+        1.0,
+        0.0
+       ]
+      },
+      "cross_seed": {
+       "type": "ndarray",
+       "shape": [
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 0.0,
+       "max": 1.0,
+       "values": [
+        1.0,
+        1.0,
+        0.0
+       ]
+      }
+     }
+    },
+    {
+     "func": "_triad",
+     "file": "../../tools/segment_frames.py",
+     "line": 9,
+     "source": "lengths = np.linalg.norm(y), np.linalg.norm(cross_seed)",
+     "changes": {
+      "lengths": [
+       1.0,
+       1.4142135623730951
+      ]
+     }
+    },
+    {
+     "func": "_triad",
+     "file": "../../tools/segment_frames.py",
+     "line": 13,
+     "source": "x = np.cross(y, cross_seed / lengths[1])",
+     "changes": {
+      "x": {
+       "type": "ndarray",
+       "shape": [
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": -0.7071067811865475,
+       "max": 0.0,
+       "values": [
+        0.0,
+        0.0,
+        -0.7071067811865475
+       ]
+      }
+     }
+    },
+    {
+     "func": "_triad",
+     "file": "../../tools/segment_frames.py",
+     "line": 16,
+     "source": "x = x / np.linalg.norm(x)",
+     "changes": {
+      "x": {
+       "type": "ndarray",
+       "shape": [
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": -1.0,
+       "max": 0.0,
+       "values": [
+        0.0,
+        0.0,
+        -1.0
+       ]
+      }
+     }
+    },
+    {
+     "func": "_triad",
+     "file": "../../tools/segment_frames.py",
+     "line": 17,
+     "source": "z = np.cross(x, y)",
+     "changes": {
+      "z": {
+       "type": "ndarray",
+       "shape": [
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 0.0,
+       "max": 1.0,
+       "values": [
+        1.0,
+        -0.0,
+        0.0
+       ]
+      }
+     }
+    },
+    {
+     "func": "_triad",
+     "file": "../../tools/segment_frames.py",
+     "line": 18,
+     "source": "return",
+     "changes": {
+      "<return>": {
+       "type": "ndarray",
+       "shape": [
+        3,
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": -1.0,
+       "max": 1.0,
+       "values": [
+        [
+         0.0,
+         0.0,
+         -1.0
+        ],
+        [
+         0.0,
+         1.0,
+         0.0
+        ],
+        [
+         1.0,
+         -0.0,
+         0.0
+        ]
+       ]
+      }
+     }
+    },
+    {
+     "func": "hand_frame",
+     "file": "../../tools/segment_frames.py",
+     "line": 39,
+     "source": "return",
+     "changes": {
+      "<return>": {
+       "type": "ndarray",
+       "shape": [
+        3,
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": -1.0,
+       "max": 1.0,
+       "values": [
+        [
+         0.0,
+         0.0,
+         -1.0
+        ],
+        [
+         0.0,
+         1.0,
+         0.0
+        ],
+        [
+         1.0,
+         -0.0,
+         0.0
+        ]
+       ]
+      }
+     }
+    }
+   ]
+  }
+ ]
+}

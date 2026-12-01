@@ -1,0 +1,244 @@
+{
+  "baseline": {
+    "repo": {
+      "run": 94,
+      "failures": [],
+      "errors": [],
+      "skipped": 1,
+      "measurements": {},
+      "exit_code": 0
+    },
+    "checks": {
+      "run": 2,
+      "failures": [],
+      "errors": [],
+      "skipped": 0,
+      "measurements": {
+        "checks_catalog.PeakDetection.test_search_boundary_and_no_peak": {
+          "search_peak": [
+            4
+          ],
+          "monotonic_count": 0
+        },
+        "checks_catalog.PeakDetection.test_ties_plateau_polarity": {
+          "positive": [
+            1,
+            3
+          ],
+          "negative": [
+            6
+          ]
+        }
+      },
+      "exit_code": 0
+    }
+  },
+  "mutants": [
+    {
+      "name": "drop_search_origin",
+      "repo": {
+        "run": 94,
+        "failures": [
+          "test_scientific_units.ScientificUnits.test_peak_detection"
+        ],
+        "errors": [],
+        "skipped": 1,
+        "measurements": {},
+        "detail": "...................................................................s.......F..................\n======================================================================\nFAIL: test_peak_detection (test_scientific_units.ScientificUnits.test_peak_detection)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\HSINYH~1.YAN\\AppData\\Local\\Temp\\asymmetry_mutation_grlrxzyl\\tests\\test_scientific_units.py\", line 91, in test_peak_detection\n    equal(peak_detection.local_peaks(x, (2, 11), 'positive', 3), [4, 9])\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.venv-analysis\\Lib\\site-packages\\numpy\\testing\\_private\\utils.py\", line 920, in assert_array_equal\n    assert_array_compare(operator.__eq__, x, y, err_msg=err_msg,\n  File \"<repo>\\Programs\\Python\\Python312\\Lib\\contextlib.py\", line 81, in inner\n    return func(*args, **kwds)\n           ^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.venv-analysis\\Lib\\site-packages\\numpy\\testing\\_private\\utils.py\", line 797, in assert_array_compare\n    raise AssertionError(msg)\nAssertionError: \nArrays are not equal\n\nMismatched elements: 2 / 2 (100%)\nMax absolute difference: 2\nMax relative difference: 0.5\n x: array([2, 7], dtype=int64)\n y: array([4, 9])\n\n----------------------------------------------------------------------\nRan 94 tests in 1.334s\n\nFAILED (failures=1, skipped=1)\n",
+        "exit_code": 1,
+        "new_failures": [
+          "test_scientific_units.ScientificUnits.test_peak_detection"
+        ],
+        "new_errors": []
+      },
+      "checks": {
+        "run": 2,
+        "failures": [
+          "checks_catalog.PeakDetection.test_search_boundary_and_no_peak"
+        ],
+        "errors": [],
+        "skipped": 0,
+        "measurements": {
+          "checks_catalog.PeakDetection.test_search_boundary_and_no_peak": {},
+          "checks_catalog.PeakDetection.test_ties_plateau_polarity": {
+            "positive": [
+              1,
+              3
+            ],
+            "negative": [
+              6
+            ]
+          }
+        },
+        "detail": "F.\n======================================================================\nFAIL: test_search_boundary_and_no_peak (checks_catalog.PeakDetection.test_search_boundary_and_no_peak)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"<unit>\\verification\\computation_inventory\\checks_catalog.py\", line 304, in test_search_boundary_and_no_peak\n    equal(p, [4])\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.venv-analysis\\Lib\\site-packages\\numpy\\testing\\_private\\utils.py\", line 920, in assert_array_equal\n    assert_array_compare(operator.__eq__, x, y, err_msg=err_msg,\n  File \"<repo>\\Programs\\Python\\Python312\\Lib\\contextlib.py\", line 81, in inner\n    return func(*args, **kwds)\n           ^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.venv-analysis\\Lib\\site-packages\\numpy\\testing\\_private\\utils.py\", line 797, in assert_array_compare\n    raise AssertionError(msg)\nAssertionError: \nArrays are not equal\n\nMismatched elements: 1 / 1 (100%)\nMax absolute difference: 3\nMax relative difference: 0.75\n x: array([1], dtype=int64)\n y: array([4])\n\n----------------------------------------------------------------------\nRan 2 tests in 0.005s\n\nFAILED (failures=1)\n",
+        "exit_code": 1,
+        "new_failures": [
+          "checks_catalog.PeakDetection.test_search_boundary_and_no_peak"
+        ],
+        "new_errors": []
+      },
+      "killed_by_assertion": true
+    },
+    {
+      "name": "ignore_polarity",
+      "repo": {
+        "run": 94,
+        "failures": [
+          "test_scientific_units.ScientificUnits.test_peak_detection"
+        ],
+        "errors": [],
+        "skipped": 1,
+        "measurements": {},
+        "detail": "...................................................................s.......F..................\n======================================================================\nFAIL: test_peak_detection (test_scientific_units.ScientificUnits.test_peak_detection)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\HSINYH~1.YAN\\AppData\\Local\\Temp\\asymmetry_mutation_rri3mjb0\\tests\\test_scientific_units.py\", line 92, in test_peak_detection\n    equal(peak_detection.local_peaks(x, (0, 11), 'negative', 6), [7])\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.venv-analysis\\Lib\\site-packages\\numpy\\testing\\_private\\utils.py\", line 920, in assert_array_equal\n    assert_array_compare(operator.__eq__, x, y, err_msg=err_msg,\n  File \"<repo>\\Programs\\Python\\Python312\\Lib\\contextlib.py\", line 81, in inner\n    return func(*args, **kwds)\n           ^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.venv-analysis\\Lib\\site-packages\\numpy\\testing\\_private\\utils.py\", line 713, in assert_array_compare\n    raise AssertionError(msg)\nAssertionError: \nArrays are not equal\n\n(shapes (0,), (1,) mismatch)\n x: array([], dtype=int64)\n y: array([7])\n\n----------------------------------------------------------------------\nRan 94 tests in 1.142s\n\nFAILED (failures=1, skipped=1)\n",
+        "exit_code": 1,
+        "new_failures": [
+          "test_scientific_units.ScientificUnits.test_peak_detection"
+        ],
+        "new_errors": []
+      },
+      "checks": {
+        "run": 2,
+        "failures": [
+          "checks_catalog.PeakDetection.test_ties_plateau_polarity"
+        ],
+        "errors": [],
+        "skipped": 0,
+        "measurements": {
+          "checks_catalog.PeakDetection.test_search_boundary_and_no_peak": {
+            "search_peak": [
+              4
+            ],
+            "monotonic_count": 0
+          },
+          "checks_catalog.PeakDetection.test_ties_plateau_polarity": {}
+        },
+        "detail": ".F\n======================================================================\nFAIL: test_ties_plateau_polarity (checks_catalog.PeakDetection.test_ties_plateau_polarity)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"<unit>\\verification\\computation_inventory\\checks_catalog.py\", line 298, in test_ties_plateau_polarity\n    equal(n, [6])\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.venv-analysis\\Lib\\site-packages\\numpy\\testing\\_private\\utils.py\", line 920, in assert_array_equal\n    assert_array_compare(operator.__eq__, x, y, err_msg=err_msg,\n  File \"<repo>\\Programs\\Python\\Python312\\Lib\\contextlib.py\", line 81, in inner\n    return func(*args, **kwds)\n           ^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.venv-analysis\\Lib\\site-packages\\numpy\\testing\\_private\\utils.py\", line 713, in assert_array_compare\n    raise AssertionError(msg)\nAssertionError: \nArrays are not equal\n\n(shapes (0,), (1,) mismatch)\n x: array([], dtype=int64)\n y: array([6])\n\n----------------------------------------------------------------------\nRan 2 tests in 0.005s\n\nFAILED (failures=1)\n",
+        "exit_code": 1,
+        "new_failures": [
+          "checks_catalog.PeakDetection.test_ties_plateau_polarity"
+        ],
+        "new_errors": []
+      },
+      "killed_by_assertion": true
+    },
+    {
+      "name": "exclude_equal_height",
+      "repo": {
+        "run": 94,
+        "failures": [
+          "test_scientific_units.ScientificUnits.test_peak_detection"
+        ],
+        "errors": [],
+        "skipped": 1,
+        "measurements": {},
+        "detail": "...................................................................s.......F..................\n======================================================================\nFAIL: test_peak_detection (test_scientific_units.ScientificUnits.test_peak_detection)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\HSINYH~1.YAN\\AppData\\Local\\Temp\\asymmetry_mutation_262xxxq8\\tests\\test_scientific_units.py\", line 91, in test_peak_detection\n    equal(peak_detection.local_peaks(x, (2, 11), 'positive', 3), [4, 9])\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.venv-analysis\\Lib\\site-packages\\numpy\\testing\\_private\\utils.py\", line 920, in assert_array_equal\n    assert_array_compare(operator.__eq__, x, y, err_msg=err_msg,\n  File \"<repo>\\Programs\\Python\\Python312\\Lib\\contextlib.py\", line 81, in inner\n    return func(*args, **kwds)\n           ^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.venv-analysis\\Lib\\site-packages\\numpy\\testing\\_private\\utils.py\", line 713, in assert_array_compare\n    raise AssertionError(msg)\nAssertionError: \nArrays are not equal\n\n(shapes (1,), (2,) mismatch)\n x: array([4], dtype=int64)\n y: array([4, 9])\n\n----------------------------------------------------------------------\nRan 94 tests in 1.011s\n\nFAILED (failures=1, skipped=1)\n",
+        "exit_code": 1,
+        "new_failures": [
+          "test_scientific_units.ScientificUnits.test_peak_detection"
+        ],
+        "new_errors": []
+      },
+      "checks": {
+        "run": 2,
+        "failures": [
+          "checks_catalog.PeakDetection.test_ties_plateau_polarity"
+        ],
+        "errors": [],
+        "skipped": 0,
+        "measurements": {
+          "checks_catalog.PeakDetection.test_search_boundary_and_no_peak": {
+            "search_peak": [
+              4
+            ],
+            "monotonic_count": 0
+          },
+          "checks_catalog.PeakDetection.test_ties_plateau_polarity": {}
+        },
+        "detail": ".F\n======================================================================\nFAIL: test_ties_plateau_polarity (checks_catalog.PeakDetection.test_ties_plateau_polarity)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"<unit>\\verification\\computation_inventory\\checks_catalog.py\", line 297, in test_ties_plateau_polarity\n    equal(p, [1, 3])\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.venv-analysis\\Lib\\site-packages\\numpy\\testing\\_private\\utils.py\", line 920, in assert_array_equal\n    assert_array_compare(operator.__eq__, x, y, err_msg=err_msg,\n  File \"<repo>\\Programs\\Python\\Python312\\Lib\\contextlib.py\", line 81, in inner\n    return func(*args, **kwds)\n           ^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.venv-analysis\\Lib\\site-packages\\numpy\\testing\\_private\\utils.py\", line 713, in assert_array_compare\n    raise AssertionError(msg)\nAssertionError: \nArrays are not equal\n\n(shapes (0,), (2,) mismatch)\n x: array([], dtype=int64)\n y: array([1, 3])\n\n----------------------------------------------------------------------\nRan 2 tests in 0.003s\n\nFAILED (failures=1)\n",
+        "exit_code": 1,
+        "new_failures": [
+          "checks_catalog.PeakDetection.test_ties_plateau_polarity"
+        ],
+        "new_errors": []
+      },
+      "killed_by_assertion": true
+    }
+  ],
+  "all_discriminated": true,
+  "sources_stable": true,
+  "m0_reds_subtracted": true,
+  "sources": {
+    "tests/test_scientific_units.py": "7e2466db812ab353dfb3018f98b4e8f50bf2b81e89d9c24415a1d2809fd8c0ef",
+    "tools/calibration.py": "5bde3e86c1b30e36df76ad61118e6a02dc63afdf52a7a349e245da93a5f5e053",
+    "tools/ellipse_metrics.py": "4d743a98c39877fbb98c2e48bed211d1ad738ae6be15b098e0eba54d78b7489d",
+    "tools/filtering.py": "63933a1bdf14715ddeb403b0ea19d8c9edf2bef01e8689114a7c99ce441a2611",
+    "tools/joint_rotation.py": "8134e4cc4c5e8ae69922938ed366b9de67d7b2fdf92983cd3c4942d8236b0e16",
+    "tools/kinematic_angles.py": "bda1525aa1f81eccb32541f7f2433738ad0bc4f040cd69a9731c50b18f97425d",
+    "tools/mvc_preprocess.py": "221edeba556f11dc8859c0409c31a74be3f5c196f98754c1b7e0986544853112",
+    "tools/normalization.py": "b301e5a8f1a9b25ee6c562e923d8f24de8aa152ed8923f5f677b38163ddfb30a",
+    "tools/peak_detection.py": "e8438c08ea3e6f736c1623f775c8cf440ccb722f2601609cdd5d6619f1fb811c",
+    "tools/peak_windows.py": "84dd0266b47a75b567a3b67f2fc05153cc04a2939f340248703574536e5189aa",
+    "tools/scientific_contracts.py": "499ef5faa8518d26d1981f2176280d7ab0956c3805bc16fcf636ed707fac4865",
+    "tools/segment_frames.py": "56f1a486d222b7f7a05b47f2602e17cfad50f06a96d76bc433dcfd2cf19a5571",
+    "tools/spectral_metrics.py": "ba6ea228863833edbcea1ce2c97ee637b43c4954b33f518f1ba01d97ef8966a6",
+    "tools/window_summary.py": "98942583a67c86e1e526f092c7135c4b89d3cdca24844f603d2ad33d4aea3cc7",
+    "verification/calibration/checks.py": "0bce2310680f3c177efaf26ebb877d06038ed30e9fb607bd90d6dad34e94646e",
+    "verification/calibration/impact.py": "1294c824202bdd62e9b97f0f4c7698dff5a4905f4bfdf9ec8eb56a87919b0ae4",
+    "verification/calibration/inputs.py": "2c42e479feb98025fc39f46b7667929c6026e763f633ba5af3dedbcfb8087a0a",
+    "verification/calibration/SPEC.md": "987fc1c09ed9d7d5b2536ca9713296ec9f4a0a129599ac25c8e3188504d5b651",
+    "verification/computation_inventory/candidate_behavior.py": "e8547cb25191344308b447133174733090278b4358f38172edb91c69878e78f2",
+    "verification/computation_inventory/checks_catalog.py": "fc88b93a7c1d1802eb5722ea556cee3433b32fa56dd4db1b311180c503db467f",
+    "verification/computation_inventory/history.py": "39c05f512bccc5c4edac0c77737c9d12ae49e6ce008123fa9532096025ede7dc",
+    "verification/computation_inventory/impact_catalog.py": "06b8513696e0ea1cae921c4f051c3f303e9c2174f87938ed92ba1a16b0080884",
+    "verification/computation_inventory/inputs_catalog.py": "bac21bf4c54ca4e22fedb4bac66923a7e7dce970255b5634a69d3afbcebb707b",
+    "verification/computation_inventory/preflight.py": "ddac2b5f2ba7c62baec54908bae0a2026129593511b4c6a57a8b8e2a08f047bc",
+    "verification/computation_inventory/scaffold.py": "f0a5026d225c0264338ca77f398b77b944e010bb50b4f6a7af24021a203d5233",
+    "verification/computation_inventory/specifications.py": "6cf58916c89d6f6fe559589c4dd87c28aabeb3c248ba15b672f67a024e522ee5",
+    "verification/computation_inventory/validate.py": "dc92ac86d31b1ba3a4fd9c57203531eae738a949f851594f48322aa43af11a9c",
+    "verification/ellipse_metrics/checks.py": "234b918643c206d410f554df9297fb312e4e3ba18fc1119482ac97ff97bf4311",
+    "verification/ellipse_metrics/impact.py": "154fadf6dc552d004e7054c10942c2b24246572d5293dd214565045674076759",
+    "verification/ellipse_metrics/inputs.py": "2e40b460ddcb411f2b8503b94ddc7f5df7b4f82ff51a88506960660f0f8d8c68",
+    "verification/ellipse_metrics/SPEC.md": "9b20c96e93221674aeddc8d50ebfcb0b317eada8ca4899cd63ee23945d3f08db",
+    "verification/filtering/checks.py": "3c4ca1eb8906d0da80c7fce46b88a5b810e69d74c21eb05c7c24d62ea53419fd",
+    "verification/filtering/impact.py": "f35e7b16008a9a16b19aac71cadd7c7f759e902442a0f6eb518d71ff7ae7de22",
+    "verification/filtering/inputs.py": "4927cc678391898460a10c27f7fce31db7a4e397e3346dd44b499be060434eb8",
+    "verification/filtering/SPEC.md": "66559053b51361a5c25e8f7c4d189cb5b633f7970fd1b64a3bac85220c5edfff",
+    "verification/joint_rotation/checks.py": "d525c0417a98e55cf4e4ffdd687fa5ea334cd2d8eec7fbe958e0d3049e2971df",
+    "verification/joint_rotation/impact.py": "04cc1333ee64cd92e87dda900b4dcc3839fe8644eca282523d6f3bbed6c990af",
+    "verification/joint_rotation/inputs.py": "332b0a4dc0e592c980b20dbbf8529b337940a95f6d9a6938bac70df56bd25c2f",
+    "verification/joint_rotation/SPEC.md": "e209ed76a2b3bae9f8d2bc7c759a42832f4e0eb5d19662a772110fea3cdc6ad8",
+    "verification/kinematic_angles/checks.py": "991bd29096c8fd1b11b293cd738dec9034f8665572d3e19c4dbdd44355f75591",
+    "verification/kinematic_angles/impact.py": "633c4d66a8fe08f77f4934597cec97afb267a92d8f91577a106cd027295dd208",
+    "verification/kinematic_angles/inputs.py": "e4c20f4fcd5248eac60ab0ca535d8070f24a68906cdca36391ada23c9f549bc5",
+    "verification/kinematic_angles/SPEC.md": "cdf2f4077a71fe9ec0294c8014547355069d52ecd253e43f8e34cb46a324b994",
+    "verification/mvc_preprocess/checks.py": "f53183196d29fd530eba36de0481cd5136f0ed66534f79e9f96e15104d06c555",
+    "verification/mvc_preprocess/impact.py": "7be5171782054ef49e181483666d7976082c1503b667dd8f8062dbbd6d2792a4",
+    "verification/mvc_preprocess/inputs.py": "9910bda78c35d8d88b5e6a16270a36fb82a239acdd77b7d657a0638c2624c4a9",
+    "verification/mvc_preprocess/SPEC.md": "e89c8baace982c211d702067c4bcce3ffe7490fb49fb176ceaa54d3a4eeedf9d",
+    "verification/normalization/checks.py": "f0a28f19746c0bdd64d8935884ae53b184cfc3cb9700f1c75e0991d40995520e",
+    "verification/normalization/impact.py": "d8fe1cb1941228432d7651dc2087e06dad7da1e74ae45f65caefba8fcf6f1237",
+    "verification/normalization/inputs.py": "6ff0a3ecb362527c9b6776d82829bcb4c149af869f0c8c452b2eaf3773d82cc0",
+    "verification/normalization/SPEC.md": "ab9e09cf494df4707da8f88e6bb09bafb4221a3989b7d0088ae9c7e2fe735bc5",
+    "verification/peak_detection/checks.py": "2a00f1b162470fa7e9aff57f954158b50a4aa8f69567b4ca4f9e775696e5563e",
+    "verification/peak_detection/impact.py": "b6ade7bb7ec907ecd53085457ac6029304c71ab37e24aebb3e8d6a615b279550",
+    "verification/peak_detection/inputs.py": "23d2ad7542659693ae6f3bb891bde426050c1e56bafc65b365deeaed23aba08f",
+    "verification/peak_detection/SPEC.md": "783ca5371ad35b39518c20fb6d48d617ce18923bfb0df4434dd2c247b76f5feb",
+    "verification/peak_windows/checks.py": "2fecf26e2247782fc3754cd5ce6f0ee4dcf59c149fc3b9f46a83f8b49a589426",
+    "verification/peak_windows/impact.py": "19fb9b69c4c457b6f20a2dd04a901f7aafc7416b0563c9b5928905f1a9fb293e",
+    "verification/peak_windows/inputs.py": "1c1ef5582489d773c2fed56154bb86c9ac59034eea365eccbea062a020294d54",
+    "verification/peak_windows/SPEC.md": "7ebd6498e6b77a3a16df667d5ea7eece654ce73d37e0e79d5763c2022d418bf9",
+    "verification/segment_frames/checks.py": "e95ec85528522b019ca1a97c42bd1cd48de32619e2ee7d59c4dbdc7a52ca7b09",
+    "verification/segment_frames/impact.py": "893f041b0c0944ef199ec99558dd1033fd8baedba4bbd831853e201c1fd32594",
+    "verification/segment_frames/inputs.py": "47c9e2666a1a06adaf955b2c6293f29240d32d79fe27f09c4958a2bb35f17b5f",
+    "verification/segment_frames/SPEC.md": "2954772f64ad0f330e532a4c06aaf3db0495f20885d5a03a6c6a6a387757dad3",
+    "verification/spectral_metrics/checks.py": "ad7534cdd01457f414db69d2bfe056e1df386196b21ebfd5eddfd311c7f54696",
+    "verification/spectral_metrics/impact.py": "cf001cfbed1f0f4446cb3c6db6c4a0ecc8e6115e6b54b1df0d5b8cdad2b5ebee",
+    "verification/spectral_metrics/inputs.py": "d286aadd10855d02a6a99bc01a693921308db902d2f5485e86e742a37e5e9e4a",
+    "verification/spectral_metrics/SPEC.md": "ebfd07f513cacef23b38b129ceeea88bc0b9c559a032985a2c6669702daddaf2",
+    "verification/window_summary/checks.py": "49b7244c9dacd4289f88addf6b96b06a819cfdba67ce0522a845d529bb34ffd0",
+    "verification/window_summary/impact.py": "f59c204d2a86c4504c0213cf0257f7a959eeb4155815ecf2b4083aa2bc1370af",
+    "verification/window_summary/inputs.py": "46f4c314a4d89ac65f311f35a31a52d0cf917f3a15604069e564e7bd14b0a6b9",
+    "verification/window_summary/SPEC.md": "3624d838c01b7f4d5e28e4c28eae94b40ec09ebddc2db7a5c50d2dd2adb9f875"
+  },
+  "scope": "Unmodified full repo suite and independent per-unit checks, disposable complete tools/tests/verification copies."
+}

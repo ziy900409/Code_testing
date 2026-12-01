@@ -1,0 +1,44 @@
+{
+  "run": 3,
+  "failures": [],
+  "errors": [],
+  "skipped": 0,
+  "measurements": {
+    "checks_catalog.SegmentFrames.test_common_transform": {
+      "equivariance_errors": [
+        1.1102230246251565e-16,
+        1.1102230246251565e-16,
+        2.220446049250313e-16
+      ]
+    },
+    "checks_catalog.SegmentFrames.test_known_axes_and_sides": {
+      "arm": [
+        [
+          0.0,
+          0.0,
+          -1.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          1.0,
+          -0.0,
+          0.0
+        ]
+      ],
+      "determinants": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "checks_catalog.SegmentFrames.test_no_assumed_arm_or_bad_landmark": {
+      "rejections": 3
+    }
+  },
+  "exit_code": 0
+}

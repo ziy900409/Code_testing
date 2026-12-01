@@ -1,0 +1,27 @@
+{
+  "assumptions": "All amplitudes, rates, landmarks, windows, thresholds and grouping keys below are synthetic assumptions, not study observations or formal defaults.",
+  "alternatives": {
+    "short_indices": [
+      [
+        36,
+        44
+      ]
+    ],
+    "long_indices": [
+      [
+        30,
+        50
+      ]
+    ],
+    "short_max": [
+      43.0
+    ],
+    "long_max": [
+      49.0
+    ],
+    "legacy_fixed_ten_center": 200,
+    "timestamp_center": 40
+  },
+  "method_approval": "NONE",
+  "real_imvc_computed": false
+}

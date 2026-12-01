@@ -1,0 +1,12 @@
+{
+  "head": "adc7dcae0318eecbeca934d5cb1c5f8c1029ea51",
+  "initial_worktree_clean": true,
+  "latest_evidence_hashes": true,
+  "pinned_timing_sources": true,
+  "locked_environment_unchanged": true,
+  "archive_before": {
+    "count": 741,
+    "digest": "89f0eadd3dd1121c2ad2284bdd2f907aeacffa5570c4d7f00d020327d077c3ec",
+    "scope": "All existing study-stage files, including INCOMPLETE; raw-source seals checked separately in prior stages."
+  }
+}

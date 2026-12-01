@@ -1,0 +1,11 @@
+{
+  "assumptions": "All amplitudes, rates, landmarks, windows, thresholds and grouping keys below are synthetic assumptions, not study observations or formal defaults.",
+  "alternatives": {
+    "candidate_ratio": 2.0,
+    "translated_candidate_ratio": 2.0002499791699213,
+    "axes_ratio": 2.0,
+    "coefficient_area_ratio": 1.0020868113522539
+  },
+  "method_approval": "NONE",
+  "real_imvc_computed": false
+}

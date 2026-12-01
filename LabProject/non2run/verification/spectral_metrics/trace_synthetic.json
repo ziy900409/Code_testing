@@ -1,0 +1,467 @@
+{
+ "targets": [
+  "spectral_metrics:spectral_median",
+  "spectral_metrics:linear_slope"
+ ],
+ "inputs": "C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\verification\\spectral_metrics\\inputs.py",
+ "cases": [
+  {
+   "name": "non_power_of_two_and_slope",
+   "steps": [
+    {
+     "func": "spectral_median",
+     "file": "../../tools/spectral_metrics.py",
+     "line": 7,
+     "source": "def spectral_median(data, fs, weighting, grid):",
+     "changes": {
+      "data": {
+       "type": "ndarray",
+       "shape": [
+        30
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": -0.9510565162951538,
+       "max": 0.9510565162951538,
+       "values": [
+        0.0,
+        0.5877852522924731,
+        0.9510565162951535,
+        0.9510565162951536,
+        0.5877852522924732,
+        5.66553889764798e-16,
+        -0.587785252292473,
+        -0.9510565162951535,
+        -0.9510565162951536,
+        -0.5877852522924734,
+        -1.133107779529596e-15,
+        0.5877852522924729,
+        0.9510565162951535,
+        0.9510565162951536,
+        0.5877852522924734,
+        3.6739403974420594e-16,
+        -0.5877852522924728,
+        -0.9510565162951534,
+        -0.9510565162951538,
+        -0.5877852522924735,
+        -2.266215559059192e-15,
+        0.5877852522924727,
+        0.9510565162951534,
+        0.9510565162951538,
+        0.5877852522924736,
+        6.123233995736766e-16,
+        -0.5877852522924726,
+        -0.9510565162951534,
+        -0.9510565162951538,
+        -0.5877852522924737
+       ]
+      },
+      "fs": 30,
+      "weighting": "amplitude",
+      "grid": "fft"
+     }
+    },
+    {
+     "func": "spectral_median",
+     "file": "../../tools/spectral_metrics.py",
+     "line": 8,
+     "source": "data, fs = finite_array(data, 1), positive(fs)",
+     "changes": {
+      "fs": 30.0
+     }
+    },
+    {
+     "func": "spectral_median",
+     "file": "../../tools/spectral_metrics.py",
+     "line": 16,
+     "source": "magnitude = np.abs(np.fft.rfft(data))",
+     "changes": {
+      "magnitude": {
+       "type": "ndarray",
+       "shape": [
+        16
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 1.3361767393511488e-15,
+       "max": 15.0,
+       "values": [
+        1.6538921594855151e-15,
+        1.8094227134134513e-15,
+        2.7864496118768175e-15,
+        15.0,
+        2.8339611775466708e-15,
+        1.9514955560931264e-15,
+        1.8734915345643158e-15,
+        1.7155985100644444e-15,
+        1.6260633725623762e-15,
+        2.716990677383586e-15,
+        1.3361767393511488e-15,
+        2.1985083835517695e-15,
+        2.375013136766524e-15,
+        2.7864496118768175e-15,
+        1.458630709264604e-15,
+        2.5649553340900795e-15
+       ]
+      }
+     }
+    },
+    {
+     "func": "spectral_median",
+     "file": "../../tools/spectral_metrics.py",
+     "line": 17,
+     "source": "frequencies = np.fft.rfftfreq(len(data), d=1 / fs)",
+     "changes": {
+      "frequencies": {
+       "type": "ndarray",
+       "shape": [
+        16
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 0.0,
+       "max": 15.0,
+       "values": [
+        0.0,
+        1.0,
+        2.0,
+        3.0,
+        4.0,
+        5.0,
+        6.0,
+        7.0,
+        8.0,
+        9.0,
+        10.0,
+        11.0,
+        12.0,
+        13.0,
+        14.0,
+        15.0
+       ]
+      }
+     }
+    },
+    {
+     "func": "spectral_median",
+     "file": "../../tools/spectral_metrics.py",
+     "line": 18,
+     "source": "mass = magnitude if weighting == 'amplitude' else magnitude ** 2",
+     "changes": {
+      "mass": {
+       "type": "ndarray",
+       "shape": [
+        16
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 1.3361767393511488e-15,
+       "max": 15.0,
+       "values": [
+        1.6538921594855151e-15,
+        1.8094227134134513e-15,
+        2.7864496118768175e-15,
+        15.0,
+        2.8339611775466708e-15,
+        1.9514955560931264e-15,
+        1.8734915345643158e-15,
+        1.7155985100644444e-15,
+        1.6260633725623762e-15,
+        2.716990677383586e-15,
+        1.3361767393511488e-15,
+        2.1985083835517695e-15,
+        2.375013136766524e-15,
+        2.7864496118768175e-15,
+        1.458630709264604e-15,
+        2.5649553340900795e-15
+       ]
+      }
+     }
+    },
+    {
+     "func": "spectral_median",
+     "file": "../../tools/spectral_metrics.py",
+     "line": 19,
+     "source": "total = np.sum(mass)",
+     "changes": {
+      "total": 15.00000000000003
+     }
+    },
+    {
+     "func": "spectral_median",
+     "file": "../../tools/spectral_metrics.py",
+     "line": 22,
+     "source": "index = np.searchsorted(np.cumsum(mass), total / 2, side='left')",
+     "changes": {
+      "index": 3
+     }
+    },
+    {
+     "func": "spectral_median",
+     "file": "../../tools/spectral_metrics.py",
+     "line": 23,
+     "source": "return",
+     "changes": {
+      "<return>": 3.0
+     }
+    },
+    {
+     "func": "spectral_median",
+     "file": "../../tools/spectral_metrics.py",
+     "line": 7,
+     "source": "def spectral_median(data, fs, weighting, grid):",
+     "changes": {
+      "data": {
+       "type": "ndarray",
+       "shape": [
+        30
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": -0.9510565162951538,
+       "max": 0.9510565162951538,
+       "values": [
+        0.0,
+        0.5877852522924731,
+        0.9510565162951535,
+        0.9510565162951536,
+        0.5877852522924732,
+        5.66553889764798e-16,
+        -0.587785252292473,
+        -0.9510565162951535,
+        -0.9510565162951536,
+        -0.5877852522924734,
+        -1.133107779529596e-15,
+        0.5877852522924729,
+        0.9510565162951535,
+        0.9510565162951536,
+        0.5877852522924734,
+        3.6739403974420594e-16,
+        -0.5877852522924728,
+        -0.9510565162951534,
+        -0.9510565162951538,
+        -0.5877852522924735,
+        -2.266215559059192e-15,
+        0.5877852522924727,
+        0.9510565162951534,
+        0.9510565162951538,
+        0.5877852522924736,
+        6.123233995736766e-16,
+        -0.5877852522924726,
+        -0.9510565162951534,
+        -0.9510565162951538,
+        -0.5877852522924737
+       ]
+      },
+      "fs": 30,
+      "weighting": "amplitude",
+      "grid": "candidate"
+     }
+    },
+    {
+     "func": "spectral_median",
+     "file": "../../tools/spectral_metrics.py",
+     "line": 8,
+     "source": "data, fs = finite_array(data, 1), positive(fs)",
+     "changes": {
+      "fs": 30.0
+     }
+    },
+    {
+     "func": "spectral_median",
+     "file": "../../tools/spectral_metrics.py",
+     "line": 12,
+     "source": "count = 2 ** (len(data).bit_length() - 1) // 2",
+     "changes": {
+      "count": 8
+     }
+    },
+    {
+     "func": "spectral_median",
+     "file": "../../tools/spectral_metrics.py",
+     "line": 13,
+     "source": "magnitude = np.abs(np.fft.fft(data)[:count])",
+     "changes": {
+      "magnitude": {
+       "type": "ndarray",
+       "shape": [
+        8
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 1.676488492947627e-15,
+       "max": 14.999999999999998,
+       "values": [
+        1.8530520095061072e-15,
+        2.106629520501018e-15,
+        2.3197772821941844e-15,
+        14.999999999999998,
+        2.6938542819359915e-15,
+        1.676488492947627e-15,
+        2.0043869882515012e-15,
+        2.9541508691006366e-15
+       ]
+      }
+     }
+    },
+    {
+     "func": "spectral_median",
+     "file": "../../tools/spectral_metrics.py",
+     "line": 14,
+     "source": "frequencies = np.linspace(0, np.ceil(fs / 2), count)",
+     "changes": {
+      "frequencies": {
+       "type": "ndarray",
+       "shape": [
+        8
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 0.0,
+       "max": 15.0,
+       "values": [
+        0.0,
+        2.142857142857143,
+        4.285714285714286,
+        6.428571428571429,
+        8.571428571428571,
+        10.714285714285714,
+        12.857142857142858,
+        15.0
+       ]
+      }
+     }
+    },
+    {
+     "func": "spectral_median",
+     "file": "../../tools/spectral_metrics.py",
+     "line": 18,
+     "source": "mass = magnitude if weighting == 'amplitude' else magnitude ** 2",
+     "changes": {
+      "mass": {
+       "type": "ndarray",
+       "shape": [
+        8
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 1.676488492947627e-15,
+       "max": 14.999999999999998,
+       "values": [
+        1.8530520095061072e-15,
+        2.106629520501018e-15,
+        2.3197772821941844e-15,
+        14.999999999999998,
+        2.6938542819359915e-15,
+        1.676488492947627e-15,
+        2.0043869882515012e-15,
+        2.9541508691006366e-15
+       ]
+      }
+     }
+    },
+    {
+     "func": "spectral_median",
+     "file": "../../tools/spectral_metrics.py",
+     "line": 19,
+     "source": "total = np.sum(mass)",
+     "changes": {
+      "total": 15.000000000000012
+     }
+    },
+    {
+     "func": "spectral_median",
+     "file": "../../tools/spectral_metrics.py",
+     "line": 22,
+     "source": "index = np.searchsorted(np.cumsum(mass), total / 2, side='left')",
+     "changes": {
+      "index": 3
+     }
+    },
+    {
+     "func": "spectral_median",
+     "file": "../../tools/spectral_metrics.py",
+     "line": 23,
+     "source": "return",
+     "changes": {
+      "<return>": 6.428571428571429
+     }
+    },
+    {
+     "func": "linear_slope",
+     "file": "../../tools/spectral_metrics.py",
+     "line": 26,
+     "source": "def linear_slope(x, y):",
+     "changes": {
+      "x": [
+       0,
+       0.5,
+       1.5
+      ],
+      "y": [
+       1,
+       2,
+       4
+      ]
+     }
+    },
+    {
+     "func": "linear_slope",
+     "file": "../../tools/spectral_metrics.py",
+     "line": 27,
+     "source": "x, y = finite_array(x, 1), finite_array(y, 1)",
+     "changes": {
+      "x": {
+       "type": "ndarray",
+       "shape": [
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 0.0,
+       "max": 1.5,
+       "values": [
+        0.0,
+        0.5,
+        1.5
+       ]
+      },
+      "y": {
+       "type": "ndarray",
+       "shape": [
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 1.0,
+       "max": 4.0,
+       "values": [
+        1.0,
+        2.0,
+        4.0
+       ]
+      }
+     }
+    },
+    {
+     "func": "linear_slope",
+     "file": "../../tools/spectral_metrics.py",
+     "line": 30,
+     "source": "slope = float(linregress(x, y).slope)",
+     "changes": {
+      "slope": 2.0
+     }
+    },
+    {
+     "func": "linear_slope",
+     "file": "../../tools/spectral_metrics.py",
+     "line": 33,
+     "source": "return",
+     "changes": {
+      "<return>": 2.0
+     }
+    }
+   ]
+  }
+ ]
+}

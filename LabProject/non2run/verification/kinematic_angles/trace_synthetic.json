@@ -1,0 +1,392 @@
+{
+ "targets": [
+  "kinematic_angles:angle_between",
+  "kinematic_angles:euler_angles"
+ ],
+ "inputs": "C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\verification\\kinematic_angles\\inputs.py",
+ "cases": [
+  {
+   "name": "vectors_and_mixed_rotation",
+   "steps": [
+    {
+     "func": "angle_between",
+     "file": "../../tools/kinematic_angles.py",
+     "line": 8,
+     "source": "def angle_between(a, b):",
+     "changes": {
+      "a": [
+       [
+        1,
+        0,
+        0
+       ],
+       [
+        1,
+        0,
+        0
+       ]
+      ],
+      "b": [
+       [
+        0,
+        2,
+        0
+       ],
+       [
+        -1,
+        0,
+        0
+       ]
+      ]
+     }
+    },
+    {
+     "func": "angle_between",
+     "file": "../../tools/kinematic_angles.py",
+     "line": 9,
+     "source": "a, b = [finite_array(v, 2, last=3) for v in (a, b)]",
+     "changes": {
+      "v": [
+       [
+        1,
+        0,
+        0
+       ],
+       [
+        1,
+        0,
+        0
+       ]
+      ]
+     }
+    },
+    {
+     "func": "angle_between",
+     "file": "../../tools/kinematic_angles.py",
+     "line": 9,
+     "source": "a, b = [finite_array(v, 2, last=3) for v in (a, b)]",
+     "changes": {
+      "v": [
+       [
+        0,
+        2,
+        0
+       ],
+       [
+        -1,
+        0,
+        0
+       ]
+      ]
+     }
+    },
+    {
+     "func": "angle_between",
+     "file": "../../tools/kinematic_angles.py",
+     "line": 9,
+     "source": "a, b = [finite_array(v, 2, last=3) for v in (a, b)]",
+     "changes": {
+      "a": {
+       "type": "ndarray",
+       "shape": [
+        2,
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 0.0,
+       "max": 1.0,
+       "values": [
+        [
+         1.0,
+         0.0,
+         0.0
+        ],
+        [
+         1.0,
+         0.0,
+         0.0
+        ]
+       ]
+      },
+      "b": {
+       "type": "ndarray",
+       "shape": [
+        2,
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": -1.0,
+       "max": 2.0,
+       "values": [
+        [
+         0.0,
+         2.0,
+         0.0
+        ],
+        [
+         -1.0,
+         0.0,
+         0.0
+        ]
+       ]
+      }
+     }
+    },
+    {
+     "func": "angle_between",
+     "file": "../../tools/kinematic_angles.py",
+     "line": 12,
+     "source": "lengths_a, lengths_b = np.linalg.norm(a, axis=1), np.linalg.norm(b, axis=1)",
+     "changes": {
+      "lengths_a": {
+       "type": "ndarray",
+       "shape": [
+        2
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 1.0,
+       "max": 1.0,
+       "values": [
+        1.0,
+        1.0
+       ]
+      },
+      "lengths_b": {
+       "type": "ndarray",
+       "shape": [
+        2
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 1.0,
+       "max": 2.0,
+       "values": [
+        2.0,
+        1.0
+       ]
+      }
+     }
+    },
+    {
+     "func": "angle_between",
+     "file": "../../tools/kinematic_angles.py",
+     "line": 15,
+     "source": "a, b = a / lengths_a[:, None], b / lengths_b[:, None]",
+     "changes": {
+      "b": {
+       "type": "ndarray",
+       "shape": [
+        2,
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": -1.0,
+       "max": 1.0,
+       "values": [
+        [
+         0.0,
+         1.0,
+         0.0
+        ],
+        [
+         -1.0,
+         0.0,
+         0.0
+        ]
+       ]
+      }
+     }
+    },
+    {
+     "func": "angle_between",
+     "file": "../../tools/kinematic_angles.py",
+     "line": 16,
+     "source": "cosine = np.clip(np.sum(a * b, axis=1), -1, 1)",
+     "changes": {
+      "cosine": {
+       "type": "ndarray",
+       "shape": [
+        2
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": -1.0,
+       "max": 0.0,
+       "values": [
+        0.0,
+        -1.0
+       ]
+      }
+     }
+    },
+    {
+     "func": "angle_between",
+     "file": "../../tools/kinematic_angles.py",
+     "line": 17,
+     "source": "return",
+     "changes": {
+      "<return>": {
+       "type": "ndarray",
+       "shape": [
+        2
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 90.0,
+       "max": 180.0,
+       "values": [
+        90.0,
+        180.0
+       ]
+      }
+     }
+    },
+    {
+     "func": "euler_angles",
+     "file": "../../tools/kinematic_angles.py",
+     "line": 20,
+     "source": "def euler_angles(rotations, sequence, convention):",
+     "changes": {
+      "rotations": {
+       "type": "ndarray",
+       "shape": [
+        1,
+        3,
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": -0.5220994638130462,
+       "max": 0.9551121657052656,
+       "values": [
+        [
+         [
+          0.9551121657052656,
+          -0.2961981327260238,
+          0.0052361332501977415
+         ],
+         [
+          0.25523613325019767,
+          0.8137976813493736,
+          -0.5220994638130462
+         ],
+         [
+          0.1503837331804353,
+          0.49999999999999983,
+          0.852868531952443
+         ]
+        ]
+       ]
+      },
+      "sequence": "zxy",
+      "convention": "intrinsic"
+     }
+    },
+    {
+     "func": "euler_angles",
+     "file": "../../tools/kinematic_angles.py",
+     "line": 21,
+     "source": "matrix = validate_rotations(rotations, batch=True)",
+     "changes": {
+      "matrix": {
+       "type": "ndarray",
+       "shape": [
+        1,
+        3,
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": -0.5220994638130462,
+       "max": 0.9551121657052656,
+       "values": [
+        [
+         [
+          0.9551121657052656,
+          -0.2961981327260238,
+          0.0052361332501977415
+         ],
+         [
+          0.25523613325019767,
+          0.8137976813493736,
+          -0.5220994638130462
+         ],
+         [
+          0.1503837331804353,
+          0.49999999999999983,
+          0.852868531952443
+         ]
+        ]
+       ]
+      }
+     }
+    },
+    {
+     "func": "euler_angles",
+     "file": "../../tools/kinematic_angles.py",
+     "line": 26,
+     "source": "seq = sequence.upper() if convention == 'intrinsic' else sequence",
+     "changes": {
+      "seq": "ZXY"
+     }
+    },
+    {
+     "func": "euler_angles",
+     "file": "../../tools/kinematic_angles.py",
+     "line": 30,
+     "source": "angles = Rotation.from_matrix(matrix).as_euler(seq, degrees=True)",
+     "changes": {
+      "angles": {
+       "type": "ndarray",
+       "shape": [
+        1,
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": -10.0,
+       "max": 29.999999999999993,
+       "values": [
+        [
+         19.999999999999996,
+         29.999999999999993,
+         -10.0
+        ]
+       ]
+      }
+     }
+    },
+    {
+     "func": "euler_angles",
+     "file": "../../tools/kinematic_angles.py",
+     "line": 33,
+     "source": "return",
+     "changes": {
+      "<return>": {
+       "type": "ndarray",
+       "shape": [
+        1,
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": -10.0,
+       "max": 29.999999999999993,
+       "values": [
+        [
+         19.999999999999996,
+         29.999999999999993,
+         -10.0
+        ]
+       ]
+      }
+     }
+    }
+   ]
+  }
+ ]
+}

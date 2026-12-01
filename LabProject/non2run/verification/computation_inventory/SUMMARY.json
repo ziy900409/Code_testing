@@ -1,0 +1,122 @@
+{
+  "units": [
+    {
+      "unit": "filtering",
+      "checks": 4,
+      "mutants": 2,
+      "repo_gap_mutants": [],
+      "implementation": "PASS_SYNTHETIC_ONLY",
+      "method": "PROVISIONAL"
+    },
+    {
+      "unit": "mvc_preprocess",
+      "checks": 3,
+      "mutants": 5,
+      "repo_gap_mutants": [],
+      "implementation": "PASS_SYNTHETIC_ONLY",
+      "method": "PROVISIONAL"
+    },
+    {
+      "unit": "calibration",
+      "checks": 3,
+      "mutants": 3,
+      "repo_gap_mutants": [
+        "inverse_transpose"
+      ],
+      "implementation": "PASS_SYNTHETIC_ONLY",
+      "method": "PROVISIONAL"
+    },
+    {
+      "unit": "segment_frames",
+      "checks": 3,
+      "mutants": 2,
+      "repo_gap_mutants": [
+        "left_as_right"
+      ],
+      "implementation": "PASS_SYNTHETIC_ONLY",
+      "method": "PROVISIONAL"
+    },
+    {
+      "unit": "joint_rotation",
+      "checks": 2,
+      "mutants": 2,
+      "repo_gap_mutants": [],
+      "implementation": "PASS_SYNTHETIC_ONLY",
+      "method": "PROVISIONAL"
+    },
+    {
+      "unit": "kinematic_angles",
+      "checks": 2,
+      "mutants": 2,
+      "repo_gap_mutants": [],
+      "implementation": "PASS_SYNTHETIC_ONLY",
+      "method": "PROVISIONAL"
+    },
+    {
+      "unit": "normalization",
+      "checks": 2,
+      "mutants": 3,
+      "repo_gap_mutants": [],
+      "implementation": "PASS_SYNTHETIC_ONLY",
+      "method": "PROVISIONAL"
+    },
+    {
+      "unit": "peak_detection",
+      "checks": 2,
+      "mutants": 3,
+      "repo_gap_mutants": [],
+      "implementation": "PASS_SYNTHETIC_ONLY",
+      "method": "PROVISIONAL"
+    },
+    {
+      "unit": "peak_windows",
+      "checks": 2,
+      "mutants": 3,
+      "repo_gap_mutants": [],
+      "implementation": "PASS_SYNTHETIC_ONLY",
+      "method": "PROVISIONAL"
+    },
+    {
+      "unit": "spectral_metrics",
+      "checks": 2,
+      "mutants": 3,
+      "repo_gap_mutants": [
+        "erase_candidate_grid",
+        "slope_intercept"
+      ],
+      "implementation": "PASS_SYNTHETIC_ONLY",
+      "method": "PROVISIONAL"
+    },
+    {
+      "unit": "window_summary",
+      "checks": 3,
+      "mutants": 4,
+      "repo_gap_mutants": [],
+      "implementation": "PASS_SYNTHETIC_ONLY",
+      "method": "PROVISIONAL"
+    },
+    {
+      "unit": "ellipse_metrics",
+      "checks": 2,
+      "mutants": 3,
+      "repo_gap_mutants": [],
+      "implementation": "PASS_SYNTHETIC_ONLY",
+      "method": "PROVISIONAL"
+    }
+  ],
+  "repo": {
+    "run": 94,
+    "failures": [],
+    "errors": [],
+    "skipped": 1,
+    "measurements": {},
+    "exit_code": 0
+  },
+  "known_answer_checks": 30,
+  "mutants": 35,
+  "source_hashes_checked": true,
+  "specs_unchanged": true,
+  "real_imvc_computed": false,
+  "full_trial_reproduced": false,
+  "old_five_not_run_changed": false
+}

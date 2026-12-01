@@ -1,0 +1,14 @@
+{
+  "filtering": "66559053b51361a5c25e8f7c4d189cb5b633f7970fd1b64a3bac85220c5edfff",
+  "mvc_preprocess": "e89c8baace982c211d702067c4bcce3ffe7490fb49fb176ceaa54d3a4eeedf9d",
+  "calibration": "987fc1c09ed9d7d5b2536ca9713296ec9f4a0a129599ac25c8e3188504d5b651",
+  "segment_frames": "2954772f64ad0f330e532a4c06aaf3db0495f20885d5a03a6c6a6a387757dad3",
+  "joint_rotation": "e209ed76a2b3bae9f8d2bc7c759a42832f4e0eb5d19662a772110fea3cdc6ad8",
+  "kinematic_angles": "cdf2f4077a71fe9ec0294c8014547355069d52ecd253e43f8e34cb46a324b994",
+  "normalization": "ab9e09cf494df4707da8f88e6bb09bafb4221a3989b7d0088ae9c7e2fe735bc5",
+  "peak_detection": "783ca5371ad35b39518c20fb6d48d617ce18923bfb0df4434dd2c247b76f5feb",
+  "peak_windows": "7ebd6498e6b77a3a16df667d5ea7eece654ce73d37e0e79d5763c2022d418bf9",
+  "spectral_metrics": "ebfd07f513cacef23b38b129ceeea88bc0b9c559a032985a2c6669702daddaf2",
+  "window_summary": "3624d838c01b7f4d5e28e4c28eae94b40ec09ebddc2db7a5c50d2dd2adb9f875",
+  "ellipse_metrics": "9b20c96e93221674aeddc8d50ebfcb0b317eada8ca4899cd63ee23945d3f08db"
+}

@@ -1,0 +1,18 @@
+{
+  "assumptions": "All amplitudes, rates, landmarks, windows, thresholds and grouping keys below are synthetic assumptions, not study observations or formal defaults.",
+  "alternatives": {
+    "point_max": [
+      8.0
+    ],
+    "window_mean_max": 4.0,
+    "window_rms_max": 5.656854249492381,
+    "rectification_order_mean_difference": 0.601649359437954,
+    "overlap_rows": [
+      5,
+      9,
+      81
+    ]
+  },
+  "method_approval": "NONE",
+  "real_imvc_computed": false
+}

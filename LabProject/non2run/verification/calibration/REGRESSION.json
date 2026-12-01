@@ -1,0 +1,39 @@
+{
+  "run": 3,
+  "failures": [],
+  "errors": [],
+  "skipped": 0,
+  "measurements": {
+    "checks_catalog.Calibration.test_degenerate_and_missing": {
+      "rejected_degenerate_cases": 6
+    },
+    "checks_catalog.Calibration.test_known_transform": {
+      "basis": [
+        [
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          -1.0,
+          0.0
+        ]
+      ],
+      "local": [
+        1.0,
+        3.0,
+        -2.0
+      ]
+    },
+    "checks_catalog.Calibration.test_rigid_equivariance_and_virtual_rows": {
+      "max_reconstruction_error": 1.7763568394002505e-15
+    }
+  },
+  "exit_code": 0
+}

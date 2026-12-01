@@ -1,0 +1,22 @@
+{
+  "scope": "Disposable independent numerical reference; selected prospective known-answer checks, not all input contracts.",
+  "chronology": "SPEC frozen before production source; executable checks and reference discrimination materialized after source writing, before any production test execution. Same agent, no blind implementation claim.",
+  "reference_source_saved": false,
+  "baseline": {
+    "run": 2,
+    "failures": [],
+    "errors": [],
+    "exit_code": 0
+  },
+  "mutant": {
+    "run": 2,
+    "failures": [
+      "checks_catalog.Calibration.test_known_transform",
+      "checks_catalog.Calibration.test_rigid_equivariance_and_virtual_rows"
+    ],
+    "errors": [],
+    "exit_code": 1
+  },
+  "all_discriminated": true,
+  "precheck": "SPEC_PRECHECK.json; exact equality harness corrected to the already frozen SPEC tolerance, not tuned to production."
+}

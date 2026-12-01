@@ -1,0 +1,52 @@
+{
+  "run": 3,
+  "failures": [],
+  "errors": [],
+  "skipped": 0,
+  "measurements": {
+    "checks_catalog.WindowSummary.test_axis_population_std_and_groups": {
+      "mean": [
+        2.0,
+        6.0
+      ],
+      "std": [
+        1.0,
+        2.0
+      ],
+      "groups": [
+        [
+          3.0
+        ],
+        [
+          10.0
+        ]
+      ]
+    },
+    "checks_catalog.WindowSummary.test_blocks_events_and_negatives": {
+      "blocks": [
+        [
+          0.5
+        ],
+        [
+          2.5
+        ],
+        [
+          4.5
+        ]
+      ],
+      "event_mean": [
+        4.0
+      ],
+      "event_max": [
+        9.0
+      ],
+      "signed_negative_max": [
+        -2.0
+      ]
+    },
+    "checks_catalog.WindowSummary.test_missing_and_no_implicit_group": {
+      "rejections": 6
+    }
+  },
+  "exit_code": 0
+}

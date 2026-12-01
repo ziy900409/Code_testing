@@ -1,0 +1,16 @@
+{
+  "targets": [
+    "calibration:cluster_basis",
+    "calibration:transform_point",
+    "calibration:virtual_marker",
+    "calibration:zup_to_yup"
+  ],
+  "vars": "v1,v2,v3,basis,result",
+  "tracer_sha256": "ff95c16e607d63132711eafcffe4f0924819fafa5afd5eda6b224ee5b06ded50",
+  "exit_codes": {
+    "trace": 0,
+    "render": 0,
+    "impact": 0
+  },
+  "real_inputs": false
+}

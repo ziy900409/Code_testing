@@ -1,0 +1,192 @@
+{
+ "targets": [
+  "normalization:diagnostic_percent"
+ ],
+ "inputs": "C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\verification\\normalization\\inputs.py",
+ "cases": [
+  {
+   "name": "invented_reversed_denominators",
+   "steps": [
+    {
+     "func": "diagnostic_percent",
+     "file": "../../tools/normalization.py",
+     "line": 6,
+     "source": "def diagnostic_percent(data, denominators, channels, denominator_channels):",
+     "changes": {
+      "data": [
+       [
+        -2,
+        5
+       ],
+       [
+        8,
+        -20
+       ]
+      ],
+      "denominators": [
+       10,
+       4
+      ],
+      "channels": [
+       "a",
+       "b"
+      ],
+      "denominator_channels": [
+       "b",
+       "a"
+      ]
+     }
+    },
+    {
+     "func": "diagnostic_percent",
+     "file": "../../tools/normalization.py",
+     "line": 7,
+     "source": "data, denominators = finite_array(data, 2), finite_array(denominators, 1)",
+     "changes": {
+      "data": {
+       "type": "ndarray",
+       "shape": [
+        2,
+        2
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": -20.0,
+       "max": 8.0,
+       "values": [
+        [
+         -2.0,
+         5.0
+        ],
+        [
+         8.0,
+         -20.0
+        ]
+       ]
+      },
+      "denominators": {
+       "type": "ndarray",
+       "shape": [
+        2
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 4.0,
+       "max": 10.0,
+       "values": [
+        10.0,
+        4.0
+       ]
+      }
+     }
+    },
+    {
+     "func": "diagnostic_percent",
+     "file": "../../tools/normalization.py",
+     "line": 17,
+     "source": "aligned = np.array([denominators[denominator_channels.index(c)] for c in channels])",
+     "changes": {
+      "c": "a"
+     }
+    },
+    {
+     "func": "diagnostic_percent",
+     "file": "../../tools/normalization.py",
+     "line": 17,
+     "source": "aligned = np.array([denominators[denominator_channels.index(c)] for c in channels])",
+     "changes": {
+      "c": "b"
+     }
+    },
+    {
+     "func": "diagnostic_percent",
+     "file": "../../tools/normalization.py",
+     "line": 17,
+     "source": "aligned = np.array([denominators[denominator_channels.index(c)] for c in channels])",
+     "changes": {
+      "aligned": {
+       "type": "ndarray",
+       "shape": [
+        2
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 4.0,
+       "max": 10.0,
+       "values": [
+        4.0,
+        10.0
+       ]
+      }
+     }
+    },
+    {
+     "func": "diagnostic_percent",
+     "file": "../../tools/normalization.py",
+     "line": 18,
+     "source": "values = np.abs(data) / aligned * 100",
+     "changes": {
+      "values": {
+       "type": "ndarray",
+       "shape": [
+        2,
+        2
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 50.0,
+       "max": 200.0,
+       "values": [
+        [
+         50.0,
+         50.0
+        ],
+        [
+         200.0,
+         200.0
+        ]
+       ]
+      }
+     }
+    },
+    {
+     "func": "diagnostic_percent",
+     "file": "../../tools/normalization.py",
+     "line": 21,
+     "source": "return",
+     "changes": {
+      "<return>": {
+       "values": {
+        "type": "ndarray",
+        "shape": [
+         2,
+         2
+        ],
+        "dtype": "float64",
+        "nan": 0,
+        "min": 50.0,
+        "max": 200.0,
+        "values": [
+         [
+          50.0,
+          50.0
+         ],
+         [
+          200.0,
+          200.0
+         ]
+        ]
+       },
+       "channels": [
+        "a",
+        "b"
+       ],
+       "formal_usable": false,
+       "diagnostic_only": true
+      }
+     }
+    }
+   ]
+  }
+ ]
+}

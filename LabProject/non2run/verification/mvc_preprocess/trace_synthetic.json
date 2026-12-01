@@ -1,0 +1,547 @@
+{
+ "targets": [
+  "mvc_preprocess:rectify",
+  "mvc_preprocess:moving_stats",
+  "mvc_preprocess:trial_maximum",
+  "mvc_preprocess:across_trials"
+ ],
+ "inputs": "C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\verification\\mvc_preprocess\\inputs.py",
+ "cases": [
+  {
+   "name": "signed_tiny_signal",
+   "steps": [
+    {
+     "func": "rectify",
+     "file": "../../tools/mvc_preprocess.py",
+     "line": 6,
+     "source": "def rectify(data):",
+     "changes": {
+      "data": [
+       [
+        -3
+       ],
+       [
+        4
+       ],
+       [
+        0
+       ],
+       [
+        -12
+       ]
+      ]
+     }
+    },
+    {
+     "func": "rectify",
+     "file": "../../tools/mvc_preprocess.py",
+     "line": 7,
+     "source": "return",
+     "changes": {
+      "<return>": {
+       "type": "ndarray",
+       "shape": [
+        4,
+        1
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 0.0,
+       "max": 12.0,
+       "values": [
+        [
+         3.0
+        ],
+        [
+         4.0
+        ],
+        [
+         0.0
+        ],
+        [
+         12.0
+        ]
+       ]
+      }
+     }
+    },
+    {
+     "func": "moving_stats",
+     "file": "../../tools/mvc_preprocess.py",
+     "line": 10,
+     "source": "def moving_stats(data, fs, window_seconds, overlap):",
+     "changes": {
+      "data": {
+       "type": "ndarray",
+       "shape": [
+        4,
+        1
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 0.0,
+       "max": 12.0,
+       "values": [
+        [
+         3.0
+        ],
+        [
+         4.0
+        ],
+        [
+         0.0
+        ],
+        [
+         12.0
+        ]
+       ]
+      },
+      "fs": 10,
+      "window_seconds": 0.2,
+      "overlap": 0.5
+     }
+    },
+    {
+     "func": "moving_stats",
+     "file": "../../tools/mvc_preprocess.py",
+     "line": 12,
+     "source": "fs, window_seconds = positive(fs), positive(window_seconds)",
+     "changes": {
+      "fs": 10.0
+     }
+    },
+    {
+     "func": "moving_stats",
+     "file": "../../tools/mvc_preprocess.py",
+     "line": 15,
+     "source": "width = int(window_seconds * fs)",
+     "changes": {
+      "width": 2
+     }
+    },
+    {
+     "func": "moving_stats",
+     "file": "../../tools/mvc_preprocess.py",
+     "line": 16,
+     "source": "step = int(width * (1 - overlap))",
+     "changes": {
+      "step": 1
+     }
+    },
+    {
+     "func": "moving_stats",
+     "file": "../../tools/mvc_preprocess.py",
+     "line": 19,
+     "source": "starts = np.arange(0, len(data) - width + 1, step, dtype=int)",
+     "changes": {
+      "starts": {
+       "type": "ndarray",
+       "shape": [
+        3
+       ],
+       "dtype": "int32",
+       "nan": 0,
+       "min": 0.0,
+       "max": 2.0,
+       "values": [
+        0,
+        1,
+        2
+       ]
+      }
+     }
+    },
+    {
+     "func": "moving_stats",
+     "file": "../../tools/mvc_preprocess.py",
+     "line": 20,
+     "source": "windows = np.stack([data[i:i + width] for i in starts])",
+     "changes": {
+      "i": 0
+     }
+    },
+    {
+     "func": "moving_stats",
+     "file": "../../tools/mvc_preprocess.py",
+     "line": 20,
+     "source": "windows = np.stack([data[i:i + width] for i in starts])",
+     "changes": {
+      "i": 1
+     }
+    },
+    {
+     "func": "moving_stats",
+     "file": "../../tools/mvc_preprocess.py",
+     "line": 20,
+     "source": "windows = np.stack([data[i:i + width] for i in starts])",
+     "changes": {
+      "i": 2
+     }
+    },
+    {
+     "func": "moving_stats",
+     "file": "../../tools/mvc_preprocess.py",
+     "line": 20,
+     "source": "windows = np.stack([data[i:i + width] for i in starts])",
+     "changes": {
+      "windows": {
+       "type": "ndarray",
+       "shape": [
+        3,
+        2,
+        1
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 0.0,
+       "max": 12.0,
+       "values": [
+        [
+         [
+          3.0
+         ],
+         [
+          4.0
+         ]
+        ],
+        [
+         [
+          4.0
+         ],
+         [
+          0.0
+         ]
+        ],
+        [
+         [
+          0.0
+         ],
+         [
+          12.0
+         ]
+        ]
+       ]
+      }
+     }
+    },
+    {
+     "func": "moving_stats",
+     "file": "../../tools/mvc_preprocess.py",
+     "line": 21,
+     "source": "mean = np.mean(windows, axis=1)",
+     "changes": {
+      "mean": {
+       "type": "ndarray",
+       "shape": [
+        3,
+        1
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 2.0,
+       "max": 6.0,
+       "values": [
+        [
+         3.5
+        ],
+        [
+         2.0
+        ],
+        [
+         6.0
+        ]
+       ]
+      }
+     }
+    },
+    {
+     "func": "moving_stats",
+     "file": "../../tools/mvc_preprocess.py",
+     "line": 22,
+     "source": "rms = np.sqrt(np.mean(np.square(windows), axis=1))",
+     "changes": {
+      "rms": {
+       "type": "ndarray",
+       "shape": [
+        3,
+        1
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 2.8284271247461903,
+       "max": 8.48528137423857,
+       "values": [
+        [
+         3.5355339059327378
+        ],
+        [
+         2.8284271247461903
+        ],
+        [
+         8.48528137423857
+        ]
+       ]
+      }
+     }
+    },
+    {
+     "func": "moving_stats",
+     "file": "../../tools/mvc_preprocess.py",
+     "line": 25,
+     "source": "return",
+     "changes": {
+      "<return>": {
+       "mean": {
+        "type": "ndarray",
+        "shape": [
+         3,
+         1
+        ],
+        "dtype": "float64",
+        "nan": 0,
+        "min": 2.0,
+        "max": 6.0,
+        "values": [
+         [
+          3.5
+         ],
+         [
+          2.0
+         ],
+         [
+          6.0
+         ]
+        ]
+       },
+       "rms": {
+        "type": "ndarray",
+        "shape": [
+         3,
+         1
+        ],
+        "dtype": "float64",
+        "nan": 0,
+        "min": 2.8284271247461903,
+        "max": 8.48528137423857,
+        "values": [
+         [
+          3.5355339059327378
+         ],
+         [
+          2.8284271247461903
+         ],
+         [
+          8.48528137423857
+         ]
+        ]
+       },
+       "starts": {
+        "type": "ndarray",
+        "shape": [
+         3
+        ],
+        "dtype": "int32",
+        "nan": 0,
+        "min": 0.0,
+        "max": 2.0,
+        "values": [
+         0,
+         1,
+         2
+        ]
+       },
+       "width": 2,
+       "step": 1,
+       "discarded": 0
+      }
+     }
+    },
+    {
+     "func": "rectify",
+     "file": "../../tools/mvc_preprocess.py",
+     "line": 6,
+     "source": "def rectify(data):",
+     "changes": {
+      "data": [
+       [
+        -3
+       ],
+       [
+        4
+       ]
+      ]
+     }
+    },
+    {
+     "func": "rectify",
+     "file": "../../tools/mvc_preprocess.py",
+     "line": 7,
+     "source": "return",
+     "changes": {
+      "<return>": {
+       "type": "ndarray",
+       "shape": [
+        2,
+        1
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 3.0,
+       "max": 4.0,
+       "values": [
+        [
+         3.0
+        ],
+        [
+         4.0
+        ]
+       ]
+      }
+     }
+    },
+    {
+     "func": "trial_maximum",
+     "file": "../../tools/mvc_preprocess.py",
+     "line": 29,
+     "source": "def trial_maximum(data):",
+     "changes": {
+      "data": {
+       "type": "ndarray",
+       "shape": [
+        2,
+        1
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 3.0,
+       "max": 4.0,
+       "values": [
+        [
+         3.0
+        ],
+        [
+         4.0
+        ]
+       ]
+      }
+     }
+    },
+    {
+     "func": "trial_maximum",
+     "file": "../../tools/mvc_preprocess.py",
+     "line": 30,
+     "source": "return",
+     "changes": {
+      "<return>": {
+       "type": "ndarray",
+       "shape": [
+        1
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 4.0,
+       "max": 4.0,
+       "values": [
+        4.0
+       ]
+      }
+     }
+    },
+    {
+     "func": "trial_maximum",
+     "file": "../../tools/mvc_preprocess.py",
+     "line": 29,
+     "source": "def trial_maximum(data):",
+     "changes": {
+      "data": [
+       [
+        0
+       ],
+       [
+        12
+       ]
+      ]
+     }
+    },
+    {
+     "func": "trial_maximum",
+     "file": "../../tools/mvc_preprocess.py",
+     "line": 30,
+     "source": "return",
+     "changes": {
+      "<return>": {
+       "type": "ndarray",
+       "shape": [
+        1
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 12.0,
+       "max": 12.0,
+       "values": [
+        12.0
+       ]
+      }
+     }
+    },
+    {
+     "func": "across_trials",
+     "file": "../../tools/mvc_preprocess.py",
+     "line": 33,
+     "source": "def across_trials(maxima):",
+     "changes": {
+      "maxima": [
+       {
+        "type": "ndarray",
+        "shape": [
+         1
+        ],
+        "dtype": "float64",
+        "nan": 0,
+        "min": 4.0,
+        "max": 4.0,
+        "values": [
+         4.0
+        ]
+       },
+       {
+        "type": "ndarray",
+        "shape": [
+         1
+        ],
+        "dtype": "float64",
+        "nan": 0,
+        "min": 12.0,
+        "max": 12.0,
+        "values": [
+         12.0
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "func": "across_trials",
+     "file": "../../tools/mvc_preprocess.py",
+     "line": 34,
+     "source": "return",
+     "changes": {
+      "<return>": {
+       "type": "ndarray",
+       "shape": [
+        1
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 12.0,
+       "max": 12.0,
+       "values": [
+        12.0
+       ]
+      }
+     }
+    }
+   ]
+  }
+ ]
+}

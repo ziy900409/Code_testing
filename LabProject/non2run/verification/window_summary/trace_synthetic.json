@@ -1,0 +1,688 @@
+{
+ "targets": [
+  "window_summary:describe",
+  "window_summary:block_means",
+  "window_summary:event_summary",
+  "window_summary:group_means"
+ ],
+ "inputs": "C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\verification\\window_summary\\inputs.py",
+ "cases": [
+  {
+   "name": "invented_blocks_and_groups",
+   "steps": [
+    {
+     "func": "describe",
+     "file": "../../tools/window_summary.py",
+     "line": 6,
+     "source": "def describe(data):",
+     "changes": {
+      "data": [
+       [
+        1,
+        4
+       ],
+       [
+        3,
+        8
+       ]
+      ]
+     }
+    },
+    {
+     "func": "describe",
+     "file": "../../tools/window_summary.py",
+     "line": 7,
+     "source": "data = finite_array(data, 2)",
+     "changes": {
+      "data": {
+       "type": "ndarray",
+       "shape": [
+        2,
+        2
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 1.0,
+       "max": 8.0,
+       "values": [
+        [
+         1.0,
+         4.0
+        ],
+        [
+         3.0,
+         8.0
+        ]
+       ]
+      }
+     }
+    },
+    {
+     "func": "describe",
+     "file": "../../tools/window_summary.py",
+     "line": 8,
+     "source": "return",
+     "changes": {
+      "<return>": {
+       "mean": {
+        "type": "ndarray",
+        "shape": [
+         2
+        ],
+        "dtype": "float64",
+        "nan": 0,
+        "min": 2.0,
+        "max": 6.0,
+        "values": [
+         2.0,
+         6.0
+        ]
+       },
+       "min": {
+        "type": "ndarray",
+        "shape": [
+         2
+        ],
+        "dtype": "float64",
+        "nan": 0,
+        "min": 1.0,
+        "max": 4.0,
+        "values": [
+         1.0,
+         4.0
+        ]
+       },
+       "max": {
+        "type": "ndarray",
+        "shape": [
+         2
+        ],
+        "dtype": "float64",
+        "nan": 0,
+        "min": 3.0,
+        "max": 8.0,
+        "values": [
+         3.0,
+         8.0
+        ]
+       },
+       "std": {
+        "type": "ndarray",
+        "shape": [
+         2
+        ],
+        "dtype": "float64",
+        "nan": 0,
+        "min": 1.0,
+        "max": 2.0,
+        "values": [
+         1.0,
+         2.0
+        ]
+       }
+      }
+     }
+    },
+    {
+     "func": "block_means",
+     "file": "../../tools/window_summary.py",
+     "line": 12,
+     "source": "def block_means(data, fs, seconds, tail):",
+     "changes": {
+      "data": {
+       "type": "ndarray",
+       "shape": [
+        7,
+        1
+       ],
+       "dtype": "int32",
+       "nan": 0,
+       "min": 0.0,
+       "max": 6.0,
+       "values": [
+        [
+         0
+        ],
+        [
+         1
+        ],
+        [
+         2
+        ],
+        [
+         3
+        ],
+        [
+         4
+        ],
+        [
+         5
+        ],
+        [
+         6
+        ]
+       ]
+      },
+      "fs": 4,
+      "seconds": 0.5,
+      "tail": "discard"
+     }
+    },
+    {
+     "func": "block_means",
+     "file": "../../tools/window_summary.py",
+     "line": 13,
+     "source": "data, fs, seconds = finite_array(data, 2), positive(fs), positive(seconds)",
+     "changes": {
+      "data": {
+       "type": "ndarray",
+       "shape": [
+        7,
+        1
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 0.0,
+       "max": 6.0,
+       "values": [
+        [
+         0.0
+        ],
+        [
+         1.0
+        ],
+        [
+         2.0
+        ],
+        [
+         3.0
+        ],
+        [
+         4.0
+        ],
+        [
+         5.0
+        ],
+        [
+         6.0
+        ]
+       ]
+      },
+      "fs": 4.0
+     }
+    },
+    {
+     "func": "block_means",
+     "file": "../../tools/window_summary.py",
+     "line": 14,
+     "source": "width = int(fs * seconds)",
+     "changes": {
+      "width": 2
+     }
+    },
+    {
+     "func": "block_means",
+     "file": "../../tools/window_summary.py",
+     "line": 17,
+     "source": "discarded = len(data) % width",
+     "changes": {
+      "discarded": 1
+     }
+    },
+    {
+     "func": "block_means",
+     "file": "../../tools/window_summary.py",
+     "line": 20,
+     "source": "starts = np.arange(0, len(data) - width + 1, width, dtype=int)",
+     "changes": {
+      "starts": {
+       "type": "ndarray",
+       "shape": [
+        3
+       ],
+       "dtype": "int32",
+       "nan": 0,
+       "min": 0.0,
+       "max": 4.0,
+       "values": [
+        0,
+        2,
+        4
+       ]
+      }
+     }
+    },
+    {
+     "func": "block_means",
+     "file": "../../tools/window_summary.py",
+     "line": 21,
+     "source": "values = np.stack([np.mean(data[i:i + width], axis=0) for i in starts])",
+     "changes": {
+      "i": 0
+     }
+    },
+    {
+     "func": "block_means",
+     "file": "../../tools/window_summary.py",
+     "line": 21,
+     "source": "values = np.stack([np.mean(data[i:i + width], axis=0) for i in starts])",
+     "changes": {
+      "i": 2
+     }
+    },
+    {
+     "func": "block_means",
+     "file": "../../tools/window_summary.py",
+     "line": 21,
+     "source": "values = np.stack([np.mean(data[i:i + width], axis=0) for i in starts])",
+     "changes": {
+      "i": 4
+     }
+    },
+    {
+     "func": "block_means",
+     "file": "../../tools/window_summary.py",
+     "line": 21,
+     "source": "values = np.stack([np.mean(data[i:i + width], axis=0) for i in starts])",
+     "changes": {
+      "values": {
+       "type": "ndarray",
+       "shape": [
+        3,
+        1
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 0.5,
+       "max": 4.5,
+       "values": [
+        [
+         0.5
+        ],
+        [
+         2.5
+        ],
+        [
+         4.5
+        ]
+       ]
+      }
+     }
+    },
+    {
+     "func": "block_means",
+     "file": "../../tools/window_summary.py",
+     "line": 22,
+     "source": "return",
+     "changes": {
+      "<return>": {
+       "values": {
+        "type": "ndarray",
+        "shape": [
+         3,
+         1
+        ],
+        "dtype": "float64",
+        "nan": 0,
+        "min": 0.5,
+        "max": 4.5,
+        "values": [
+         [
+          0.5
+         ],
+         [
+          2.5
+         ],
+         [
+          4.5
+         ]
+        ]
+       },
+       "starts": {
+        "type": "ndarray",
+        "shape": [
+         3
+        ],
+        "dtype": "int32",
+        "nan": 0,
+        "min": 0.0,
+        "max": 4.0,
+        "values": [
+         0,
+         2,
+         4
+        ]
+       },
+       "discarded": 1,
+       "width": 2
+      }
+     }
+    },
+    {
+     "func": "event_summary",
+     "file": "../../tools/window_summary.py",
+     "line": 25,
+     "source": "def event_summary(means, maxima):",
+     "changes": {
+      "means": [
+       [
+        2
+       ],
+       [
+        6
+       ]
+      ],
+      "maxima": [
+       [
+        5
+       ],
+       [
+        9
+       ]
+      ]
+     }
+    },
+    {
+     "func": "event_summary",
+     "file": "../../tools/window_summary.py",
+     "line": 26,
+     "source": "means, maxima = finite_array(means, 2), finite_array(maxima, 2)",
+     "changes": {
+      "means": {
+       "type": "ndarray",
+       "shape": [
+        2,
+        1
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 2.0,
+       "max": 6.0,
+       "values": [
+        [
+         2.0
+        ],
+        [
+         6.0
+        ]
+       ]
+      },
+      "maxima": {
+       "type": "ndarray",
+       "shape": [
+        2,
+        1
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 5.0,
+       "max": 9.0,
+       "values": [
+        [
+         5.0
+        ],
+        [
+         9.0
+        ]
+       ]
+      }
+     }
+    },
+    {
+     "func": "event_summary",
+     "file": "../../tools/window_summary.py",
+     "line": 29,
+     "source": "return",
+     "changes": {
+      "<return>": {
+       "mean": {
+        "type": "ndarray",
+        "shape": [
+         1
+        ],
+        "dtype": "float64",
+        "nan": 0,
+        "min": 4.0,
+        "max": 4.0,
+        "values": [
+         4.0
+        ]
+       },
+       "max": {
+        "type": "ndarray",
+        "shape": [
+         1
+        ],
+        "dtype": "float64",
+        "nan": 0,
+        "min": 9.0,
+        "max": 9.0,
+        "values": [
+         9.0
+        ]
+       }
+      }
+     }
+    },
+    {
+     "func": "group_means",
+     "file": "../../tools/window_summary.py",
+     "line": 32,
+     "source": "def group_means(values, keys):",
+     "changes": {
+      "values": [
+       [
+        2
+       ],
+       [
+        4
+       ],
+       [
+        10
+       ]
+      ],
+      "keys": [
+       "g",
+       "g",
+       "h"
+      ]
+     }
+    },
+    {
+     "func": "group_means",
+     "file": "../../tools/window_summary.py",
+     "line": 33,
+     "source": "values, keys = finite_array(values, 2), list(keys)",
+     "changes": {
+      "values": {
+       "type": "ndarray",
+       "shape": [
+        3,
+        1
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 2.0,
+       "max": 10.0,
+       "values": [
+        [
+         2.0
+        ],
+        [
+         4.0
+        ],
+        [
+         10.0
+        ]
+       ]
+      }
+     }
+    },
+    {
+     "func": "group_means",
+     "file": "../../tools/window_summary.py",
+     "line": 36,
+     "source": "groups = list(dict.fromkeys(keys))",
+     "changes": {
+      "groups": [
+       "g",
+       "h"
+      ]
+     }
+    },
+    {
+     "func": "group_means",
+     "file": "../../tools/window_summary.py",
+     "line": 37,
+     "source": "result = np.stack([np.mean(values[[k == g for k in keys]], axis=0) for g in groups])",
+     "changes": {
+      "g": "g",
+      "k": "g"
+     }
+    },
+    {
+     "func": "group_means",
+     "file": "../../tools/window_summary.py",
+     "line": 37,
+     "source": "result = np.stack([np.mean(values[[k == g for k in keys]], axis=0) for g in groups])",
+     "changes": {
+      "k": "h"
+     }
+    },
+    {
+     "func": "group_means",
+     "file": "../../tools/window_summary.py",
+     "line": 37,
+     "source": "result = np.stack([np.mean(values[[k == g for k in keys]], axis=0) for g in groups])",
+     "changes": {
+      "g": "h",
+      "k": "g"
+     }
+    },
+    {
+     "func": "group_means",
+     "file": "../../tools/window_summary.py",
+     "line": 37,
+     "source": "result = np.stack([np.mean(values[[k == g for k in keys]], axis=0) for g in groups])",
+     "changes": {
+      "k": "h"
+     }
+    },
+    {
+     "func": "group_means",
+     "file": "../../tools/window_summary.py",
+     "line": 37,
+     "source": "result = np.stack([np.mean(values[[k == g for k in keys]], axis=0) for g in groups])",
+     "changes": {
+      "result": {
+       "type": "ndarray",
+       "shape": [
+        2,
+        1
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 3.0,
+       "max": 10.0,
+       "values": [
+        [
+         3.0
+        ],
+        [
+         10.0
+        ]
+       ]
+      }
+     }
+    },
+    {
+     "func": "group_means",
+     "file": "../../tools/window_summary.py",
+     "line": 38,
+     "source": "counts = np.array([keys.count(g) for g in groups])",
+     "changes": {
+      "g": "g"
+     }
+    },
+    {
+     "func": "group_means",
+     "file": "../../tools/window_summary.py",
+     "line": 38,
+     "source": "counts = np.array([keys.count(g) for g in groups])",
+     "changes": {
+      "g": "h"
+     }
+    },
+    {
+     "func": "group_means",
+     "file": "../../tools/window_summary.py",
+     "line": 38,
+     "source": "counts = np.array([keys.count(g) for g in groups])",
+     "changes": {
+      "counts": {
+       "type": "ndarray",
+       "shape": [
+        2
+       ],
+       "dtype": "int32",
+       "nan": 0,
+       "min": 1.0,
+       "max": 2.0,
+       "values": [
+        2,
+        1
+       ]
+      }
+     }
+    },
+    {
+     "func": "group_means",
+     "file": "../../tools/window_summary.py",
+     "line": 39,
+     "source": "return",
+     "changes": {
+      "<return>": {
+       "keys": [
+        "g",
+        "h"
+       ],
+       "values": {
+        "type": "ndarray",
+        "shape": [
+         2,
+         1
+        ],
+        "dtype": "float64",
+        "nan": 0,
+        "min": 3.0,
+        "max": 10.0,
+        "values": [
+         [
+          3.0
+         ],
+         [
+          10.0
+         ]
+        ]
+       },
+       "counts": {
+        "type": "ndarray",
+        "shape": [
+         2
+        ],
+        "dtype": "int32",
+        "nan": 0,
+        "min": 1.0,
+        "max": 2.0,
+        "values": [
+         2,
+         1
+        ]
+       }
+      }
+     }
+    }
+   ]
+  }
+ ]
+}

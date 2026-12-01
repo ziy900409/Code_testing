@@ -1,0 +1,18 @@
+{
+  "assumptions": "All amplitudes, rates, landmarks, windows, thresholds and grouping keys below are synthetic assumptions, not study observations or formal defaults.",
+  "alternatives": {
+    "local": [
+      1.0,
+      3.0,
+      -2.0
+    ],
+    "omitted_origin": [
+      4.0,
+      8.0,
+      -6.0
+    ],
+    "reference_local_change_global_norm": 1.0
+  },
+  "method_approval": "NONE",
+  "real_imvc_computed": false
+}

@@ -1,0 +1,18 @@
+{
+  "baseline": "adc7dcae0318eecbeca934d5cb1c5f8c1029ea51",
+  "utf8_strict": true,
+  "changes_only_authorized_non2run": true,
+  "sources_and_specs_hashes": true,
+  "old_git_objects_preserved": true,
+  "old_evidence_raw_seals_checked": 5,
+  "old_study_archive_state_identical": true,
+  "archive_file_count": 741,
+  "archive_final_seals_checked": 7,
+  "privacy": "Selected source identifiers/channel labels/file names and saved numeric tokens absent; synthetic-only source review. Not universal disclosure proof.",
+  "new_study_outputs": 0,
+  "real_imvc_computed": false,
+  "old_five_not_run_preserved": true,
+  "encoding": "New files LF UTF-8; old files left under original Git filters. Index/HEAD bytes must separately match EVIDENCE_HASHES.",
+  "limitations": "Existing external-document source drift remains unresolved; archive integrity is not full original-source or method approval.",
+  "method_approval": "NONE"
+}

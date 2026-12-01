@@ -1,0 +1,74 @@
+{
+  "candidate": "2ec841e6373529f807b6a1c1b56a57ead5189eef",
+  "scope": "Static task-driver Name Store/Load only; does not prove arbitrary dynamic/global introspection absent.",
+  "records": [
+    {
+      "path": "LabProject/non2run/non3run_LargeFlick.py",
+      "symbol": "distance",
+      "stores": [
+        285,
+        767
+      ],
+      "loads": []
+    },
+    {
+      "path": "LabProject/non2run/non3run_LargeFlick.py",
+      "symbol": "r",
+      "stores": [
+        292,
+        774
+      ],
+      "loads": []
+    },
+    {
+      "path": "LabProject/non2run/non2run_LargeFlick_main.py",
+      "symbol": "distance",
+      "stores": [
+        304
+      ],
+      "loads": []
+    },
+    {
+      "path": "LabProject/non2run/non2run_LargeFlick_main.py",
+      "symbol": "r",
+      "stores": [
+        310
+      ],
+      "loads": []
+    },
+    {
+      "path": "LabProject/non2run/non2run_SmallFlick_main.py",
+      "symbol": "distance",
+      "stores": [
+        271
+      ],
+      "loads": []
+    },
+    {
+      "path": "LabProject/non2run/non2run_SmallFlick_main.py",
+      "symbol": "r",
+      "stores": [
+        277
+      ],
+      "loads": []
+    },
+    {
+      "path": "LabProject/non2run/non2run_Spider_main.py",
+      "symbol": "distance",
+      "stores": [
+        264,
+        717
+      ],
+      "loads": []
+    },
+    {
+      "path": "LabProject/non2run/non2run_Spider_main.py",
+      "symbol": "r",
+      "stores": [
+        271,
+        724
+      ],
+      "loads": []
+    }
+  ]
+}

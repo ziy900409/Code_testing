@@ -1,0 +1,20 @@
+{
+  "assumptions": "All amplitudes, rates, landmarks, windows, thresholds and grouping keys below are synthetic assumptions, not study observations or formal defaults.",
+  "alternatives": {
+    "height_one": [
+      1,
+      3,
+      6
+    ],
+    "height_three": [
+      1,
+      6
+    ],
+    "negative": [
+      8
+    ],
+    "historical_adaptive_equivalence_claimed": false
+  },
+  "method_approval": "NONE",
+  "real_imvc_computed": false
+}

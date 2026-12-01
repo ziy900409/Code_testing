@@ -1,0 +1,11 @@
+{
+  "assumptions": "All amplitudes, rates, landmarks, windows, thresholds and grouping keys below are synthetic assumptions, not study observations or formal defaults.",
+  "alternatives": {
+    "historical_determinant": 0.0,
+    "historical_orthogonality_error": 1.4142135623730951,
+    "proposal_determinant": 1.0,
+    "proposal_method_approved": false
+  },
+  "method_approval": "NONE",
+  "real_imvc_computed": false
+}

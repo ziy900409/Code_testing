@@ -19,6 +19,8 @@
 | 階段 F：空白時間與 native 零值來源 | 儲存／reader 層已核對；官方重新匯出未取得，成因未決 | `verification/native_origin`；現行真實報告 `6.Reproducibility/native_origin_20261130_02/REPORT.md` 及 `SUPPLEMENT.md` |
 | 階段 G：官方啟動診斷與採集來源鏈 | 本次可啟動；已核對入口格式限制；重新匯出未取得 | `verification/official_reexport`；真實報告 `6.Reproducibility/official_reexport_20261201_01/REPORT.md` |
 | 階段 H：MVC 參考表驗證 | 實作驗收與獨立檔案診斷完成；方法暫定 | `verification/mvc_reference/VERIFY.md`；真實報告 `6.Reproducibility/mvc_reference_20261201_04/REPORT.md`；嚴格拒絕保持 |
+| 階段 I：MVC 讀取／通道來源鏈 | 實作與檔案候選驗收；正式對應仍未決 | `verification/mvc_reference_loading/VERIFY.md`；不提升公式/cache 或 mapping |
+| 階段 J：獨立科學計算單元 | 十二單元通過合成驗收；方法暫定 | `COMPUTATION_INVENTORY.md`、各 SPEC／VERIFY、`verification/computation_inventory/SUMMARY.json`；沒有真實 iMVC 或完整單試次重現 |
 
 ## 驗證紀錄
 
@@ -144,3 +146,24 @@ KB 本輪 fetch 後 origin/main 仍為 a5cb69a；MVC 概念未建立／judge 未
 不接入真實 iMVC、不跑歷史主程式、完整十二人或統計；同步、正式窗、EMG 重取樣與目標頻率保持。驗收通過後只 commit，不 push。
 
 下一步先讀新 SPEC／VERIFY 及研究階段 REPORT／claims／source_chains／independent_verification／FINAL_HASHES。取得可認證的實際產出版本與同試次處理來源、通道到電極紀錄及 MVC 計算／公式重算依據，再由研究者判斷方法。
+
+## 最新交接：獨立科學計算單元
+
+續接 HEAD adc7dca，首次工作樹乾淨；未 reset／切歷史分支，沒有 CodeGraph 索引，未建立索引。
+先核對既有工具／證據／固定候選／鎖定環境與研究封存，再建立 COMPUTATION_INVENTORY 及十二份 SPEC；實作清單按依賴排序，各單元不超過四個相關函式（共同輸入 gates 另列）。
+十二單元：filtering、mvc_preprocess、calibration、segment_frames、joint_rotation、kinematic_angles、normalization、peak_detection、peak_windows、spectral_metrics、window_summary、ellipse_metrics。
+目前 repo 94 項、通過 93、既有權限跳過 1；獨立 checks 共 30 項，正式 mutation 35 類均有 assertion 揭露且無新 errors。執行數字由 SUMMARY／CHECKS／REGRESSION 產生。
+部分 mutation 僅 checks 揭露，repo 欄為零的缺口保留於各 VERIFY；暫存 M0、兩欄 assertion／errors／exit 分開，errors／crash 不算 kill。
+所有合成 trace／impact 均已執行；SPEC hash 不變。參考數值子集與其 mutation 另存 SPEC_CHECKS；executable checks／參考鑑別是在寫入實作後、首次正式執行前完成，同一 agent，不宣稱獨立 agent 盲實作。
+SPEC_PRECHECK 保留浮點完全相等比原 SPEC 過嚴的參考 assertion；按既定容差修正 harness。CHECKS_PRECHECK 保留初版 cutoff 上移越過 Nyquist／窗加長越過支撐造成的 errors，未當 kill；最終採保持有效域的數值錯誤注入。
+白名單 AST 純函式核對確認 candidate arm 退化、四點角忽略第四點、proximal-only offset 返回零及 Euler 輸出軸順序；moving 窗與座標往返亦有已知答案。這些是候選行為核對，不是正式修正方法核可。
+方法全部暫定：上臂 cross_product_proposal、Euler 慣例、固定 height 選峰、秒窗、頻譜幅度／功率及 grid、橢圓 ratio／係數與群組權重均沒有研究預設。候選 adaptive15 selector／外層 pipeline 只做靜態來源盤點。
+MVC 原路徑查明為原 fs 帶通→notch→abs→低通→歷史 Fourier resample→每試次單點 max→跨試次 max；RMS／moving 是別的分支。沒有重算真實 iMVC，沒有提升公式/cache 或通道 mapping 為正式 reference。
+校正是叢集局部座標／虛擬肘與靜態旋轉 offset；沒有來源授權做 EMG 基線扣除或猜感測器係數。第六列參考姿勢不能自行升格正式值。
+本輪只讀既有研究封存，沒有建立真實輸出或研究目錄操作紀錄；所有成功／INCOMPLETE 與舊 evidence 保持。start-1、analog index/fs、t_EMG=t_C3D-T、不重扣 first_frame、正式窗、EMG 重取樣與目標頻率均不變。
+KB 已 fetch 並讀 origin/main a5cb69a；現有相關概念 judge=null，其他需求未建立，留 verification/kb-drafts，不擴寫限定其他專案的 KB queue。
+
+下一步先讀 COMPUTATION_INVENTORY、十二份 SPEC／VERIFY 及 computation_inventory/SUMMARY／GUARDS。封存後不要重跑產生器覆寫 baseline；一般 checks 與 guards --verify 是唯讀，變更計算依 incremental mode 建立新證據。
+真實逐通道 fs/cutoff 與訊號處理核對尚未執行：需同次來源／native fs、正式參數適用性及對應小範圍計算範圍；本輪合成值不是實際通道 fs。
+完整單試次尚缺實際產出版本／模組解析、原 MVC 與校正姿勢來源、貼點／通道 mapping、正式 reference／公式策略、峰與頻譜方法／正式窗、完整時鐘與 missing 策略、延遲／漂移評估及重取樣決策。取得方法及來源後，須建立新驅動逐中間量驗收。
+每套完整單試次驗收後才能擴至十二人與統計；本輪沒有這些執行。官方 Delsys 來源事實接受，舊五項 NOT_RUN 原狀保留，受控重新匯出不阻擋獨立單元。

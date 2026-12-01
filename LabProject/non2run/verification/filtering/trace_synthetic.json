@@ -1,0 +1,268 @@
+{
+ "targets": [
+  "filtering:butter_sos",
+  "filtering:zero_phase"
+ ],
+ "inputs": "C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\verification\\filtering\\inputs.py",
+ "cases": [
+  {
+   "name": "short_constant_explicit_padding",
+   "steps": [
+    {
+     "func": "butter_sos",
+     "file": "../../tools/filtering.py",
+     "line": 7,
+     "source": "def butter_sos(fs, order, cutoff, btype):",
+     "changes": {
+      "fs": 100,
+      "order": 2,
+      "cutoff": 10,
+      "btype": "lowpass"
+     }
+    },
+    {
+     "func": "butter_sos",
+     "file": "../../tools/filtering.py",
+     "line": 8,
+     "source": "fs = positive(fs)",
+     "changes": {
+      "fs": 100.0
+     }
+    },
+    {
+     "func": "butter_sos",
+     "file": "../../tools/filtering.py",
+     "line": 12,
+     "source": "cutoff = np.atleast_1d(np.asarray(cutoff, dtype=float))",
+     "changes": {
+      "cutoff": {
+       "type": "ndarray",
+       "shape": [
+        1
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 10.0,
+       "max": 10.0,
+       "values": [
+        10.0
+       ]
+      }
+     }
+    },
+    {
+     "func": "butter_sos",
+     "file": "../../tools/filtering.py",
+     "line": 13,
+     "source": "count = 2 if btype in {'bandpass', 'bandstop'} else 1",
+     "changes": {
+      "count": 1
+     }
+    },
+    {
+     "func": "butter_sos",
+     "file": "../../tools/filtering.py",
+     "line": 18,
+     "source": "sos = signal.butter(order, cutoff if count == 2 else cutoff[0], btype=btype, fs=fs, output='sos')",
+     "changes": {
+      "sos": {
+       "type": "ndarray",
+       "shape": [
+        1,
+        6
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": -1.1429805025399011,
+       "max": 1.0,
+       "values": [
+        [
+         0.0674552738890719,
+         0.1349105477781438,
+         0.0674552738890719,
+         1.0,
+         -1.1429805025399011,
+         0.41280159809618877
+        ]
+       ]
+      }
+     }
+    },
+    {
+     "func": "butter_sos",
+     "file": "../../tools/filtering.py",
+     "line": 19,
+     "source": "return",
+     "changes": {
+      "<return>": {
+       "type": "ndarray",
+       "shape": [
+        1,
+        6
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": -1.1429805025399011,
+       "max": 1.0,
+       "values": [
+        [
+         0.0674552738890719,
+         0.1349105477781438,
+         0.0674552738890719,
+         1.0,
+         -1.1429805025399011,
+         0.41280159809618877
+        ]
+       ]
+      }
+     }
+    },
+    {
+     "func": "zero_phase",
+     "file": "../../tools/filtering.py",
+     "line": 22,
+     "source": "def zero_phase(data, sos, padtype, padlen):",
+     "changes": {
+      "data": {
+       "type": "ndarray",
+       "shape": [
+        12
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 1.0,
+       "max": 1.0,
+       "values": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+       ]
+      },
+      "sos": {
+       "type": "ndarray",
+       "shape": [
+        1,
+        6
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": -1.1429805025399011,
+       "max": 1.0,
+       "values": [
+        [
+         0.0674552738890719,
+         0.1349105477781438,
+         0.0674552738890719,
+         1.0,
+         -1.1429805025399011,
+         0.41280159809618877
+        ]
+       ]
+      },
+      "padtype": "odd",
+      "padlen": 9
+     }
+    },
+    {
+     "func": "zero_phase",
+     "file": "../../tools/filtering.py",
+     "line": 30,
+     "source": "if np.any(sos[:, 3] != 1) or np.any(np.abs(np.concatenate([np.roots(row[3:]) for row in sos])) >= 1):",
+     "changes": {
+      "row": {
+       "type": "ndarray",
+       "shape": [
+        6
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": -1.1429805025399011,
+       "max": 1.0,
+       "values": [
+        0.0674552738890719,
+        0.1349105477781438,
+        0.0674552738890719,
+        1.0,
+        -1.1429805025399011,
+        0.41280159809618877
+       ]
+      }
+     }
+    },
+    {
+     "func": "zero_phase",
+     "file": "../../tools/filtering.py",
+     "line": 32,
+     "source": "output = signal.sosfiltfilt(sos, data, axis=0, padtype=padtype, padlen=padlen)",
+     "changes": {
+      "output": {
+       "type": "ndarray",
+       "shape": [
+        12
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 0.9999999999999998,
+       "max": 0.9999999999999999,
+       "values": [
+        0.9999999999999998,
+        0.9999999999999999,
+        0.9999999999999999,
+        0.9999999999999998,
+        0.9999999999999998,
+        0.9999999999999999,
+        0.9999999999999999,
+        0.9999999999999998,
+        0.9999999999999998,
+        0.9999999999999999,
+        0.9999999999999999,
+        0.9999999999999998
+       ]
+      }
+     }
+    },
+    {
+     "func": "zero_phase",
+     "file": "../../tools/filtering.py",
+     "line": 35,
+     "source": "return",
+     "changes": {
+      "<return>": {
+       "type": "ndarray",
+       "shape": [
+        12
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 0.9999999999999998,
+       "max": 0.9999999999999999,
+       "values": [
+        0.9999999999999998,
+        0.9999999999999999,
+        0.9999999999999999,
+        0.9999999999999998,
+        0.9999999999999998,
+        0.9999999999999999,
+        0.9999999999999999,
+        0.9999999999999998,
+        0.9999999999999998,
+        0.9999999999999999,
+        0.9999999999999999,
+        0.9999999999999998
+       ]
+      }
+     }
+    }
+   ]
+  }
+ ]
+}

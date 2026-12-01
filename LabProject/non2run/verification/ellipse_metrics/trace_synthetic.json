@@ -1,0 +1,231 @@
+{
+ "targets": [
+  "ellipse_metrics:ellipse_metrics"
+ ],
+ "inputs": "C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\verification\\ellipse_metrics\\inputs.py",
+ "cases": [
+  {
+   "name": "invented_axis_ellipse",
+   "steps": [
+    {
+     "func": "ellipse_metrics",
+     "file": "../../tools/ellipse_metrics.py",
+     "line": 6,
+     "source": "def ellipse_metrics(points, area_factor, radius_factor, ratio_mode):",
+     "changes": {
+      "points": [
+       [
+        2,
+        0
+       ],
+       [
+        -2,
+        0
+       ],
+       [
+        0,
+        1
+       ],
+       [
+        0,
+        -1
+       ]
+      ],
+      "area_factor": 5.99,
+      "radius_factor": 2.45,
+      "ratio_mode": "axes"
+     }
+    },
+    {
+     "func": "ellipse_metrics",
+     "file": "../../tools/ellipse_metrics.py",
+     "line": 7,
+     "source": "points = finite_array(points, 2, last=2)",
+     "changes": {
+      "points": {
+       "type": "ndarray",
+       "shape": [
+        4,
+        2
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": -2.0,
+       "max": 2.0,
+       "values": [
+        [
+         2.0,
+         0.0
+        ],
+        [
+         -2.0,
+         0.0
+        ],
+        [
+         0.0,
+         1.0
+        ],
+        [
+         0.0,
+         -1.0
+        ]
+       ]
+      }
+     }
+    },
+    {
+     "func": "ellipse_metrics",
+     "file": "../../tools/ellipse_metrics.py",
+     "line": 11,
+     "source": "center = np.mean(points, axis=0)",
+     "changes": {
+      "center": {
+       "type": "ndarray",
+       "shape": [
+        2
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 0.0,
+       "max": 0.0,
+       "values": [
+        0.0,
+        0.0
+       ]
+      }
+     }
+    },
+    {
+     "func": "ellipse_metrics",
+     "file": "../../tools/ellipse_metrics.py",
+     "line": 12,
+     "source": "covariance = np.cov(points, rowvar=False, ddof=1)",
+     "changes": {
+      "covariance": {
+       "type": "ndarray",
+       "shape": [
+        2,
+        2
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 0.0,
+       "max": 2.6666666666666665,
+       "values": [
+        [
+         2.6666666666666665,
+         0.0
+        ],
+        [
+         0.0,
+         0.6666666666666666
+        ]
+       ]
+      }
+     }
+    },
+    {
+     "func": "ellipse_metrics",
+     "file": "../../tools/ellipse_metrics.py",
+     "line": 16,
+     "source": "eigenvalues, eigenvectors = np.linalg.eigh(covariance)",
+     "changes": {
+      "eigenvalues": {
+       "type": "ndarray",
+       "shape": [
+        2
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 0.6666666666666666,
+       "max": 2.6666666666666665,
+       "values": [
+        0.6666666666666666,
+        2.6666666666666665
+       ]
+      },
+      "eigenvectors": {
+       "type": "ndarray",
+       "shape": [
+        2,
+        2
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 0.0,
+       "max": 1.0,
+       "values": [
+        [
+         0.0,
+         1.0
+        ],
+        [
+         1.0,
+         0.0
+        ]
+       ]
+      }
+     }
+    },
+    {
+     "func": "ellipse_metrics",
+     "file": "../../tools/ellipse_metrics.py",
+     "line": 19,
+     "source": "area = area_factor * np.pi * np.sqrt(np.prod(eigenvalues))",
+     "changes": {
+      "area": 25.090853326670484
+     }
+    },
+    {
+     "func": "ellipse_metrics",
+     "file": "../../tools/ellipse_metrics.py",
+     "line": 28,
+     "source": "ratio = np.sqrt(max(eigenvalues) / min(eigenvalues))",
+     "changes": {
+      "ratio": 2.0
+     }
+    },
+    {
+     "func": "ellipse_metrics",
+     "file": "../../tools/ellipse_metrics.py",
+     "line": 29,
+     "source": "return",
+     "changes": {
+      "<return>": {
+       "area": 25.090853326670484,
+       "ratio": 2.0,
+       "center": {
+        "type": "ndarray",
+        "shape": [
+         2
+        ],
+        "dtype": "float64",
+        "nan": 0,
+        "min": 0.0,
+        "max": 0.0,
+        "values": [
+         0.0,
+         0.0
+        ]
+       },
+       "eigenvalues": {
+        "type": "ndarray",
+        "shape": [
+         2
+        ],
+        "dtype": "float64",
+        "nan": 0,
+        "min": 0.6666666666666666,
+        "max": 2.6666666666666665,
+        "values": [
+         0.6666666666666666,
+         2.6666666666666665
+        ]
+       }
+      }
+     }
+    }
+   ]
+  }
+ ]
+}

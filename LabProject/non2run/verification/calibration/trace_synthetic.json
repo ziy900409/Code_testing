@@ -1,0 +1,1798 @@
+{
+ "targets": [
+  "calibration:cluster_basis",
+  "calibration:transform_point",
+  "calibration:virtual_marker",
+  "calibration:zup_to_yup"
+ ],
+ "inputs": "C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\verification\\calibration\\inputs.py",
+ "cases": [
+  {
+   "name": "translated_cluster",
+   "steps": [
+    {
+     "func": "cluster_basis",
+     "file": "../../tools/calibration.py",
+     "line": 6,
+     "source": "def cluster_basis(origin, first, plane):",
+     "changes": {
+      "origin": [
+       1,
+       2,
+       3
+      ],
+      "first": [
+       2,
+       2,
+       3
+      ],
+      "plane": [
+       1,
+       3,
+       3
+      ]
+     }
+    },
+    {
+     "func": "cluster_basis",
+     "file": "../../tools/calibration.py",
+     "line": 7,
+     "source": "origin, first, plane = [finite_array(p, 1, last=3) for p in (origin, first, plane)]",
+     "changes": {
+      "p": [
+       1,
+       2,
+       3
+      ]
+     }
+    },
+    {
+     "func": "cluster_basis",
+     "file": "../../tools/calibration.py",
+     "line": 7,
+     "source": "origin, first, plane = [finite_array(p, 1, last=3) for p in (origin, first, plane)]",
+     "changes": {
+      "p": [
+       2,
+       2,
+       3
+      ]
+     }
+    },
+    {
+     "func": "cluster_basis",
+     "file": "../../tools/calibration.py",
+     "line": 7,
+     "source": "origin, first, plane = [finite_array(p, 1, last=3) for p in (origin, first, plane)]",
+     "changes": {
+      "p": [
+       1,
+       3,
+       3
+      ]
+     }
+    },
+    {
+     "func": "cluster_basis",
+     "file": "../../tools/calibration.py",
+     "line": 7,
+     "source": "origin, first, plane = [finite_array(p, 1, last=3) for p in (origin, first, plane)]",
+     "changes": {
+      "origin": {
+       "type": "ndarray",
+       "shape": [
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 1.0,
+       "max": 3.0,
+       "values": [
+        1.0,
+        2.0,
+        3.0
+       ]
+      },
+      "first": {
+       "type": "ndarray",
+       "shape": [
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 2.0,
+       "max": 3.0,
+       "values": [
+        2.0,
+        2.0,
+        3.0
+       ]
+      },
+      "plane": {
+       "type": "ndarray",
+       "shape": [
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 1.0,
+       "max": 3.0,
+       "values": [
+        1.0,
+        3.0,
+        3.0
+       ]
+      }
+     }
+    },
+    {
+     "func": "cluster_basis",
+     "file": "../../tools/calibration.py",
+     "line": 8,
+     "source": "v1, other = first - origin, plane - origin",
+     "changes": {
+      "v1": {
+       "type": "ndarray",
+       "shape": [
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 0.0,
+       "max": 1.0,
+       "values": [
+        1.0,
+        0.0,
+        0.0
+       ]
+      },
+      "other": {
+       "type": "ndarray",
+       "shape": [
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 0.0,
+       "max": 1.0,
+       "values": [
+        0.0,
+        1.0,
+        0.0
+       ]
+      }
+     }
+    },
+    {
+     "func": "cluster_basis",
+     "file": "../../tools/calibration.py",
+     "line": 9,
+     "source": "lengths = np.linalg.norm(v1), np.linalg.norm(other)",
+     "changes": {
+      "lengths": [
+       1.0,
+       1.0
+      ]
+     }
+    },
+    {
+     "func": "cluster_basis",
+     "file": "../../tools/calibration.py",
+     "line": 13,
+     "source": "v2 = np.cross(v1, other)",
+     "changes": {
+      "v2": {
+       "type": "ndarray",
+       "shape": [
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 0.0,
+       "max": 1.0,
+       "values": [
+        0.0,
+        0.0,
+        1.0
+       ]
+      }
+     }
+    },
+    {
+     "func": "cluster_basis",
+     "file": "../../tools/calibration.py",
+     "line": 17,
+     "source": "v3 = np.cross(v1, v2)",
+     "changes": {
+      "v3": {
+       "type": "ndarray",
+       "shape": [
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": -1.0,
+       "max": 0.0,
+       "values": [
+        0.0,
+        -1.0,
+        0.0
+       ]
+      }
+     }
+    },
+    {
+     "func": "cluster_basis",
+     "file": "../../tools/calibration.py",
+     "line": 18,
+     "source": "basis = np.stack([v1, v2, v3])",
+     "changes": {
+      "basis": {
+       "type": "ndarray",
+       "shape": [
+        3,
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": -1.0,
+       "max": 1.0,
+       "values": [
+        [
+         1.0,
+         0.0,
+         0.0
+        ],
+        [
+         0.0,
+         0.0,
+         1.0
+        ],
+        [
+         0.0,
+         -1.0,
+         0.0
+        ]
+       ]
+      }
+     }
+    },
+    {
+     "func": "cluster_basis",
+     "file": "../../tools/calibration.py",
+     "line": 19,
+     "source": "return",
+     "changes": {
+      "<return>": {
+       "type": "ndarray",
+       "shape": [
+        3,
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": -1.0,
+       "max": 1.0,
+       "values": [
+        [
+         1.0,
+         0.0,
+         0.0
+        ],
+        [
+         0.0,
+         0.0,
+         1.0
+        ],
+        [
+         0.0,
+         -1.0,
+         0.0
+        ]
+       ]
+      }
+     }
+    },
+    {
+     "func": "transform_point",
+     "file": "../../tools/calibration.py",
+     "line": 22,
+     "source": "def transform_point(point, origin, basis, direction):",
+     "changes": {
+      "point": [
+       2,
+       4,
+       6
+      ],
+      "origin": [
+       1,
+       2,
+       3
+      ],
+      "basis": {
+       "type": "ndarray",
+       "shape": [
+        3,
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": -1.0,
+       "max": 1.0,
+       "values": [
+        [
+         1.0,
+         0.0,
+         0.0
+        ],
+        [
+         0.0,
+         0.0,
+         1.0
+        ],
+        [
+         0.0,
+         -1.0,
+         0.0
+        ]
+       ]
+      },
+      "direction": "global_to_local"
+     }
+    },
+    {
+     "func": "transform_point",
+     "file": "../../tools/calibration.py",
+     "line": 23,
+     "source": "point, origin = [finite_array(p, 1, last=3) for p in (point, origin)]",
+     "changes": {
+      "p": [
+       2,
+       4,
+       6
+      ]
+     }
+    },
+    {
+     "func": "transform_point",
+     "file": "../../tools/calibration.py",
+     "line": 23,
+     "source": "point, origin = [finite_array(p, 1, last=3) for p in (point, origin)]",
+     "changes": {
+      "p": [
+       1,
+       2,
+       3
+      ]
+     }
+    },
+    {
+     "func": "transform_point",
+     "file": "../../tools/calibration.py",
+     "line": 23,
+     "source": "point, origin = [finite_array(p, 1, last=3) for p in (point, origin)]",
+     "changes": {
+      "point": {
+       "type": "ndarray",
+       "shape": [
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 2.0,
+       "max": 6.0,
+       "values": [
+        2.0,
+        4.0,
+        6.0
+       ]
+      },
+      "origin": {
+       "type": "ndarray",
+       "shape": [
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 1.0,
+       "max": 3.0,
+       "values": [
+        1.0,
+        2.0,
+        3.0
+       ]
+      }
+     }
+    },
+    {
+     "func": "transform_point",
+     "file": "../../tools/calibration.py",
+     "line": 26,
+     "source": "result = basis @ (point - origin)",
+     "changes": {
+      "result": {
+       "type": "ndarray",
+       "shape": [
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": -2.0,
+       "max": 3.0,
+       "values": [
+        1.0,
+        3.0,
+        -2.0
+       ]
+      }
+     }
+    },
+    {
+     "func": "transform_point",
+     "file": "../../tools/calibration.py",
+     "line": 31,
+     "source": "return",
+     "changes": {
+      "<return>": {
+       "type": "ndarray",
+       "shape": [
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": -2.0,
+       "max": 3.0,
+       "values": [
+        1.0,
+        3.0,
+        -2.0
+       ]
+      }
+     }
+    },
+    {
+     "func": "virtual_marker",
+     "file": "../../tools/calibration.py",
+     "line": 34,
+     "source": "def virtual_marker(local, origins, firsts, planes):",
+     "changes": {
+      "local": [
+       1,
+       3,
+       -2
+      ],
+      "origins": [
+       [
+        1,
+        2,
+        3
+       ],
+       [
+        2,
+        2,
+        3
+       ]
+      ],
+      "firsts": [
+       [
+        2,
+        2,
+        3
+       ],
+       [
+        3,
+        2,
+        3
+       ]
+      ],
+      "planes": [
+       [
+        1,
+        3,
+        3
+       ],
+       [
+        2,
+        3,
+        3
+       ]
+      ]
+     }
+    },
+    {
+     "func": "virtual_marker",
+     "file": "../../tools/calibration.py",
+     "line": 35,
+     "source": "local = finite_array(local, 1, last=3)",
+     "changes": {
+      "local": {
+       "type": "ndarray",
+       "shape": [
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": -2.0,
+       "max": 3.0,
+       "values": [
+        1.0,
+        3.0,
+        -2.0
+       ]
+      }
+     }
+    },
+    {
+     "func": "virtual_marker",
+     "file": "../../tools/calibration.py",
+     "line": 36,
+     "source": "origins, firsts, planes = [finite_array(v, 2, last=3) for v in (origins, firsts, planes)]",
+     "changes": {
+      "v": [
+       [
+        1,
+        2,
+        3
+       ],
+       [
+        2,
+        2,
+        3
+       ]
+      ]
+     }
+    },
+    {
+     "func": "virtual_marker",
+     "file": "../../tools/calibration.py",
+     "line": 36,
+     "source": "origins, firsts, planes = [finite_array(v, 2, last=3) for v in (origins, firsts, planes)]",
+     "changes": {
+      "v": [
+       [
+        2,
+        2,
+        3
+       ],
+       [
+        3,
+        2,
+        3
+       ]
+      ]
+     }
+    },
+    {
+     "func": "virtual_marker",
+     "file": "../../tools/calibration.py",
+     "line": 36,
+     "source": "origins, firsts, planes = [finite_array(v, 2, last=3) for v in (origins, firsts, planes)]",
+     "changes": {
+      "v": [
+       [
+        1,
+        3,
+        3
+       ],
+       [
+        2,
+        3,
+        3
+       ]
+      ]
+     }
+    },
+    {
+     "func": "virtual_marker",
+     "file": "../../tools/calibration.py",
+     "line": 36,
+     "source": "origins, firsts, planes = [finite_array(v, 2, last=3) for v in (origins, firsts, planes)]",
+     "changes": {
+      "origins": {
+       "type": "ndarray",
+       "shape": [
+        2,
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 1.0,
+       "max": 3.0,
+       "values": [
+        [
+         1.0,
+         2.0,
+         3.0
+        ],
+        [
+         2.0,
+         2.0,
+         3.0
+        ]
+       ]
+      },
+      "firsts": {
+       "type": "ndarray",
+       "shape": [
+        2,
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 2.0,
+       "max": 3.0,
+       "values": [
+        [
+         2.0,
+         2.0,
+         3.0
+        ],
+        [
+         3.0,
+         2.0,
+         3.0
+        ]
+       ]
+      },
+      "planes": {
+       "type": "ndarray",
+       "shape": [
+        2,
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 1.0,
+       "max": 3.0,
+       "values": [
+        [
+         1.0,
+         3.0,
+         3.0
+        ],
+        [
+         2.0,
+         3.0,
+         3.0
+        ]
+       ]
+      }
+     }
+    },
+    {
+     "func": "virtual_marker",
+     "file": "../../tools/calibration.py",
+     "line": 40,
+     "source": "for o, f, p in zip(origins, firsts, planes)])",
+     "changes": {
+      "o": {
+       "type": "ndarray",
+       "shape": [
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 1.0,
+       "max": 3.0,
+       "values": [
+        1.0,
+        2.0,
+        3.0
+       ]
+      },
+      "f": {
+       "type": "ndarray",
+       "shape": [
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 2.0,
+       "max": 3.0,
+       "values": [
+        2.0,
+        2.0,
+        3.0
+       ]
+      },
+      "p": {
+       "type": "ndarray",
+       "shape": [
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 1.0,
+       "max": 3.0,
+       "values": [
+        1.0,
+        3.0,
+        3.0
+       ]
+      }
+     }
+    },
+    {
+     "func": "cluster_basis",
+     "file": "../../tools/calibration.py",
+     "line": 6,
+     "source": "def cluster_basis(origin, first, plane):",
+     "changes": {
+      "origin": {
+       "type": "ndarray",
+       "shape": [
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 1.0,
+       "max": 3.0,
+       "values": [
+        1.0,
+        2.0,
+        3.0
+       ]
+      },
+      "first": {
+       "type": "ndarray",
+       "shape": [
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 2.0,
+       "max": 3.0,
+       "values": [
+        2.0,
+        2.0,
+        3.0
+       ]
+      },
+      "plane": {
+       "type": "ndarray",
+       "shape": [
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 1.0,
+       "max": 3.0,
+       "values": [
+        1.0,
+        3.0,
+        3.0
+       ]
+      }
+     }
+    },
+    {
+     "func": "cluster_basis",
+     "file": "../../tools/calibration.py",
+     "line": 7,
+     "source": "origin, first, plane = [finite_array(p, 1, last=3) for p in (origin, first, plane)]",
+     "changes": {
+      "p": {
+       "type": "ndarray",
+       "shape": [
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 1.0,
+       "max": 3.0,
+       "values": [
+        1.0,
+        2.0,
+        3.0
+       ]
+      }
+     }
+    },
+    {
+     "func": "cluster_basis",
+     "file": "../../tools/calibration.py",
+     "line": 7,
+     "source": "origin, first, plane = [finite_array(p, 1, last=3) for p in (origin, first, plane)]",
+     "changes": {
+      "p": {
+       "type": "ndarray",
+       "shape": [
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 2.0,
+       "max": 3.0,
+       "values": [
+        2.0,
+        2.0,
+        3.0
+       ]
+      }
+     }
+    },
+    {
+     "func": "cluster_basis",
+     "file": "../../tools/calibration.py",
+     "line": 7,
+     "source": "origin, first, plane = [finite_array(p, 1, last=3) for p in (origin, first, plane)]",
+     "changes": {
+      "p": {
+       "type": "ndarray",
+       "shape": [
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 1.0,
+       "max": 3.0,
+       "values": [
+        1.0,
+        3.0,
+        3.0
+       ]
+      }
+     }
+    },
+    {
+     "func": "cluster_basis",
+     "file": "../../tools/calibration.py",
+     "line": 8,
+     "source": "v1, other = first - origin, plane - origin",
+     "changes": {
+      "v1": {
+       "type": "ndarray",
+       "shape": [
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 0.0,
+       "max": 1.0,
+       "values": [
+        1.0,
+        0.0,
+        0.0
+       ]
+      },
+      "other": {
+       "type": "ndarray",
+       "shape": [
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 0.0,
+       "max": 1.0,
+       "values": [
+        0.0,
+        1.0,
+        0.0
+       ]
+      }
+     }
+    },
+    {
+     "func": "cluster_basis",
+     "file": "../../tools/calibration.py",
+     "line": 9,
+     "source": "lengths = np.linalg.norm(v1), np.linalg.norm(other)",
+     "changes": {
+      "lengths": [
+       1.0,
+       1.0
+      ]
+     }
+    },
+    {
+     "func": "cluster_basis",
+     "file": "../../tools/calibration.py",
+     "line": 13,
+     "source": "v2 = np.cross(v1, other)",
+     "changes": {
+      "v2": {
+       "type": "ndarray",
+       "shape": [
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 0.0,
+       "max": 1.0,
+       "values": [
+        0.0,
+        0.0,
+        1.0
+       ]
+      }
+     }
+    },
+    {
+     "func": "cluster_basis",
+     "file": "../../tools/calibration.py",
+     "line": 17,
+     "source": "v3 = np.cross(v1, v2)",
+     "changes": {
+      "v3": {
+       "type": "ndarray",
+       "shape": [
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": -1.0,
+       "max": 0.0,
+       "values": [
+        0.0,
+        -1.0,
+        0.0
+       ]
+      }
+     }
+    },
+    {
+     "func": "cluster_basis",
+     "file": "../../tools/calibration.py",
+     "line": 18,
+     "source": "basis = np.stack([v1, v2, v3])",
+     "changes": {
+      "basis": {
+       "type": "ndarray",
+       "shape": [
+        3,
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": -1.0,
+       "max": 1.0,
+       "values": [
+        [
+         1.0,
+         0.0,
+         0.0
+        ],
+        [
+         0.0,
+         0.0,
+         1.0
+        ],
+        [
+         0.0,
+         -1.0,
+         0.0
+        ]
+       ]
+      }
+     }
+    },
+    {
+     "func": "cluster_basis",
+     "file": "../../tools/calibration.py",
+     "line": 19,
+     "source": "return",
+     "changes": {
+      "<return>": {
+       "type": "ndarray",
+       "shape": [
+        3,
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": -1.0,
+       "max": 1.0,
+       "values": [
+        [
+         1.0,
+         0.0,
+         0.0
+        ],
+        [
+         0.0,
+         0.0,
+         1.0
+        ],
+        [
+         0.0,
+         -1.0,
+         0.0
+        ]
+       ]
+      }
+     }
+    },
+    {
+     "func": "transform_point",
+     "file": "../../tools/calibration.py",
+     "line": 22,
+     "source": "def transform_point(point, origin, basis, direction):",
+     "changes": {
+      "point": {
+       "type": "ndarray",
+       "shape": [
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": -2.0,
+       "max": 3.0,
+       "values": [
+        1.0,
+        3.0,
+        -2.0
+       ]
+      },
+      "origin": {
+       "type": "ndarray",
+       "shape": [
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 1.0,
+       "max": 3.0,
+       "values": [
+        1.0,
+        2.0,
+        3.0
+       ]
+      },
+      "basis": {
+       "type": "ndarray",
+       "shape": [
+        3,
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": -1.0,
+       "max": 1.0,
+       "values": [
+        [
+         1.0,
+         0.0,
+         0.0
+        ],
+        [
+         0.0,
+         0.0,
+         1.0
+        ],
+        [
+         0.0,
+         -1.0,
+         0.0
+        ]
+       ]
+      },
+      "direction": "local_to_global"
+     }
+    },
+    {
+     "func": "transform_point",
+     "file": "../../tools/calibration.py",
+     "line": 23,
+     "source": "point, origin = [finite_array(p, 1, last=3) for p in (point, origin)]",
+     "changes": {
+      "p": {
+       "type": "ndarray",
+       "shape": [
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": -2.0,
+       "max": 3.0,
+       "values": [
+        1.0,
+        3.0,
+        -2.0
+       ]
+      }
+     }
+    },
+    {
+     "func": "transform_point",
+     "file": "../../tools/calibration.py",
+     "line": 23,
+     "source": "point, origin = [finite_array(p, 1, last=3) for p in (point, origin)]",
+     "changes": {
+      "p": {
+       "type": "ndarray",
+       "shape": [
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 1.0,
+       "max": 3.0,
+       "values": [
+        1.0,
+        2.0,
+        3.0
+       ]
+      }
+     }
+    },
+    {
+     "func": "transform_point",
+     "file": "../../tools/calibration.py",
+     "line": 28,
+     "source": "result = basis.T @ point + origin",
+     "changes": {
+      "result": {
+       "type": "ndarray",
+       "shape": [
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 2.0,
+       "max": 6.0,
+       "values": [
+        2.0,
+        4.0,
+        6.0
+       ]
+      }
+     }
+    },
+    {
+     "func": "transform_point",
+     "file": "../../tools/calibration.py",
+     "line": 31,
+     "source": "return",
+     "changes": {
+      "<return>": {
+       "type": "ndarray",
+       "shape": [
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 2.0,
+       "max": 6.0,
+       "values": [
+        2.0,
+        4.0,
+        6.0
+       ]
+      }
+     }
+    },
+    {
+     "func": "virtual_marker",
+     "file": "../../tools/calibration.py",
+     "line": 40,
+     "source": "for o, f, p in zip(origins, firsts, planes)])",
+     "changes": {
+      "o": {
+       "type": "ndarray",
+       "shape": [
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 2.0,
+       "max": 3.0,
+       "values": [
+        2.0,
+        2.0,
+        3.0
+       ]
+      },
+      "f": {
+       "type": "ndarray",
+       "shape": [
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 2.0,
+       "max": 3.0,
+       "values": [
+        3.0,
+        2.0,
+        3.0
+       ]
+      },
+      "p": {
+       "type": "ndarray",
+       "shape": [
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 2.0,
+       "max": 3.0,
+       "values": [
+        2.0,
+        3.0,
+        3.0
+       ]
+      }
+     }
+    },
+    {
+     "func": "cluster_basis",
+     "file": "../../tools/calibration.py",
+     "line": 6,
+     "source": "def cluster_basis(origin, first, plane):",
+     "changes": {
+      "origin": {
+       "type": "ndarray",
+       "shape": [
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 2.0,
+       "max": 3.0,
+       "values": [
+        2.0,
+        2.0,
+        3.0
+       ]
+      },
+      "first": {
+       "type": "ndarray",
+       "shape": [
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 2.0,
+       "max": 3.0,
+       "values": [
+        3.0,
+        2.0,
+        3.0
+       ]
+      },
+      "plane": {
+       "type": "ndarray",
+       "shape": [
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 2.0,
+       "max": 3.0,
+       "values": [
+        2.0,
+        3.0,
+        3.0
+       ]
+      }
+     }
+    },
+    {
+     "func": "cluster_basis",
+     "file": "../../tools/calibration.py",
+     "line": 7,
+     "source": "origin, first, plane = [finite_array(p, 1, last=3) for p in (origin, first, plane)]",
+     "changes": {
+      "p": {
+       "type": "ndarray",
+       "shape": [
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 2.0,
+       "max": 3.0,
+       "values": [
+        2.0,
+        2.0,
+        3.0
+       ]
+      }
+     }
+    },
+    {
+     "func": "cluster_basis",
+     "file": "../../tools/calibration.py",
+     "line": 7,
+     "source": "origin, first, plane = [finite_array(p, 1, last=3) for p in (origin, first, plane)]",
+     "changes": {
+      "p": {
+       "type": "ndarray",
+       "shape": [
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 2.0,
+       "max": 3.0,
+       "values": [
+        3.0,
+        2.0,
+        3.0
+       ]
+      }
+     }
+    },
+    {
+     "func": "cluster_basis",
+     "file": "../../tools/calibration.py",
+     "line": 7,
+     "source": "origin, first, plane = [finite_array(p, 1, last=3) for p in (origin, first, plane)]",
+     "changes": {
+      "p": {
+       "type": "ndarray",
+       "shape": [
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 2.0,
+       "max": 3.0,
+       "values": [
+        2.0,
+        3.0,
+        3.0
+       ]
+      }
+     }
+    },
+    {
+     "func": "cluster_basis",
+     "file": "../../tools/calibration.py",
+     "line": 8,
+     "source": "v1, other = first - origin, plane - origin",
+     "changes": {
+      "v1": {
+       "type": "ndarray",
+       "shape": [
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 0.0,
+       "max": 1.0,
+       "values": [
+        1.0,
+        0.0,
+        0.0
+       ]
+      },
+      "other": {
+       "type": "ndarray",
+       "shape": [
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 0.0,
+       "max": 1.0,
+       "values": [
+        0.0,
+        1.0,
+        0.0
+       ]
+      }
+     }
+    },
+    {
+     "func": "cluster_basis",
+     "file": "../../tools/calibration.py",
+     "line": 9,
+     "source": "lengths = np.linalg.norm(v1), np.linalg.norm(other)",
+     "changes": {
+      "lengths": [
+       1.0,
+       1.0
+      ]
+     }
+    },
+    {
+     "func": "cluster_basis",
+     "file": "../../tools/calibration.py",
+     "line": 13,
+     "source": "v2 = np.cross(v1, other)",
+     "changes": {
+      "v2": {
+       "type": "ndarray",
+       "shape": [
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 0.0,
+       "max": 1.0,
+       "values": [
+        0.0,
+        0.0,
+        1.0
+       ]
+      }
+     }
+    },
+    {
+     "func": "cluster_basis",
+     "file": "../../tools/calibration.py",
+     "line": 17,
+     "source": "v3 = np.cross(v1, v2)",
+     "changes": {
+      "v3": {
+       "type": "ndarray",
+       "shape": [
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": -1.0,
+       "max": 0.0,
+       "values": [
+        0.0,
+        -1.0,
+        0.0
+       ]
+      }
+     }
+    },
+    {
+     "func": "cluster_basis",
+     "file": "../../tools/calibration.py",
+     "line": 18,
+     "source": "basis = np.stack([v1, v2, v3])",
+     "changes": {
+      "basis": {
+       "type": "ndarray",
+       "shape": [
+        3,
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": -1.0,
+       "max": 1.0,
+       "values": [
+        [
+         1.0,
+         0.0,
+         0.0
+        ],
+        [
+         0.0,
+         0.0,
+         1.0
+        ],
+        [
+         0.0,
+         -1.0,
+         0.0
+        ]
+       ]
+      }
+     }
+    },
+    {
+     "func": "cluster_basis",
+     "file": "../../tools/calibration.py",
+     "line": 19,
+     "source": "return",
+     "changes": {
+      "<return>": {
+       "type": "ndarray",
+       "shape": [
+        3,
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": -1.0,
+       "max": 1.0,
+       "values": [
+        [
+         1.0,
+         0.0,
+         0.0
+        ],
+        [
+         0.0,
+         0.0,
+         1.0
+        ],
+        [
+         0.0,
+         -1.0,
+         0.0
+        ]
+       ]
+      }
+     }
+    },
+    {
+     "func": "transform_point",
+     "file": "../../tools/calibration.py",
+     "line": 22,
+     "source": "def transform_point(point, origin, basis, direction):",
+     "changes": {
+      "point": {
+       "type": "ndarray",
+       "shape": [
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": -2.0,
+       "max": 3.0,
+       "values": [
+        1.0,
+        3.0,
+        -2.0
+       ]
+      },
+      "origin": {
+       "type": "ndarray",
+       "shape": [
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 2.0,
+       "max": 3.0,
+       "values": [
+        2.0,
+        2.0,
+        3.0
+       ]
+      },
+      "basis": {
+       "type": "ndarray",
+       "shape": [
+        3,
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": -1.0,
+       "max": 1.0,
+       "values": [
+        [
+         1.0,
+         0.0,
+         0.0
+        ],
+        [
+         0.0,
+         0.0,
+         1.0
+        ],
+        [
+         0.0,
+         -1.0,
+         0.0
+        ]
+       ]
+      },
+      "direction": "local_to_global"
+     }
+    },
+    {
+     "func": "transform_point",
+     "file": "../../tools/calibration.py",
+     "line": 23,
+     "source": "point, origin = [finite_array(p, 1, last=3) for p in (point, origin)]",
+     "changes": {
+      "p": {
+       "type": "ndarray",
+       "shape": [
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": -2.0,
+       "max": 3.0,
+       "values": [
+        1.0,
+        3.0,
+        -2.0
+       ]
+      }
+     }
+    },
+    {
+     "func": "transform_point",
+     "file": "../../tools/calibration.py",
+     "line": 23,
+     "source": "point, origin = [finite_array(p, 1, last=3) for p in (point, origin)]",
+     "changes": {
+      "p": {
+       "type": "ndarray",
+       "shape": [
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 2.0,
+       "max": 3.0,
+       "values": [
+        2.0,
+        2.0,
+        3.0
+       ]
+      }
+     }
+    },
+    {
+     "func": "transform_point",
+     "file": "../../tools/calibration.py",
+     "line": 28,
+     "source": "result = basis.T @ point + origin",
+     "changes": {
+      "result": {
+       "type": "ndarray",
+       "shape": [
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 3.0,
+       "max": 6.0,
+       "values": [
+        3.0,
+        4.0,
+        6.0
+       ]
+      }
+     }
+    },
+    {
+     "func": "transform_point",
+     "file": "../../tools/calibration.py",
+     "line": 31,
+     "source": "return",
+     "changes": {
+      "<return>": {
+       "type": "ndarray",
+       "shape": [
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 3.0,
+       "max": 6.0,
+       "values": [
+        3.0,
+        4.0,
+        6.0
+       ]
+      }
+     }
+    },
+    {
+     "func": "virtual_marker",
+     "file": "../../tools/calibration.py",
+     "line": 39,
+     "source": "result = np.stack([transform_point(local, o, cluster_basis(o, f, p), 'local_to_global')",
+     "changes": {
+      "result": {
+       "type": "ndarray",
+       "shape": [
+        2,
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 2.0,
+       "max": 6.0,
+       "values": [
+        [
+         2.0,
+         4.0,
+         6.0
+        ],
+        [
+         3.0,
+         4.0,
+         6.0
+        ]
+       ]
+      }
+     }
+    },
+    {
+     "func": "virtual_marker",
+     "file": "../../tools/calibration.py",
+     "line": 41,
+     "source": "return",
+     "changes": {
+      "<return>": {
+       "type": "ndarray",
+       "shape": [
+        2,
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 2.0,
+       "max": 6.0,
+       "values": [
+        [
+         2.0,
+         4.0,
+         6.0
+        ],
+        [
+         3.0,
+         4.0,
+         6.0
+        ]
+       ]
+      }
+     }
+    },
+    {
+     "func": "zup_to_yup",
+     "file": "../../tools/calibration.py",
+     "line": 44,
+     "source": "def zup_to_yup(points):",
+     "changes": {
+      "points": [
+       [
+        2,
+        4,
+        6
+       ]
+      ]
+     }
+    },
+    {
+     "func": "zup_to_yup",
+     "file": "../../tools/calibration.py",
+     "line": 45,
+     "source": "points = finite_array(points, 2, last=3)",
+     "changes": {
+      "points": {
+       "type": "ndarray",
+       "shape": [
+        1,
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 2.0,
+       "max": 6.0,
+       "values": [
+        [
+         2.0,
+         4.0,
+         6.0
+        ]
+       ]
+      }
+     }
+    },
+    {
+     "func": "zup_to_yup",
+     "file": "../../tools/calibration.py",
+     "line": 46,
+     "source": "return",
+     "changes": {
+      "<return>": {
+       "type": "ndarray",
+       "shape": [
+        1,
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": -4.0,
+       "max": 6.0,
+       "values": [
+        [
+         2.0,
+         6.0,
+         -4.0
+        ]
+       ]
+      }
+     }
+    }
+   ]
+  }
+ ]
+}

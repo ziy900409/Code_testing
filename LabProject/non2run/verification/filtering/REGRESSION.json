@@ -1,0 +1,33 @@
+{
+  "run": 4,
+  "failures": [],
+  "errors": [],
+  "skipped": 0,
+  "measurements": {
+    "checks_catalog.Filtering.test_gain": {
+      "gains": {
+        "2": 0.9999032323245348,
+        "20": 0.49999999999999983,
+        "80": 0.0022533371571819972
+      }
+    },
+    "checks_catalog.Filtering.test_notch_and_padding": {
+      "notch_gain": 1.0590836752870978e-09
+    },
+    "checks_catalog.Filtering.test_oracle_and_phase": {
+      "peak_index": 250,
+      "ba_max_error": 4.5102810375396984e-17
+    },
+    "checks_catalog.Filtering.test_per_channel_nyquist_and_boundaries": {
+      "accepted_rates": [
+        1200,
+        2048
+      ],
+      "rejected_rates": [
+        400,
+        1000
+      ]
+    }
+  },
+  "exit_code": 0
+}

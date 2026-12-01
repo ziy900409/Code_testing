@@ -194,3 +194,23 @@ trace 使用 sci-code-verify 的 trace.py，target 為 mvc_reference_loading:loa
 當前安裝版 pandas／openpyxl 來源與歷史未明的依賴環境分列；讀取端沒指定 engine 不足以證明當年使用 cache。
 正式 reference 尚缺實際產出版本、同試次來源／貼點、MVC 計算及公式更新／接受依據；方法保持暫定。
 GUI 控制項／設定／版本／操作紀錄／圖片／差異與真實報告只在研究目錄；沒有研究數值輸出到 repo，也沒有新科學分析結果。
+
+## 獨立科學計算單元（2026-12-01）
+
+沿用已鎖定 `.venv-analysis`；PREFLIGHT 核對環境與 timing/ENVIRONMENT 完全一致，沒有安裝／更新依賴。
+來源與依賴清單見 [COMPUTATION_INVENTORY.md](COMPUTATION_INVENTORY.md)；tools 下新增的十二個純計算模組不讀檔、不選正式研究參數、不執行歷史 driver。
+時間、角微分、MVC reference／loading 的原實作與 trace 保留。新 API 需明示 fs／窗／邊界／方向／序列；不提供新 EMG 重取樣或正式預設。
+一般重驗可在根目錄執行（不覆寫已封存產物）：
+
+```powershell
+& $py -B -m unittest discover -s LabProject/non2run/tests -v
+& $py -B LabProject/non2run/verification/filtering/checks.py
+# 其餘十一個單元同樣執行 verification/<unit>/checks.py；此入口只輸出合成判準。
+& $py -B LabProject/non2run/verification/computation_inventory/guards.py --verify
+```
+
+`computation_inventory/validate.py` 是本輪未封存期間的產生器：暫存完整副本先 M0，再逐 mutation；兩欄 assertion/errors/exit 分開。
+`SPEC_CHECKS` 只涵蓋暫存參考的數值判準，正式 `CHECKS` 涵蓋輸入契約及完整 repo；不能互代。SPEC 先固定，executable checks／參考鑑別在寫入實作後、首次正式執行前完成；同一 agent，不宣稱獨立 agent 盲實作。
+合成 line trace 使用 sci-code-verify 的固定 hash trace.py，明確 target 名稱與 vars 記在各 TRACE_META；TRACE.md 原文納入 VERIFY。參考實作只在暫存目錄，沒有保存進 repo。
+封存後不得直接重跑 specifications/scaffold/validate 或覆寫 CHECKS/trace/IMPACT；修改時用新單元／新證據目錄與 incremental trace diff。舊 guards 不重跑、不改寫。
+本輪研究封存只有唯讀 aggregate hash 與既有 FINAL_HASHES 核對，沒有新真實輸出或真實 iMVC。細節／方法限制與具體缺件見新 VERIFY 及 PROGRESS 最新交接。

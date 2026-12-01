@@ -1,0 +1,20 @@
+{
+  "run": 2,
+  "failures": [],
+  "errors": [],
+  "skipped": 0,
+  "measurements": {
+    "checks_catalog.SpectralMetrics.test_distinguish_mass_and_grid": {
+      "amplitude": 5.0,
+      "power": 2.0,
+      "fft_grid": 3.0,
+      "candidate_grid": 6.428571428571429
+    },
+    "checks_catalog.SpectralMetrics.test_known_bins_slope_and_invalid": {
+      "slope": 2.0,
+      "nyquist_bin": 4,
+      "dc_bin": 0
+    }
+  },
+  "exit_code": 0
+}

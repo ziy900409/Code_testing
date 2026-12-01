@@ -1,0 +1,21 @@
+{
+  "run": 2,
+  "failures": [],
+  "errors": [],
+  "skipped": 0,
+  "measurements": {
+    "checks_catalog.EllipseMetrics.test_invariance_scale_and_degenerate": {
+      "area_ratio_after_scale": 4.0,
+      "rigid_area_error": 0.0
+    },
+    "checks_catalog.EllipseMetrics.test_known_covariance_area_ratio": {
+      "area": 37.63627999000572,
+      "ratio": 2.0,
+      "eigenvalues": [
+        0.9999999999999998,
+        3.999999999999999
+      ]
+    }
+  },
+  "exit_code": 0
+}

@@ -1,0 +1,27 @@
+{
+  "run": 2,
+  "failures": [],
+  "errors": [],
+  "skipped": 0,
+  "measurements": {
+    "checks_catalog.KinematicAngles.test_euler_reconstruct_and_singularity": {
+      "reconstruction_errors": {
+        "XYZ": 1.1102230246251565e-16,
+        "xyz": 1.1102230246251565e-16,
+        "ZXY": 1.1102230246251565e-16,
+        "zxy": 1.1102230246251565e-16,
+        "ZYX": 1.1102230246251565e-16,
+        "zyx": 1.1102230246251565e-16
+      }
+    },
+    "checks_catalog.KinematicAngles.test_vectors_and_four_points": {
+      "angles": [
+        0.0,
+        90.0,
+        180.0
+      ],
+      "four_point": 90.0
+    }
+  },
+  "exit_code": 0
+}

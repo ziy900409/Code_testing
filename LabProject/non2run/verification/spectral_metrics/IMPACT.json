@@ -1,0 +1,12 @@
+{
+  "assumptions": "All amplitudes, rates, landmarks, windows, thresholds and grouping keys below are synthetic assumptions, not study observations or formal defaults.",
+  "alternatives": {
+    "amplitude_hz": 5.0,
+    "power_hz": 2.0,
+    "candidate_grid_hz": 5.161290322580645,
+    "slope_per_row": 2.0,
+    "slope_per_second": 1.0
+  },
+  "method_approval": "NONE",
+  "real_imvc_computed": false
+}

@@ -1,0 +1,390 @@
+{
+ "targets": [
+  "peak_windows:peak_windows"
+ ],
+ "inputs": "C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\verification\\peak_windows\\inputs.py",
+ "cases": [
+  {
+   "name": "two_identical_peak_times",
+   "steps": [
+    {
+     "func": "peak_windows",
+     "file": "../../tools/peak_windows.py",
+     "line": 6,
+     "source": "def peak_windows(data, times, peak_times, before, after, fs, grid_tolerance):",
+     "changes": {
+      "data": {
+       "type": "ndarray",
+       "shape": [
+        10
+       ],
+       "dtype": "int32",
+       "nan": 0,
+       "min": 0.0,
+       "max": 9.0,
+       "values": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+       ]
+      },
+      "times": {
+       "type": "ndarray",
+       "shape": [
+        10
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 0.0,
+       "max": 0.9,
+       "values": [
+        0.0,
+        0.1,
+        0.2,
+        0.3,
+        0.4,
+        0.5,
+        0.6,
+        0.7,
+        0.8,
+        0.9
+       ]
+      },
+      "peak_times": [
+       0.5,
+       0.5
+      ],
+      "before": 0.2,
+      "after": 0.2,
+      "fs": 10,
+      "grid_tolerance": 1e-10
+     }
+    },
+    {
+     "func": "peak_windows",
+     "file": "../../tools/peak_windows.py",
+     "line": 7,
+     "source": "data, times, peak_times = [finite_array(v, 1) for v in (data, times, peak_times)]",
+     "changes": {
+      "v": {
+       "type": "ndarray",
+       "shape": [
+        10
+       ],
+       "dtype": "int32",
+       "nan": 0,
+       "min": 0.0,
+       "max": 9.0,
+       "values": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+       ]
+      }
+     }
+    },
+    {
+     "func": "peak_windows",
+     "file": "../../tools/peak_windows.py",
+     "line": 7,
+     "source": "data, times, peak_times = [finite_array(v, 1) for v in (data, times, peak_times)]",
+     "changes": {
+      "v": {
+       "type": "ndarray",
+       "shape": [
+        10
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 0.0,
+       "max": 0.9,
+       "values": [
+        0.0,
+        0.1,
+        0.2,
+        0.3,
+        0.4,
+        0.5,
+        0.6,
+        0.7,
+        0.8,
+        0.9
+       ]
+      }
+     }
+    },
+    {
+     "func": "peak_windows",
+     "file": "../../tools/peak_windows.py",
+     "line": 7,
+     "source": "data, times, peak_times = [finite_array(v, 1) for v in (data, times, peak_times)]",
+     "changes": {
+      "v": [
+       0.5,
+       0.5
+      ]
+     }
+    },
+    {
+     "func": "peak_windows",
+     "file": "../../tools/peak_windows.py",
+     "line": 7,
+     "source": "data, times, peak_times = [finite_array(v, 1) for v in (data, times, peak_times)]",
+     "changes": {
+      "data": {
+       "type": "ndarray",
+       "shape": [
+        10
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 0.0,
+       "max": 9.0,
+       "values": [
+        0.0,
+        1.0,
+        2.0,
+        3.0,
+        4.0,
+        5.0,
+        6.0,
+        7.0,
+        8.0,
+        9.0
+       ]
+      },
+      "peak_times": {
+       "type": "ndarray",
+       "shape": [
+        2
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 0.5,
+       "max": 0.5,
+       "values": [
+        0.5,
+        0.5
+       ]
+      }
+     }
+    },
+    {
+     "func": "peak_windows",
+     "file": "../../tools/peak_windows.py",
+     "line": 8,
+     "source": "fs, after = positive(fs), positive(after)",
+     "changes": {
+      "fs": 10.0
+     }
+    },
+    {
+     "func": "peak_windows",
+     "file": "../../tools/peak_windows.py",
+     "line": 17,
+     "source": "bounds = np.column_stack([peak_times - before, peak_times + after])",
+     "changes": {
+      "bounds": {
+       "type": "ndarray",
+       "shape": [
+        2,
+        2
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 0.3,
+       "max": 0.7,
+       "values": [
+        [
+         0.3,
+         0.7
+        ],
+        [
+         0.3,
+         0.7
+        ]
+       ]
+      }
+     }
+    },
+    {
+     "func": "peak_windows",
+     "file": "../../tools/peak_windows.py",
+     "line": 20,
+     "source": "indices = np.searchsorted(times, bounds, side='left')",
+     "changes": {
+      "indices": {
+       "type": "ndarray",
+       "shape": [
+        2,
+        2
+       ],
+       "dtype": "int64",
+       "nan": 0,
+       "min": 3.0,
+       "max": 7.0,
+       "values": [
+        [
+         3,
+         7
+        ],
+        [
+         3,
+         7
+        ]
+       ]
+      }
+     }
+    },
+    {
+     "func": "peak_windows",
+     "file": "../../tools/peak_windows.py",
+     "line": 23,
+     "source": "mean = np.array([np.mean(data[lo:hi]) for lo, hi in indices])",
+     "changes": {
+      "lo": 3,
+      "hi": 7
+     }
+    },
+    {
+     "func": "peak_windows",
+     "file": "../../tools/peak_windows.py",
+     "line": 23,
+     "source": "mean = np.array([np.mean(data[lo:hi]) for lo, hi in indices])",
+     "changes": {
+      "mean": {
+       "type": "ndarray",
+       "shape": [
+        2
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 4.5,
+       "max": 4.5,
+       "values": [
+        4.5,
+        4.5
+       ]
+      }
+     }
+    },
+    {
+     "func": "peak_windows",
+     "file": "../../tools/peak_windows.py",
+     "line": 24,
+     "source": "maximum = np.array([np.max(data[lo:hi]) for lo, hi in indices])",
+     "changes": {
+      "maximum": {
+       "type": "ndarray",
+       "shape": [
+        2
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 6.0,
+       "max": 6.0,
+       "values": [
+        6.0,
+        6.0
+       ]
+      }
+     }
+    },
+    {
+     "func": "peak_windows",
+     "file": "../../tools/peak_windows.py",
+     "line": 25,
+     "source": "return",
+     "changes": {
+      "<return>": {
+       "indices": {
+        "type": "ndarray",
+        "shape": [
+         2,
+         2
+        ],
+        "dtype": "int64",
+        "nan": 0,
+        "min": 3.0,
+        "max": 7.0,
+        "values": [
+         [
+          3,
+          7
+         ],
+         [
+          3,
+          7
+         ]
+        ]
+       },
+       "mean": {
+        "type": "ndarray",
+        "shape": [
+         2
+        ],
+        "dtype": "float64",
+        "nan": 0,
+        "min": 4.5,
+        "max": 4.5,
+        "values": [
+         4.5,
+         4.5
+        ]
+       },
+       "max": {
+        "type": "ndarray",
+        "shape": [
+         2
+        ],
+        "dtype": "float64",
+        "nan": 0,
+        "min": 6.0,
+        "max": 6.0,
+        "values": [
+         6.0,
+         6.0
+        ]
+       },
+       "bounds": {
+        "type": "ndarray",
+        "shape": [
+         2,
+         2
+        ],
+        "dtype": "float64",
+        "nan": 0,
+        "min": 0.3,
+        "max": 0.7,
+        "values": [
+         [
+          0.3,
+          0.7
+         ],
+         [
+          0.3,
+          0.7
+         ]
+        ]
+       }
+      }
+     }
+    }
+   ]
+  }
+ ]
+}

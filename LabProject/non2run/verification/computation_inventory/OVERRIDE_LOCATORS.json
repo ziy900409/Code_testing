@@ -1,0 +1,446 @@
+{
+  "candidate": "2ec841e6373529f807b6a1c1b56a57ead5189eef",
+  "scope": "Static locator candidates for path/test/window assignments; not proof each assignment is an erroneous override. Read pinned blob at locator for control flow; no participant-bearing literals exported.",
+  "assignments": [
+    {
+      "path": "LabProject/function/EMG_function.py",
+      "line": 230,
+      "targets": [
+        "raw_data_path"
+      ],
+      "owner": "EMG_processing",
+      "expression_kind": "Constant",
+      "literal_values_redacted": true
+    },
+    {
+      "path": "LabProject/function/gen_function_001.py",
+      "line": 103,
+      "targets": [
+        "motion_data"
+      ],
+      "owner": "read_c3d",
+      "expression_kind": "Call",
+      "literal_values_redacted": true
+    },
+    {
+      "path": "LabProject/function/gen_function.py",
+      "line": 102,
+      "targets": [
+        "motion_data"
+      ],
+      "owner": "read_c3d",
+      "expression_kind": "Call",
+      "literal_values_redacted": true
+    },
+    {
+      "path": "LabProject/function/plotFig_function.py",
+      "line": 74,
+      "targets": [
+        "data_path"
+      ],
+      "owner": "compare_mean_std_cloud",
+      "expression_kind": "Constant",
+      "literal_values_redacted": true
+    },
+    {
+      "path": "LabProject/non2run/non3run_LargeFlick.py",
+      "line": 217,
+      "targets": [
+        "motion_list"
+      ],
+      "owner": "<module>",
+      "expression_kind": "ListComp",
+      "literal_values_redacted": true
+    },
+    {
+      "path": "LabProject/non2run/non3run_LargeFlick.py",
+      "line": 682,
+      "targets": [
+        "motion_list"
+      ],
+      "owner": "<module>",
+      "expression_kind": "ListComp",
+      "literal_values_redacted": true
+    },
+    {
+      "path": "LabProject/non2run/non3run_LargeFlick.py",
+      "line": 686,
+      "targets": [
+        "motion_list"
+      ],
+      "owner": "<module>",
+      "expression_kind": "ListComp",
+      "literal_values_redacted": true
+    },
+    {
+      "path": "LabProject/non2run/non3run_LargeFlick.py",
+      "line": 248,
+      "targets": [
+        "motion_data"
+      ],
+      "owner": "<module>",
+      "expression_kind": "Call",
+      "literal_values_redacted": true
+    },
+    {
+      "path": "LabProject/non2run/non3run_LargeFlick.py",
+      "line": 256,
+      "targets": [
+        "task_start"
+      ],
+      "owner": "<module>",
+      "expression_kind": "Constant",
+      "literal_values_redacted": true
+    },
+    {
+      "path": "LabProject/non2run/non3run_LargeFlick.py",
+      "line": 258,
+      "targets": [
+        "task_end"
+      ],
+      "owner": "<module>",
+      "expression_kind": "BinOp",
+      "literal_values_redacted": true
+    },
+    {
+      "path": "LabProject/non2run/non3run_LargeFlick.py",
+      "line": 434,
+      "targets": [
+        "emg_path"
+      ],
+      "owner": "<module>",
+      "expression_kind": "Subscript",
+      "literal_values_redacted": true
+    },
+    {
+      "path": "LabProject/non2run/non3run_LargeFlick.py",
+      "line": 723,
+      "targets": [
+        "motion_data"
+      ],
+      "owner": "<module>",
+      "expression_kind": "Call",
+      "literal_values_redacted": true
+    },
+    {
+      "path": "LabProject/non2run/non3run_LargeFlick.py",
+      "line": 737,
+      "targets": [
+        "task_start"
+      ],
+      "owner": "<module>",
+      "expression_kind": "Call",
+      "literal_values_redacted": true
+    },
+    {
+      "path": "LabProject/non2run/non3run_LargeFlick.py",
+      "line": 740,
+      "targets": [
+        "task_end"
+      ],
+      "owner": "<module>",
+      "expression_kind": "BinOp",
+      "literal_values_redacted": true
+    },
+    {
+      "path": "LabProject/non2run/non3run_LargeFlick.py",
+      "line": 916,
+      "targets": [
+        "emg_path"
+      ],
+      "owner": "<module>",
+      "expression_kind": "Call",
+      "literal_values_redacted": true
+    },
+    {
+      "path": "LabProject/non2run/non2run_LargeFlick_main.py",
+      "line": 243,
+      "targets": [
+        "motion_list"
+      ],
+      "owner": "<module>",
+      "expression_kind": "ListComp",
+      "literal_values_redacted": true
+    },
+    {
+      "path": "LabProject/non2run/non2run_LargeFlick_main.py",
+      "line": 271,
+      "targets": [
+        "motion_data"
+      ],
+      "owner": "<module>",
+      "expression_kind": "Call",
+      "literal_values_redacted": true
+    },
+    {
+      "path": "LabProject/non2run/non2run_LargeFlick_main.py",
+      "line": 277,
+      "targets": [
+        "task_start"
+      ],
+      "owner": "<module>",
+      "expression_kind": "BinOp",
+      "literal_values_redacted": true
+    },
+    {
+      "path": "LabProject/non2run/non2run_LargeFlick_main.py",
+      "line": 279,
+      "targets": [
+        "task_end"
+      ],
+      "owner": "<module>",
+      "expression_kind": "BinOp",
+      "literal_values_redacted": true
+    },
+    {
+      "path": "LabProject/non2run/non2run_LargeFlick_main.py",
+      "line": 440,
+      "targets": [
+        "emg_path"
+      ],
+      "owner": "<module>",
+      "expression_kind": "Subscript",
+      "literal_values_redacted": true
+    },
+    {
+      "path": "LabProject/non2run/non2run_SmallFlick_main.py",
+      "line": 124,
+      "targets": [
+        "task_start"
+      ],
+      "owner": "<module>",
+      "expression_kind": "BinOp",
+      "literal_values_redacted": true
+    },
+    {
+      "path": "LabProject/non2run/non2run_SmallFlick_main.py",
+      "line": 126,
+      "targets": [
+        "task_end"
+      ],
+      "owner": "<module>",
+      "expression_kind": "BinOp",
+      "literal_values_redacted": true
+    },
+    {
+      "path": "LabProject/non2run/non2run_SmallFlick_main.py",
+      "line": 209,
+      "targets": [
+        "motion_list"
+      ],
+      "owner": "<module>",
+      "expression_kind": "ListComp",
+      "literal_values_redacted": true
+    },
+    {
+      "path": "LabProject/non2run/non2run_SmallFlick_main.py",
+      "line": 237,
+      "targets": [
+        "motion_data"
+      ],
+      "owner": "<module>",
+      "expression_kind": "Call",
+      "literal_values_redacted": true
+    },
+    {
+      "path": "LabProject/non2run/non2run_SmallFlick_main.py",
+      "line": 244,
+      "targets": [
+        "task_start"
+      ],
+      "owner": "<module>",
+      "expression_kind": "Call",
+      "literal_values_redacted": true
+    },
+    {
+      "path": "LabProject/non2run/non2run_SmallFlick_main.py",
+      "line": 246,
+      "targets": [
+        "task_end"
+      ],
+      "owner": "<module>",
+      "expression_kind": "BinOp",
+      "literal_values_redacted": true
+    },
+    {
+      "path": "LabProject/non2run/non2run_SmallFlick_main.py",
+      "line": 407,
+      "targets": [
+        "emg_path"
+      ],
+      "owner": "<module>",
+      "expression_kind": "Subscript",
+      "literal_values_redacted": true
+    },
+    {
+      "path": "LabProject/non2run/non2run_Spider_main.py",
+      "line": 196,
+      "targets": [
+        "motion_list"
+      ],
+      "owner": "<module>",
+      "expression_kind": "ListComp",
+      "literal_values_redacted": true
+    },
+    {
+      "path": "LabProject/non2run/non2run_Spider_main.py",
+      "line": 632,
+      "targets": [
+        "motion_list"
+      ],
+      "owner": "<module>",
+      "expression_kind": "ListComp",
+      "literal_values_redacted": true
+    },
+    {
+      "path": "LabProject/non2run/non2run_Spider_main.py",
+      "line": 636,
+      "targets": [
+        "motion_list"
+      ],
+      "owner": "<module>",
+      "expression_kind": "ListComp",
+      "literal_values_redacted": true
+    },
+    {
+      "path": "LabProject/non2run/non2run_Spider_main.py",
+      "line": 227,
+      "targets": [
+        "motion_data"
+      ],
+      "owner": "<module>",
+      "expression_kind": "Call",
+      "literal_values_redacted": true
+    },
+    {
+      "path": "LabProject/non2run/non2run_Spider_main.py",
+      "line": 235,
+      "targets": [
+        "task_start"
+      ],
+      "owner": "<module>",
+      "expression_kind": "Call",
+      "literal_values_redacted": true
+    },
+    {
+      "path": "LabProject/non2run/non2run_Spider_main.py",
+      "line": 237,
+      "targets": [
+        "task_end"
+      ],
+      "owner": "<module>",
+      "expression_kind": "BinOp",
+      "literal_values_redacted": true
+    },
+    {
+      "path": "LabProject/non2run/non2run_Spider_main.py",
+      "line": 413,
+      "targets": [
+        "emg_path"
+      ],
+      "owner": "<module>",
+      "expression_kind": "Subscript",
+      "literal_values_redacted": true
+    },
+    {
+      "path": "LabProject/non2run/non2run_Spider_main.py",
+      "line": 663,
+      "targets": [
+        "emg_data"
+      ],
+      "owner": "<module>",
+      "expression_kind": "Call",
+      "literal_values_redacted": true
+    },
+    {
+      "path": "LabProject/non2run/non2run_Spider_main.py",
+      "line": 679,
+      "targets": [
+        "motion_data"
+      ],
+      "owner": "<module>",
+      "expression_kind": "Call",
+      "literal_values_redacted": true
+    },
+    {
+      "path": "LabProject/non2run/non2run_Spider_main.py",
+      "line": 688,
+      "targets": [
+        "task_start"
+      ],
+      "owner": "<module>",
+      "expression_kind": "Call",
+      "literal_values_redacted": true
+    },
+    {
+      "path": "LabProject/non2run/non2run_Spider_main.py",
+      "line": 690,
+      "targets": [
+        "task_end"
+      ],
+      "owner": "<module>",
+      "expression_kind": "BinOp",
+      "literal_values_redacted": true
+    },
+    {
+      "path": "LabProject/non2run/non2run_Spider_main.py",
+      "line": 866,
+      "targets": [
+        "emg_path"
+      ],
+      "owner": "<module>",
+      "expression_kind": "Subscript",
+      "literal_values_redacted": true
+    },
+    {
+      "path": "LabProject/non2run/Statistic_table.py",
+      "line": 16,
+      "targets": [
+        "data_path"
+      ],
+      "owner": "<module>",
+      "expression_kind": "List",
+      "literal_values_redacted": true
+    },
+    {
+      "path": "LabProject/non2run/Statistic_table.py",
+      "line": 114,
+      "targets": [
+        "data_path"
+      ],
+      "owner": "<module>",
+      "expression_kind": "Constant",
+      "literal_values_redacted": true
+    },
+    {
+      "path": "LabProject/non2run/Statistic_table.py",
+      "line": 164,
+      "targets": [
+        "data_path"
+      ],
+      "owner": "<module>",
+      "expression_kind": "List",
+      "literal_values_redacted": true
+    },
+    {
+      "path": "LabProject/non2run/Statistic_table.py",
+      "line": 166,
+      "targets": [
+        "data_path"
+      ],
+      "owner": "<module>",
+      "expression_kind": "Constant",
+      "literal_values_redacted": true
+    },
+    {
+      "path": "LabProject/non2run/gen_function.py",
+      "line": 103,
+      "targets": [
+        "motion_data"
+      ],
+      "owner": "read_c3d",
+      "expression_kind": "Call",
+      "literal_values_redacted": true
+    }
+  ]
+}

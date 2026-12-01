@@ -1,0 +1,24 @@
+{
+  "run": 2,
+  "failures": [],
+  "errors": [],
+  "skipped": 0,
+  "measurements": {
+    "checks_catalog.PeakDetection.test_search_boundary_and_no_peak": {
+      "search_peak": [
+        4
+      ],
+      "monotonic_count": 0
+    },
+    "checks_catalog.PeakDetection.test_ties_plateau_polarity": {
+      "positive": [
+        1,
+        3
+      ],
+      "negative": [
+        6
+      ]
+    }
+  },
+  "exit_code": 0
+}

@@ -1,0 +1,43 @@
+{
+  "run": 2,
+  "failures": [],
+  "errors": [],
+  "skipped": 0,
+  "measurements": {
+    "checks_catalog.PeakWindows.test_edge_support_and_clock_rejection": {
+      "exact_support_indices": [
+        [
+          0,
+          8
+        ]
+      ]
+    },
+    "checks_catalog.PeakWindows.test_known_half_open_and_multiple_fs": {
+      "indices": [
+        [
+          3,
+          7
+        ],
+        [
+          3,
+          7
+        ]
+      ],
+      "different_fs_indices": [
+        [
+          9,
+          13
+        ],
+        [
+          12,
+          17
+        ],
+        [
+          22,
+          32
+        ]
+      ]
+    }
+  },
+  "exit_code": 0
+}
