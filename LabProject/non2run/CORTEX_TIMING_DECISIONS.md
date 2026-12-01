@@ -120,3 +120,9 @@ motion 峰要轉成 EMG peak_times 時仍須 t_EMG=t_C3D-T；分期依 start-1�
 合成組裝沿用 start-1、analog 相對 index/fs、t_EMG=t_C3D-T；非零 first_frame 不重扣，不把 EMG 首列設成零，不共同裁短不同 fs。
 沒有修改 timing／cortex_timing、舊 trace、正式窗、EMG 重取樣或目標頻率；合成假設不當作正式參數。局部時鐘通過仍不能代替完整範圍及 missing／延遲／漂移判定。
 真實 task adapter 尚未驗收，研究者方法未決與 MVC formal_usable=False 保持；Delsys 官方來源事實接受，原五項 NOT_RUN 不變。
+
+## LargeFlick／SmallFlick 相對位置分散的正式窗長
+
+2026-12-01：研究者確認兩任務均採正式任務開始後 20 秒；本支線動作窗為 `[S, S+20)`，見 verification/task_dispersion/WINDOW_DECISION.md。
+來源有已確認的分期 start 時，仍用 start-1 及 S=(start-1)/fm，不重扣 first_frame。此次沒有核可歷史 Vicon 主程式的固定 1 秒起點；逐試次正式起點來源仍要查核。
+此決策只適用兩任務的整段相對位置分散；其他指標、EMG／頻譜／峰窗未隨之核可，不改既有同步計算或任何舊證據。

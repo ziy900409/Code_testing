@@ -202,3 +202,6 @@ KB 已 fetch，origin/main 仍 a5cb69a；相關 judge=null／未建立，學習�
 本次僅增量規格與進度更新；舊 SPEC／VERIFY／CHECKS／trace 及全部研究封存保持。沒有修改計算、產生真實數值或執行統計，也沒有新增研究者 judge 核可。
 
 研究者後續已確認實際任務為 LargeFlick 與 SmallFlick；文字補充見 verification/task_dispersion/TASK_SCOPE.md，取代「實際任務未確認」。兩任務分開整理 I／B／HS／DA，不混合軌跡；正式起訖與分開／聯合統計設計仍待確認。原 task_dispersion SPEC 與 DOCUMENT_CHECKS 不覆寫，新增 DOCUMENT_CHECKS_TASKS 保存本次文件差異。
+
+研究者再確認兩任務固定時長均為 20 秒；最新增量決策見 verification/task_dispersion/WINDOW_DECISION.md，動作窗為正式任務起點 S 起的 [S,S+20)。Cortex start-1／實際 fm 與不重扣 first_frame 不變，其他來源正式起點未因本次回覆自動核可。
+此決策解除兩任務窗長未知，不解除逐來源起點、橢圓／前處理與統計方法的待決；沒有修改計算或執行真實分析。DOCUMENT_CHECKS_WINDOW 保存相對 f6034f6 的文件差異，原科學證據與研究封存保持。

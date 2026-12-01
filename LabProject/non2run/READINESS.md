@@ -30,3 +30,5 @@ PASS_SYNTHETIC 是實作證據；充分檔案證據與研究者方法核可各�
 
 研究者已選「整段任務的相對位置分散」，比較 I、B、HS、DA；見 [增量規格](verification/task_dispersion/SPEC.md)。這項選擇只確認研究區段層級與條件集合，未核可正式起訖／橢圓係數／統計方法。
 這條動作標記支線不依賴 EMG／MVC／EMG 重取樣／峰窗；自身來源、任務標籤、正式窗、動作前處理／單位／平面、指標與納入方法仍需確認。完整研究 readiness 與既有封存判定不變。
+
+後續研究者已確認任務 LargeFlick／SmallFlick，兩者均從正式任務起點取 20 秒；最新範圍依 task_dispersion/TASK_SCOPE.md 與 WINDOW_DECISION.md。窗長已確認，逐來源正式起點及其他方法仍須驗證；此局部決策不提升完整研究 readiness。

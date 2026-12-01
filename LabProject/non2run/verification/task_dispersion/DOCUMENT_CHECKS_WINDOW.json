@@ -1,0 +1,23 @@
+{
+  "baseline": "f6034f6964edd5610883533d2f3c44cd3d89fdf8",
+  "documentation_only": true,
+  "prior_scientific_evidence_and_scope_records_unchanged": true,
+  "utf8_strict": true,
+  "tasks": [
+    "LargeFlick",
+    "SmallFlick"
+  ],
+  "duration_seconds": 20,
+  "interval": "[formal_task_start, formal_task_start + 20 seconds)",
+  "approval_scope": "Duration only; per-source task start and other methods remain to be verified.",
+  "source_hashes": {
+    "ANALYSIS_ENVIRONMENT.md": "4b8373570cfd0a9b4f910004e6413489ad30654dc8a004ea8ff1637b881f9d9a",
+    "CORTEX_TIMING_DECISIONS.md": "48b517b6727fc5a8ec75c2435349276528bc071bc22b676679f4d331116ed071",
+    "PROGRESS.md": "691cc406716de13f7b6dd0d0c4f73eed426a3ae5889a2b05a89a863ed0052e32",
+    "READINESS.md": "d467563816aa7cf9d05ebb095538ab81eaf67113d28f0c2dcc309617d07d012a",
+    "REPRODUCTION_PLAN.md": "16a8ecf481745c6a1335520bca080eb7233f8e76d0b89859318e22258bde0bf2",
+    "verification/task_dispersion/WINDOW_DECISION.md": "585f96c872974986e34f9e5d7826280f179e9e5c67cb91648736e91f6e60280f"
+  },
+  "scientific_code_changed": false,
+  "real_analysis_executed": false
+}

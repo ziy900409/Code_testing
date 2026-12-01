@@ -108,3 +108,5 @@ manifest 的研究對象與來源身分分層，預期 trial 表明示 provision
 
 2026-12-01：研究者選擇每試次整段任務的相對位置分散，比較 I、B、HS、DA。增量規格位於 verification/task_dispersion/SPEC.md；既有科學與整合 SPEC／VERIFY 不覆寫。
 先確認實際任務與正式任務起訖，再建立只依賴動作標記的指標／繪圖入口；EMG／MVC 未決不作這條支線的先決條件。面積／軸比的主要次要地位、彙整與檢定仍是待判提案，不由本次範圍選擇自動核可。
+
+後續任務與窗長已明確：LargeFlick、SmallFlick 各以正式任務起點後 20 秒比較 I／B／HS／DA，沿用半開窗。最新增量決策見 task_dispersion/WINDOW_DECISION.md；逐試次正式起點、其他方法與驗收仍需具備，不能沿用歷史固定 1 秒起點或任意裁短。

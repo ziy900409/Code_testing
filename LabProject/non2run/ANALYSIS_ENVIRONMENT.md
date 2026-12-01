@@ -240,3 +240,5 @@ synthetic_01 保留初次成功；synthetic_02 明示引用 _01 seal，保存新
 
 2026-12-01 的 task_dispersion/SPEC 只記錄整段任務與 I／B／HS／DA 的研究範圍選擇；環境、計算工具與依賴不變，沒有執行真實計算或新增預設參數。
 舊 evidence seals 保留；此次文件更新由 task_dispersion/DOCUMENT_CHECKS.json 記錄相對 6388cef 的文件 hash 及舊科學證據未變，不重跑舊產生器。正式動作支線需自己的驗收，不要求不相關的 EMG／MVC 輸入。
+
+研究者其後確認 LargeFlick／SmallFlick 都採任務起點後 20 秒；WINDOW_DECISION.md 記錄適用範圍，DOCUMENT_CHECKS_WINDOW.json 記錄本次文件差異。環境與計算工具未改，不重跑舊證據產生器，也沒有執行真實分析。
