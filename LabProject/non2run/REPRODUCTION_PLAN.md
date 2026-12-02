@@ -1,3 +1,7 @@
+## 當前導航優先（2026-12-02）
+
+先按研究區 `6.Reproducibility/navigation/CURRENT.md` 與主題頁選適用階段，再核對 CATALOG 固定來源及 SPEC／VERIFY。[導航操作](ARCHIVE_NAVIGATION.md) 可重跑建立、查詢與唯讀檢查；本次只整理導航，不重算研究結果或重跑舊證據產生器。現行角度為 M–R，以下 I–M 提案保持歷史；來源證據重用須按具體用途判斷。
+
 # 重現計畫與驗收條件
 
 ## I–M 角度、SmallFlick 分數與 EMG（2026-12-02 提案）

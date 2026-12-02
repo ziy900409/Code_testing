@@ -1,0 +1,12 @@
+{
+  "scope": "synthetic navigation tests and generic engineering files only; real-study observations excluded",
+  "tests": 19,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "utf8": true,
+  "stdlib_imports_only": true,
+  "no_real_paths_or_subject_filenames_in_generator_fixtures": true,
+  "schema_parsed": true,
+  "passed": true
+}

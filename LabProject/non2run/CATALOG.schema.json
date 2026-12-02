@@ -1,0 +1,51 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Versioned research archive navigation",
+  "type": "object",
+  "required": ["schema_version", "generated_at", "archive_root", "repo_root", "topics", "stages", "directories", "selection_rule", "integrity_scope"],
+  "properties": {
+    "schema_version": {"const": 1},
+    "generated_at": {"type": "string", "format": "date-time"},
+    "archive_root": {"type": "string"},
+    "repo_root": {"type": "string"},
+    "selection_rule": {"type": "string"},
+    "integrity_scope": {"type": "string"},
+    "topics": {"type": "object", "additionalProperties": {"type": "object", "required": ["title", "definition"], "properties": {"title": {"type": "string"}, "definition": {"type": "string"}, "limits": {"$ref": "#/$defs/strings"}, "required_roles": {"$ref": "#/$defs/strings"}}}},
+    "directories": {"$ref": "#/$defs/strings"},
+    "stages": {"type": "array", "items": {"$ref": "#/$defs/stage"}}
+  },
+  "$defs": {
+    "strings": {"type": "array", "items": {"type": "string"}, "uniqueItems": true},
+    "sha256": {"type": "string", "pattern": "^[0-9a-fA-F]{64}$"},
+    "stage": {
+      "type": "object",
+      "required": ["id", "path", "topic", "definition", "role", "current_for", "historical_for", "supporting_for", "execution_status", "data_completeness", "method_status", "manifests", "upstream", "independent_verification", "entries", "successors", "evidence", "unknowns", "metadata_checks", "source_checks"],
+      "properties": {
+        "id": {"type": "string", "pattern": "^stage-[0-9a-f]{20}$"},
+        "path": {"type": "string", "minLength": 1},
+        "topic": {"$ref": "#/$defs/strings"},
+        "definition": {"type": "string"},
+        "role": {"type": "string"},
+        "current_for": {"$ref": "#/$defs/strings"},
+        "historical_for": {"$ref": "#/$defs/strings"},
+        "supporting_for": {"$ref": "#/$defs/strings"},
+        "execution_status": {"type": "string"},
+        "data_completeness": {"type": "string"},
+        "method_status": {"type": "string"},
+        "evidence": {"$ref": "#/$defs/strings"},
+        "entries": {"type": "object", "additionalProperties": {"$ref": "#/$defs/strings"}},
+        "unknowns": {"type": "array", "items": {"type": "object", "required": ["question", "basis"]}},
+        "manifests": {"type": "array", "items": {"type": "object", "required": ["path", "sha256", "format", "checked_at", "result", "scope", "checked_files", "issues"], "properties": {
+          "sha256": {"$ref": "#/$defs/sha256"},
+          "format": {"enum": ["path_sha256_map", "path_sha256_records", "UNKNOWN"]},
+          "result": {"enum": ["PASS_LISTED_FILES", "FAIL", "UNKNOWN"]}
+        }}},
+        "upstream": {"type": "array", "items": {"type": "object", "required": ["path", "basis", "seal_result"], "properties": {"fixed_seal_sha256": {"anyOf": [{"$ref": "#/$defs/sha256"}, {"type": "null"}]}, "seal_result": {"enum": ["PASS", "FAIL", "UNPINNED", "ARTIFACT_NOT_STAGE_SEAL", "UNSEALED_INCOMPLETE"]}}}},
+        "independent_verification": {"type": "array", "items": {"type": "object", "required": ["path", "scope", "basis"]}},
+        "successors": {"type": "array", "items": {"type": "object", "required": ["path", "scope"]}},
+        "metadata_checks": {"type": "array"},
+        "source_checks": {"type": "array"}
+      }
+    }
+  }
+}

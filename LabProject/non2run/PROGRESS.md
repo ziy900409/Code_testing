@@ -1,3 +1,13 @@
+<!-- ARCHIVE_NAVIGATION_START -->
+## 目前入口：研究封存導航（2026-12-02）
+
+先讀研究資料根目錄內 `6.Reproducibility/README.md` → `navigation/CURRENT.md` → 主題頁與 `CATALOG.json`。建立、查詢、唯讀檢查及 agent 啟動指示見 [ARCHIVE_NAVIGATION.md](ARCHIVE_NAVIGATION.md)，本輪交接見 [NAVIGATION_HANDOFF.md](NAVIGATION_HANDOFF.md)。
+
+目前手指角度是中指–無名指 **M–R**：`u = R.M.Finger2 − R.M.Finger1`，`v = R.R.Finger2 − R.R.Finger1`。下方 I–M 提案與舊分析為歷史；來源配對、分數 cells 與同來源 EMG 品質證據仍可在明示範圍內支援目前研究。不要依日期或整個前綴選擇／廢棄階段。
+
+導航將執行、資料完整性、獨立實作驗證與方法狀態分開；父 INCOMPLETE 與子封存各自記錄。Heading 正式選定研究量、全域 dispersion、診斷重算與正式 EMG／%MVC 可用性也分開判讀。實際階段、來源 seal、當次檢查及未決項只在研究區，不進 Git。
+<!-- ARCHIVE_NAVIGATION_END -->
+
 # 專案進度
 
 ## 隨滑鼠轉動座標重算（2026-12-01）

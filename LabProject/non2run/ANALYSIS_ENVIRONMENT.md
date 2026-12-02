@@ -1,3 +1,7 @@
+## 封存導航入口（2026-12-02）
+
+[archive_navigation.py](tools/archive_navigation.py) 僅用標準函式庫，沿用現有 Python，不安裝或更新。操作與 agent 啟動指示見 [ARCHIVE_NAVIGATION.md](ARCHIVE_NAVIGATION.md)。研究區 README／CURRENT／CATALOG／topics 與唯一新快照由 reviewed policy 產生；check 完全唯讀，不執行任何科學模組或歷史證據產生器。研究區寫入依權限工具申請，真實詳細例外只留研究快照。
+
 # 階段 B：環境與入口
 
 ## 指間角度與分數的來源預檢（2026-12-02）
