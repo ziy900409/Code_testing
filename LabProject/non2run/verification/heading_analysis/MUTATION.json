@@ -1,0 +1,26 @@
+{
+ "no_morey_correction": {
+  "exit": 1,
+  "summary": "FAILED (failures=1)",
+  "failures": 1,
+  "errors": 0
+ },
+ "local_from_single_frame": {
+  "exit": 1,
+  "summary": "FAILED (failures=1)",
+  "failures": 1,
+  "errors": 0
+ },
+ "gap_not_written": {
+  "exit": 1,
+  "summary": "FAILED (failures=2)",
+  "failures": 2,
+  "errors": 0
+ },
+ "rotation_not_inverted": {
+  "exit": 1,
+  "summary": "FAILED (failures=2)",
+  "failures": 2,
+  "errors": 0
+ }
+}

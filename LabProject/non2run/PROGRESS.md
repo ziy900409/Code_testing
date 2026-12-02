@@ -10,13 +10,28 @@
 
 # 專案進度
 
+## I–M 四點夾角與 SmallFlick 分數整合提案（2026-12-02）
+
+研究者明示向量I1→I2與M1→M2，並提供分數來源及對象儀器範圍；本輪以四點定義為準，保留先前口述指別不同的註記。規格與來源hash在 `verification/finger_angle_score`。
+唯讀分數／配對工作簿及候選配對另封存研究根目錄 `finger_angle_score_preflight_20261202_01` 至 `_06`；初版試次表示問題與一次參數傳遞失敗均保留，`_06`明示引用INCOMPLETE前次檔案。
+儀器政策後全部SmallFlick分數列有唯一錄製候選，capture與staging在同時存在時一致；尚未核可numeric pairs，也未計算真實角度、相關或p值。下一步先四點有效性與整合驗收，再按SPEC作受試者內主要分析及EMG／heading次要分析。
+固定候選included_angle忽略第四點已有舊合成證據，不能直接使用舊欄位代表本輪I–M角；原科學工具、歷史封存與既有heading變更保留。
+
+## heading 研究量正式化分析（2026-12-01）
+
+研究者決定：研究量＝手指在滑鼠上的位移（heading 面積）；SmallFlick 以剛體重建補 M2 為主分析，可用試次平均與排除 Cortex:S10 為敏感度；原始 mm² 為主、log 為敏感度；條件順序 I, B, HS, DA。
+入口 `tools/heading_analysis_run.py`，規格／已知答案／mutation／獨立核對在 `verification/heading_analysis`；結果在研究根目錄 `heading_analysis_20261201_01`，獨立核對 `_02` 全數通過。
+兩任務現皆有完整 12 人統計；主分析條件差異不顯著。圖：配對點線＋受試者內 95% CI＋雜訊底限帶；兩兩差異 Bonferroni 同時 CI。
+待決：滑鼠標記剛性品質門檻（少數試次不符剛體）是否事前訂定；目前未刪除任何試次。
+
 ## 隨滑鼠轉動座標重算（2026-12-01）
 
 研究者指示改用隨滑鼠轉動的座標作診斷並重做分析。新入口 `tools/mouse_frame_dispersion_run.py`，規格／已知答案／mutation／獨立核對在 `verification/mouse_frame_dispersion`。
 heading（主要）：M1–M3 水平投影逐幀求 yaw，把 M2−手指水平向量轉回滑鼠朝向；plane（對照）：沿用三點平面座標，因貼點平面傾斜隨滑鼠／條件而異，只作對照。
 正式窗、濾波、係數、等權平均、納入與統計設定不變；真實結果在研究根目錄 `mouse_frame_dispersion_20261201_01`，獨立核對 `_02` 全數通過。
-LargeFlick 正式面積主要反映滑鼠 yaw 幅度；heading 座標下手指相對滑鼠的分散接近追蹤雜訊量級，條件差異仍不顯著；SmallFlick 仍依完整性規則阻擋。
-結果為 PROVISIONAL_DIAGNOSTIC_ONLY；研究量定義（全域相對位置 vs 滑鼠座標）待研究者判定，不改正式結果、不填 KB judge。
+LargeFlick 正式面積主要反映滑鼠 yaw 幅度；heading 座標下條件差異仍不顯著；SmallFlick 仍依完整性規則阻擋。
+更正：初版文件稱 heading 分散「接近追蹤雜訊」是未量測的粗估。以滑鼠上剛性標記 M2−M4 走同一 heading 流程量得的雜訊底限，多數格遠小於手指 heading 面積；此底限不含手指皮膚標記的軟組織誤差。
+研究者決定（2026-12-01）：研究量為「手指在滑鼠上的位移」＝heading 座標面積。正式全域結果保留為歷史重現；heading 分析的納入／呈現規則見下一階段規格。
 
 ## 高面積來源診斷（2026-12-01）
 
