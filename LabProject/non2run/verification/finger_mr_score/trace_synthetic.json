@@ -1,0 +1,813 @@
+{
+ "targets": [
+  "finger_mr_angle:analyse_four",
+  "finger_mr_angle:window_four",
+  "finger_mr_plot_stats:effect_band"
+ ],
+ "inputs": "C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\verification\\finger_mr_score\\inputs.py",
+ "cases": [
+  {
+   "name": "invented_orthogonal_recording",
+   "steps": [
+    {
+     "func": "window_four",
+     "file": "../../tools/finger_mr_angle.py",
+     "line": 29,
+     "source": "def window_four(points, residuals, fs, start_1based, roles, source_ids, expected_source, sample_indices):",
+     "changes": {
+      "points": {
+       "type": "ndarray",
+       "shape": [
+        2000,
+        4,
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 0.0,
+       "max": 6.0
+      },
+      "residuals": {
+       "type": "ndarray",
+       "shape": [
+        2000,
+        4
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 0.0,
+       "max": 0.0
+      },
+      "fs": 100,
+      "start_1based": 1,
+      "roles": [
+       "R.M.Finger1",
+       "R.M.Finger2",
+       "R.R.Finger1",
+       "R.R.Finger2"
+      ],
+      "source_ids": [
+       "invented",
+       "invented",
+       "invented",
+       "invented"
+      ],
+      "expected_source": "invented",
+      "sample_indices": {
+       "type": "ndarray",
+       "shape": [
+        2000,
+        4
+       ],
+       "dtype": "int32",
+       "nan": 0,
+       "min": 0.0,
+       "max": 1999.0
+      }
+     }
+    },
+    {
+     "func": "window_four",
+     "file": "../../tools/finger_mr_angle.py",
+     "line": 37,
+     "source": "samples = np.asarray(sample_indices)",
+     "changes": {
+      "samples": {
+       "type": "ndarray",
+       "shape": [
+        2000,
+        4
+       ],
+       "dtype": "int32",
+       "nan": 0,
+       "min": 0.0,
+       "max": 1999.0
+      }
+     }
+    },
+    {
+     "func": "window_four",
+     "file": "../../tools/finger_mr_angle.py",
+     "line": 40,
+     "source": "start = integer(start_1based)-1",
+     "changes": {
+      "start": 0
+     }
+    },
+    {
+     "func": "window_four",
+     "file": "../../tools/finger_mr_angle.py",
+     "line": 41,
+     "source": "lo, hi = interval(SampleAxis(fs, len(points)), start/fs, start/fs+20)",
+     "changes": {
+      "lo": 0,
+      "hi": 2000
+     }
+    },
+    {
+     "func": "window_four",
+     "file": "../../tools/finger_mr_angle.py",
+     "line": 42,
+     "source": "raw, residual = points[lo:hi].copy(), residuals[lo:hi].copy()",
+     "changes": {
+      "raw": {
+       "type": "ndarray",
+       "shape": [
+        2000,
+        4,
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 0.0,
+       "max": 6.0
+      },
+      "residual": {
+       "type": "ndarray",
+       "shape": [
+        2000,
+        4
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 0.0,
+       "max": 0.0
+      }
+     }
+    },
+    {
+     "func": "window_four",
+     "file": "../../tools/finger_mr_angle.py",
+     "line": 45,
+     "source": "for a,b in ((0,1),(2,3)):",
+     "changes": {
+      "a": 0,
+      "b": 1
+     }
+    },
+    {
+     "func": "window_four",
+     "file": "../../tools/finger_mr_angle.py",
+     "line": 45,
+     "source": "for a,b in ((0,1),(2,3)):",
+     "changes": {
+      "a": 2,
+      "b": 3
+     }
+    },
+    {
+     "func": "window_four",
+     "file": "../../tools/finger_mr_angle.py",
+     "line": 48,
+     "source": "return",
+     "changes": {
+      "<return>": {
+       "raw": {
+        "type": "ndarray",
+        "shape": [
+         2000,
+         4,
+         3
+        ],
+        "dtype": "float64",
+        "nan": 0,
+        "min": 0.0,
+        "max": 6.0
+       },
+       "residuals": {
+        "type": "ndarray",
+        "shape": [
+         2000,
+         4
+        ],
+        "dtype": "float64",
+        "nan": 0,
+        "min": 0.0,
+        "max": 0.0
+       },
+       "raw_indices": [
+        0,
+        2000
+       ],
+       "fs": 100.0,
+       "seconds": 20,
+       "times": {
+        "type": "ndarray",
+        "shape": [
+         2000
+        ],
+        "dtype": "float64",
+        "nan": 0,
+        "min": 0.0,
+        "max": 19.99
+       },
+       "source_sha256": "invented",
+       "roles": [
+        "R.M.Finger1",
+        "R.M.Finger2",
+        "R.R.Finger1",
+        "R.R.Finger2"
+       ]
+      }
+     }
+    },
+    {
+     "func": "analyse_four",
+     "file": "../../tools/finger_mr_angle.py",
+     "line": 52,
+     "source": "def analyse_four(window, filter_config):",
+     "changes": {
+      "window": {
+       "raw": {
+        "type": "ndarray",
+        "shape": [
+         2000,
+         4,
+         3
+        ],
+        "dtype": "float64",
+        "nan": 0,
+        "min": 0.0,
+        "max": 6.0
+       },
+       "residuals": {
+        "type": "ndarray",
+        "shape": [
+         2000,
+         4
+        ],
+        "dtype": "float64",
+        "nan": 0,
+        "min": 0.0,
+        "max": 0.0
+       },
+       "raw_indices": [
+        0,
+        2000
+       ],
+       "fs": 100.0,
+       "seconds": 20,
+       "times": {
+        "type": "ndarray",
+        "shape": [
+         2000
+        ],
+        "dtype": "float64",
+        "nan": 0,
+        "min": 0.0,
+        "max": 19.99
+       },
+       "source_sha256": "invented",
+       "roles": [
+        "R.M.Finger1",
+        "R.M.Finger2",
+        "R.R.Finger1",
+        "R.R.Finger2"
+       ]
+      },
+      "filter_config": {
+       "order": 2,
+       "cutoff_hz": 12.468827930174562,
+       "padtype": "odd",
+       "padlen": 9
+      }
+     }
+    },
+    {
+     "func": "analyse_four",
+     "file": "../../tools/finger_mr_angle.py",
+     "line": 55,
+     "source": "raw = np.array(window['raw'], dtype=float, copy=True)",
+     "changes": {
+      "raw": {
+       "type": "ndarray",
+       "shape": [
+        2000,
+        4,
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 0.0,
+       "max": 6.0
+      }
+     }
+    },
+    {
+     "func": "analyse_four",
+     "file": "../../tools/finger_mr_angle.py",
+     "line": 56,
+     "source": "sos = butter_sos(window['fs'], filter_config['order'], filter_config['cutoff_hz'], 'lowpass')",
+     "changes": {
+      "sos": {
+       "type": "ndarray",
+       "shape": [
+        1,
+        6
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": -0.9452715567183002,
+       "max": 1.0,
+       "values": [
+        [
+         0.09723342168246131,
+         0.19446684336492262,
+         0.09723342168246131,
+         1.0,
+         -0.9452715567183002,
+         0.3342052434481455
+        ]
+       ]
+      }
+     }
+    },
+    {
+     "func": "analyse_four",
+     "file": "../../tools/finger_mr_angle.py",
+     "line": 57,
+     "source": "filtered = np.empty_like(raw)",
+     "changes": {
+      "filtered": {
+       "type": "ndarray",
+       "shape": [
+        2000,
+        4,
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 0.0,
+       "max": 6.0
+      }
+     }
+    },
+    {
+     "func": "analyse_four",
+     "file": "../../tools/finger_mr_angle.py",
+     "line": 58,
+     "source": "for marker in range(4):",
+     "changes": {
+      "marker": 0
+     }
+    },
+    {
+     "func": "analyse_four",
+     "file": "../../tools/finger_mr_angle.py",
+     "line": 59,
+     "source": "for coordinate in range(3):",
+     "changes": {
+      "coordinate": 0
+     }
+    },
+    {
+     "func": "analyse_four",
+     "file": "../../tools/finger_mr_angle.py",
+     "line": 59,
+     "source": "for coordinate in range(3):",
+     "changes": {
+      "coordinate": 1
+     }
+    },
+    {
+     "func": "analyse_four",
+     "file": "../../tools/finger_mr_angle.py",
+     "line": 59,
+     "source": "for coordinate in range(3):",
+     "changes": {
+      "coordinate": 2
+     }
+    },
+    {
+     "func": "analyse_four",
+     "file": "../../tools/finger_mr_angle.py",
+     "line": 58,
+     "source": "for marker in range(4):",
+     "changes": {
+      "marker": 1
+     }
+    },
+    {
+     "func": "analyse_four",
+     "file": "../../tools/finger_mr_angle.py",
+     "line": 59,
+     "source": "for coordinate in range(3):",
+     "changes": {
+      "coordinate": 0
+     }
+    },
+    {
+     "func": "analyse_four",
+     "file": "../../tools/finger_mr_angle.py",
+     "line": 59,
+     "source": "for coordinate in range(3):",
+     "changes": {
+      "coordinate": 1
+     }
+    },
+    {
+     "func": "analyse_four",
+     "file": "../../tools/finger_mr_angle.py",
+     "line": 59,
+     "source": "for coordinate in range(3):",
+     "changes": {
+      "coordinate": 2
+     }
+    },
+    {
+     "func": "analyse_four",
+     "file": "../../tools/finger_mr_angle.py",
+     "line": 58,
+     "source": "for marker in range(4):",
+     "changes": {
+      "marker": 2
+     }
+    },
+    {
+     "func": "analyse_four",
+     "file": "../../tools/finger_mr_angle.py",
+     "line": 59,
+     "source": "for coordinate in range(3):",
+     "changes": {
+      "coordinate": 0
+     }
+    },
+    {
+     "func": "analyse_four",
+     "file": "../../tools/finger_mr_angle.py",
+     "line": 59,
+     "source": "for coordinate in range(3):",
+     "changes": {
+      "coordinate": 1
+     }
+    },
+    {
+     "func": "analyse_four",
+     "file": "../../tools/finger_mr_angle.py",
+     "line": 59,
+     "source": "for coordinate in range(3):",
+     "changes": {
+      "coordinate": 2
+     }
+    },
+    {
+     "func": "analyse_four",
+     "file": "../../tools/finger_mr_angle.py",
+     "line": 58,
+     "source": "for marker in range(4):",
+     "changes": {
+      "marker": 3
+     }
+    },
+    {
+     "func": "analyse_four",
+     "file": "../../tools/finger_mr_angle.py",
+     "line": 59,
+     "source": "for coordinate in range(3):",
+     "changes": {
+      "coordinate": 0
+     }
+    },
+    {
+     "func": "analyse_four",
+     "file": "../../tools/finger_mr_angle.py",
+     "line": 59,
+     "source": "for coordinate in range(3):",
+     "changes": {
+      "coordinate": 1
+     }
+    },
+    {
+     "func": "analyse_four",
+     "file": "../../tools/finger_mr_angle.py",
+     "line": 60,
+     "source": "filtered[:,marker,coordinate] = zero_phase(raw[:,marker,coordinate], sos, filter_config['padtype'], filter_config['padlen'])",
+     "changes": {
+      "filtered": {
+       "type": "ndarray",
+       "shape": [
+        2000,
+        4,
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 0.0,
+       "max": 5.999999999999998
+      }
+     }
+    },
+    {
+     "func": "analyse_four",
+     "file": "../../tools/finger_mr_angle.py",
+     "line": 59,
+     "source": "for coordinate in range(3):",
+     "changes": {
+      "coordinate": 2
+     }
+    },
+    {
+     "func": "analyse_four",
+     "file": "../../tools/finger_mr_angle.py",
+     "line": 61,
+     "source": "u = filtered[:,1]-filtered[:,0]",
+     "changes": {
+      "u": {
+       "type": "ndarray",
+       "shape": [
+        2000,
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 0.0,
+       "max": 1.9999999999999993
+      }
+     }
+    },
+    {
+     "func": "analyse_four",
+     "file": "../../tools/finger_mr_angle.py",
+     "line": 62,
+     "source": "v = filtered[:,3]-filtered[:,2]",
+     "changes": {
+      "v": {
+       "type": "ndarray",
+       "shape": [
+        2000,
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 0.0,
+       "max": 2.999999999999999
+      }
+     }
+    },
+    {
+     "func": "analyse_four",
+     "file": "../../tools/finger_mr_angle.py",
+     "line": 63,
+     "source": "angles = angle_between(u, v)",
+     "changes": {
+      "angles": {
+       "type": "ndarray",
+       "shape": [
+        2000
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 90.0,
+       "max": 90.0
+      }
+     }
+    },
+    {
+     "func": "analyse_four",
+     "file": "../../tools/finger_mr_angle.py",
+     "line": 66,
+     "source": "return",
+     "changes": {
+      "<return>": {
+       "raw": {
+        "type": "ndarray",
+        "shape": [
+         2000,
+         4,
+         3
+        ],
+        "dtype": "float64",
+        "nan": 0,
+        "min": 0.0,
+        "max": 6.0
+       },
+       "filtered": {
+        "type": "ndarray",
+        "shape": [
+         2000,
+         4,
+         3
+        ],
+        "dtype": "float64",
+        "nan": 0,
+        "min": 0.0,
+        "max": 5.999999999999998
+       },
+       "u": {
+        "type": "ndarray",
+        "shape": [
+         2000,
+         3
+        ],
+        "dtype": "float64",
+        "nan": 0,
+        "min": 0.0,
+        "max": 1.9999999999999993
+       },
+       "v": {
+        "type": "ndarray",
+        "shape": [
+         2000,
+         3
+        ],
+        "dtype": "float64",
+        "nan": 0,
+        "min": 0.0,
+        "max": 2.999999999999999
+       },
+       "angles": {
+        "type": "ndarray",
+        "shape": [
+         2000
+        ],
+        "dtype": "float64",
+        "nan": 0,
+        "min": 90.0,
+        "max": 90.0
+       },
+       "sos": {
+        "type": "ndarray",
+        "shape": [
+         1,
+         6
+        ],
+        "dtype": "float64",
+        "nan": 0,
+        "min": -0.9452715567183002,
+        "max": 1.0,
+        "values": [
+         [
+          0.09723342168246131,
+          0.19446684336492262,
+          0.09723342168246131,
+          1.0,
+          -0.9452715567183002,
+          0.3342052434481455
+         ]
+        ]
+       },
+       "mean_angle": 90.0,
+       "sd_angle": 0.0
+      }
+     }
+    }
+   ]
+  },
+  {
+   "name": "invented_signed_slope_band",
+   "steps": [
+    {
+     "func": "effect_band",
+     "file": "../../tools/finger_mr_plot_stats.py",
+     "line": 6,
+     "source": "def effect_band(x,beta,se,family=1):",
+     "changes": {
+      "x": [
+       -2,
+       0,
+       2
+      ],
+      "beta": 3,
+      "se": 0.5,
+      "family": 3
+     }
+    },
+    {
+     "func": "effect_band",
+     "file": "../../tools/finger_mr_plot_stats.py",
+     "line": 7,
+     "source": "x=np.asarray(x,dtype=float)",
+     "changes": {
+      "x": {
+       "type": "ndarray",
+       "shape": [
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": -2.0,
+       "max": 2.0,
+       "values": [
+        -2.0,
+        0.0,
+        2.0
+       ]
+      }
+     }
+    },
+    {
+     "func": "effect_band",
+     "file": "../../tools/finger_mr_plot_stats.py",
+     "line": 11,
+     "source": "z=norm.ppf(1-.05/(2*family))",
+     "changes": {
+      "z": 2.3939797998185104
+     }
+    },
+    {
+     "func": "effect_band",
+     "file": "../../tools/finger_mr_plot_stats.py",
+     "line": 13,
+     "source": "prediction=beta*x",
+     "changes": {
+      "prediction": {
+       "type": "ndarray",
+       "shape": [
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": -6.0,
+       "max": 6.0,
+       "values": [
+        -6.0,
+        0.0,
+        6.0
+       ]
+      }
+     }
+    },
+    {
+     "func": "effect_band",
+     "file": "../../tools/finger_mr_plot_stats.py",
+     "line": 14,
+     "source": "half=z*se*np.abs(x)",
+     "changes": {
+      "half": {
+       "type": "ndarray",
+       "shape": [
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 0.0,
+       "max": 2.3939797998185104,
+       "values": [
+        2.3939797998185104,
+        0.0,
+        2.3939797998185104
+       ]
+      }
+     }
+    },
+    {
+     "func": "effect_band",
+     "file": "../../tools/finger_mr_plot_stats.py",
+     "line": 15,
+     "source": "return",
+     "changes": {
+      "<return>": {
+       "estimate": {
+        "type": "ndarray",
+        "shape": [
+         3
+        ],
+        "dtype": "float64",
+        "nan": 0,
+        "min": -6.0,
+        "max": 6.0,
+        "values": [
+         -6.0,
+         0.0,
+         6.0
+        ]
+       },
+       "lower": {
+        "type": "ndarray",
+        "shape": [
+         3
+        ],
+        "dtype": "float64",
+        "nan": 0,
+        "min": -8.39397979981851,
+        "max": 3.6060202001814896,
+        "values": [
+         -8.39397979981851,
+         0.0,
+         3.6060202001814896
+        ]
+       },
+       "upper": {
+        "type": "ndarray",
+        "shape": [
+         3
+        ],
+        "dtype": "float64",
+        "nan": 0,
+        "min": -3.6060202001814896,
+        "max": 8.39397979981851,
+        "values": [
+         -3.6060202001814896,
+         0.0,
+         8.39397979981851
+        ]
+       },
+       "interval": "centered slope confidence band",
+       "family": 3
+      }
+     }
+    }
+   ]
+  }
+ ]
+}

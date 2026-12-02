@@ -1,0 +1,494 @@
+{
+  "M0": {
+    "repo": {
+      "run": 12,
+      "assertions": [],
+      "errors": [],
+      "skipped": [],
+      "log": "............\n----------------------------------------------------------------------\nRan 12 tests in 0.051s\n\nOK\n",
+      "exit_code": 0
+    },
+    "checks": {
+      "run": 13,
+      "assertions": [],
+      "errors": [],
+      "skipped": [],
+      "log": "............PASS MR cosine-distance oracle; maximum degrees error = 2.842170943040401e-14\n.\n----------------------------------------------------------------------\nRan 13 tests in 0.080s\n\nOK\n",
+      "exit_code": 0
+    }
+  },
+  "mutants": [
+    {
+      "module": "finger_mr_angle.py",
+      "name": "fourth_ignored",
+      "repo": {
+        "run": 12,
+        "assertions": [
+          "test_finger_mr_angle.MRTests.test_known_answers_and_fourth_point",
+          "test_finger_mr_angle.MRTests.test_mr_is_not_im_and_four_named_markers",
+          "test_finger_mr_angle.MRTests.test_window_filter_order_and_sd"
+        ],
+        "errors": [],
+        "skipped": [],
+        "log": "F.F...F.....\n======================================================================\nFAIL: test_known_answers_and_fourth_point (test_finger_mr_angle.MRTests.test_known_answers_and_fourth_point)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.mr_evidence_dpofgbmm\\non2run\\tests\\test_finger_angle_score.py\", line 31, in test_known_answers_and_fourth_point\n    np.testing.assert_allclose(calculate(fixture(a))['angles'], a, atol=1e-6)\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.venv-analysis\\Lib\\site-packages\\numpy\\testing\\_private\\utils.py\", line 1504, in assert_allclose\n    assert_array_compare(compare, actual, desired, err_msg=str(err_msg),\n  File \"C:\\Users\\Hsin.YH.Yang\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\contextlib.py\", line 81, in inner\n    return func(*args, **kwds)\n           ^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.venv-analysis\\Lib\\site-packages\\numpy\\testing\\_private\\utils.py\", line 797, in assert_array_compare\n    raise AssertionError(msg)\nAssertionError: \nNot equal to tolerance rtol=1e-07, atol=1e-06\n\nMismatched elements: 2000 / 2000 (100%)\nMax absolute difference: 57.68846676\nMax relative difference: inf\n x: array([57.688467, 57.688467, 57.688467, ..., 57.688467, 57.688467,\n       57.688467])\n y: array(0)\n\n======================================================================\nFAIL: test_mr_is_not_im_and_four_named_markers (test_finger_mr_angle.MRTests.test_mr_is_not_im_and_four_named_markers)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.mr_evidence_dpofgbmm\\non2run\\tests\\test_finger_mr_angle.py\", line 39, in test_mr_is_not_im_and_four_named_markers\n    self.assertAlmostEqual(r['mean_angle'],80,places=7)\nAssertionError: 36.896367932228934 != 80 within 7 places (43.103632067771066 difference)\n\n======================================================================\nFAIL: test_window_filter_order_and_sd (test_finger_mr_angle.MRTests.test_window_filter_order_and_sd)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.mr_evidence_dpofgbmm\\non2run\\tests\\test_finger_angle_score.py\", line 58, in test_window_filter_order_and_sd\n    np.testing.assert_allclose(r['angles'], ref, atol=1e-7)\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.venv-analysis\\Lib\\site-packages\\numpy\\testing\\_private\\utils.py\", line 1504, in assert_allclose\n    assert_array_compare(compare, actual, desired, err_msg=str(err_msg),\n  File \"C:\\Users\\Hsin.YH.Yang\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\contextlib.py\", line 81, in inner\n    return func(*args, **kwds)\n           ^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.venv-analysis\\Lib\\site-packages\\numpy\\testing\\_private\\utils.py\", line 797, in assert_array_compare\n    raise AssertionError(msg)\nAssertionError: \nNot equal to tolerance rtol=1e-07, atol=1e-07\n\nMismatched elements: 2000 / 2000 (100%)\nMax absolute difference: 20.58770147\nMax relative difference: 0.55491312\n x: array([57.688467, 57.688467, 57.688467, ..., 57.688467, 57.688467,\n       57.688467])\n y: array([40.007718, 40.027775, 39.988677, ..., 39.780372, 38.769834,\n       37.100765])\n\n----------------------------------------------------------------------\nRan 12 tests in 0.038s\n\nFAILED (failures=3)\n",
+        "exit_code": 1,
+        "new_assertions": [
+          "test_finger_mr_angle.MRTests.test_known_answers_and_fourth_point",
+          "test_finger_mr_angle.MRTests.test_mr_is_not_im_and_four_named_markers",
+          "test_finger_mr_angle.MRTests.test_window_filter_order_and_sd"
+        ],
+        "new_errors": []
+      },
+      "checks": {
+        "run": 13,
+        "assertions": [
+          "test_finger_mr_angle.MRTests.test_known_answers_and_fourth_point",
+          "test_finger_mr_angle.MRTests.test_mr_is_not_im_and_four_named_markers",
+          "test_finger_mr_angle.MRTests.test_window_filter_order_and_sd"
+        ],
+        "errors": [],
+        "skipped": [],
+        "log": "F.F...F.....PASS MR cosine-distance oracle; maximum degrees error = 1.4210854715202004e-14\n.\n======================================================================\nFAIL: test_known_answers_and_fourth_point (test_finger_mr_angle.MRTests.test_known_answers_and_fourth_point)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.mr_evidence_dpofgbmm\\non2run\\tests\\test_finger_angle_score.py\", line 31, in test_known_answers_and_fourth_point\n    np.testing.assert_allclose(calculate(fixture(a))['angles'], a, atol=1e-6)\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.venv-analysis\\Lib\\site-packages\\numpy\\testing\\_private\\utils.py\", line 1504, in assert_allclose\n    assert_array_compare(compare, actual, desired, err_msg=str(err_msg),\n  File \"C:\\Users\\Hsin.YH.Yang\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\contextlib.py\", line 81, in inner\n    return func(*args, **kwds)\n           ^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.venv-analysis\\Lib\\site-packages\\numpy\\testing\\_private\\utils.py\", line 797, in assert_array_compare\n    raise AssertionError(msg)\nAssertionError: \nNot equal to tolerance rtol=1e-07, atol=1e-06\n\nMismatched elements: 2000 / 2000 (100%)\nMax absolute difference: 57.68846676\nMax relative difference: inf\n x: array([57.688467, 57.688467, 57.688467, ..., 57.688467, 57.688467,\n       57.688467])\n y: array(0)\n\n======================================================================\nFAIL: test_mr_is_not_im_and_four_named_markers (test_finger_mr_angle.MRTests.test_mr_is_not_im_and_four_named_markers)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.mr_evidence_dpofgbmm\\non2run\\tests\\test_finger_mr_angle.py\", line 39, in test_mr_is_not_im_and_four_named_markers\n    self.assertAlmostEqual(r['mean_angle'],80,places=7)\nAssertionError: 36.896367932228934 != 80 within 7 places (43.103632067771066 difference)\n\n======================================================================\nFAIL: test_window_filter_order_and_sd (test_finger_mr_angle.MRTests.test_window_filter_order_and_sd)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.mr_evidence_dpofgbmm\\non2run\\tests\\test_finger_angle_score.py\", line 58, in test_window_filter_order_and_sd\n    np.testing.assert_allclose(r['angles'], ref, atol=1e-7)\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.venv-analysis\\Lib\\site-packages\\numpy\\testing\\_private\\utils.py\", line 1504, in assert_allclose\n    assert_array_compare(compare, actual, desired, err_msg=str(err_msg),\n  File \"C:\\Users\\Hsin.YH.Yang\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\contextlib.py\", line 81, in inner\n    return func(*args, **kwds)\n           ^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.venv-analysis\\Lib\\site-packages\\numpy\\testing\\_private\\utils.py\", line 797, in assert_array_compare\n    raise AssertionError(msg)\nAssertionError: \nNot equal to tolerance rtol=1e-07, atol=1e-07\n\nMismatched elements: 2000 / 2000 (100%)\nMax absolute difference: 20.58770147\nMax relative difference: 0.55491312\n x: array([57.688467, 57.688467, 57.688467, ..., 57.688467, 57.688467,\n       57.688467])\n y: array([40.007718, 40.027775, 39.988677, ..., 39.780372, 38.769834,\n       37.100765])\n\n----------------------------------------------------------------------\nRan 13 tests in 0.060s\n\nFAILED (failures=3)\n",
+        "exit_code": 1,
+        "new_assertions": [
+          "test_finger_mr_angle.MRTests.test_known_answers_and_fourth_point",
+          "test_finger_mr_angle.MRTests.test_mr_is_not_im_and_four_named_markers",
+          "test_finger_mr_angle.MRTests.test_window_filter_order_and_sd"
+        ],
+        "new_errors": []
+      },
+      "assertion_discriminated": true
+    },
+    {
+      "module": "finger_mr_angle.py",
+      "name": "wrong_native_ring",
+      "repo": {
+        "run": 12,
+        "assertions": [
+          "test_finger_mr_angle.MRTests.test_label_roles"
+        ],
+        "errors": [],
+        "skipped": [],
+        "log": ".F..........\n======================================================================\nFAIL: test_label_roles (test_finger_mr_angle.MRTests.test_label_roles)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.mr_evidence_dpofgbmm\\non2run\\tests\\test_finger_mr_angle.py\", line 21, in test_label_roles\n    native=mr.locate_four(['RMD1','RMD2','RRG1','RRG2','MOS2'],'Vicon')\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.mr_evidence_dpofgbmm\\non2run\\tools\\finger_mr_angle.py\", line 22, in locate_four\n    raise ReproductionError('FINGER_MARKER_MISSING_OR_AMBIGUOUS')\nreproduction_io.ReproductionError: FINGER_MARKER_MISSING_OR_AMBIGUOUS\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.mr_evidence_dpofgbmm\\non2run\\tests\\test_finger_mr_angle.py\", line 23, in test_label_roles\n    except ValueError:self.fail('Valid MR source labels must resolve uniquely.')\n                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: Valid MR source labels must resolve uniquely.\n\n----------------------------------------------------------------------\nRan 12 tests in 0.057s\n\nFAILED (failures=1)\n",
+        "exit_code": 1,
+        "new_assertions": [
+          "test_finger_mr_angle.MRTests.test_label_roles"
+        ],
+        "new_errors": []
+      },
+      "checks": {
+        "run": 13,
+        "assertions": [
+          "test_finger_mr_angle.MRTests.test_label_roles"
+        ],
+        "errors": [],
+        "skipped": [],
+        "log": ".F..........PASS MR cosine-distance oracle; maximum degrees error = 2.842170943040401e-14\n.\n======================================================================\nFAIL: test_label_roles (test_finger_mr_angle.MRTests.test_label_roles)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.mr_evidence_dpofgbmm\\non2run\\tests\\test_finger_mr_angle.py\", line 21, in test_label_roles\n    native=mr.locate_four(['RMD1','RMD2','RRG1','RRG2','MOS2'],'Vicon')\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.mr_evidence_dpofgbmm\\non2run\\tools\\finger_mr_angle.py\", line 22, in locate_four\n    raise ReproductionError('FINGER_MARKER_MISSING_OR_AMBIGUOUS')\nreproduction_io.ReproductionError: FINGER_MARKER_MISSING_OR_AMBIGUOUS\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.mr_evidence_dpofgbmm\\non2run\\tests\\test_finger_mr_angle.py\", line 23, in test_label_roles\n    except ValueError:self.fail('Valid MR source labels must resolve uniquely.')\n                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: Valid MR source labels must resolve uniquely.\n\n----------------------------------------------------------------------\nRan 13 tests in 0.074s\n\nFAILED (failures=1)\n",
+        "exit_code": 1,
+        "new_assertions": [
+          "test_finger_mr_angle.MRTests.test_label_roles"
+        ],
+        "new_errors": []
+      },
+      "assertion_discriminated": true
+    },
+    {
+      "module": "finger_mr_angle.py",
+      "name": "old_IM_definition",
+      "repo": {
+        "run": 12,
+        "assertions": [
+          "test_finger_mr_angle.MRTests.test_label_roles",
+          "test_finger_mr_angle.MRTests.test_mr_is_not_im_and_four_named_markers"
+        ],
+        "errors": [],
+        "skipped": [],
+        "log": ".FF.........\n======================================================================\nFAIL: test_label_roles (test_finger_mr_angle.MRTests.test_label_roles)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.mr_evidence_dpofgbmm\\non2run\\tests\\test_finger_mr_angle.py\", line 26, in test_label_roles\n    with self.assertRaises(ValueError):mr.locate_four(labels,'Vicon')\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: ValueError not raised\n\n======================================================================\nFAIL: test_mr_is_not_im_and_four_named_markers (test_finger_mr_angle.MRTests.test_mr_is_not_im_and_four_named_markers)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.mr_evidence_dpofgbmm\\non2run\\tests\\test_finger_mr_angle.py\", line 29, in test_mr_is_not_im_and_four_named_markers\n    self.assertEqual(mr.ROLES,('R.M.Finger1','R.M.Finger2','R.R.Finger1','R.R.Finger2'))\nAssertionError: Tuples differ: ('R.I.Finger1', 'R.I.Finger2', 'R.M.Finger1', 'R.M.Finger2') != ('R.M.Finger1', 'R.M.Finger2', 'R.R.Finger1', 'R.R.Finger2')\n\nFirst differing element 0:\n'R.I.Finger1'\n'R.M.Finger1'\n\n- ('R.I.Finger1', 'R.I.Finger2', 'R.M.Finger1', 'R.M.Finger2')\n+ ('R.M.Finger1', 'R.M.Finger2', 'R.R.Finger1', 'R.R.Finger2')\n\n----------------------------------------------------------------------\nRan 12 tests in 0.046s\n\nFAILED (failures=2)\n",
+        "exit_code": 1,
+        "new_assertions": [
+          "test_finger_mr_angle.MRTests.test_label_roles",
+          "test_finger_mr_angle.MRTests.test_mr_is_not_im_and_four_named_markers"
+        ],
+        "new_errors": []
+      },
+      "checks": {
+        "run": 13,
+        "assertions": [
+          "test_finger_mr_angle.MRTests.test_label_roles",
+          "test_finger_mr_angle.MRTests.test_mr_is_not_im_and_four_named_markers"
+        ],
+        "errors": [],
+        "skipped": [],
+        "log": ".FF.........PASS MR cosine-distance oracle; maximum degrees error = 2.842170943040401e-14\n.\n======================================================================\nFAIL: test_label_roles (test_finger_mr_angle.MRTests.test_label_roles)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.mr_evidence_dpofgbmm\\non2run\\tests\\test_finger_mr_angle.py\", line 26, in test_label_roles\n    with self.assertRaises(ValueError):mr.locate_four(labels,'Vicon')\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: ValueError not raised\n\n======================================================================\nFAIL: test_mr_is_not_im_and_four_named_markers (test_finger_mr_angle.MRTests.test_mr_is_not_im_and_four_named_markers)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.mr_evidence_dpofgbmm\\non2run\\tests\\test_finger_mr_angle.py\", line 29, in test_mr_is_not_im_and_four_named_markers\n    self.assertEqual(mr.ROLES,('R.M.Finger1','R.M.Finger2','R.R.Finger1','R.R.Finger2'))\nAssertionError: Tuples differ: ('R.I.Finger1', 'R.I.Finger2', 'R.M.Finger1', 'R.M.Finger2') != ('R.M.Finger1', 'R.M.Finger2', 'R.R.Finger1', 'R.R.Finger2')\n\nFirst differing element 0:\n'R.I.Finger1'\n'R.M.Finger1'\n\n- ('R.I.Finger1', 'R.I.Finger2', 'R.M.Finger1', 'R.M.Finger2')\n+ ('R.M.Finger1', 'R.M.Finger2', 'R.R.Finger1', 'R.R.Finger2')\n\n----------------------------------------------------------------------\nRan 13 tests in 0.068s\n\nFAILED (failures=2)\n",
+        "exit_code": 1,
+        "new_assertions": [
+          "test_finger_mr_angle.MRTests.test_label_roles",
+          "test_finger_mr_angle.MRTests.test_mr_is_not_im_and_four_named_markers"
+        ],
+        "new_errors": []
+      },
+      "assertion_discriminated": true
+    },
+    {
+      "module": "finger_mr_angle.py",
+      "name": "reverse_segment",
+      "repo": {
+        "run": 12,
+        "assertions": [
+          "test_finger_mr_angle.MRTests.test_known_answers_and_fourth_point",
+          "test_finger_mr_angle.MRTests.test_mr_is_not_im_and_four_named_markers",
+          "test_finger_mr_angle.MRTests.test_window_filter_order_and_sd"
+        ],
+        "errors": [],
+        "skipped": [],
+        "log": "F.F...F.....\n======================================================================\nFAIL: test_known_answers_and_fourth_point (test_finger_mr_angle.MRTests.test_known_answers_and_fourth_point)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.mr_evidence_dpofgbmm\\non2run\\tests\\test_finger_angle_score.py\", line 31, in test_known_answers_and_fourth_point\n    np.testing.assert_allclose(calculate(fixture(a))['angles'], a, atol=1e-6)\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.venv-analysis\\Lib\\site-packages\\numpy\\testing\\_private\\utils.py\", line 1504, in assert_allclose\n    assert_array_compare(compare, actual, desired, err_msg=str(err_msg),\n  File \"C:\\Users\\Hsin.YH.Yang\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\contextlib.py\", line 81, in inner\n    return func(*args, **kwds)\n           ^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.venv-analysis\\Lib\\site-packages\\numpy\\testing\\_private\\utils.py\", line 797, in assert_array_compare\n    raise AssertionError(msg)\nAssertionError: \nNot equal to tolerance rtol=1e-07, atol=1e-06\n\nMismatched elements: 2000 / 2000 (100%)\nMax absolute difference: 180.\nMax relative difference: inf\n x: array([180., 180., 180., ..., 180., 180., 180.])\n y: array(0)\n\n======================================================================\nFAIL: test_mr_is_not_im_and_four_named_markers (test_finger_mr_angle.MRTests.test_mr_is_not_im_and_four_named_markers)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.mr_evidence_dpofgbmm\\non2run\\tests\\test_finger_mr_angle.py\", line 39, in test_mr_is_not_im_and_four_named_markers\n    self.assertAlmostEqual(r['mean_angle'],80,places=7)\nAssertionError: 99.99999999999999 != 80 within 7 places (19.999999999999986 difference)\n\n======================================================================\nFAIL: test_window_filter_order_and_sd (test_finger_mr_angle.MRTests.test_window_filter_order_and_sd)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.mr_evidence_dpofgbmm\\non2run\\tests\\test_finger_angle_score.py\", line 58, in test_window_filter_order_and_sd\n    np.testing.assert_allclose(r['angles'], ref, atol=1e-7)\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.venv-analysis\\Lib\\site-packages\\numpy\\testing\\_private\\utils.py\", line 1504, in assert_allclose\n    assert_array_compare(compare, actual, desired, err_msg=str(err_msg),\n  File \"C:\\Users\\Hsin.YH.Yang\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\contextlib.py\", line 81, in inner\n    return func(*args, **kwds)\n           ^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.venv-analysis\\Lib\\site-packages\\numpy\\testing\\_private\\utils.py\", line 797, in assert_array_compare\n    raise AssertionError(msg)\nAssertionError: \nNot equal to tolerance rtol=1e-07, atol=1e-07\n\nMismatched elements: 2000 / 2000 (100%)\nMax absolute difference: 105.79846942\nMax relative difference: 2.85165194\n x: array([139.992282, 139.972225, 140.011323, ..., 140.219628, 141.230166,\n       142.899235])\n y: array([40.007718, 40.027775, 39.988677, ..., 39.780372, 38.769834,\n       37.100765])\n\n----------------------------------------------------------------------\nRan 12 tests in 0.035s\n\nFAILED (failures=3)\n",
+        "exit_code": 1,
+        "new_assertions": [
+          "test_finger_mr_angle.MRTests.test_known_answers_and_fourth_point",
+          "test_finger_mr_angle.MRTests.test_mr_is_not_im_and_four_named_markers",
+          "test_finger_mr_angle.MRTests.test_window_filter_order_and_sd"
+        ],
+        "new_errors": []
+      },
+      "checks": {
+        "run": 13,
+        "assertions": [
+          "test_finger_mr_angle.MRTests.test_known_answers_and_fourth_point",
+          "test_finger_mr_angle.MRTests.test_mr_is_not_im_and_four_named_markers",
+          "test_finger_mr_angle.MRTests.test_window_filter_order_and_sd"
+        ],
+        "errors": [],
+        "skipped": [],
+        "log": "F.F...F.....PASS MR cosine-distance oracle; maximum degrees error = 2.842170943040401e-14\n.\n======================================================================\nFAIL: test_known_answers_and_fourth_point (test_finger_mr_angle.MRTests.test_known_answers_and_fourth_point)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.mr_evidence_dpofgbmm\\non2run\\tests\\test_finger_angle_score.py\", line 31, in test_known_answers_and_fourth_point\n    np.testing.assert_allclose(calculate(fixture(a))['angles'], a, atol=1e-6)\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.venv-analysis\\Lib\\site-packages\\numpy\\testing\\_private\\utils.py\", line 1504, in assert_allclose\n    assert_array_compare(compare, actual, desired, err_msg=str(err_msg),\n  File \"C:\\Users\\Hsin.YH.Yang\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\contextlib.py\", line 81, in inner\n    return func(*args, **kwds)\n           ^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.venv-analysis\\Lib\\site-packages\\numpy\\testing\\_private\\utils.py\", line 797, in assert_array_compare\n    raise AssertionError(msg)\nAssertionError: \nNot equal to tolerance rtol=1e-07, atol=1e-06\n\nMismatched elements: 2000 / 2000 (100%)\nMax absolute difference: 180.\nMax relative difference: inf\n x: array([180., 180., 180., ..., 180., 180., 180.])\n y: array(0)\n\n======================================================================\nFAIL: test_mr_is_not_im_and_four_named_markers (test_finger_mr_angle.MRTests.test_mr_is_not_im_and_four_named_markers)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.mr_evidence_dpofgbmm\\non2run\\tests\\test_finger_mr_angle.py\", line 39, in test_mr_is_not_im_and_four_named_markers\n    self.assertAlmostEqual(r['mean_angle'],80,places=7)\nAssertionError: 99.99999999999999 != 80 within 7 places (19.999999999999986 difference)\n\n======================================================================\nFAIL: test_window_filter_order_and_sd (test_finger_mr_angle.MRTests.test_window_filter_order_and_sd)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.mr_evidence_dpofgbmm\\non2run\\tests\\test_finger_angle_score.py\", line 58, in test_window_filter_order_and_sd\n    np.testing.assert_allclose(r['angles'], ref, atol=1e-7)\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.venv-analysis\\Lib\\site-packages\\numpy\\testing\\_private\\utils.py\", line 1504, in assert_allclose\n    assert_array_compare(compare, actual, desired, err_msg=str(err_msg),\n  File \"C:\\Users\\Hsin.YH.Yang\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\contextlib.py\", line 81, in inner\n    return func(*args, **kwds)\n           ^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.venv-analysis\\Lib\\site-packages\\numpy\\testing\\_private\\utils.py\", line 797, in assert_array_compare\n    raise AssertionError(msg)\nAssertionError: \nNot equal to tolerance rtol=1e-07, atol=1e-07\n\nMismatched elements: 2000 / 2000 (100%)\nMax absolute difference: 105.79846942\nMax relative difference: 2.85165194\n x: array([139.992282, 139.972225, 140.011323, ..., 140.219628, 141.230166,\n       142.899235])\n y: array([40.007718, 40.027775, 39.988677, ..., 39.780372, 38.769834,\n       37.100765])\n\n----------------------------------------------------------------------\nRan 13 tests in 0.059s\n\nFAILED (failures=3)\n",
+        "exit_code": 1,
+        "new_assertions": [
+          "test_finger_mr_angle.MRTests.test_known_answers_and_fourth_point",
+          "test_finger_mr_angle.MRTests.test_mr_is_not_im_and_four_named_markers",
+          "test_finger_mr_angle.MRTests.test_window_filter_order_and_sd"
+        ],
+        "new_errors": []
+      },
+      "assertion_discriminated": true
+    },
+    {
+      "module": "finger_mr_angle.py",
+      "name": "maximum",
+      "repo": {
+        "run": 12,
+        "assertions": [
+          "test_finger_mr_angle.MRTests.test_window_filter_order_and_sd"
+        ],
+        "errors": [],
+        "skipped": [],
+        "log": "......F.....\n======================================================================\nFAIL: test_window_filter_order_and_sd (test_finger_mr_angle.MRTests.test_window_filter_order_and_sd)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.mr_evidence_dpofgbmm\\non2run\\tests\\test_finger_angle_score.py\", line 59, in test_window_filter_order_and_sd\n    self.assertAlmostEqual(r['mean_angle'], ref.mean(), places=8)\nAssertionError: 40.255029210006974 != 39.998167610288284 within 8 places (0.2568615997186896 difference)\n\n----------------------------------------------------------------------\nRan 12 tests in 0.054s\n\nFAILED (failures=1)\n",
+        "exit_code": 1,
+        "new_assertions": [
+          "test_finger_mr_angle.MRTests.test_window_filter_order_and_sd"
+        ],
+        "new_errors": []
+      },
+      "checks": {
+        "run": 13,
+        "assertions": [
+          "test_finger_mr_angle.MRTests.test_window_filter_order_and_sd",
+          "new_checks.IndependentMR.test_distance_and_fourth_point"
+        ],
+        "errors": [],
+        "skipped": [],
+        "log": "......F.....F\n======================================================================\nFAIL: test_window_filter_order_and_sd (test_finger_mr_angle.MRTests.test_window_filter_order_and_sd)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.mr_evidence_dpofgbmm\\non2run\\tests\\test_finger_angle_score.py\", line 59, in test_window_filter_order_and_sd\n    self.assertAlmostEqual(r['mean_angle'], ref.mean(), places=8)\nAssertionError: 40.255029210006974 != 39.998167610288284 within 8 places (0.2568615997186896 difference)\n\n======================================================================\nFAIL: test_distance_and_fourth_point (new_checks.IndependentMR.test_distance_and_fourth_point)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.mr_evidence_dpofgbmm\\non2run\\verification\\finger_mr_score\\checks.py\", line 23, in test_distance_and_fourth_point\n    self.assertAlmostEqual(r['mean_angle'],oracle.mean(),places=8)\nAssertionError: 64.53665483543917 != 63.67492608545724 within 8 places (0.8617287499819284 difference)\n\n----------------------------------------------------------------------\nRan 13 tests in 0.073s\n\nFAILED (failures=2)\n",
+        "exit_code": 1,
+        "new_assertions": [
+          "new_checks.IndependentMR.test_distance_and_fourth_point",
+          "test_finger_mr_angle.MRTests.test_window_filter_order_and_sd"
+        ],
+        "new_errors": []
+      },
+      "assertion_discriminated": true
+    },
+    {
+      "module": "finger_mr_angle.py",
+      "name": "no_filter",
+      "repo": {
+        "run": 12,
+        "assertions": [
+          "test_finger_mr_angle.MRTests.test_window_filter_order_and_sd"
+        ],
+        "errors": [],
+        "skipped": [],
+        "log": "......F.....\n======================================================================\nFAIL: test_window_filter_order_and_sd (test_finger_mr_angle.MRTests.test_window_filter_order_and_sd)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.mr_evidence_dpofgbmm\\non2run\\tests\\test_finger_angle_score.py\", line 58, in test_window_filter_order_and_sd\n    np.testing.assert_allclose(r['angles'], ref, atol=1e-7)\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.venv-analysis\\Lib\\site-packages\\numpy\\testing\\_private\\utils.py\", line 1504, in assert_allclose\n    assert_array_compare(compare, actual, desired, err_msg=str(err_msg),\n  File \"C:\\Users\\Hsin.YH.Yang\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\contextlib.py\", line 81, in inner\n    return func(*args, **kwds)\n           ^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.venv-analysis\\Lib\\site-packages\\numpy\\testing\\_private\\utils.py\", line 797, in assert_array_compare\n    raise AssertionError(msg)\nAssertionError: \nNot equal to tolerance rtol=1e-07, atol=1e-07\n\nMismatched elements: 1607 / 2000 (80.3%)\nMax absolute difference: 3.06433775\nMax relative difference: 0.07629237\n x: array([40.      , 42.671949, 38.236214, ..., 41.677167, 41.677167,\n       37.101379])\n y: array([40.007718, 40.027775, 39.988677, ..., 39.780372, 38.769834,\n       37.100765])\n\n----------------------------------------------------------------------\nRan 12 tests in 0.019s\n\nFAILED (failures=1)\n",
+        "exit_code": 1,
+        "new_assertions": [
+          "test_finger_mr_angle.MRTests.test_window_filter_order_and_sd"
+        ],
+        "new_errors": []
+      },
+      "checks": {
+        "run": 13,
+        "assertions": [
+          "test_finger_mr_angle.MRTests.test_window_filter_order_and_sd"
+        ],
+        "errors": [],
+        "skipped": [],
+        "log": "......F.....PASS MR cosine-distance oracle; maximum degrees error = 2.1316282072803006e-14\n.\n======================================================================\nFAIL: test_window_filter_order_and_sd (test_finger_mr_angle.MRTests.test_window_filter_order_and_sd)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.mr_evidence_dpofgbmm\\non2run\\tests\\test_finger_angle_score.py\", line 58, in test_window_filter_order_and_sd\n    np.testing.assert_allclose(r['angles'], ref, atol=1e-7)\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.venv-analysis\\Lib\\site-packages\\numpy\\testing\\_private\\utils.py\", line 1504, in assert_allclose\n    assert_array_compare(compare, actual, desired, err_msg=str(err_msg),\n  File \"C:\\Users\\Hsin.YH.Yang\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\contextlib.py\", line 81, in inner\n    return func(*args, **kwds)\n           ^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.venv-analysis\\Lib\\site-packages\\numpy\\testing\\_private\\utils.py\", line 797, in assert_array_compare\n    raise AssertionError(msg)\nAssertionError: \nNot equal to tolerance rtol=1e-07, atol=1e-07\n\nMismatched elements: 1607 / 2000 (80.3%)\nMax absolute difference: 3.06433775\nMax relative difference: 0.07629237\n x: array([40.      , 42.671949, 38.236214, ..., 41.677167, 41.677167,\n       37.101379])\n y: array([40.007718, 40.027775, 39.988677, ..., 39.780372, 38.769834,\n       37.100765])\n\n----------------------------------------------------------------------\nRan 13 tests in 0.046s\n\nFAILED (failures=1)\n",
+        "exit_code": 1,
+        "new_assertions": [
+          "test_finger_mr_angle.MRTests.test_window_filter_order_and_sd"
+        ],
+        "new_errors": []
+      },
+      "assertion_discriminated": true
+    },
+    {
+      "module": "finger_mr_angle.py",
+      "name": "allow_role_swap",
+      "repo": {
+        "run": 12,
+        "assertions": [
+          "test_finger_mr_angle.MRTests.test_reject_contracts (alter=<function FourMarkerTests.test_reject_contracts.<locals>.<lambda> at 0x000002D931924EA0>)"
+        ],
+        "errors": [],
+        "skipped": [],
+        "log": "....F.......\n======================================================================\nFAIL: test_reject_contracts (test_finger_mr_angle.MRTests.test_reject_contracts) (alter=<function FourMarkerTests.test_reject_contracts.<locals>.<lambda> at 0x000002D931924EA0>)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.mr_evidence_dpofgbmm\\non2run\\tests\\test_finger_angle_score.py\", line 76, in test_reject_contracts\n    with self.subTest(alter=alter), self.assertRaises(ValueError):\n                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: ValueError not raised\n\n----------------------------------------------------------------------\nRan 12 tests in 0.055s\n\nFAILED (failures=1)\n",
+        "exit_code": 1,
+        "new_assertions": [
+          "test_finger_mr_angle.MRTests.test_reject_contracts (alter=<function FourMarkerTests.test_reject_contracts.<locals>.<lambda> at 0x000002D931924EA0>)"
+        ],
+        "new_errors": []
+      },
+      "checks": {
+        "run": 13,
+        "assertions": [
+          "test_finger_mr_angle.MRTests.test_reject_contracts (alter=<function FourMarkerTests.test_reject_contracts.<locals>.<lambda> at 0x0000017D10C5C680>)"
+        ],
+        "errors": [],
+        "skipped": [],
+        "log": "....F.......PASS MR cosine-distance oracle; maximum degrees error = 2.842170943040401e-14\n.\n======================================================================\nFAIL: test_reject_contracts (test_finger_mr_angle.MRTests.test_reject_contracts) (alter=<function FourMarkerTests.test_reject_contracts.<locals>.<lambda> at 0x0000017D10C5C680>)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.mr_evidence_dpofgbmm\\non2run\\tests\\test_finger_angle_score.py\", line 76, in test_reject_contracts\n    with self.subTest(alter=alter), self.assertRaises(ValueError):\n                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: ValueError not raised\n\n----------------------------------------------------------------------\nRan 13 tests in 0.077s\n\nFAILED (failures=1)\n",
+        "exit_code": 1,
+        "new_assertions": [
+          "test_finger_mr_angle.MRTests.test_reject_contracts (alter=<function FourMarkerTests.test_reject_contracts.<locals>.<lambda> at 0x0000017D10C5C680>)"
+        ],
+        "new_errors": []
+      },
+      "assertion_discriminated": true
+    },
+    {
+      "module": "finger_mr_cohort.py",
+      "name": "omit_all_missing_people",
+      "repo": {
+        "run": 12,
+        "assertions": [
+          "test_finger_mr_cohort.CohortTests.test_all_missing_person_is_listed"
+        ],
+        "errors": [],
+        "skipped": [],
+        "log": ".......F....\n======================================================================\nFAIL: test_all_missing_person_is_listed (test_finger_mr_cohort.CohortTests.test_all_missing_person_is_listed)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.mr_evidence_dpofgbmm\\non2run\\tests\\test_finger_mr_cohort.py\", line 27, in test_all_missing_person_is_listed\n    self.assertEqual(len(r['subject_audit']),3)\nAssertionError: 2 != 3\n\n----------------------------------------------------------------------\nRan 12 tests in 0.050s\n\nFAILED (failures=1)\n",
+        "exit_code": 1,
+        "new_assertions": [
+          "test_finger_mr_cohort.CohortTests.test_all_missing_person_is_listed"
+        ],
+        "new_errors": []
+      },
+      "checks": {
+        "run": 13,
+        "assertions": [
+          "test_finger_mr_cohort.CohortTests.test_all_missing_person_is_listed"
+        ],
+        "errors": [],
+        "skipped": [],
+        "log": ".......F....PASS MR cosine-distance oracle; maximum degrees error = 2.842170943040401e-14\n.\n======================================================================\nFAIL: test_all_missing_person_is_listed (test_finger_mr_cohort.CohortTests.test_all_missing_person_is_listed)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.mr_evidence_dpofgbmm\\non2run\\tests\\test_finger_mr_cohort.py\", line 27, in test_all_missing_person_is_listed\n    self.assertEqual(len(r['subject_audit']),3)\nAssertionError: 2 != 3\n\n----------------------------------------------------------------------\nRan 13 tests in 0.077s\n\nFAILED (failures=1)\n",
+        "exit_code": 1,
+        "new_assertions": [
+          "test_finger_mr_cohort.CohortTests.test_all_missing_person_is_listed"
+        ],
+        "new_errors": []
+      },
+      "assertion_discriminated": true
+    },
+    {
+      "module": "finger_mr_cohort.py",
+      "name": "allow_missing_condition",
+      "repo": {
+        "run": 12,
+        "assertions": [
+          "test_finger_mr_cohort.CohortTests.test_missing_condition_and_shuffle"
+        ],
+        "errors": [],
+        "skipped": [],
+        "log": ".........F..\n======================================================================\nFAIL: test_missing_condition_and_shuffle (test_finger_mr_cohort.CohortTests.test_missing_condition_and_shuffle)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.mr_evidence_dpofgbmm\\non2run\\tests\\test_finger_mr_cohort.py\", line 37, in test_missing_condition_and_shuffle\n    self.assertEqual(r['included_subjects'],['inventedB'])\nAssertionError: Lists differ: ['inventedA', 'inventedB'] != ['inventedB']\n\nFirst differing element 0:\n'inventedA'\n'inventedB'\n\nFirst list contains 1 additional elements.\nFirst extra element 1:\n'inventedB'\n\n- ['inventedA', 'inventedB']\n+ ['inventedB']\n\n----------------------------------------------------------------------\nRan 12 tests in 0.056s\n\nFAILED (failures=1)\n",
+        "exit_code": 1,
+        "new_assertions": [
+          "test_finger_mr_cohort.CohortTests.test_missing_condition_and_shuffle"
+        ],
+        "new_errors": []
+      },
+      "checks": {
+        "run": 13,
+        "assertions": [
+          "test_finger_mr_cohort.CohortTests.test_missing_condition_and_shuffle"
+        ],
+        "errors": [],
+        "skipped": [],
+        "log": ".........F..PASS MR cosine-distance oracle; maximum degrees error = 2.842170943040401e-14\n.\n======================================================================\nFAIL: test_missing_condition_and_shuffle (test_finger_mr_cohort.CohortTests.test_missing_condition_and_shuffle)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.mr_evidence_dpofgbmm\\non2run\\tests\\test_finger_mr_cohort.py\", line 37, in test_missing_condition_and_shuffle\n    self.assertEqual(r['included_subjects'],['inventedB'])\nAssertionError: Lists differ: ['inventedA', 'inventedB'] != ['inventedB']\n\nFirst differing element 0:\n'inventedA'\n'inventedB'\n\nFirst list contains 1 additional elements.\nFirst extra element 1:\n'inventedB'\n\n- ['inventedA', 'inventedB']\n+ ['inventedB']\n\n----------------------------------------------------------------------\nRan 13 tests in 0.071s\n\nFAILED (failures=1)\n",
+        "exit_code": 1,
+        "new_assertions": [
+          "test_finger_mr_cohort.CohortTests.test_missing_condition_and_shuffle"
+        ],
+        "new_errors": []
+      },
+      "assertion_discriminated": true
+    },
+    {
+      "module": "finger_mr_cohort.py",
+      "name": "include_missing_score",
+      "repo": {
+        "run": 12,
+        "assertions": [
+          "test_finger_mr_cohort.CohortTests.test_all_missing_person_is_listed",
+          "test_finger_mr_cohort.CohortTests.test_missing_condition_and_shuffle"
+        ],
+        "errors": [],
+        "skipped": [],
+        "log": ".......F.F..\n======================================================================\nFAIL: test_all_missing_person_is_listed (test_finger_mr_cohort.CohortTests.test_all_missing_person_is_listed)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.mr_evidence_dpofgbmm\\non2run\\tests\\test_finger_mr_cohort.py\", line 22, in accepted\n    try:return cohort_sets(m,s)\n               ^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.mr_evidence_dpofgbmm\\non2run\\tools\\finger_mr_cohort.py\", line 20, in cohort_sets\n    cells=aggregate_pairs(valid,[r['trial'] for r in valid]) if valid else []\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.mr_evidence_dpofgbmm\\non2run\\tools\\finger_angle_statistics.py\", line 25, in aggregate_pairs\n    raise ReproductionError('NONFINITE_PAIRED_ENDPOINT')\nreproduction_io.ReproductionError: NONFINITE_PAIRED_ENDPOINT\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.mr_evidence_dpofgbmm\\non2run\\tests\\test_finger_mr_cohort.py\", line 26, in test_all_missing_person_is_listed\n    m,s=fixture();r=self.accepted(m,s)\n                    ^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.mr_evidence_dpofgbmm\\non2run\\tests\\test_finger_mr_cohort.py\", line 23, in accepted\n    except ValueError:self.fail('A valid source set must yield explicit membership, including empty-score people.')\n                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: A valid source set must yield explicit membership, including empty-score people.\n\n======================================================================\nFAIL: test_missing_condition_and_shuffle (test_finger_mr_cohort.CohortTests.test_missing_condition_and_shuffle)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.mr_evidence_dpofgbmm\\non2run\\tests\\test_finger_mr_cohort.py\", line 22, in accepted\n    try:return cohort_sets(m,s)\n               ^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.mr_evidence_dpofgbmm\\non2run\\tools\\finger_mr_cohort.py\", line 20, in cohort_sets\n    cells=aggregate_pairs(valid,[r['trial'] for r in valid]) if valid else []\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.mr_evidence_dpofgbmm\\non2run\\tools\\finger_angle_statistics.py\", line 25, in aggregate_pairs\n    raise ReproductionError('NONFINITE_PAIRED_ENDPOINT')\nreproduction_io.ReproductionError: NONFINITE_PAIRED_ENDPOINT\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.mr_evidence_dpofgbmm\\non2run\\tests\\test_finger_mr_cohort.py\", line 36, in test_missing_condition_and_shuffle\n    r=self.accepted(m,s)\n      ^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.mr_evidence_dpofgbmm\\non2run\\tests\\test_finger_mr_cohort.py\", line 23, in accepted\n    except ValueError:self.fail('A valid source set must yield explicit membership, including empty-score people.')\n                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: A valid source set must yield explicit membership, including empty-score people.\n\n----------------------------------------------------------------------\nRan 12 tests in 0.049s\n\nFAILED (failures=2)\n",
+        "exit_code": 1,
+        "new_assertions": [
+          "test_finger_mr_cohort.CohortTests.test_all_missing_person_is_listed",
+          "test_finger_mr_cohort.CohortTests.test_missing_condition_and_shuffle"
+        ],
+        "new_errors": []
+      },
+      "checks": {
+        "run": 13,
+        "assertions": [
+          "test_finger_mr_cohort.CohortTests.test_all_missing_person_is_listed",
+          "test_finger_mr_cohort.CohortTests.test_missing_condition_and_shuffle"
+        ],
+        "errors": [],
+        "skipped": [],
+        "log": ".......F.F..PASS MR cosine-distance oracle; maximum degrees error = 2.842170943040401e-14\n.\n======================================================================\nFAIL: test_all_missing_person_is_listed (test_finger_mr_cohort.CohortTests.test_all_missing_person_is_listed)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.mr_evidence_dpofgbmm\\non2run\\tests\\test_finger_mr_cohort.py\", line 22, in accepted\n    try:return cohort_sets(m,s)\n               ^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.mr_evidence_dpofgbmm\\non2run\\tools\\finger_mr_cohort.py\", line 20, in cohort_sets\n    cells=aggregate_pairs(valid,[r['trial'] for r in valid]) if valid else []\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.mr_evidence_dpofgbmm\\non2run\\tools\\finger_angle_statistics.py\", line 25, in aggregate_pairs\n    raise ReproductionError('NONFINITE_PAIRED_ENDPOINT')\nreproduction_io.ReproductionError: NONFINITE_PAIRED_ENDPOINT\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.mr_evidence_dpofgbmm\\non2run\\tests\\test_finger_mr_cohort.py\", line 26, in test_all_missing_person_is_listed\n    m,s=fixture();r=self.accepted(m,s)\n                    ^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.mr_evidence_dpofgbmm\\non2run\\tests\\test_finger_mr_cohort.py\", line 23, in accepted\n    except ValueError:self.fail('A valid source set must yield explicit membership, including empty-score people.')\n                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: A valid source set must yield explicit membership, including empty-score people.\n\n======================================================================\nFAIL: test_missing_condition_and_shuffle (test_finger_mr_cohort.CohortTests.test_missing_condition_and_shuffle)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.mr_evidence_dpofgbmm\\non2run\\tests\\test_finger_mr_cohort.py\", line 22, in accepted\n    try:return cohort_sets(m,s)\n               ^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.mr_evidence_dpofgbmm\\non2run\\tools\\finger_mr_cohort.py\", line 20, in cohort_sets\n    cells=aggregate_pairs(valid,[r['trial'] for r in valid]) if valid else []\n          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.mr_evidence_dpofgbmm\\non2run\\tools\\finger_angle_statistics.py\", line 25, in aggregate_pairs\n    raise ReproductionError('NONFINITE_PAIRED_ENDPOINT')\nreproduction_io.ReproductionError: NONFINITE_PAIRED_ENDPOINT\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.mr_evidence_dpofgbmm\\non2run\\tests\\test_finger_mr_cohort.py\", line 36, in test_missing_condition_and_shuffle\n    r=self.accepted(m,s)\n      ^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.mr_evidence_dpofgbmm\\non2run\\tests\\test_finger_mr_cohort.py\", line 23, in accepted\n    except ValueError:self.fail('A valid source set must yield explicit membership, including empty-score people.')\n                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: A valid source set must yield explicit membership, including empty-score people.\n\n----------------------------------------------------------------------\nRan 13 tests in 0.107s\n\nFAILED (failures=2)\n",
+        "exit_code": 1,
+        "new_assertions": [
+          "test_finger_mr_cohort.CohortTests.test_all_missing_person_is_listed",
+          "test_finger_mr_cohort.CohortTests.test_missing_condition_and_shuffle"
+        ],
+        "new_errors": []
+      },
+      "assertion_discriminated": true
+    },
+    {
+      "module": "finger_mr_plot_stats.py",
+      "name": "negative_x_inverted",
+      "repo": {
+        "run": 12,
+        "assertions": [
+          "test_finger_mr_plot_stats.BandTests.test_family_and_rejection",
+          "test_finger_mr_plot_stats.BandTests.test_negative_zero_positive_known_answer"
+        ],
+        "errors": [],
+        "skipped": [],
+        "log": "..........FF\n======================================================================\nFAIL: test_family_and_rejection (test_finger_mr_plot_stats.BandTests.test_family_and_rejection)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.mr_evidence_dpofgbmm\\non2run\\tests\\test_finger_mr_plot_stats.py\", line 21, in test_family_and_rejection\n    self.assertTrue(np.all(b['upper']>a['upper']))\nAssertionError: False is not true\n\n======================================================================\nFAIL: test_negative_zero_positive_known_answer (test_finger_mr_plot_stats.BandTests.test_negative_zero_positive_known_answer)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.mr_evidence_dpofgbmm\\non2run\\tests\\test_finger_mr_plot_stats.py\", line 15, in test_negative_zero_positive_known_answer\n    np.testing.assert_allclose(r['lower'],[-6-norm.ppf(.975),0,6-norm.ppf(.975)])\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.venv-analysis\\Lib\\site-packages\\numpy\\testing\\_private\\utils.py\", line 1504, in assert_allclose\n    assert_array_compare(compare, actual, desired, err_msg=str(err_msg),\n  File \"C:\\Users\\Hsin.YH.Yang\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\contextlib.py\", line 81, in inner\n    return func(*args, **kwds)\n           ^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.venv-analysis\\Lib\\site-packages\\numpy\\testing\\_private\\utils.py\", line 797, in assert_array_compare\n    raise AssertionError(msg)\nAssertionError: \nNot equal to tolerance rtol=1e-07, atol=0\n\nMismatched elements: 1 / 3 (33.3%)\nMax absolute difference: 3.91992797\nMax relative difference: 0.49245549\n x: array([-4.040036,  0.      ,  4.040036])\n y: array([-7.959964,  0.      ,  4.040036])\n\n----------------------------------------------------------------------\nRan 12 tests in 0.092s\n\nFAILED (failures=2)\n",
+        "exit_code": 1,
+        "new_assertions": [
+          "test_finger_mr_plot_stats.BandTests.test_family_and_rejection",
+          "test_finger_mr_plot_stats.BandTests.test_negative_zero_positive_known_answer"
+        ],
+        "new_errors": []
+      },
+      "checks": {
+        "run": 13,
+        "assertions": [
+          "test_finger_mr_plot_stats.BandTests.test_family_and_rejection",
+          "test_finger_mr_plot_stats.BandTests.test_negative_zero_positive_known_answer"
+        ],
+        "errors": [],
+        "skipped": [],
+        "log": "..........FFPASS MR cosine-distance oracle; maximum degrees error = 2.842170943040401e-14\n.\n======================================================================\nFAIL: test_family_and_rejection (test_finger_mr_plot_stats.BandTests.test_family_and_rejection)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.mr_evidence_dpofgbmm\\non2run\\tests\\test_finger_mr_plot_stats.py\", line 21, in test_family_and_rejection\n    self.assertTrue(np.all(b['upper']>a['upper']))\nAssertionError: False is not true\n\n======================================================================\nFAIL: test_negative_zero_positive_known_answer (test_finger_mr_plot_stats.BandTests.test_negative_zero_positive_known_answer)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.mr_evidence_dpofgbmm\\non2run\\tests\\test_finger_mr_plot_stats.py\", line 15, in test_negative_zero_positive_known_answer\n    np.testing.assert_allclose(r['lower'],[-6-norm.ppf(.975),0,6-norm.ppf(.975)])\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.venv-analysis\\Lib\\site-packages\\numpy\\testing\\_private\\utils.py\", line 1504, in assert_allclose\n    assert_array_compare(compare, actual, desired, err_msg=str(err_msg),\n  File \"C:\\Users\\Hsin.YH.Yang\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\contextlib.py\", line 81, in inner\n    return func(*args, **kwds)\n           ^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.venv-analysis\\Lib\\site-packages\\numpy\\testing\\_private\\utils.py\", line 797, in assert_array_compare\n    raise AssertionError(msg)\nAssertionError: \nNot equal to tolerance rtol=1e-07, atol=0\n\nMismatched elements: 1 / 3 (33.3%)\nMax absolute difference: 3.91992797\nMax relative difference: 0.49245549\n x: array([-4.040036,  0.      ,  4.040036])\n y: array([-7.959964,  0.      ,  4.040036])\n\n----------------------------------------------------------------------\nRan 13 tests in 0.075s\n\nFAILED (failures=2)\n",
+        "exit_code": 1,
+        "new_assertions": [
+          "test_finger_mr_plot_stats.BandTests.test_family_and_rejection",
+          "test_finger_mr_plot_stats.BandTests.test_negative_zero_positive_known_answer"
+        ],
+        "new_errors": []
+      },
+      "assertion_discriminated": true
+    },
+    {
+      "module": "finger_mr_plot_stats.py",
+      "name": "ignore_family",
+      "repo": {
+        "run": 12,
+        "assertions": [
+          "test_finger_mr_plot_stats.BandTests.test_family_and_rejection"
+        ],
+        "errors": [],
+        "skipped": [],
+        "log": "..........F.\n======================================================================\nFAIL: test_family_and_rejection (test_finger_mr_plot_stats.BandTests.test_family_and_rejection)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.mr_evidence_dpofgbmm\\non2run\\tests\\test_finger_mr_plot_stats.py\", line 21, in test_family_and_rejection\n    self.assertTrue(np.all(b['upper']>a['upper']))\nAssertionError: False is not true\n\n----------------------------------------------------------------------\nRan 12 tests in 0.053s\n\nFAILED (failures=1)\n",
+        "exit_code": 1,
+        "new_assertions": [
+          "test_finger_mr_plot_stats.BandTests.test_family_and_rejection"
+        ],
+        "new_errors": []
+      },
+      "checks": {
+        "run": 13,
+        "assertions": [
+          "test_finger_mr_plot_stats.BandTests.test_family_and_rejection"
+        ],
+        "errors": [],
+        "skipped": [],
+        "log": "..........F.PASS MR cosine-distance oracle; maximum degrees error = 2.842170943040401e-14\n.\n======================================================================\nFAIL: test_family_and_rejection (test_finger_mr_plot_stats.BandTests.test_family_and_rejection)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.mr_evidence_dpofgbmm\\non2run\\tests\\test_finger_mr_plot_stats.py\", line 21, in test_family_and_rejection\n    self.assertTrue(np.all(b['upper']>a['upper']))\nAssertionError: False is not true\n\n----------------------------------------------------------------------\nRan 13 tests in 0.082s\n\nFAILED (failures=1)\n",
+        "exit_code": 1,
+        "new_assertions": [
+          "test_finger_mr_plot_stats.BandTests.test_family_and_rejection"
+        ],
+        "new_errors": []
+      },
+      "assertion_discriminated": true
+    },
+    {
+      "module": "finger_mr_plot_stats.py",
+      "name": "wrong_beta",
+      "repo": {
+        "run": 12,
+        "assertions": [
+          "test_finger_mr_plot_stats.BandTests.test_negative_zero_positive_known_answer"
+        ],
+        "errors": [],
+        "skipped": [],
+        "log": "...........F\n======================================================================\nFAIL: test_negative_zero_positive_known_answer (test_finger_mr_plot_stats.BandTests.test_negative_zero_positive_known_answer)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.mr_evidence_dpofgbmm\\non2run\\tests\\test_finger_mr_plot_stats.py\", line 14, in test_negative_zero_positive_known_answer\n    np.testing.assert_array_equal(r['estimate'],[-6,0,6])\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.venv-analysis\\Lib\\site-packages\\numpy\\testing\\_private\\utils.py\", line 920, in assert_array_equal\n    assert_array_compare(operator.__eq__, x, y, err_msg=err_msg,\n  File \"C:\\Users\\Hsin.YH.Yang\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\contextlib.py\", line 81, in inner\n    return func(*args, **kwds)\n           ^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.venv-analysis\\Lib\\site-packages\\numpy\\testing\\_private\\utils.py\", line 797, in assert_array_compare\n    raise AssertionError(msg)\nAssertionError: \nArrays are not equal\n\nMismatched elements: 3 / 3 (100%)\nMax absolute difference: 7.\nMax relative difference: 1.16666667\n x: array([1., 3., 5.])\n y: array([-6,  0,  6])\n\n----------------------------------------------------------------------\nRan 12 tests in 0.051s\n\nFAILED (failures=1)\n",
+        "exit_code": 1,
+        "new_assertions": [
+          "test_finger_mr_plot_stats.BandTests.test_negative_zero_positive_known_answer"
+        ],
+        "new_errors": []
+      },
+      "checks": {
+        "run": 13,
+        "assertions": [
+          "test_finger_mr_plot_stats.BandTests.test_negative_zero_positive_known_answer"
+        ],
+        "errors": [],
+        "skipped": [],
+        "log": "...........FPASS MR cosine-distance oracle; maximum degrees error = 2.842170943040401e-14\n.\n======================================================================\nFAIL: test_negative_zero_positive_known_answer (test_finger_mr_plot_stats.BandTests.test_negative_zero_positive_known_answer)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.mr_evidence_dpofgbmm\\non2run\\tests\\test_finger_mr_plot_stats.py\", line 14, in test_negative_zero_positive_known_answer\n    np.testing.assert_array_equal(r['estimate'],[-6,0,6])\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.venv-analysis\\Lib\\site-packages\\numpy\\testing\\_private\\utils.py\", line 920, in assert_array_equal\n    assert_array_compare(operator.__eq__, x, y, err_msg=err_msg,\n  File \"C:\\Users\\Hsin.YH.Yang\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\contextlib.py\", line 81, in inner\n    return func(*args, **kwds)\n           ^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.venv-analysis\\Lib\\site-packages\\numpy\\testing\\_private\\utils.py\", line 797, in assert_array_compare\n    raise AssertionError(msg)\nAssertionError: \nArrays are not equal\n\nMismatched elements: 3 / 3 (100%)\nMax absolute difference: 7.\nMax relative difference: 1.16666667\n x: array([1., 3., 5.])\n y: array([-6,  0,  6])\n\n----------------------------------------------------------------------\nRan 13 tests in 0.073s\n\nFAILED (failures=1)\n",
+        "exit_code": 1,
+        "new_assertions": [
+          "test_finger_mr_plot_stats.BandTests.test_negative_zero_positive_known_answer"
+        ],
+        "new_errors": []
+      },
+      "assertion_discriminated": true
+    }
+  ],
+  "sources": {
+    "tools/finger_mr_angle.py": "097bf24986d8805ee70d07b4d279e7f74dc2b98c151de8db47bb0bac047bdec0",
+    "tools/finger_mr_cohort.py": "6caf77bb55f744b7940b322bfc8aa8b86397433fdf4d07d133289f40d56410b3",
+    "tools/finger_mr_plot_stats.py": "d880359a9b343798b48bb4915f520dcb311a867ec9fddea11fc1dcc20b363984",
+    "tools/finger_mr_score_run.py": "f4dddb5fd9f600e72aa290d22b704caee961e0a36af9d97dc57ee469b0b17fcd",
+    "tests/test_finger_mr_angle.py": "89b49a809edd56d42e5562a8fc4e407251d3265c9071aca533d2257fc932ec98",
+    "tests/test_finger_mr_cohort.py": "03dcc6bd7a550b4a6e96165a637c226c94469625828008de9a68267806763d81",
+    "tests/test_finger_mr_plot_stats.py": "67a2f4253cc35411803aaa930974d5d847b12deadbc132657d49f10e4a1e15bd",
+    "verification/finger_mr_score/SPEC.md": "5a63bd5dc7159796024ecaffabc1fd67b5b4842e8af6ced939d47c27768afa8c"
+  },
+  "M0_reds_subtracted": true,
+  "crash_is_kill": false,
+  "all_discriminated": true
+}

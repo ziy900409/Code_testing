@@ -1,0 +1,52 @@
+{
+  "utf8": true,
+  "python_ast": true,
+  "synthetic_only_new_evidence": true,
+  "preexisting_worktree_and_index_preserved": true,
+  "previous_scientific_files_and_evidence_unchanged": true,
+  "old_archives_verified": [
+    {
+      "path": "6.Reproducibility/finger_angle_score_acceptance_20261202_01",
+      "seal_sha256": "6d012f380fb9c5efca29e9e2f8a1e569fbb092fc1a86d7ee34ca4828b80b9f93"
+    },
+    {
+      "path": "6.Reproducibility/finger_angle_score_acceptance_20261202_02",
+      "seal_sha256": "a57ef5036ee6ed34fe9e8c066d24b8965cd6834996a7d11263d66b08816a1590"
+    },
+    {
+      "path": "6.Reproducibility/finger_angle_score_analysis_20261202_02",
+      "seal_sha256": "6b4ef7ccf957875b71dd7687d942d38dc4e097209321820865b6d8ef0fd4ca7a"
+    },
+    {
+      "path": "6.Reproducibility/finger_angle_score_analysis_20261202_03",
+      "seal_sha256": "df4663f635758e8caeabf90f478f603d74a1e2b3942c1a7ff7daeaae2819ebe5"
+    },
+    {
+      "path": "6.Reproducibility/finger_angle_score_report_20261202_01",
+      "seal_sha256": "bd6bbde2ba55175665684937b8c25bf192514ecf525e7229499e72a852b74ca2"
+    }
+  ],
+  "new_archives_verified": [
+    {
+      "path": "6.Reproducibility/finger_mr_score_preflight_20261202_01",
+      "seal_sha256": "ad6e844cc269e72ca414e5f56769c6df10b97f4b76a68b8aac8b5526e84588e6"
+    },
+    {
+      "path": "6.Reproducibility/finger_mr_score_analysis_20261202_01",
+      "seal_sha256": "8cd2c02fb2ee30eeaa8a25434bafc27e74c2457578843e76c7471ad0b37f6520"
+    },
+    {
+      "path": "6.Reproducibility/finger_mr_score_verify_20261202_01",
+      "seal_sha256": "6e666133aa0737fdbabf691d74b0df22ceffd398411cd00058bddb155449e947"
+    },
+    {
+      "path": "6.Reproducibility/finger_mr_score_briefing_20261202_01",
+      "seal_sha256": "caeaaa5a9a2a48bfc9a1a180c79ac520fcd9a9bac874dd5c1233bceab2ed82db"
+    }
+  ],
+  "real_source_snapshots_equal": true,
+  "MR_definition": true,
+  "plot_source_smoke_and_real_render_passed": true,
+  "formal_EMG_percent_MVC": false,
+  "method_judge": "NOT_PROMOTED"
+}

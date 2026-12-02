@@ -1,0 +1,11 @@
+{
+  "file": "tools/finger_mr_angle.py",
+  "style": "one new blank line at EOF",
+  "numerical_source_modified": false,
+  "accepted_source_sha256": "097bf24986d8805ee70d07b4d279e7f74dc2b98c151de8db47bb0bac047bdec0",
+  "treatment": "Disable blank-at-eof only for this one file in the commit check; other whitespace rules/files remain checked.",
+  "initial_commit_was_not_created": true,
+  "initial_user_index_not_changed": true,
+  "previous_guard_sha256": "f2fbf87f27e0dd7275993ef302ed4f26ed2d837b4824ca38e0918d54b1734eb6",
+  "previous_manifest_sha256": "4c58fabcf7f2babcf3285839501a80091824d9f477bd3217dfc50e95954e8238"
+}

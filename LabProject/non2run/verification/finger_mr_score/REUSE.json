@@ -1,0 +1,18 @@
+{
+  "three_angular_functions_AST_equal": true,
+  "role_constants_changed_by_researcher": true,
+  "unmodified_statistics_and_oracles_sha256": {
+    "tools/finger_angle_statistics.py": "481479719a7167f4cac24be318f1b855ae9e18d2dce32dc310fe666202b4aa3c",
+    "tools/kinematic_angles.py": "bda1525aa1f81eccb32541f7f2433738ad0bc4f040cd69a9731c50b18f97425d",
+    "tools/filtering.py": "63933a1bdf14715ddeb403b0ea19d8c9edf2bef01e8689114a7c99ce441a2611",
+    "tools/heading_analysis.py": "eb6155001b3b919f9e023e86e77c410021bc606271373ab3c9c0ff57f69e2b34",
+    "verification/finger_angle_statistics/oracle.py": "8fa80f9f7e2396a0d66f2b24e0011e0344b4abf64fff1de378a5f13ccf1a59f6"
+  },
+  "native_mapping_source": {
+    "commit": "2ec841e6373529f807b6a1c1b56a57ead5189eef",
+    "sha256": "7ae6913ee56ab3fccf84fbd2789a6dac08365c46e745a9b0c5c12a5f8347fbd9",
+    "locator": "vicon2cortex literal"
+  },
+  "old_scientific_evidence_generators_rerun": false,
+  "locked_environment_unchanged": true
+}

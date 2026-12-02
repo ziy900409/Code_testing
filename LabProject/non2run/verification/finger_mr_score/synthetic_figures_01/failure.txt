@@ -1,0 +1,9 @@
+Traceback (most recent call last):
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\verification\finger_mr_score\smoke_figures.py", line 28, in main
+    draw_association(output,frame,models,16,64,render,data)
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\tools\finger_mr_briefing.py", line 124, in draw_association
+    write_figure(fig,out,'MR_01_angle_score',render)
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\tools\finger_mr_briefing.py", line 79, in write_figure
+    save(out/'render_checks_'+name+'.json',render_records[-1])
+         ~~~~~~~~~~~~~~~~~~~~^~~~~
+TypeError: unsupported operand type(s) for +: 'WindowsPath' and 'str'

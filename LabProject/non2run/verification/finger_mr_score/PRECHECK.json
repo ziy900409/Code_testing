@@ -1,0 +1,4 @@
+{
+  "engineering_precheck": "PowerShell legacy native argument quoting removed embedded Python string quotes in the one-shot composition command; no module was written. First unittest import error was an absent new module, not a numerical failure or mutation kill.",
+  "fix": "Use a file-based compose_core.py with exclusive-create mode; preserve all old source bytes."
+}

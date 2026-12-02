@@ -1,0 +1,25 @@
+{
+  "assumptions": "All points, scores and people below are invented; not study magnitudes.",
+  "IM_degrees": 24.99999999999999,
+  "corrected_MR_degrees": 80.00000000000001,
+  "definition_difference_degrees": 55.00000000000003,
+  "selected_synthetic_people": 3,
+  "included_synthetic_people": 2,
+  "all_missing_people_now_listed": 1,
+  "x": [
+    -2.0,
+    0.0,
+    2.0
+  ],
+  "marginal_lower": [
+    -7.959963984540054,
+    0.0,
+    4.040036015459946
+  ],
+  "family3_lower": [
+    -8.39397979981851,
+    0.0,
+    3.6060202001814896
+  ],
+  "centered_band_not_individual_prediction": true
+}

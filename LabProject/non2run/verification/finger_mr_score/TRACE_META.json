@@ -1,0 +1,9 @@
+{
+  "tool_sha256": "ff95c16e607d63132711eafcffe4f0924819fafa5afd5eda6b224ee5b06ded50",
+  "old_trace_sha256": "d4af15845aae45b7a22d1c1893f08bc04b8aede75686dee52f4265a84fc85f88",
+  "diff_exit": 1,
+  "role_change_intended": true,
+  "geometry_formula_unchanged": true,
+  "additional_unit": "centered slope confidence band",
+  "scope": "Compare shared synthetic geometry, including changed role metadata; old trace/generator untouched."
+}

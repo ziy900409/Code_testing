@@ -1,0 +1,67 @@
+{
+  "synthetic_only": true,
+  "render_passed": true,
+  "figures": [
+    {
+      "figure": "MR_01_angle_score",
+      "png_size": [
+        4800,
+        2700
+      ],
+      "warnings": [],
+      "text_outside_canvas": []
+    },
+    {
+      "figure": "MR_02_conditions",
+      "png_size": [
+        4800,
+        2700
+      ],
+      "warnings": [],
+      "text_outside_canvas": []
+    },
+    {
+      "figure": "MR_03_secondary",
+      "png_size": [
+        4800,
+        2700
+      ],
+      "warnings": [],
+      "text_outside_canvas": []
+    },
+    {
+      "figure": "MR_A1_individuals",
+      "png_size": [
+        4800,
+        2700
+      ],
+      "warnings": [],
+      "text_outside_canvas": []
+    },
+    {
+      "figure": "MR_A2_diagnostic_primary",
+      "png_size": [
+        4800,
+        2700
+      ],
+      "warnings": [],
+      "text_outside_canvas": []
+    },
+    {
+      "figure": "MR_A2_diagnostic_condition_adjusted",
+      "png_size": [
+        4800,
+        2700
+      ],
+      "warnings": [],
+      "text_outside_canvas": []
+    }
+  ],
+  "font": {
+    "font_file": "C:\\Windows\\Fonts\\msjh.ttc",
+    "font_sha256": "1fd5fc7046e0eea753988ee06d1a5a731df68475614e2174fbba9b4800f392ac",
+    "family": "Microsoft JhengHei"
+  },
+  "plotting_source_sha256": "fd9f33d9a5eaa134e15a6c3de890135cfc302ba805d8db39715d92492965fa01",
+  "scope": "Invented fixture, no real subjects or scientific findings."
+}

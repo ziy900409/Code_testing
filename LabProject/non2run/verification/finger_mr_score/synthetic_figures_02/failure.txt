@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\verification\finger_mr_score\smoke_figures.py", line 29, in main
+    draw_conditions(output,frame,condition,16,render,data)
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\tools\finger_mr_briefing.py", line 148, in draw_conditions
+    write_figure(fig,out,'MR_02_conditions',render)
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\tools\finger_mr_briefing.py", line 81, in write_figure
+    raise ValueError('Figure rendering QC failed; retain incomplete stage and retry in a new directory.')
+ValueError: Figure rendering QC failed; retain incomplete stage and retry in a new directory.

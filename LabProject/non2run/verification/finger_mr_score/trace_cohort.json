@@ -1,0 +1,5055 @@
+{
+ "targets": [
+  "finger_mr_cohort:cohort_sets"
+ ],
+ "inputs": "C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\verification\\finger_mr_score\\inputs_cohort.py",
+ "cases": [
+  {
+   "name": "invented_full_source_membership",
+   "steps": [
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 8,
+     "source": "def cohort_sets(metrics,selected):",
+     "changes": {
+      "metrics": [
+       {
+        "trial": "inventedAI",
+        "subject": "inventedA",
+        "condition": "I",
+        "score_status": "VALID",
+        "Score": 10,
+        "mean_angle": 20,
+        "sd_angle": 1,
+        "accuracy": 0.5,
+        "hitcount": 3,
+        "heading_area": 4
+       },
+       {
+        "trial": "inventedAB",
+        "subject": "inventedA",
+        "condition": "B",
+        "score_status": "VALID",
+        "Score": 10,
+        "mean_angle": 20,
+        "sd_angle": 1,
+        "accuracy": 0.5,
+        "hitcount": 3,
+        "heading_area": 4
+       },
+       {
+        "trial": "inventedAHS",
+        "subject": "inventedA",
+        "condition": "HS",
+        "score_status": "VALID",
+        "Score": 10,
+        "mean_angle": 20,
+        "sd_angle": 1,
+        "accuracy": 0.5,
+        "hitcount": 3,
+        "heading_area": 4
+       },
+       {
+        "trial": "inventedADA",
+        "subject": "inventedA",
+        "condition": "DA",
+        "score_status": "VALID",
+        "Score": 10,
+        "mean_angle": 20,
+        "sd_angle": 1,
+        "accuracy": 0.5,
+        "hitcount": 3,
+        "heading_area": 4
+       },
+       {
+        "trial": "inventedBI",
+        "subject": "inventedB",
+        "condition": "I",
+        "score_status": "VALID",
+        "Score": 10,
+        "mean_angle": 20,
+        "sd_angle": 1,
+        "accuracy": 0.5,
+        "hitcount": 3,
+        "heading_area": 4
+       },
+       {
+        "trial": "inventedBB",
+        "subject": "inventedB",
+        "condition": "B",
+        "score_status": "VALID",
+        "Score": 10,
+        "mean_angle": 20,
+        "sd_angle": 1,
+        "accuracy": 0.5,
+        "hitcount": 3,
+        "heading_area": 4
+       },
+       {
+        "trial": "inventedBHS",
+        "subject": "inventedB",
+        "condition": "HS",
+        "score_status": "VALID",
+        "Score": 10,
+        "mean_angle": 20,
+        "sd_angle": 1,
+        "accuracy": 0.5,
+        "hitcount": 3,
+        "heading_area": 4
+       },
+       {
+        "trial": "inventedBDA",
+        "subject": "inventedB",
+        "condition": "DA",
+        "score_status": "VALID",
+        "Score": 10,
+        "mean_angle": 20,
+        "sd_angle": 1,
+        "accuracy": 0.5,
+        "hitcount": 3,
+        "heading_area": 4
+       },
+       {
+        "trial": "inventedCI",
+        "subject": "inventedC",
+        "condition": "I",
+        "score_status": "MISSING_OR_INVALID",
+        "Score": null,
+        "mean_angle": 20,
+        "sd_angle": 1,
+        "accuracy": 0.5,
+        "hitcount": 3,
+        "heading_area": 4
+       },
+       {
+        "trial": "inventedCB",
+        "subject": "inventedC",
+        "condition": "B",
+        "score_status": "MISSING_OR_INVALID",
+        "Score": null,
+        "mean_angle": 20,
+        "sd_angle": 1,
+        "accuracy": 0.5,
+        "hitcount": 3,
+        "heading_area": 4
+       },
+       {
+        "trial": "inventedCHS",
+        "subject": "inventedC",
+        "condition": "HS",
+        "score_status": "MISSING_OR_INVALID",
+        "Score": null,
+        "mean_angle": 20,
+        "sd_angle": 1,
+        "accuracy": 0.5,
+        "hitcount": 3,
+        "heading_area": 4
+       },
+       {
+        "trial": "inventedCDA",
+        "subject": "inventedC",
+        "condition": "DA",
+        "score_status": "MISSING_OR_INVALID",
+        "Score": null,
+        "mean_angle": 20,
+        "sd_angle": 1,
+        "accuracy": 0.5,
+        "hitcount": 3,
+        "heading_area": 4
+       }
+      ],
+      "selected": [
+       {
+        "trial": "inventedAI",
+        "subject": "inventedA",
+        "condition": "I",
+        "score_status": "VALID",
+        "Score": 10
+       },
+       {
+        "trial": "inventedAB",
+        "subject": "inventedA",
+        "condition": "B",
+        "score_status": "VALID",
+        "Score": 10
+       },
+       {
+        "trial": "inventedAHS",
+        "subject": "inventedA",
+        "condition": "HS",
+        "score_status": "VALID",
+        "Score": 10
+       },
+       {
+        "trial": "inventedADA",
+        "subject": "inventedA",
+        "condition": "DA",
+        "score_status": "VALID",
+        "Score": 10
+       },
+       {
+        "trial": "inventedBI",
+        "subject": "inventedB",
+        "condition": "I",
+        "score_status": "VALID",
+        "Score": 10
+       },
+       {
+        "trial": "inventedBB",
+        "subject": "inventedB",
+        "condition": "B",
+        "score_status": "VALID",
+        "Score": 10
+       },
+       {
+        "trial": "inventedBHS",
+        "subject": "inventedB",
+        "condition": "HS",
+        "score_status": "VALID",
+        "Score": 10
+       },
+       {
+        "trial": "inventedBDA",
+        "subject": "inventedB",
+        "condition": "DA",
+        "score_status": "VALID",
+        "Score": 10
+       },
+       {
+        "trial": "inventedCI",
+        "subject": "inventedC",
+        "condition": "I",
+        "score_status": "MISSING_OR_INVALID",
+        "Score": null
+       },
+       {
+        "trial": "inventedCB",
+        "subject": "inventedC",
+        "condition": "B",
+        "score_status": "MISSING_OR_INVALID",
+        "Score": null
+       },
+       {
+        "trial": "inventedCHS",
+        "subject": "inventedC",
+        "condition": "HS",
+        "score_status": "MISSING_OR_INVALID",
+        "Score": null
+       },
+       {
+        "trial": "inventedCDA",
+        "subject": "inventedC",
+        "condition": "DA",
+        "score_status": "MISSING_OR_INVALID",
+        "Score": null
+       }
+      ]
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 9,
+     "source": "expected={r['trial']:r for r in selected}",
+     "changes": {
+      "r": {
+       "trial": "inventedAI",
+       "subject": "inventedA",
+       "condition": "I",
+       "score_status": "VALID",
+       "Score": 10
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 9,
+     "source": "expected={r['trial']:r for r in selected}",
+     "changes": {
+      "r": {
+       "trial": "inventedAB",
+       "subject": "inventedA",
+       "condition": "B",
+       "score_status": "VALID",
+       "Score": 10
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 9,
+     "source": "expected={r['trial']:r for r in selected}",
+     "changes": {
+      "r": {
+       "trial": "inventedAHS",
+       "subject": "inventedA",
+       "condition": "HS",
+       "score_status": "VALID",
+       "Score": 10
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 9,
+     "source": "expected={r['trial']:r for r in selected}",
+     "changes": {
+      "r": {
+       "trial": "inventedADA",
+       "subject": "inventedA",
+       "condition": "DA",
+       "score_status": "VALID",
+       "Score": 10
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 9,
+     "source": "expected={r['trial']:r for r in selected}",
+     "changes": {
+      "r": {
+       "trial": "inventedBI",
+       "subject": "inventedB",
+       "condition": "I",
+       "score_status": "VALID",
+       "Score": 10
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 9,
+     "source": "expected={r['trial']:r for r in selected}",
+     "changes": {
+      "r": {
+       "trial": "inventedBB",
+       "subject": "inventedB",
+       "condition": "B",
+       "score_status": "VALID",
+       "Score": 10
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 9,
+     "source": "expected={r['trial']:r for r in selected}",
+     "changes": {
+      "r": {
+       "trial": "inventedBHS",
+       "subject": "inventedB",
+       "condition": "HS",
+       "score_status": "VALID",
+       "Score": 10
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 9,
+     "source": "expected={r['trial']:r for r in selected}",
+     "changes": {
+      "r": {
+       "trial": "inventedBDA",
+       "subject": "inventedB",
+       "condition": "DA",
+       "score_status": "VALID",
+       "Score": 10
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 9,
+     "source": "expected={r['trial']:r for r in selected}",
+     "changes": {
+      "r": {
+       "trial": "inventedCI",
+       "subject": "inventedC",
+       "condition": "I",
+       "score_status": "MISSING_OR_INVALID",
+       "Score": null
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 9,
+     "source": "expected={r['trial']:r for r in selected}",
+     "changes": {
+      "r": {
+       "trial": "inventedCB",
+       "subject": "inventedC",
+       "condition": "B",
+       "score_status": "MISSING_OR_INVALID",
+       "Score": null
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 9,
+     "source": "expected={r['trial']:r for r in selected}",
+     "changes": {
+      "r": {
+       "trial": "inventedCHS",
+       "subject": "inventedC",
+       "condition": "HS",
+       "score_status": "MISSING_OR_INVALID",
+       "Score": null
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 9,
+     "source": "expected={r['trial']:r for r in selected}",
+     "changes": {
+      "r": {
+       "trial": "inventedCDA",
+       "subject": "inventedC",
+       "condition": "DA",
+       "score_status": "MISSING_OR_INVALID",
+       "Score": null
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 9,
+     "source": "expected={r['trial']:r for r in selected}",
+     "changes": {
+      "expected": {
+       "inventedAI": {
+        "trial": "inventedAI",
+        "subject": "inventedA",
+        "condition": "I",
+        "score_status": "VALID",
+        "Score": 10
+       },
+       "inventedAB": {
+        "trial": "inventedAB",
+        "subject": "inventedA",
+        "condition": "B",
+        "score_status": "VALID",
+        "Score": 10
+       },
+       "inventedAHS": {
+        "trial": "inventedAHS",
+        "subject": "inventedA",
+        "condition": "HS",
+        "score_status": "VALID",
+        "Score": 10
+       },
+       "inventedADA": {
+        "trial": "inventedADA",
+        "subject": "inventedA",
+        "condition": "DA",
+        "score_status": "VALID",
+        "Score": 10
+       },
+       "inventedBI": {
+        "trial": "inventedBI",
+        "subject": "inventedB",
+        "condition": "I",
+        "score_status": "VALID",
+        "Score": 10
+       },
+       "inventedBB": {
+        "trial": "inventedBB",
+        "subject": "inventedB",
+        "condition": "B",
+        "score_status": "VALID",
+        "Score": 10
+       },
+       "inventedBHS": {
+        "trial": "inventedBHS",
+        "subject": "inventedB",
+        "condition": "HS",
+        "score_status": "VALID",
+        "Score": 10
+       },
+       "inventedBDA": {
+        "trial": "inventedBDA",
+        "subject": "inventedB",
+        "condition": "DA",
+        "score_status": "VALID",
+        "Score": 10
+       },
+       "inventedCI": {
+        "trial": "inventedCI",
+        "subject": "inventedC",
+        "condition": "I",
+        "score_status": "MISSING_OR_INVALID",
+        "Score": null
+       },
+       "inventedCB": {
+        "trial": "inventedCB",
+        "subject": "inventedC",
+        "condition": "B",
+        "score_status": "MISSING_OR_INVALID",
+        "Score": null
+       },
+       "inventedCHS": {
+        "trial": "inventedCHS",
+        "subject": "inventedC",
+        "condition": "HS",
+        "score_status": "MISSING_OR_INVALID",
+        "Score": null
+       },
+       "inventedCDA": {
+        "trial": "inventedCDA",
+        "subject": "inventedC",
+        "condition": "DA",
+        "score_status": "MISSING_OR_INVALID",
+        "Score": null
+       }
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 12,
+     "source": "ids=[r['trial'] for r in metrics]",
+     "changes": {
+      "r": {
+       "trial": "inventedAI",
+       "subject": "inventedA",
+       "condition": "I",
+       "score_status": "VALID",
+       "Score": 10,
+       "mean_angle": 20,
+       "sd_angle": 1,
+       "accuracy": 0.5,
+       "hitcount": 3,
+       "heading_area": 4
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 12,
+     "source": "ids=[r['trial'] for r in metrics]",
+     "changes": {
+      "r": {
+       "trial": "inventedAB",
+       "subject": "inventedA",
+       "condition": "B",
+       "score_status": "VALID",
+       "Score": 10,
+       "mean_angle": 20,
+       "sd_angle": 1,
+       "accuracy": 0.5,
+       "hitcount": 3,
+       "heading_area": 4
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 12,
+     "source": "ids=[r['trial'] for r in metrics]",
+     "changes": {
+      "r": {
+       "trial": "inventedAHS",
+       "subject": "inventedA",
+       "condition": "HS",
+       "score_status": "VALID",
+       "Score": 10,
+       "mean_angle": 20,
+       "sd_angle": 1,
+       "accuracy": 0.5,
+       "hitcount": 3,
+       "heading_area": 4
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 12,
+     "source": "ids=[r['trial'] for r in metrics]",
+     "changes": {
+      "r": {
+       "trial": "inventedADA",
+       "subject": "inventedA",
+       "condition": "DA",
+       "score_status": "VALID",
+       "Score": 10,
+       "mean_angle": 20,
+       "sd_angle": 1,
+       "accuracy": 0.5,
+       "hitcount": 3,
+       "heading_area": 4
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 12,
+     "source": "ids=[r['trial'] for r in metrics]",
+     "changes": {
+      "r": {
+       "trial": "inventedBI",
+       "subject": "inventedB",
+       "condition": "I",
+       "score_status": "VALID",
+       "Score": 10,
+       "mean_angle": 20,
+       "sd_angle": 1,
+       "accuracy": 0.5,
+       "hitcount": 3,
+       "heading_area": 4
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 12,
+     "source": "ids=[r['trial'] for r in metrics]",
+     "changes": {
+      "r": {
+       "trial": "inventedBB",
+       "subject": "inventedB",
+       "condition": "B",
+       "score_status": "VALID",
+       "Score": 10,
+       "mean_angle": 20,
+       "sd_angle": 1,
+       "accuracy": 0.5,
+       "hitcount": 3,
+       "heading_area": 4
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 12,
+     "source": "ids=[r['trial'] for r in metrics]",
+     "changes": {
+      "r": {
+       "trial": "inventedBHS",
+       "subject": "inventedB",
+       "condition": "HS",
+       "score_status": "VALID",
+       "Score": 10,
+       "mean_angle": 20,
+       "sd_angle": 1,
+       "accuracy": 0.5,
+       "hitcount": 3,
+       "heading_area": 4
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 12,
+     "source": "ids=[r['trial'] for r in metrics]",
+     "changes": {
+      "r": {
+       "trial": "inventedBDA",
+       "subject": "inventedB",
+       "condition": "DA",
+       "score_status": "VALID",
+       "Score": 10,
+       "mean_angle": 20,
+       "sd_angle": 1,
+       "accuracy": 0.5,
+       "hitcount": 3,
+       "heading_area": 4
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 12,
+     "source": "ids=[r['trial'] for r in metrics]",
+     "changes": {
+      "r": {
+       "trial": "inventedCI",
+       "subject": "inventedC",
+       "condition": "I",
+       "score_status": "MISSING_OR_INVALID",
+       "Score": null,
+       "mean_angle": 20,
+       "sd_angle": 1,
+       "accuracy": 0.5,
+       "hitcount": 3,
+       "heading_area": 4
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 12,
+     "source": "ids=[r['trial'] for r in metrics]",
+     "changes": {
+      "r": {
+       "trial": "inventedCB",
+       "subject": "inventedC",
+       "condition": "B",
+       "score_status": "MISSING_OR_INVALID",
+       "Score": null,
+       "mean_angle": 20,
+       "sd_angle": 1,
+       "accuracy": 0.5,
+       "hitcount": 3,
+       "heading_area": 4
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 12,
+     "source": "ids=[r['trial'] for r in metrics]",
+     "changes": {
+      "r": {
+       "trial": "inventedCHS",
+       "subject": "inventedC",
+       "condition": "HS",
+       "score_status": "MISSING_OR_INVALID",
+       "Score": null,
+       "mean_angle": 20,
+       "sd_angle": 1,
+       "accuracy": 0.5,
+       "hitcount": 3,
+       "heading_area": 4
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 12,
+     "source": "ids=[r['trial'] for r in metrics]",
+     "changes": {
+      "r": {
+       "trial": "inventedCDA",
+       "subject": "inventedC",
+       "condition": "DA",
+       "score_status": "MISSING_OR_INVALID",
+       "Score": null,
+       "mean_angle": 20,
+       "sd_angle": 1,
+       "accuracy": 0.5,
+       "hitcount": 3,
+       "heading_area": 4
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 12,
+     "source": "ids=[r['trial'] for r in metrics]",
+     "changes": {
+      "ids": [
+       "inventedAI",
+       "inventedAB",
+       "inventedAHS",
+       "inventedADA",
+       "inventedBI",
+       "inventedBB",
+       "inventedBHS",
+       "inventedBDA",
+       "inventedCI",
+       "inventedCB",
+       "inventedCHS",
+       "inventedCDA"
+      ]
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 15,
+     "source": "for r in metrics:",
+     "changes": {
+      "r": {
+       "trial": "inventedAI",
+       "subject": "inventedA",
+       "condition": "I",
+       "score_status": "VALID",
+       "Score": 10,
+       "mean_angle": 20,
+       "sd_angle": 1,
+       "accuracy": 0.5,
+       "hitcount": 3,
+       "heading_area": 4
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 16,
+     "source": "e=expected[r['trial']]",
+     "changes": {
+      "e": {
+       "trial": "inventedAI",
+       "subject": "inventedA",
+       "condition": "I",
+       "score_status": "VALID",
+       "Score": 10
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 15,
+     "source": "for r in metrics:",
+     "changes": {
+      "r": {
+       "trial": "inventedAB",
+       "subject": "inventedA",
+       "condition": "B",
+       "score_status": "VALID",
+       "Score": 10,
+       "mean_angle": 20,
+       "sd_angle": 1,
+       "accuracy": 0.5,
+       "hitcount": 3,
+       "heading_area": 4
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 16,
+     "source": "e=expected[r['trial']]",
+     "changes": {
+      "e": {
+       "trial": "inventedAB",
+       "subject": "inventedA",
+       "condition": "B",
+       "score_status": "VALID",
+       "Score": 10
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 15,
+     "source": "for r in metrics:",
+     "changes": {
+      "r": {
+       "trial": "inventedAHS",
+       "subject": "inventedA",
+       "condition": "HS",
+       "score_status": "VALID",
+       "Score": 10,
+       "mean_angle": 20,
+       "sd_angle": 1,
+       "accuracy": 0.5,
+       "hitcount": 3,
+       "heading_area": 4
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 16,
+     "source": "e=expected[r['trial']]",
+     "changes": {
+      "e": {
+       "trial": "inventedAHS",
+       "subject": "inventedA",
+       "condition": "HS",
+       "score_status": "VALID",
+       "Score": 10
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 15,
+     "source": "for r in metrics:",
+     "changes": {
+      "r": {
+       "trial": "inventedADA",
+       "subject": "inventedA",
+       "condition": "DA",
+       "score_status": "VALID",
+       "Score": 10,
+       "mean_angle": 20,
+       "sd_angle": 1,
+       "accuracy": 0.5,
+       "hitcount": 3,
+       "heading_area": 4
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 16,
+     "source": "e=expected[r['trial']]",
+     "changes": {
+      "e": {
+       "trial": "inventedADA",
+       "subject": "inventedA",
+       "condition": "DA",
+       "score_status": "VALID",
+       "Score": 10
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 15,
+     "source": "for r in metrics:",
+     "changes": {
+      "r": {
+       "trial": "inventedBI",
+       "subject": "inventedB",
+       "condition": "I",
+       "score_status": "VALID",
+       "Score": 10,
+       "mean_angle": 20,
+       "sd_angle": 1,
+       "accuracy": 0.5,
+       "hitcount": 3,
+       "heading_area": 4
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 16,
+     "source": "e=expected[r['trial']]",
+     "changes": {
+      "e": {
+       "trial": "inventedBI",
+       "subject": "inventedB",
+       "condition": "I",
+       "score_status": "VALID",
+       "Score": 10
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 15,
+     "source": "for r in metrics:",
+     "changes": {
+      "r": {
+       "trial": "inventedBB",
+       "subject": "inventedB",
+       "condition": "B",
+       "score_status": "VALID",
+       "Score": 10,
+       "mean_angle": 20,
+       "sd_angle": 1,
+       "accuracy": 0.5,
+       "hitcount": 3,
+       "heading_area": 4
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 16,
+     "source": "e=expected[r['trial']]",
+     "changes": {
+      "e": {
+       "trial": "inventedBB",
+       "subject": "inventedB",
+       "condition": "B",
+       "score_status": "VALID",
+       "Score": 10
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 15,
+     "source": "for r in metrics:",
+     "changes": {
+      "r": {
+       "trial": "inventedBHS",
+       "subject": "inventedB",
+       "condition": "HS",
+       "score_status": "VALID",
+       "Score": 10,
+       "mean_angle": 20,
+       "sd_angle": 1,
+       "accuracy": 0.5,
+       "hitcount": 3,
+       "heading_area": 4
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 16,
+     "source": "e=expected[r['trial']]",
+     "changes": {
+      "e": {
+       "trial": "inventedBHS",
+       "subject": "inventedB",
+       "condition": "HS",
+       "score_status": "VALID",
+       "Score": 10
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 15,
+     "source": "for r in metrics:",
+     "changes": {
+      "r": {
+       "trial": "inventedBDA",
+       "subject": "inventedB",
+       "condition": "DA",
+       "score_status": "VALID",
+       "Score": 10,
+       "mean_angle": 20,
+       "sd_angle": 1,
+       "accuracy": 0.5,
+       "hitcount": 3,
+       "heading_area": 4
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 16,
+     "source": "e=expected[r['trial']]",
+     "changes": {
+      "e": {
+       "trial": "inventedBDA",
+       "subject": "inventedB",
+       "condition": "DA",
+       "score_status": "VALID",
+       "Score": 10
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 15,
+     "source": "for r in metrics:",
+     "changes": {
+      "r": {
+       "trial": "inventedCI",
+       "subject": "inventedC",
+       "condition": "I",
+       "score_status": "MISSING_OR_INVALID",
+       "Score": null,
+       "mean_angle": 20,
+       "sd_angle": 1,
+       "accuracy": 0.5,
+       "hitcount": 3,
+       "heading_area": 4
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 16,
+     "source": "e=expected[r['trial']]",
+     "changes": {
+      "e": {
+       "trial": "inventedCI",
+       "subject": "inventedC",
+       "condition": "I",
+       "score_status": "MISSING_OR_INVALID",
+       "Score": null
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 15,
+     "source": "for r in metrics:",
+     "changes": {
+      "r": {
+       "trial": "inventedCB",
+       "subject": "inventedC",
+       "condition": "B",
+       "score_status": "MISSING_OR_INVALID",
+       "Score": null,
+       "mean_angle": 20,
+       "sd_angle": 1,
+       "accuracy": 0.5,
+       "hitcount": 3,
+       "heading_area": 4
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 16,
+     "source": "e=expected[r['trial']]",
+     "changes": {
+      "e": {
+       "trial": "inventedCB",
+       "subject": "inventedC",
+       "condition": "B",
+       "score_status": "MISSING_OR_INVALID",
+       "Score": null
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 15,
+     "source": "for r in metrics:",
+     "changes": {
+      "r": {
+       "trial": "inventedCHS",
+       "subject": "inventedC",
+       "condition": "HS",
+       "score_status": "MISSING_OR_INVALID",
+       "Score": null,
+       "mean_angle": 20,
+       "sd_angle": 1,
+       "accuracy": 0.5,
+       "hitcount": 3,
+       "heading_area": 4
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 16,
+     "source": "e=expected[r['trial']]",
+     "changes": {
+      "e": {
+       "trial": "inventedCHS",
+       "subject": "inventedC",
+       "condition": "HS",
+       "score_status": "MISSING_OR_INVALID",
+       "Score": null
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 15,
+     "source": "for r in metrics:",
+     "changes": {
+      "r": {
+       "trial": "inventedCDA",
+       "subject": "inventedC",
+       "condition": "DA",
+       "score_status": "MISSING_OR_INVALID",
+       "Score": null,
+       "mean_angle": 20,
+       "sd_angle": 1,
+       "accuracy": 0.5,
+       "hitcount": 3,
+       "heading_area": 4
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 16,
+     "source": "e=expected[r['trial']]",
+     "changes": {
+      "e": {
+       "trial": "inventedCDA",
+       "subject": "inventedC",
+       "condition": "DA",
+       "score_status": "MISSING_OR_INVALID",
+       "Score": null
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 19,
+     "source": "valid=[r for r in metrics if r['score_status']=='VALID']",
+     "changes": {
+      "r": {
+       "trial": "inventedAI",
+       "subject": "inventedA",
+       "condition": "I",
+       "score_status": "VALID",
+       "Score": 10,
+       "mean_angle": 20,
+       "sd_angle": 1,
+       "accuracy": 0.5,
+       "hitcount": 3,
+       "heading_area": 4
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 19,
+     "source": "valid=[r for r in metrics if r['score_status']=='VALID']",
+     "changes": {
+      "r": {
+       "trial": "inventedAB",
+       "subject": "inventedA",
+       "condition": "B",
+       "score_status": "VALID",
+       "Score": 10,
+       "mean_angle": 20,
+       "sd_angle": 1,
+       "accuracy": 0.5,
+       "hitcount": 3,
+       "heading_area": 4
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 19,
+     "source": "valid=[r for r in metrics if r['score_status']=='VALID']",
+     "changes": {
+      "r": {
+       "trial": "inventedAHS",
+       "subject": "inventedA",
+       "condition": "HS",
+       "score_status": "VALID",
+       "Score": 10,
+       "mean_angle": 20,
+       "sd_angle": 1,
+       "accuracy": 0.5,
+       "hitcount": 3,
+       "heading_area": 4
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 19,
+     "source": "valid=[r for r in metrics if r['score_status']=='VALID']",
+     "changes": {
+      "r": {
+       "trial": "inventedADA",
+       "subject": "inventedA",
+       "condition": "DA",
+       "score_status": "VALID",
+       "Score": 10,
+       "mean_angle": 20,
+       "sd_angle": 1,
+       "accuracy": 0.5,
+       "hitcount": 3,
+       "heading_area": 4
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 19,
+     "source": "valid=[r for r in metrics if r['score_status']=='VALID']",
+     "changes": {
+      "r": {
+       "trial": "inventedBI",
+       "subject": "inventedB",
+       "condition": "I",
+       "score_status": "VALID",
+       "Score": 10,
+       "mean_angle": 20,
+       "sd_angle": 1,
+       "accuracy": 0.5,
+       "hitcount": 3,
+       "heading_area": 4
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 19,
+     "source": "valid=[r for r in metrics if r['score_status']=='VALID']",
+     "changes": {
+      "r": {
+       "trial": "inventedBB",
+       "subject": "inventedB",
+       "condition": "B",
+       "score_status": "VALID",
+       "Score": 10,
+       "mean_angle": 20,
+       "sd_angle": 1,
+       "accuracy": 0.5,
+       "hitcount": 3,
+       "heading_area": 4
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 19,
+     "source": "valid=[r for r in metrics if r['score_status']=='VALID']",
+     "changes": {
+      "r": {
+       "trial": "inventedBHS",
+       "subject": "inventedB",
+       "condition": "HS",
+       "score_status": "VALID",
+       "Score": 10,
+       "mean_angle": 20,
+       "sd_angle": 1,
+       "accuracy": 0.5,
+       "hitcount": 3,
+       "heading_area": 4
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 19,
+     "source": "valid=[r for r in metrics if r['score_status']=='VALID']",
+     "changes": {
+      "r": {
+       "trial": "inventedBDA",
+       "subject": "inventedB",
+       "condition": "DA",
+       "score_status": "VALID",
+       "Score": 10,
+       "mean_angle": 20,
+       "sd_angle": 1,
+       "accuracy": 0.5,
+       "hitcount": 3,
+       "heading_area": 4
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 19,
+     "source": "valid=[r for r in metrics if r['score_status']=='VALID']",
+     "changes": {
+      "r": {
+       "trial": "inventedCI",
+       "subject": "inventedC",
+       "condition": "I",
+       "score_status": "MISSING_OR_INVALID",
+       "Score": null,
+       "mean_angle": 20,
+       "sd_angle": 1,
+       "accuracy": 0.5,
+       "hitcount": 3,
+       "heading_area": 4
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 19,
+     "source": "valid=[r for r in metrics if r['score_status']=='VALID']",
+     "changes": {
+      "r": {
+       "trial": "inventedCB",
+       "subject": "inventedC",
+       "condition": "B",
+       "score_status": "MISSING_OR_INVALID",
+       "Score": null,
+       "mean_angle": 20,
+       "sd_angle": 1,
+       "accuracy": 0.5,
+       "hitcount": 3,
+       "heading_area": 4
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 19,
+     "source": "valid=[r for r in metrics if r['score_status']=='VALID']",
+     "changes": {
+      "r": {
+       "trial": "inventedCHS",
+       "subject": "inventedC",
+       "condition": "HS",
+       "score_status": "MISSING_OR_INVALID",
+       "Score": null,
+       "mean_angle": 20,
+       "sd_angle": 1,
+       "accuracy": 0.5,
+       "hitcount": 3,
+       "heading_area": 4
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 19,
+     "source": "valid=[r for r in metrics if r['score_status']=='VALID']",
+     "changes": {
+      "r": {
+       "trial": "inventedCDA",
+       "subject": "inventedC",
+       "condition": "DA",
+       "score_status": "MISSING_OR_INVALID",
+       "Score": null,
+       "mean_angle": 20,
+       "sd_angle": 1,
+       "accuracy": 0.5,
+       "hitcount": 3,
+       "heading_area": 4
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 19,
+     "source": "valid=[r for r in metrics if r['score_status']=='VALID']",
+     "changes": {
+      "valid": [
+       {
+        "trial": "inventedAI",
+        "subject": "inventedA",
+        "condition": "I",
+        "score_status": "VALID",
+        "Score": 10,
+        "mean_angle": 20,
+        "sd_angle": 1,
+        "accuracy": 0.5,
+        "hitcount": 3,
+        "heading_area": 4
+       },
+       {
+        "trial": "inventedAB",
+        "subject": "inventedA",
+        "condition": "B",
+        "score_status": "VALID",
+        "Score": 10,
+        "mean_angle": 20,
+        "sd_angle": 1,
+        "accuracy": 0.5,
+        "hitcount": 3,
+        "heading_area": 4
+       },
+       {
+        "trial": "inventedAHS",
+        "subject": "inventedA",
+        "condition": "HS",
+        "score_status": "VALID",
+        "Score": 10,
+        "mean_angle": 20,
+        "sd_angle": 1,
+        "accuracy": 0.5,
+        "hitcount": 3,
+        "heading_area": 4
+       },
+       {
+        "trial": "inventedADA",
+        "subject": "inventedA",
+        "condition": "DA",
+        "score_status": "VALID",
+        "Score": 10,
+        "mean_angle": 20,
+        "sd_angle": 1,
+        "accuracy": 0.5,
+        "hitcount": 3,
+        "heading_area": 4
+       },
+       {
+        "trial": "inventedBI",
+        "subject": "inventedB",
+        "condition": "I",
+        "score_status": "VALID",
+        "Score": 10,
+        "mean_angle": 20,
+        "sd_angle": 1,
+        "accuracy": 0.5,
+        "hitcount": 3,
+        "heading_area": 4
+       },
+       {
+        "trial": "inventedBB",
+        "subject": "inventedB",
+        "condition": "B",
+        "score_status": "VALID",
+        "Score": 10,
+        "mean_angle": 20,
+        "sd_angle": 1,
+        "accuracy": 0.5,
+        "hitcount": 3,
+        "heading_area": 4
+       },
+       {
+        "trial": "inventedBHS",
+        "subject": "inventedB",
+        "condition": "HS",
+        "score_status": "VALID",
+        "Score": 10,
+        "mean_angle": 20,
+        "sd_angle": 1,
+        "accuracy": 0.5,
+        "hitcount": 3,
+        "heading_area": 4
+       },
+       {
+        "trial": "inventedBDA",
+        "subject": "inventedB",
+        "condition": "DA",
+        "score_status": "VALID",
+        "Score": 10,
+        "mean_angle": 20,
+        "sd_angle": 1,
+        "accuracy": 0.5,
+        "hitcount": 3,
+        "heading_area": 4
+       }
+      ]
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 20,
+     "source": "cells=aggregate_pairs(valid,[r['trial'] for r in valid]) if valid else []",
+     "changes": {
+      "r": {
+       "trial": "inventedAI",
+       "subject": "inventedA",
+       "condition": "I",
+       "score_status": "VALID",
+       "Score": 10,
+       "mean_angle": 20,
+       "sd_angle": 1,
+       "accuracy": 0.5,
+       "hitcount": 3,
+       "heading_area": 4
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 20,
+     "source": "cells=aggregate_pairs(valid,[r['trial'] for r in valid]) if valid else []",
+     "changes": {
+      "r": {
+       "trial": "inventedAB",
+       "subject": "inventedA",
+       "condition": "B",
+       "score_status": "VALID",
+       "Score": 10,
+       "mean_angle": 20,
+       "sd_angle": 1,
+       "accuracy": 0.5,
+       "hitcount": 3,
+       "heading_area": 4
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 20,
+     "source": "cells=aggregate_pairs(valid,[r['trial'] for r in valid]) if valid else []",
+     "changes": {
+      "r": {
+       "trial": "inventedAHS",
+       "subject": "inventedA",
+       "condition": "HS",
+       "score_status": "VALID",
+       "Score": 10,
+       "mean_angle": 20,
+       "sd_angle": 1,
+       "accuracy": 0.5,
+       "hitcount": 3,
+       "heading_area": 4
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 20,
+     "source": "cells=aggregate_pairs(valid,[r['trial'] for r in valid]) if valid else []",
+     "changes": {
+      "r": {
+       "trial": "inventedADA",
+       "subject": "inventedA",
+       "condition": "DA",
+       "score_status": "VALID",
+       "Score": 10,
+       "mean_angle": 20,
+       "sd_angle": 1,
+       "accuracy": 0.5,
+       "hitcount": 3,
+       "heading_area": 4
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 20,
+     "source": "cells=aggregate_pairs(valid,[r['trial'] for r in valid]) if valid else []",
+     "changes": {
+      "r": {
+       "trial": "inventedBI",
+       "subject": "inventedB",
+       "condition": "I",
+       "score_status": "VALID",
+       "Score": 10,
+       "mean_angle": 20,
+       "sd_angle": 1,
+       "accuracy": 0.5,
+       "hitcount": 3,
+       "heading_area": 4
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 20,
+     "source": "cells=aggregate_pairs(valid,[r['trial'] for r in valid]) if valid else []",
+     "changes": {
+      "r": {
+       "trial": "inventedBB",
+       "subject": "inventedB",
+       "condition": "B",
+       "score_status": "VALID",
+       "Score": 10,
+       "mean_angle": 20,
+       "sd_angle": 1,
+       "accuracy": 0.5,
+       "hitcount": 3,
+       "heading_area": 4
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 20,
+     "source": "cells=aggregate_pairs(valid,[r['trial'] for r in valid]) if valid else []",
+     "changes": {
+      "r": {
+       "trial": "inventedBHS",
+       "subject": "inventedB",
+       "condition": "HS",
+       "score_status": "VALID",
+       "Score": 10,
+       "mean_angle": 20,
+       "sd_angle": 1,
+       "accuracy": 0.5,
+       "hitcount": 3,
+       "heading_area": 4
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 20,
+     "source": "cells=aggregate_pairs(valid,[r['trial'] for r in valid]) if valid else []",
+     "changes": {
+      "r": {
+       "trial": "inventedBDA",
+       "subject": "inventedB",
+       "condition": "DA",
+       "score_status": "VALID",
+       "Score": 10,
+       "mean_angle": 20,
+       "sd_angle": 1,
+       "accuracy": 0.5,
+       "hitcount": 3,
+       "heading_area": 4
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 20,
+     "source": "cells=aggregate_pairs(valid,[r['trial'] for r in valid]) if valid else []",
+     "changes": {
+      "r": {
+       "trial": "inventedCDA",
+       "subject": "inventedC",
+       "condition": "DA",
+       "score_status": "MISSING_OR_INVALID",
+       "Score": null,
+       "mean_angle": 20,
+       "sd_angle": 1,
+       "accuracy": 0.5,
+       "hitcount": 3,
+       "heading_area": 4
+      },
+      "cells": [
+       {
+        "subject": "inventedA",
+        "condition": "B",
+        "n_trials": 1,
+        "trials": [
+         "inventedAB"
+        ],
+        "mean_angle": 20.0,
+        "sd_angle": 1.0,
+        "Score": 10.0,
+        "accuracy": 0.5,
+        "hitcount": 3.0,
+        "heading_area": 4.0
+       },
+       {
+        "subject": "inventedA",
+        "condition": "DA",
+        "n_trials": 1,
+        "trials": [
+         "inventedADA"
+        ],
+        "mean_angle": 20.0,
+        "sd_angle": 1.0,
+        "Score": 10.0,
+        "accuracy": 0.5,
+        "hitcount": 3.0,
+        "heading_area": 4.0
+       },
+       {
+        "subject": "inventedA",
+        "condition": "HS",
+        "n_trials": 1,
+        "trials": [
+         "inventedAHS"
+        ],
+        "mean_angle": 20.0,
+        "sd_angle": 1.0,
+        "Score": 10.0,
+        "accuracy": 0.5,
+        "hitcount": 3.0,
+        "heading_area": 4.0
+       },
+       {
+        "subject": "inventedA",
+        "condition": "I",
+        "n_trials": 1,
+        "trials": [
+         "inventedAI"
+        ],
+        "mean_angle": 20.0,
+        "sd_angle": 1.0,
+        "Score": 10.0,
+        "accuracy": 0.5,
+        "hitcount": 3.0,
+        "heading_area": 4.0
+       },
+       {
+        "subject": "inventedB",
+        "condition": "B",
+        "n_trials": 1,
+        "trials": [
+         "inventedBB"
+        ],
+        "mean_angle": 20.0,
+        "sd_angle": 1.0,
+        "Score": 10.0,
+        "accuracy": 0.5,
+        "hitcount": 3.0,
+        "heading_area": 4.0
+       },
+       {
+        "subject": "inventedB",
+        "condition": "DA",
+        "n_trials": 1,
+        "trials": [
+         "inventedBDA"
+        ],
+        "mean_angle": 20.0,
+        "sd_angle": 1.0,
+        "Score": 10.0,
+        "accuracy": 0.5,
+        "hitcount": 3.0,
+        "heading_area": 4.0
+       },
+       {
+        "subject": "inventedB",
+        "condition": "HS",
+        "n_trials": 1,
+        "trials": [
+         "inventedBHS"
+        ],
+        "mean_angle": 20.0,
+        "sd_angle": 1.0,
+        "Score": 10.0,
+        "accuracy": 0.5,
+        "hitcount": 3.0,
+        "heading_area": 4.0
+       },
+       {
+        "subject": "inventedB",
+        "condition": "I",
+        "n_trials": 1,
+        "trials": [
+         "inventedBI"
+        ],
+        "mean_angle": 20.0,
+        "sd_angle": 1.0,
+        "Score": 10.0,
+        "accuracy": 0.5,
+        "hitcount": 3.0,
+        "heading_area": 4.0
+       }
+      ]
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 21,
+     "source": "present=defaultdict(set)",
+     "changes": {
+      "present": {}
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 22,
+     "source": "for r in cells:present[r['subject']].add(r['condition'])",
+     "changes": {
+      "r": {
+       "subject": "inventedA",
+       "condition": "B",
+       "n_trials": 1,
+       "trials": [
+        "inventedAB"
+       ],
+       "mean_angle": 20.0,
+       "sd_angle": 1.0,
+       "Score": 10.0,
+       "accuracy": 0.5,
+       "hitcount": 3.0,
+       "heading_area": 4.0
+      },
+      "present": {
+       "inventedA": {
+        "type": "set",
+        "repr": "{'B'}"
+       }
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 22,
+     "source": "for r in cells:present[r['subject']].add(r['condition'])",
+     "changes": {
+      "r": {
+       "subject": "inventedA",
+       "condition": "DA",
+       "n_trials": 1,
+       "trials": [
+        "inventedADA"
+       ],
+       "mean_angle": 20.0,
+       "sd_angle": 1.0,
+       "Score": 10.0,
+       "accuracy": 0.5,
+       "hitcount": 3.0,
+       "heading_area": 4.0
+      },
+      "present": {
+       "inventedA": {
+        "type": "set",
+        "repr": "{'DA', 'B'}"
+       }
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 22,
+     "source": "for r in cells:present[r['subject']].add(r['condition'])",
+     "changes": {
+      "r": {
+       "subject": "inventedA",
+       "condition": "HS",
+       "n_trials": 1,
+       "trials": [
+        "inventedAHS"
+       ],
+       "mean_angle": 20.0,
+       "sd_angle": 1.0,
+       "Score": 10.0,
+       "accuracy": 0.5,
+       "hitcount": 3.0,
+       "heading_area": 4.0
+      },
+      "present": {
+       "inventedA": {
+        "type": "set",
+        "repr": "{'DA', 'B', 'HS'}"
+       }
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 22,
+     "source": "for r in cells:present[r['subject']].add(r['condition'])",
+     "changes": {
+      "r": {
+       "subject": "inventedA",
+       "condition": "I",
+       "n_trials": 1,
+       "trials": [
+        "inventedAI"
+       ],
+       "mean_angle": 20.0,
+       "sd_angle": 1.0,
+       "Score": 10.0,
+       "accuracy": 0.5,
+       "hitcount": 3.0,
+       "heading_area": 4.0
+      },
+      "present": {
+       "inventedA": {
+        "type": "set",
+        "repr": "{'DA', 'I', 'B', 'HS'}"
+       }
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 22,
+     "source": "for r in cells:present[r['subject']].add(r['condition'])",
+     "changes": {
+      "r": {
+       "subject": "inventedB",
+       "condition": "B",
+       "n_trials": 1,
+       "trials": [
+        "inventedBB"
+       ],
+       "mean_angle": 20.0,
+       "sd_angle": 1.0,
+       "Score": 10.0,
+       "accuracy": 0.5,
+       "hitcount": 3.0,
+       "heading_area": 4.0
+      },
+      "present": {
+       "inventedA": {
+        "type": "set",
+        "repr": "{'DA', 'I', 'B', 'HS'}"
+       },
+       "inventedB": {
+        "type": "set",
+        "repr": "{'B'}"
+       }
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 22,
+     "source": "for r in cells:present[r['subject']].add(r['condition'])",
+     "changes": {
+      "r": {
+       "subject": "inventedB",
+       "condition": "DA",
+       "n_trials": 1,
+       "trials": [
+        "inventedBDA"
+       ],
+       "mean_angle": 20.0,
+       "sd_angle": 1.0,
+       "Score": 10.0,
+       "accuracy": 0.5,
+       "hitcount": 3.0,
+       "heading_area": 4.0
+      },
+      "present": {
+       "inventedA": {
+        "type": "set",
+        "repr": "{'DA', 'I', 'B', 'HS'}"
+       },
+       "inventedB": {
+        "type": "set",
+        "repr": "{'DA', 'B'}"
+       }
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 22,
+     "source": "for r in cells:present[r['subject']].add(r['condition'])",
+     "changes": {
+      "r": {
+       "subject": "inventedB",
+       "condition": "HS",
+       "n_trials": 1,
+       "trials": [
+        "inventedBHS"
+       ],
+       "mean_angle": 20.0,
+       "sd_angle": 1.0,
+       "Score": 10.0,
+       "accuracy": 0.5,
+       "hitcount": 3.0,
+       "heading_area": 4.0
+      },
+      "present": {
+       "inventedA": {
+        "type": "set",
+        "repr": "{'DA', 'I', 'B', 'HS'}"
+       },
+       "inventedB": {
+        "type": "set",
+        "repr": "{'DA', 'B', 'HS'}"
+       }
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 22,
+     "source": "for r in cells:present[r['subject']].add(r['condition'])",
+     "changes": {
+      "r": {
+       "subject": "inventedB",
+       "condition": "I",
+       "n_trials": 1,
+       "trials": [
+        "inventedBI"
+       ],
+       "mean_angle": 20.0,
+       "sd_angle": 1.0,
+       "Score": 10.0,
+       "accuracy": 0.5,
+       "hitcount": 3.0,
+       "heading_area": 4.0
+      },
+      "present": {
+       "inventedA": {
+        "type": "set",
+        "repr": "{'DA', 'I', 'B', 'HS'}"
+       },
+       "inventedB": {
+        "type": "set",
+        "repr": "{'DA', 'I', 'B', 'HS'}"
+       }
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 23,
+     "source": "people=sorted({r['subject'] for r in selected})",
+     "changes": {
+      "r": {
+       "trial": "inventedAI",
+       "subject": "inventedA",
+       "condition": "I",
+       "score_status": "VALID",
+       "Score": 10
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 23,
+     "source": "people=sorted({r['subject'] for r in selected})",
+     "changes": {
+      "r": {
+       "trial": "inventedAB",
+       "subject": "inventedA",
+       "condition": "B",
+       "score_status": "VALID",
+       "Score": 10
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 23,
+     "source": "people=sorted({r['subject'] for r in selected})",
+     "changes": {
+      "r": {
+       "trial": "inventedAHS",
+       "subject": "inventedA",
+       "condition": "HS",
+       "score_status": "VALID",
+       "Score": 10
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 23,
+     "source": "people=sorted({r['subject'] for r in selected})",
+     "changes": {
+      "r": {
+       "trial": "inventedADA",
+       "subject": "inventedA",
+       "condition": "DA",
+       "score_status": "VALID",
+       "Score": 10
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 23,
+     "source": "people=sorted({r['subject'] for r in selected})",
+     "changes": {
+      "r": {
+       "trial": "inventedBI",
+       "subject": "inventedB",
+       "condition": "I",
+       "score_status": "VALID",
+       "Score": 10
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 23,
+     "source": "people=sorted({r['subject'] for r in selected})",
+     "changes": {
+      "r": {
+       "trial": "inventedBB",
+       "subject": "inventedB",
+       "condition": "B",
+       "score_status": "VALID",
+       "Score": 10
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 23,
+     "source": "people=sorted({r['subject'] for r in selected})",
+     "changes": {
+      "r": {
+       "trial": "inventedBHS",
+       "subject": "inventedB",
+       "condition": "HS",
+       "score_status": "VALID",
+       "Score": 10
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 23,
+     "source": "people=sorted({r['subject'] for r in selected})",
+     "changes": {
+      "r": {
+       "trial": "inventedBDA",
+       "subject": "inventedB",
+       "condition": "DA",
+       "score_status": "VALID",
+       "Score": 10
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 23,
+     "source": "people=sorted({r['subject'] for r in selected})",
+     "changes": {
+      "r": {
+       "trial": "inventedCI",
+       "subject": "inventedC",
+       "condition": "I",
+       "score_status": "MISSING_OR_INVALID",
+       "Score": null
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 23,
+     "source": "people=sorted({r['subject'] for r in selected})",
+     "changes": {
+      "r": {
+       "trial": "inventedCB",
+       "subject": "inventedC",
+       "condition": "B",
+       "score_status": "MISSING_OR_INVALID",
+       "Score": null
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 23,
+     "source": "people=sorted({r['subject'] for r in selected})",
+     "changes": {
+      "r": {
+       "trial": "inventedCHS",
+       "subject": "inventedC",
+       "condition": "HS",
+       "score_status": "MISSING_OR_INVALID",
+       "Score": null
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 23,
+     "source": "people=sorted({r['subject'] for r in selected})",
+     "changes": {
+      "r": {
+       "trial": "inventedCDA",
+       "subject": "inventedC",
+       "condition": "DA",
+       "score_status": "MISSING_OR_INVALID",
+       "Score": null
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 23,
+     "source": "people=sorted({r['subject'] for r in selected})",
+     "changes": {
+      "r": {
+       "subject": "inventedB",
+       "condition": "I",
+       "n_trials": 1,
+       "trials": [
+        "inventedBI"
+       ],
+       "mean_angle": 20.0,
+       "sd_angle": 1.0,
+       "Score": 10.0,
+       "accuracy": 0.5,
+       "hitcount": 3.0,
+       "heading_area": 4.0
+      },
+      "people": [
+       "inventedA",
+       "inventedB",
+       "inventedC"
+      ]
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 24,
+     "source": "included={s for s in people if present[s]==set(CONDITIONS)}",
+     "changes": {
+      "s": "inventedA"
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 24,
+     "source": "included={s for s in people if present[s]==set(CONDITIONS)}",
+     "changes": {
+      "s": "inventedB"
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 24,
+     "source": "included={s for s in people if present[s]==set(CONDITIONS)}",
+     "changes": {
+      "present": {
+       "inventedA": {
+        "type": "set",
+        "repr": "{'DA', 'I', 'B', 'HS'}"
+       },
+       "inventedB": {
+        "type": "set",
+        "repr": "{'DA', 'I', 'B', 'HS'}"
+       },
+       "inventedC": {
+        "type": "set",
+        "repr": "set()"
+       }
+      },
+      "s": "inventedC"
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 24,
+     "source": "included={s for s in people if present[s]==set(CONDITIONS)}",
+     "changes": {
+      "included": {
+       "type": "set",
+       "repr": "{'inventedB', 'inventedA'}"
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 25,
+     "source": "excluded=[];audit=[]",
+     "changes": {
+      "excluded": [],
+      "audit": []
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 26,
+     "source": "for s in people:",
+     "changes": {
+      "s": "inventedA"
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 27,
+     "source": "chosen=[r for r in selected if r['subject']==s]",
+     "changes": {
+      "r": {
+       "trial": "inventedAI",
+       "subject": "inventedA",
+       "condition": "I",
+       "score_status": "VALID",
+       "Score": 10
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 27,
+     "source": "chosen=[r for r in selected if r['subject']==s]",
+     "changes": {
+      "r": {
+       "trial": "inventedAB",
+       "subject": "inventedA",
+       "condition": "B",
+       "score_status": "VALID",
+       "Score": 10
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 27,
+     "source": "chosen=[r for r in selected if r['subject']==s]",
+     "changes": {
+      "r": {
+       "trial": "inventedAHS",
+       "subject": "inventedA",
+       "condition": "HS",
+       "score_status": "VALID",
+       "Score": 10
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 27,
+     "source": "chosen=[r for r in selected if r['subject']==s]",
+     "changes": {
+      "r": {
+       "trial": "inventedADA",
+       "subject": "inventedA",
+       "condition": "DA",
+       "score_status": "VALID",
+       "Score": 10
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 27,
+     "source": "chosen=[r for r in selected if r['subject']==s]",
+     "changes": {
+      "r": {
+       "trial": "inventedBI",
+       "subject": "inventedB",
+       "condition": "I",
+       "score_status": "VALID",
+       "Score": 10
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 27,
+     "source": "chosen=[r for r in selected if r['subject']==s]",
+     "changes": {
+      "r": {
+       "trial": "inventedBB",
+       "subject": "inventedB",
+       "condition": "B",
+       "score_status": "VALID",
+       "Score": 10
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 27,
+     "source": "chosen=[r for r in selected if r['subject']==s]",
+     "changes": {
+      "r": {
+       "trial": "inventedBHS",
+       "subject": "inventedB",
+       "condition": "HS",
+       "score_status": "VALID",
+       "Score": 10
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 27,
+     "source": "chosen=[r for r in selected if r['subject']==s]",
+     "changes": {
+      "r": {
+       "trial": "inventedBDA",
+       "subject": "inventedB",
+       "condition": "DA",
+       "score_status": "VALID",
+       "Score": 10
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 27,
+     "source": "chosen=[r for r in selected if r['subject']==s]",
+     "changes": {
+      "r": {
+       "trial": "inventedCI",
+       "subject": "inventedC",
+       "condition": "I",
+       "score_status": "MISSING_OR_INVALID",
+       "Score": null
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 27,
+     "source": "chosen=[r for r in selected if r['subject']==s]",
+     "changes": {
+      "r": {
+       "trial": "inventedCB",
+       "subject": "inventedC",
+       "condition": "B",
+       "score_status": "MISSING_OR_INVALID",
+       "Score": null
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 27,
+     "source": "chosen=[r for r in selected if r['subject']==s]",
+     "changes": {
+      "r": {
+       "trial": "inventedCHS",
+       "subject": "inventedC",
+       "condition": "HS",
+       "score_status": "MISSING_OR_INVALID",
+       "Score": null
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 27,
+     "source": "chosen=[r for r in selected if r['subject']==s]",
+     "changes": {
+      "r": {
+       "trial": "inventedCDA",
+       "subject": "inventedC",
+       "condition": "DA",
+       "score_status": "MISSING_OR_INVALID",
+       "Score": null
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 27,
+     "source": "chosen=[r for r in selected if r['subject']==s]",
+     "changes": {
+      "r": {
+       "subject": "inventedB",
+       "condition": "I",
+       "n_trials": 1,
+       "trials": [
+        "inventedBI"
+       ],
+       "mean_angle": 20.0,
+       "sd_angle": 1.0,
+       "Score": 10.0,
+       "accuracy": 0.5,
+       "hitcount": 3.0,
+       "heading_area": 4.0
+      },
+      "chosen": [
+       {
+        "trial": "inventedAI",
+        "subject": "inventedA",
+        "condition": "I",
+        "score_status": "VALID",
+        "Score": 10
+       },
+       {
+        "trial": "inventedAB",
+        "subject": "inventedA",
+        "condition": "B",
+        "score_status": "VALID",
+        "Score": 10
+       },
+       {
+        "trial": "inventedAHS",
+        "subject": "inventedA",
+        "condition": "HS",
+        "score_status": "VALID",
+        "Score": 10
+       },
+       {
+        "trial": "inventedADA",
+        "subject": "inventedA",
+        "condition": "DA",
+        "score_status": "VALID",
+        "Score": 10
+       }
+      ]
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 28,
+     "source": "missing=[c for c in CONDITIONS if c not in present[s]]",
+     "changes": {
+      "c": "I"
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 28,
+     "source": "missing=[c for c in CONDITIONS if c not in present[s]]",
+     "changes": {
+      "c": "B"
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 28,
+     "source": "missing=[c for c in CONDITIONS if c not in present[s]]",
+     "changes": {
+      "c": "HS"
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 28,
+     "source": "missing=[c for c in CONDITIONS if c not in present[s]]",
+     "changes": {
+      "c": "DA"
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 28,
+     "source": "missing=[c for c in CONDITIONS if c not in present[s]]",
+     "changes": {
+      "missing": []
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 29,
+     "source": "reasons=[]",
+     "changes": {
+      "reasons": []
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 33,
+     "source": "missing_conditions=missing,selected_trials=[r['trial'] for r in chosen],",
+     "changes": {
+      "r": {
+       "trial": "inventedAI",
+       "subject": "inventedA",
+       "condition": "I",
+       "score_status": "VALID",
+       "Score": 10
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 33,
+     "source": "missing_conditions=missing,selected_trials=[r['trial'] for r in chosen],",
+     "changes": {
+      "r": {
+       "trial": "inventedAB",
+       "subject": "inventedA",
+       "condition": "B",
+       "score_status": "VALID",
+       "Score": 10
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 33,
+     "source": "missing_conditions=missing,selected_trials=[r['trial'] for r in chosen],",
+     "changes": {
+      "r": {
+       "trial": "inventedAHS",
+       "subject": "inventedA",
+       "condition": "HS",
+       "score_status": "VALID",
+       "Score": 10
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 33,
+     "source": "missing_conditions=missing,selected_trials=[r['trial'] for r in chosen],",
+     "changes": {
+      "r": {
+       "trial": "inventedADA",
+       "subject": "inventedA",
+       "condition": "DA",
+       "score_status": "VALID",
+       "Score": 10
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 33,
+     "source": "missing_conditions=missing,selected_trials=[r['trial'] for r in chosen],",
+     "changes": {
+      "r": {
+       "subject": "inventedB",
+       "condition": "I",
+       "n_trials": 1,
+       "trials": [
+        "inventedBI"
+       ],
+       "mean_angle": 20.0,
+       "sd_angle": 1.0,
+       "Score": 10.0,
+       "accuracy": 0.5,
+       "hitcount": 3.0,
+       "heading_area": 4.0
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 34,
+     "source": "paired_trials=[r['trial'] for r in valid if r['subject']==s])",
+     "changes": {
+      "r": {
+       "trial": "inventedAI",
+       "subject": "inventedA",
+       "condition": "I",
+       "score_status": "VALID",
+       "Score": 10,
+       "mean_angle": 20,
+       "sd_angle": 1,
+       "accuracy": 0.5,
+       "hitcount": 3,
+       "heading_area": 4
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 34,
+     "source": "paired_trials=[r['trial'] for r in valid if r['subject']==s])",
+     "changes": {
+      "r": {
+       "trial": "inventedAB",
+       "subject": "inventedA",
+       "condition": "B",
+       "score_status": "VALID",
+       "Score": 10,
+       "mean_angle": 20,
+       "sd_angle": 1,
+       "accuracy": 0.5,
+       "hitcount": 3,
+       "heading_area": 4
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 34,
+     "source": "paired_trials=[r['trial'] for r in valid if r['subject']==s])",
+     "changes": {
+      "r": {
+       "trial": "inventedAHS",
+       "subject": "inventedA",
+       "condition": "HS",
+       "score_status": "VALID",
+       "Score": 10,
+       "mean_angle": 20,
+       "sd_angle": 1,
+       "accuracy": 0.5,
+       "hitcount": 3,
+       "heading_area": 4
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 34,
+     "source": "paired_trials=[r['trial'] for r in valid if r['subject']==s])",
+     "changes": {
+      "r": {
+       "trial": "inventedADA",
+       "subject": "inventedA",
+       "condition": "DA",
+       "score_status": "VALID",
+       "Score": 10,
+       "mean_angle": 20,
+       "sd_angle": 1,
+       "accuracy": 0.5,
+       "hitcount": 3,
+       "heading_area": 4
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 34,
+     "source": "paired_trials=[r['trial'] for r in valid if r['subject']==s])",
+     "changes": {
+      "r": {
+       "trial": "inventedBI",
+       "subject": "inventedB",
+       "condition": "I",
+       "score_status": "VALID",
+       "Score": 10,
+       "mean_angle": 20,
+       "sd_angle": 1,
+       "accuracy": 0.5,
+       "hitcount": 3,
+       "heading_area": 4
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 34,
+     "source": "paired_trials=[r['trial'] for r in valid if r['subject']==s])",
+     "changes": {
+      "r": {
+       "trial": "inventedBB",
+       "subject": "inventedB",
+       "condition": "B",
+       "score_status": "VALID",
+       "Score": 10,
+       "mean_angle": 20,
+       "sd_angle": 1,
+       "accuracy": 0.5,
+       "hitcount": 3,
+       "heading_area": 4
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 34,
+     "source": "paired_trials=[r['trial'] for r in valid if r['subject']==s])",
+     "changes": {
+      "r": {
+       "trial": "inventedBHS",
+       "subject": "inventedB",
+       "condition": "HS",
+       "score_status": "VALID",
+       "Score": 10,
+       "mean_angle": 20,
+       "sd_angle": 1,
+       "accuracy": 0.5,
+       "hitcount": 3,
+       "heading_area": 4
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 34,
+     "source": "paired_trials=[r['trial'] for r in valid if r['subject']==s])",
+     "changes": {
+      "r": {
+       "trial": "inventedBDA",
+       "subject": "inventedB",
+       "condition": "DA",
+       "score_status": "VALID",
+       "Score": 10,
+       "mean_angle": 20,
+       "sd_angle": 1,
+       "accuracy": 0.5,
+       "hitcount": 3,
+       "heading_area": 4
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 34,
+     "source": "paired_trials=[r['trial'] for r in valid if r['subject']==s])",
+     "changes": {
+      "r": {
+       "subject": "inventedB",
+       "condition": "I",
+       "n_trials": 1,
+       "trials": [
+        "inventedBI"
+       ],
+       "mean_angle": 20.0,
+       "sd_angle": 1.0,
+       "Score": 10.0,
+       "accuracy": 0.5,
+       "hitcount": 3.0,
+       "heading_area": 4.0
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 32,
+     "source": "item=dict(subject=s,status='INCLUDED' if s in included else 'EXCLUDED',reasons=reasons,",
+     "changes": {
+      "item": {
+       "subject": "inventedA",
+       "status": "INCLUDED",
+       "reasons": [],
+       "missing_conditions": [],
+       "selected_trials": [
+        "inventedAI",
+        "inventedAB",
+        "inventedAHS",
+        "inventedADA"
+       ],
+       "paired_trials": [
+        "inventedAI",
+        "inventedAB",
+        "inventedAHS",
+        "inventedADA"
+       ]
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 35,
+     "source": "audit.append(item)",
+     "changes": {
+      "audit": [
+       {
+        "subject": "inventedA",
+        "status": "INCLUDED",
+        "reasons": [],
+        "missing_conditions": [],
+        "selected_trials": [
+         "inventedAI",
+         "inventedAB",
+         "inventedAHS",
+         "inventedADA"
+        ],
+        "paired_trials": [
+         "inventedAI",
+         "inventedAB",
+         "inventedAHS",
+         "inventedADA"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 26,
+     "source": "for s in people:",
+     "changes": {
+      "s": "inventedB"
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 27,
+     "source": "chosen=[r for r in selected if r['subject']==s]",
+     "changes": {
+      "r": {
+       "trial": "inventedAI",
+       "subject": "inventedA",
+       "condition": "I",
+       "score_status": "VALID",
+       "Score": 10
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 27,
+     "source": "chosen=[r for r in selected if r['subject']==s]",
+     "changes": {
+      "r": {
+       "trial": "inventedAB",
+       "subject": "inventedA",
+       "condition": "B",
+       "score_status": "VALID",
+       "Score": 10
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 27,
+     "source": "chosen=[r for r in selected if r['subject']==s]",
+     "changes": {
+      "r": {
+       "trial": "inventedAHS",
+       "subject": "inventedA",
+       "condition": "HS",
+       "score_status": "VALID",
+       "Score": 10
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 27,
+     "source": "chosen=[r for r in selected if r['subject']==s]",
+     "changes": {
+      "r": {
+       "trial": "inventedADA",
+       "subject": "inventedA",
+       "condition": "DA",
+       "score_status": "VALID",
+       "Score": 10
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 27,
+     "source": "chosen=[r for r in selected if r['subject']==s]",
+     "changes": {
+      "r": {
+       "trial": "inventedBI",
+       "subject": "inventedB",
+       "condition": "I",
+       "score_status": "VALID",
+       "Score": 10
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 27,
+     "source": "chosen=[r for r in selected if r['subject']==s]",
+     "changes": {
+      "r": {
+       "trial": "inventedBB",
+       "subject": "inventedB",
+       "condition": "B",
+       "score_status": "VALID",
+       "Score": 10
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 27,
+     "source": "chosen=[r for r in selected if r['subject']==s]",
+     "changes": {
+      "r": {
+       "trial": "inventedBHS",
+       "subject": "inventedB",
+       "condition": "HS",
+       "score_status": "VALID",
+       "Score": 10
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 27,
+     "source": "chosen=[r for r in selected if r['subject']==s]",
+     "changes": {
+      "r": {
+       "trial": "inventedBDA",
+       "subject": "inventedB",
+       "condition": "DA",
+       "score_status": "VALID",
+       "Score": 10
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 27,
+     "source": "chosen=[r for r in selected if r['subject']==s]",
+     "changes": {
+      "r": {
+       "trial": "inventedCI",
+       "subject": "inventedC",
+       "condition": "I",
+       "score_status": "MISSING_OR_INVALID",
+       "Score": null
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 27,
+     "source": "chosen=[r for r in selected if r['subject']==s]",
+     "changes": {
+      "r": {
+       "trial": "inventedCB",
+       "subject": "inventedC",
+       "condition": "B",
+       "score_status": "MISSING_OR_INVALID",
+       "Score": null
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 27,
+     "source": "chosen=[r for r in selected if r['subject']==s]",
+     "changes": {
+      "r": {
+       "trial": "inventedCHS",
+       "subject": "inventedC",
+       "condition": "HS",
+       "score_status": "MISSING_OR_INVALID",
+       "Score": null
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 27,
+     "source": "chosen=[r for r in selected if r['subject']==s]",
+     "changes": {
+      "r": {
+       "trial": "inventedCDA",
+       "subject": "inventedC",
+       "condition": "DA",
+       "score_status": "MISSING_OR_INVALID",
+       "Score": null
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 27,
+     "source": "chosen=[r for r in selected if r['subject']==s]",
+     "changes": {
+      "r": {
+       "subject": "inventedB",
+       "condition": "I",
+       "n_trials": 1,
+       "trials": [
+        "inventedBI"
+       ],
+       "mean_angle": 20.0,
+       "sd_angle": 1.0,
+       "Score": 10.0,
+       "accuracy": 0.5,
+       "hitcount": 3.0,
+       "heading_area": 4.0
+      },
+      "chosen": [
+       {
+        "trial": "inventedBI",
+        "subject": "inventedB",
+        "condition": "I",
+        "score_status": "VALID",
+        "Score": 10
+       },
+       {
+        "trial": "inventedBB",
+        "subject": "inventedB",
+        "condition": "B",
+        "score_status": "VALID",
+        "Score": 10
+       },
+       {
+        "trial": "inventedBHS",
+        "subject": "inventedB",
+        "condition": "HS",
+        "score_status": "VALID",
+        "Score": 10
+       },
+       {
+        "trial": "inventedBDA",
+        "subject": "inventedB",
+        "condition": "DA",
+        "score_status": "VALID",
+        "Score": 10
+       }
+      ]
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 28,
+     "source": "missing=[c for c in CONDITIONS if c not in present[s]]",
+     "changes": {
+      "c": "I"
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 28,
+     "source": "missing=[c for c in CONDITIONS if c not in present[s]]",
+     "changes": {
+      "c": "B"
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 28,
+     "source": "missing=[c for c in CONDITIONS if c not in present[s]]",
+     "changes": {
+      "c": "HS"
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 28,
+     "source": "missing=[c for c in CONDITIONS if c not in present[s]]",
+     "changes": {
+      "c": "DA"
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 33,
+     "source": "missing_conditions=missing,selected_trials=[r['trial'] for r in chosen],",
+     "changes": {
+      "r": {
+       "trial": "inventedBI",
+       "subject": "inventedB",
+       "condition": "I",
+       "score_status": "VALID",
+       "Score": 10
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 33,
+     "source": "missing_conditions=missing,selected_trials=[r['trial'] for r in chosen],",
+     "changes": {
+      "r": {
+       "trial": "inventedBB",
+       "subject": "inventedB",
+       "condition": "B",
+       "score_status": "VALID",
+       "Score": 10
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 33,
+     "source": "missing_conditions=missing,selected_trials=[r['trial'] for r in chosen],",
+     "changes": {
+      "r": {
+       "trial": "inventedBHS",
+       "subject": "inventedB",
+       "condition": "HS",
+       "score_status": "VALID",
+       "Score": 10
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 33,
+     "source": "missing_conditions=missing,selected_trials=[r['trial'] for r in chosen],",
+     "changes": {
+      "r": {
+       "trial": "inventedBDA",
+       "subject": "inventedB",
+       "condition": "DA",
+       "score_status": "VALID",
+       "Score": 10
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 33,
+     "source": "missing_conditions=missing,selected_trials=[r['trial'] for r in chosen],",
+     "changes": {
+      "r": {
+       "subject": "inventedB",
+       "condition": "I",
+       "n_trials": 1,
+       "trials": [
+        "inventedBI"
+       ],
+       "mean_angle": 20.0,
+       "sd_angle": 1.0,
+       "Score": 10.0,
+       "accuracy": 0.5,
+       "hitcount": 3.0,
+       "heading_area": 4.0
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 34,
+     "source": "paired_trials=[r['trial'] for r in valid if r['subject']==s])",
+     "changes": {
+      "r": {
+       "trial": "inventedAI",
+       "subject": "inventedA",
+       "condition": "I",
+       "score_status": "VALID",
+       "Score": 10,
+       "mean_angle": 20,
+       "sd_angle": 1,
+       "accuracy": 0.5,
+       "hitcount": 3,
+       "heading_area": 4
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 34,
+     "source": "paired_trials=[r['trial'] for r in valid if r['subject']==s])",
+     "changes": {
+      "r": {
+       "trial": "inventedAB",
+       "subject": "inventedA",
+       "condition": "B",
+       "score_status": "VALID",
+       "Score": 10,
+       "mean_angle": 20,
+       "sd_angle": 1,
+       "accuracy": 0.5,
+       "hitcount": 3,
+       "heading_area": 4
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 34,
+     "source": "paired_trials=[r['trial'] for r in valid if r['subject']==s])",
+     "changes": {
+      "r": {
+       "trial": "inventedAHS",
+       "subject": "inventedA",
+       "condition": "HS",
+       "score_status": "VALID",
+       "Score": 10,
+       "mean_angle": 20,
+       "sd_angle": 1,
+       "accuracy": 0.5,
+       "hitcount": 3,
+       "heading_area": 4
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 34,
+     "source": "paired_trials=[r['trial'] for r in valid if r['subject']==s])",
+     "changes": {
+      "r": {
+       "trial": "inventedADA",
+       "subject": "inventedA",
+       "condition": "DA",
+       "score_status": "VALID",
+       "Score": 10,
+       "mean_angle": 20,
+       "sd_angle": 1,
+       "accuracy": 0.5,
+       "hitcount": 3,
+       "heading_area": 4
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 34,
+     "source": "paired_trials=[r['trial'] for r in valid if r['subject']==s])",
+     "changes": {
+      "r": {
+       "trial": "inventedBI",
+       "subject": "inventedB",
+       "condition": "I",
+       "score_status": "VALID",
+       "Score": 10,
+       "mean_angle": 20,
+       "sd_angle": 1,
+       "accuracy": 0.5,
+       "hitcount": 3,
+       "heading_area": 4
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 34,
+     "source": "paired_trials=[r['trial'] for r in valid if r['subject']==s])",
+     "changes": {
+      "r": {
+       "trial": "inventedBB",
+       "subject": "inventedB",
+       "condition": "B",
+       "score_status": "VALID",
+       "Score": 10,
+       "mean_angle": 20,
+       "sd_angle": 1,
+       "accuracy": 0.5,
+       "hitcount": 3,
+       "heading_area": 4
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 34,
+     "source": "paired_trials=[r['trial'] for r in valid if r['subject']==s])",
+     "changes": {
+      "r": {
+       "trial": "inventedBHS",
+       "subject": "inventedB",
+       "condition": "HS",
+       "score_status": "VALID",
+       "Score": 10,
+       "mean_angle": 20,
+       "sd_angle": 1,
+       "accuracy": 0.5,
+       "hitcount": 3,
+       "heading_area": 4
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 34,
+     "source": "paired_trials=[r['trial'] for r in valid if r['subject']==s])",
+     "changes": {
+      "r": {
+       "trial": "inventedBDA",
+       "subject": "inventedB",
+       "condition": "DA",
+       "score_status": "VALID",
+       "Score": 10,
+       "mean_angle": 20,
+       "sd_angle": 1,
+       "accuracy": 0.5,
+       "hitcount": 3,
+       "heading_area": 4
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 34,
+     "source": "paired_trials=[r['trial'] for r in valid if r['subject']==s])",
+     "changes": {
+      "r": {
+       "subject": "inventedB",
+       "condition": "I",
+       "n_trials": 1,
+       "trials": [
+        "inventedBI"
+       ],
+       "mean_angle": 20.0,
+       "sd_angle": 1.0,
+       "Score": 10.0,
+       "accuracy": 0.5,
+       "hitcount": 3.0,
+       "heading_area": 4.0
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 32,
+     "source": "item=dict(subject=s,status='INCLUDED' if s in included else 'EXCLUDED',reasons=reasons,",
+     "changes": {
+      "item": {
+       "subject": "inventedB",
+       "status": "INCLUDED",
+       "reasons": [],
+       "missing_conditions": [],
+       "selected_trials": [
+        "inventedBI",
+        "inventedBB",
+        "inventedBHS",
+        "inventedBDA"
+       ],
+       "paired_trials": [
+        "inventedBI",
+        "inventedBB",
+        "inventedBHS",
+        "inventedBDA"
+       ]
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 35,
+     "source": "audit.append(item)",
+     "changes": {
+      "audit": [
+       {
+        "subject": "inventedA",
+        "status": "INCLUDED",
+        "reasons": [],
+        "missing_conditions": [],
+        "selected_trials": [
+         "inventedAI",
+         "inventedAB",
+         "inventedAHS",
+         "inventedADA"
+        ],
+        "paired_trials": [
+         "inventedAI",
+         "inventedAB",
+         "inventedAHS",
+         "inventedADA"
+        ]
+       },
+       {
+        "subject": "inventedB",
+        "status": "INCLUDED",
+        "reasons": [],
+        "missing_conditions": [],
+        "selected_trials": [
+         "inventedBI",
+         "inventedBB",
+         "inventedBHS",
+         "inventedBDA"
+        ],
+        "paired_trials": [
+         "inventedBI",
+         "inventedBB",
+         "inventedBHS",
+         "inventedBDA"
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 26,
+     "source": "for s in people:",
+     "changes": {
+      "s": "inventedC"
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 27,
+     "source": "chosen=[r for r in selected if r['subject']==s]",
+     "changes": {
+      "r": {
+       "trial": "inventedAI",
+       "subject": "inventedA",
+       "condition": "I",
+       "score_status": "VALID",
+       "Score": 10
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 27,
+     "source": "chosen=[r for r in selected if r['subject']==s]",
+     "changes": {
+      "r": {
+       "trial": "inventedAB",
+       "subject": "inventedA",
+       "condition": "B",
+       "score_status": "VALID",
+       "Score": 10
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 27,
+     "source": "chosen=[r for r in selected if r['subject']==s]",
+     "changes": {
+      "r": {
+       "trial": "inventedAHS",
+       "subject": "inventedA",
+       "condition": "HS",
+       "score_status": "VALID",
+       "Score": 10
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 27,
+     "source": "chosen=[r for r in selected if r['subject']==s]",
+     "changes": {
+      "r": {
+       "trial": "inventedADA",
+       "subject": "inventedA",
+       "condition": "DA",
+       "score_status": "VALID",
+       "Score": 10
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 27,
+     "source": "chosen=[r for r in selected if r['subject']==s]",
+     "changes": {
+      "r": {
+       "trial": "inventedBI",
+       "subject": "inventedB",
+       "condition": "I",
+       "score_status": "VALID",
+       "Score": 10
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 27,
+     "source": "chosen=[r for r in selected if r['subject']==s]",
+     "changes": {
+      "r": {
+       "trial": "inventedBB",
+       "subject": "inventedB",
+       "condition": "B",
+       "score_status": "VALID",
+       "Score": 10
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 27,
+     "source": "chosen=[r for r in selected if r['subject']==s]",
+     "changes": {
+      "r": {
+       "trial": "inventedBHS",
+       "subject": "inventedB",
+       "condition": "HS",
+       "score_status": "VALID",
+       "Score": 10
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 27,
+     "source": "chosen=[r for r in selected if r['subject']==s]",
+     "changes": {
+      "r": {
+       "trial": "inventedBDA",
+       "subject": "inventedB",
+       "condition": "DA",
+       "score_status": "VALID",
+       "Score": 10
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 27,
+     "source": "chosen=[r for r in selected if r['subject']==s]",
+     "changes": {
+      "r": {
+       "trial": "inventedCI",
+       "subject": "inventedC",
+       "condition": "I",
+       "score_status": "MISSING_OR_INVALID",
+       "Score": null
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 27,
+     "source": "chosen=[r for r in selected if r['subject']==s]",
+     "changes": {
+      "r": {
+       "trial": "inventedCB",
+       "subject": "inventedC",
+       "condition": "B",
+       "score_status": "MISSING_OR_INVALID",
+       "Score": null
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 27,
+     "source": "chosen=[r for r in selected if r['subject']==s]",
+     "changes": {
+      "r": {
+       "trial": "inventedCHS",
+       "subject": "inventedC",
+       "condition": "HS",
+       "score_status": "MISSING_OR_INVALID",
+       "Score": null
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 27,
+     "source": "chosen=[r for r in selected if r['subject']==s]",
+     "changes": {
+      "r": {
+       "trial": "inventedCDA",
+       "subject": "inventedC",
+       "condition": "DA",
+       "score_status": "MISSING_OR_INVALID",
+       "Score": null
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 27,
+     "source": "chosen=[r for r in selected if r['subject']==s]",
+     "changes": {
+      "r": {
+       "subject": "inventedB",
+       "condition": "I",
+       "n_trials": 1,
+       "trials": [
+        "inventedBI"
+       ],
+       "mean_angle": 20.0,
+       "sd_angle": 1.0,
+       "Score": 10.0,
+       "accuracy": 0.5,
+       "hitcount": 3.0,
+       "heading_area": 4.0
+      },
+      "chosen": [
+       {
+        "trial": "inventedCI",
+        "subject": "inventedC",
+        "condition": "I",
+        "score_status": "MISSING_OR_INVALID",
+        "Score": null
+       },
+       {
+        "trial": "inventedCB",
+        "subject": "inventedC",
+        "condition": "B",
+        "score_status": "MISSING_OR_INVALID",
+        "Score": null
+       },
+       {
+        "trial": "inventedCHS",
+        "subject": "inventedC",
+        "condition": "HS",
+        "score_status": "MISSING_OR_INVALID",
+        "Score": null
+       },
+       {
+        "trial": "inventedCDA",
+        "subject": "inventedC",
+        "condition": "DA",
+        "score_status": "MISSING_OR_INVALID",
+        "Score": null
+       }
+      ]
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 28,
+     "source": "missing=[c for c in CONDITIONS if c not in present[s]]",
+     "changes": {
+      "c": "I"
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 28,
+     "source": "missing=[c for c in CONDITIONS if c not in present[s]]",
+     "changes": {
+      "c": "B"
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 28,
+     "source": "missing=[c for c in CONDITIONS if c not in present[s]]",
+     "changes": {
+      "c": "HS"
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 28,
+     "source": "missing=[c for c in CONDITIONS if c not in present[s]]",
+     "changes": {
+      "c": "DA"
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 28,
+     "source": "missing=[c for c in CONDITIONS if c not in present[s]]",
+     "changes": {
+      "missing": [
+       "I",
+       "B",
+       "HS",
+       "DA"
+      ]
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 30,
+     "source": "if all(r['score_status']!='VALID' for r in chosen):reasons.append('ALL_SCORES_MISSING_OR_INVALID')",
+     "changes": {
+      "reasons": [
+       "ALL_SCORES_MISSING_OR_INVALID"
+      ]
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 31,
+     "source": "if missing:reasons.append('MISSING_VALID_PAIRED_CONDITION')",
+     "changes": {
+      "reasons": [
+       "ALL_SCORES_MISSING_OR_INVALID",
+       "MISSING_VALID_PAIRED_CONDITION"
+      ]
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 33,
+     "source": "missing_conditions=missing,selected_trials=[r['trial'] for r in chosen],",
+     "changes": {
+      "r": {
+       "trial": "inventedCI",
+       "subject": "inventedC",
+       "condition": "I",
+       "score_status": "MISSING_OR_INVALID",
+       "Score": null
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 33,
+     "source": "missing_conditions=missing,selected_trials=[r['trial'] for r in chosen],",
+     "changes": {
+      "r": {
+       "trial": "inventedCB",
+       "subject": "inventedC",
+       "condition": "B",
+       "score_status": "MISSING_OR_INVALID",
+       "Score": null
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 33,
+     "source": "missing_conditions=missing,selected_trials=[r['trial'] for r in chosen],",
+     "changes": {
+      "r": {
+       "trial": "inventedCHS",
+       "subject": "inventedC",
+       "condition": "HS",
+       "score_status": "MISSING_OR_INVALID",
+       "Score": null
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 33,
+     "source": "missing_conditions=missing,selected_trials=[r['trial'] for r in chosen],",
+     "changes": {
+      "r": {
+       "trial": "inventedCDA",
+       "subject": "inventedC",
+       "condition": "DA",
+       "score_status": "MISSING_OR_INVALID",
+       "Score": null
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 33,
+     "source": "missing_conditions=missing,selected_trials=[r['trial'] for r in chosen],",
+     "changes": {
+      "r": {
+       "subject": "inventedB",
+       "condition": "I",
+       "n_trials": 1,
+       "trials": [
+        "inventedBI"
+       ],
+       "mean_angle": 20.0,
+       "sd_angle": 1.0,
+       "Score": 10.0,
+       "accuracy": 0.5,
+       "hitcount": 3.0,
+       "heading_area": 4.0
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 34,
+     "source": "paired_trials=[r['trial'] for r in valid if r['subject']==s])",
+     "changes": {
+      "r": {
+       "trial": "inventedAI",
+       "subject": "inventedA",
+       "condition": "I",
+       "score_status": "VALID",
+       "Score": 10,
+       "mean_angle": 20,
+       "sd_angle": 1,
+       "accuracy": 0.5,
+       "hitcount": 3,
+       "heading_area": 4
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 34,
+     "source": "paired_trials=[r['trial'] for r in valid if r['subject']==s])",
+     "changes": {
+      "r": {
+       "trial": "inventedAB",
+       "subject": "inventedA",
+       "condition": "B",
+       "score_status": "VALID",
+       "Score": 10,
+       "mean_angle": 20,
+       "sd_angle": 1,
+       "accuracy": 0.5,
+       "hitcount": 3,
+       "heading_area": 4
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 34,
+     "source": "paired_trials=[r['trial'] for r in valid if r['subject']==s])",
+     "changes": {
+      "r": {
+       "trial": "inventedAHS",
+       "subject": "inventedA",
+       "condition": "HS",
+       "score_status": "VALID",
+       "Score": 10,
+       "mean_angle": 20,
+       "sd_angle": 1,
+       "accuracy": 0.5,
+       "hitcount": 3,
+       "heading_area": 4
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 34,
+     "source": "paired_trials=[r['trial'] for r in valid if r['subject']==s])",
+     "changes": {
+      "r": {
+       "trial": "inventedADA",
+       "subject": "inventedA",
+       "condition": "DA",
+       "score_status": "VALID",
+       "Score": 10,
+       "mean_angle": 20,
+       "sd_angle": 1,
+       "accuracy": 0.5,
+       "hitcount": 3,
+       "heading_area": 4
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 34,
+     "source": "paired_trials=[r['trial'] for r in valid if r['subject']==s])",
+     "changes": {
+      "r": {
+       "trial": "inventedBI",
+       "subject": "inventedB",
+       "condition": "I",
+       "score_status": "VALID",
+       "Score": 10,
+       "mean_angle": 20,
+       "sd_angle": 1,
+       "accuracy": 0.5,
+       "hitcount": 3,
+       "heading_area": 4
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 34,
+     "source": "paired_trials=[r['trial'] for r in valid if r['subject']==s])",
+     "changes": {
+      "r": {
+       "trial": "inventedBB",
+       "subject": "inventedB",
+       "condition": "B",
+       "score_status": "VALID",
+       "Score": 10,
+       "mean_angle": 20,
+       "sd_angle": 1,
+       "accuracy": 0.5,
+       "hitcount": 3,
+       "heading_area": 4
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 34,
+     "source": "paired_trials=[r['trial'] for r in valid if r['subject']==s])",
+     "changes": {
+      "r": {
+       "trial": "inventedBHS",
+       "subject": "inventedB",
+       "condition": "HS",
+       "score_status": "VALID",
+       "Score": 10,
+       "mean_angle": 20,
+       "sd_angle": 1,
+       "accuracy": 0.5,
+       "hitcount": 3,
+       "heading_area": 4
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 34,
+     "source": "paired_trials=[r['trial'] for r in valid if r['subject']==s])",
+     "changes": {
+      "r": {
+       "trial": "inventedBDA",
+       "subject": "inventedB",
+       "condition": "DA",
+       "score_status": "VALID",
+       "Score": 10,
+       "mean_angle": 20,
+       "sd_angle": 1,
+       "accuracy": 0.5,
+       "hitcount": 3,
+       "heading_area": 4
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 34,
+     "source": "paired_trials=[r['trial'] for r in valid if r['subject']==s])",
+     "changes": {
+      "r": {
+       "subject": "inventedB",
+       "condition": "I",
+       "n_trials": 1,
+       "trials": [
+        "inventedBI"
+       ],
+       "mean_angle": 20.0,
+       "sd_angle": 1.0,
+       "Score": 10.0,
+       "accuracy": 0.5,
+       "hitcount": 3.0,
+       "heading_area": 4.0
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 32,
+     "source": "item=dict(subject=s,status='INCLUDED' if s in included else 'EXCLUDED',reasons=reasons,",
+     "changes": {
+      "item": {
+       "subject": "inventedC",
+       "status": "EXCLUDED",
+       "reasons": [
+        "ALL_SCORES_MISSING_OR_INVALID",
+        "MISSING_VALID_PAIRED_CONDITION"
+       ],
+       "missing_conditions": [
+        "I",
+        "B",
+        "HS",
+        "DA"
+       ],
+       "selected_trials": [
+        "inventedCI",
+        "inventedCB",
+        "inventedCHS",
+        "inventedCDA"
+       ],
+       "paired_trials": []
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 35,
+     "source": "audit.append(item)",
+     "changes": {
+      "audit": [
+       {
+        "subject": "inventedA",
+        "status": "INCLUDED",
+        "reasons": [],
+        "missing_conditions": [],
+        "selected_trials": [
+         "inventedAI",
+         "inventedAB",
+         "inventedAHS",
+         "inventedADA"
+        ],
+        "paired_trials": [
+         "inventedAI",
+         "inventedAB",
+         "inventedAHS",
+         "inventedADA"
+        ]
+       },
+       {
+        "subject": "inventedB",
+        "status": "INCLUDED",
+        "reasons": [],
+        "missing_conditions": [],
+        "selected_trials": [
+         "inventedBI",
+         "inventedBB",
+         "inventedBHS",
+         "inventedBDA"
+        ],
+        "paired_trials": [
+         "inventedBI",
+         "inventedBB",
+         "inventedBHS",
+         "inventedBDA"
+        ]
+       },
+       {
+        "subject": "inventedC",
+        "status": "EXCLUDED",
+        "reasons": [
+         "ALL_SCORES_MISSING_OR_INVALID",
+         "MISSING_VALID_PAIRED_CONDITION"
+        ],
+        "missing_conditions": [
+         "I",
+         "B",
+         "HS",
+         "DA"
+        ],
+        "selected_trials": [
+         "inventedCI",
+         "inventedCB",
+         "inventedCHS",
+         "inventedCDA"
+        ],
+        "paired_trials": []
+       }
+      ]
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 36,
+     "source": "if s not in included:excluded.append(item)",
+     "changes": {
+      "excluded": [
+       {
+        "subject": "inventedC",
+        "status": "EXCLUDED",
+        "reasons": [
+         "ALL_SCORES_MISSING_OR_INVALID",
+         "MISSING_VALID_PAIRED_CONDITION"
+        ],
+        "missing_conditions": [
+         "I",
+         "B",
+         "HS",
+         "DA"
+        ],
+        "selected_trials": [
+         "inventedCI",
+         "inventedCB",
+         "inventedCHS",
+         "inventedCDA"
+        ],
+        "paired_trials": []
+       }
+      ]
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 37,
+     "source": "return dict(table=[r for r in cells if r['subject'] in included],all_available_cells=cells,",
+     "changes": {
+      "r": {
+       "subject": "inventedA",
+       "condition": "B",
+       "n_trials": 1,
+       "trials": [
+        "inventedAB"
+       ],
+       "mean_angle": 20.0,
+       "sd_angle": 1.0,
+       "Score": 10.0,
+       "accuracy": 0.5,
+       "hitcount": 3.0,
+       "heading_area": 4.0
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 37,
+     "source": "return dict(table=[r for r in cells if r['subject'] in included],all_available_cells=cells,",
+     "changes": {
+      "r": {
+       "subject": "inventedA",
+       "condition": "DA",
+       "n_trials": 1,
+       "trials": [
+        "inventedADA"
+       ],
+       "mean_angle": 20.0,
+       "sd_angle": 1.0,
+       "Score": 10.0,
+       "accuracy": 0.5,
+       "hitcount": 3.0,
+       "heading_area": 4.0
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 37,
+     "source": "return dict(table=[r for r in cells if r['subject'] in included],all_available_cells=cells,",
+     "changes": {
+      "r": {
+       "subject": "inventedA",
+       "condition": "HS",
+       "n_trials": 1,
+       "trials": [
+        "inventedAHS"
+       ],
+       "mean_angle": 20.0,
+       "sd_angle": 1.0,
+       "Score": 10.0,
+       "accuracy": 0.5,
+       "hitcount": 3.0,
+       "heading_area": 4.0
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 37,
+     "source": "return dict(table=[r for r in cells if r['subject'] in included],all_available_cells=cells,",
+     "changes": {
+      "r": {
+       "subject": "inventedA",
+       "condition": "I",
+       "n_trials": 1,
+       "trials": [
+        "inventedAI"
+       ],
+       "mean_angle": 20.0,
+       "sd_angle": 1.0,
+       "Score": 10.0,
+       "accuracy": 0.5,
+       "hitcount": 3.0,
+       "heading_area": 4.0
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 37,
+     "source": "return dict(table=[r for r in cells if r['subject'] in included],all_available_cells=cells,",
+     "changes": {
+      "r": {
+       "subject": "inventedB",
+       "condition": "B",
+       "n_trials": 1,
+       "trials": [
+        "inventedBB"
+       ],
+       "mean_angle": 20.0,
+       "sd_angle": 1.0,
+       "Score": 10.0,
+       "accuracy": 0.5,
+       "hitcount": 3.0,
+       "heading_area": 4.0
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 37,
+     "source": "return dict(table=[r for r in cells if r['subject'] in included],all_available_cells=cells,",
+     "changes": {
+      "r": {
+       "subject": "inventedB",
+       "condition": "DA",
+       "n_trials": 1,
+       "trials": [
+        "inventedBDA"
+       ],
+       "mean_angle": 20.0,
+       "sd_angle": 1.0,
+       "Score": 10.0,
+       "accuracy": 0.5,
+       "hitcount": 3.0,
+       "heading_area": 4.0
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 37,
+     "source": "return dict(table=[r for r in cells if r['subject'] in included],all_available_cells=cells,",
+     "changes": {
+      "r": {
+       "subject": "inventedB",
+       "condition": "HS",
+       "n_trials": 1,
+       "trials": [
+        "inventedBHS"
+       ],
+       "mean_angle": 20.0,
+       "sd_angle": 1.0,
+       "Score": 10.0,
+       "accuracy": 0.5,
+       "hitcount": 3.0,
+       "heading_area": 4.0
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 37,
+     "source": "return dict(table=[r for r in cells if r['subject'] in included],all_available_cells=cells,",
+     "changes": {
+      "r": {
+       "subject": "inventedB",
+       "condition": "I",
+       "n_trials": 1,
+       "trials": [
+        "inventedBI"
+       ],
+       "mean_angle": 20.0,
+       "sd_angle": 1.0,
+       "Score": 10.0,
+       "accuracy": 0.5,
+       "hitcount": 3.0,
+       "heading_area": 4.0
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 41,
+     "source": "for r in selected if r['score_status']!='VALID'])",
+     "changes": {
+      "r": {
+       "trial": "inventedAI",
+       "subject": "inventedA",
+       "condition": "I",
+       "score_status": "VALID",
+       "Score": 10
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 41,
+     "source": "for r in selected if r['score_status']!='VALID'])",
+     "changes": {
+      "r": {
+       "trial": "inventedAB",
+       "subject": "inventedA",
+       "condition": "B",
+       "score_status": "VALID",
+       "Score": 10
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 41,
+     "source": "for r in selected if r['score_status']!='VALID'])",
+     "changes": {
+      "r": {
+       "trial": "inventedAHS",
+       "subject": "inventedA",
+       "condition": "HS",
+       "score_status": "VALID",
+       "Score": 10
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 41,
+     "source": "for r in selected if r['score_status']!='VALID'])",
+     "changes": {
+      "r": {
+       "trial": "inventedADA",
+       "subject": "inventedA",
+       "condition": "DA",
+       "score_status": "VALID",
+       "Score": 10
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 41,
+     "source": "for r in selected if r['score_status']!='VALID'])",
+     "changes": {
+      "r": {
+       "trial": "inventedBI",
+       "subject": "inventedB",
+       "condition": "I",
+       "score_status": "VALID",
+       "Score": 10
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 41,
+     "source": "for r in selected if r['score_status']!='VALID'])",
+     "changes": {
+      "r": {
+       "trial": "inventedBB",
+       "subject": "inventedB",
+       "condition": "B",
+       "score_status": "VALID",
+       "Score": 10
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 41,
+     "source": "for r in selected if r['score_status']!='VALID'])",
+     "changes": {
+      "r": {
+       "trial": "inventedBHS",
+       "subject": "inventedB",
+       "condition": "HS",
+       "score_status": "VALID",
+       "Score": 10
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 41,
+     "source": "for r in selected if r['score_status']!='VALID'])",
+     "changes": {
+      "r": {
+       "trial": "inventedBDA",
+       "subject": "inventedB",
+       "condition": "DA",
+       "score_status": "VALID",
+       "Score": 10
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 41,
+     "source": "for r in selected if r['score_status']!='VALID'])",
+     "changes": {
+      "r": {
+       "trial": "inventedCI",
+       "subject": "inventedC",
+       "condition": "I",
+       "score_status": "MISSING_OR_INVALID",
+       "Score": null
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 41,
+     "source": "for r in selected if r['score_status']!='VALID'])",
+     "changes": {
+      "r": {
+       "trial": "inventedCB",
+       "subject": "inventedC",
+       "condition": "B",
+       "score_status": "MISSING_OR_INVALID",
+       "Score": null
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 41,
+     "source": "for r in selected if r['score_status']!='VALID'])",
+     "changes": {
+      "r": {
+       "trial": "inventedCHS",
+       "subject": "inventedC",
+       "condition": "HS",
+       "score_status": "MISSING_OR_INVALID",
+       "Score": null
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 41,
+     "source": "for r in selected if r['score_status']!='VALID'])",
+     "changes": {
+      "r": {
+       "trial": "inventedCDA",
+       "subject": "inventedC",
+       "condition": "DA",
+       "score_status": "MISSING_OR_INVALID",
+       "Score": null
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 40,
+     "source": "score_rejections=[dict(trial=r['trial'],subject=r['subject'],condition=r['condition'],reason='SCORE_MISSING_OR_INVALID')",
+     "changes": {
+      "r": {
+       "subject": "inventedB",
+       "condition": "I",
+       "n_trials": 1,
+       "trials": [
+        "inventedBI"
+       ],
+       "mean_angle": 20.0,
+       "sd_angle": 1.0,
+       "Score": 10.0,
+       "accuracy": 0.5,
+       "hitcount": 3.0,
+       "heading_area": 4.0
+      }
+     }
+    },
+    {
+     "func": "cohort_sets",
+     "file": "../../tools/finger_mr_cohort.py",
+     "line": 37,
+     "source": "return",
+     "changes": {
+      "<return>": {
+       "table": [
+        {
+         "subject": "inventedA",
+         "condition": "B",
+         "n_trials": 1,
+         "trials": {
+          "type": "list",
+          "repr": "['inventedAB']"
+         },
+         "mean_angle": 20.0,
+         "sd_angle": 1.0,
+         "Score": 10.0,
+         "accuracy": 0.5,
+         "hitcount": 3.0,
+         "heading_area": 4.0
+        },
+        {
+         "subject": "inventedA",
+         "condition": "DA",
+         "n_trials": 1,
+         "trials": {
+          "type": "list",
+          "repr": "['inventedADA']"
+         },
+         "mean_angle": 20.0,
+         "sd_angle": 1.0,
+         "Score": 10.0,
+         "accuracy": 0.5,
+         "hitcount": 3.0,
+         "heading_area": 4.0
+        },
+        {
+         "subject": "inventedA",
+         "condition": "HS",
+         "n_trials": 1,
+         "trials": {
+          "type": "list",
+          "repr": "['inventedAHS']"
+         },
+         "mean_angle": 20.0,
+         "sd_angle": 1.0,
+         "Score": 10.0,
+         "accuracy": 0.5,
+         "hitcount": 3.0,
+         "heading_area": 4.0
+        },
+        {
+         "subject": "inventedA",
+         "condition": "I",
+         "n_trials": 1,
+         "trials": {
+          "type": "list",
+          "repr": "['inventedAI']"
+         },
+         "mean_angle": 20.0,
+         "sd_angle": 1.0,
+         "Score": 10.0,
+         "accuracy": 0.5,
+         "hitcount": 3.0,
+         "heading_area": 4.0
+        },
+        {
+         "subject": "inventedB",
+         "condition": "B",
+         "n_trials": 1,
+         "trials": {
+          "type": "list",
+          "repr": "['inventedBB']"
+         },
+         "mean_angle": 20.0,
+         "sd_angle": 1.0,
+         "Score": 10.0,
+         "accuracy": 0.5,
+         "hitcount": 3.0,
+         "heading_area": 4.0
+        },
+        {
+         "subject": "inventedB",
+         "condition": "DA",
+         "n_trials": 1,
+         "trials": {
+          "type": "list",
+          "repr": "['inventedBDA']"
+         },
+         "mean_angle": 20.0,
+         "sd_angle": 1.0,
+         "Score": 10.0,
+         "accuracy": 0.5,
+         "hitcount": 3.0,
+         "heading_area": 4.0
+        },
+        {
+         "subject": "inventedB",
+         "condition": "HS",
+         "n_trials": 1,
+         "trials": {
+          "type": "list",
+          "repr": "['inventedBHS']"
+         },
+         "mean_angle": 20.0,
+         "sd_angle": 1.0,
+         "Score": 10.0,
+         "accuracy": 0.5,
+         "hitcount": 3.0,
+         "heading_area": 4.0
+        },
+        {
+         "subject": "inventedB",
+         "condition": "I",
+         "n_trials": 1,
+         "trials": {
+          "type": "list",
+          "repr": "['inventedBI']"
+         },
+         "mean_angle": 20.0,
+         "sd_angle": 1.0,
+         "Score": 10.0,
+         "accuracy": 0.5,
+         "hitcount": 3.0,
+         "heading_area": 4.0
+        }
+       ],
+       "all_available_cells": [
+        {
+         "subject": "inventedA",
+         "condition": "B",
+         "n_trials": 1,
+         "trials": {
+          "type": "list",
+          "repr": "['inventedAB']"
+         },
+         "mean_angle": 20.0,
+         "sd_angle": 1.0,
+         "Score": 10.0,
+         "accuracy": 0.5,
+         "hitcount": 3.0,
+         "heading_area": 4.0
+        },
+        {
+         "subject": "inventedA",
+         "condition": "DA",
+         "n_trials": 1,
+         "trials": {
+          "type": "list",
+          "repr": "['inventedADA']"
+         },
+         "mean_angle": 20.0,
+         "sd_angle": 1.0,
+         "Score": 10.0,
+         "accuracy": 0.5,
+         "hitcount": 3.0,
+         "heading_area": 4.0
+        },
+        {
+         "subject": "inventedA",
+         "condition": "HS",
+         "n_trials": 1,
+         "trials": {
+          "type": "list",
+          "repr": "['inventedAHS']"
+         },
+         "mean_angle": 20.0,
+         "sd_angle": 1.0,
+         "Score": 10.0,
+         "accuracy": 0.5,
+         "hitcount": 3.0,
+         "heading_area": 4.0
+        },
+        {
+         "subject": "inventedA",
+         "condition": "I",
+         "n_trials": 1,
+         "trials": {
+          "type": "list",
+          "repr": "['inventedAI']"
+         },
+         "mean_angle": 20.0,
+         "sd_angle": 1.0,
+         "Score": 10.0,
+         "accuracy": 0.5,
+         "hitcount": 3.0,
+         "heading_area": 4.0
+        },
+        {
+         "subject": "inventedB",
+         "condition": "B",
+         "n_trials": 1,
+         "trials": {
+          "type": "list",
+          "repr": "['inventedBB']"
+         },
+         "mean_angle": 20.0,
+         "sd_angle": 1.0,
+         "Score": 10.0,
+         "accuracy": 0.5,
+         "hitcount": 3.0,
+         "heading_area": 4.0
+        },
+        {
+         "subject": "inventedB",
+         "condition": "DA",
+         "n_trials": 1,
+         "trials": {
+          "type": "list",
+          "repr": "['inventedBDA']"
+         },
+         "mean_angle": 20.0,
+         "sd_angle": 1.0,
+         "Score": 10.0,
+         "accuracy": 0.5,
+         "hitcount": 3.0,
+         "heading_area": 4.0
+        },
+        {
+         "subject": "inventedB",
+         "condition": "HS",
+         "n_trials": 1,
+         "trials": {
+          "type": "list",
+          "repr": "['inventedBHS']"
+         },
+         "mean_angle": 20.0,
+         "sd_angle": 1.0,
+         "Score": 10.0,
+         "accuracy": 0.5,
+         "hitcount": 3.0,
+         "heading_area": 4.0
+        },
+        {
+         "subject": "inventedB",
+         "condition": "I",
+         "n_trials": 1,
+         "trials": {
+          "type": "list",
+          "repr": "['inventedBI']"
+         },
+         "mean_angle": 20.0,
+         "sd_angle": 1.0,
+         "Score": 10.0,
+         "accuracy": 0.5,
+         "hitcount": 3.0,
+         "heading_area": 4.0
+        }
+       ],
+       "included_subjects": [
+        "inventedA",
+        "inventedB"
+       ],
+       "included_trials": [
+        "inventedAB",
+        "inventedADA",
+        "inventedAHS",
+        "inventedAI",
+        "inventedBB",
+        "inventedBDA",
+        "inventedBHS",
+        "inventedBI"
+       ],
+       "excluded_subjects": [
+        {
+         "subject": "inventedC",
+         "status": "EXCLUDED",
+         "reasons": {
+          "type": "list",
+          "repr": "['ALL_SCORES_MISSING_OR_INVALID', 'MISSING_VALID_PAIRED_CONDITION']"
+         },
+         "missing_conditions": {
+          "type": "list",
+          "repr": "['I', 'B', 'HS', 'DA']"
+         },
+         "selected_trials": {
+          "type": "list",
+          "repr": "['inventedCI', 'inventedCB', 'inventedCHS', 'inventedCDA']"
+         },
+         "paired_trials": {
+          "type": "list",
+          "repr": "[]"
+         }
+        }
+       ],
+       "subject_audit": [
+        {
+         "subject": "inventedA",
+         "status": "INCLUDED",
+         "reasons": {
+          "type": "list",
+          "repr": "[]"
+         },
+         "missing_conditions": {
+          "type": "list",
+          "repr": "[]"
+         },
+         "selected_trials": {
+          "type": "list",
+          "repr": "['inventedAI', 'inventedAB', 'inventedAHS', 'inventedADA']"
+         },
+         "paired_trials": {
+          "type": "list",
+          "repr": "['inventedAI', 'inventedAB', 'inventedAHS', 'inventedADA']"
+         }
+        },
+        {
+         "subject": "inventedB",
+         "status": "INCLUDED",
+         "reasons": {
+          "type": "list",
+          "repr": "[]"
+         },
+         "missing_conditions": {
+          "type": "list",
+          "repr": "[]"
+         },
+         "selected_trials": {
+          "type": "list",
+          "repr": "['inventedBI', 'inventedBB', 'inventedBHS', 'inventedBDA']"
+         },
+         "paired_trials": {
+          "type": "list",
+          "repr": "['inventedBI', 'inventedBB', 'inventedBHS', 'inventedBDA']"
+         }
+        },
+        {
+         "subject": "inventedC",
+         "status": "EXCLUDED",
+         "reasons": {
+          "type": "list",
+          "repr": "['ALL_SCORES_MISSING_OR_INVALID', 'MISSING_VALID_PAIRED_CONDITION']"
+         },
+         "missing_conditions": {
+          "type": "list",
+          "repr": "['I', 'B', 'HS', 'DA']"
+         },
+         "selected_trials": {
+          "type": "list",
+          "repr": "['inventedCI', 'inventedCB', 'inventedCHS', 'inventedCDA']"
+         },
+         "paired_trials": {
+          "type": "list",
+          "repr": "[]"
+         }
+        }
+       ],
+       "score_rejections": [
+        {
+         "trial": "inventedCI",
+         "subject": "inventedC",
+         "condition": "I",
+         "reason": "SCORE_MISSING_OR_INVALID"
+        },
+        {
+         "trial": "inventedCB",
+         "subject": "inventedC",
+         "condition": "B",
+         "reason": "SCORE_MISSING_OR_INVALID"
+        },
+        {
+         "trial": "inventedCHS",
+         "subject": "inventedC",
+         "condition": "HS",
+         "reason": "SCORE_MISSING_OR_INVALID"
+        },
+        {
+         "trial": "inventedCDA",
+         "subject": "inventedC",
+         "condition": "DA",
+         "reason": "SCORE_MISSING_OR_INVALID"
+        }
+       ]
+      }
+     }
+    }
+   ]
+  }
+ ]
+}
