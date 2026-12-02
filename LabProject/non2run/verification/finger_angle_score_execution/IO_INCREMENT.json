@@ -1,0 +1,71 @@
+{
+  "parent_acceptance_sha256": "f0bd7c0e314d348f04a48da7f41c853d002c39eda26756ab377f345d1e660735",
+  "M0": {
+    "run": 2,
+    "assertions": [],
+    "errors": [],
+    "skipped": [],
+    "log": "..\n----------------------------------------------------------------------\nRan 2 tests in 0.045s\n\nOK\n",
+    "exit_code": 0
+  },
+  "mutants": [
+    {
+      "name": "unescaped_surrogate",
+      "repo": {
+        "run": 2,
+        "assertions": [
+          "test_finger_angle_io.ScoreStorageTests.test_channel_codepoints_reversible_and_utf8"
+        ],
+        "errors": [],
+        "skipped": [],
+        "log": "F.\n======================================================================\nFAIL: test_channel_codepoints_reversible_and_utf8 (test_finger_angle_io.ScoreStorageTests.test_channel_codepoints_reversible_and_utf8)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.finger_io_un88t0za\\non2run\\tests\\test_finger_angle_io.py\", line 19, in test_channel_codepoints_reversible_and_utf8\n    try:dump_channel_metadata(path,data)\n        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.finger_io_un88t0za\\non2run\\tools\\finger_angle_score_run.py\", line 81, in dump_channel_metadata\n    json.dump(value,stream,ensure_ascii=False,allow_nan=False,indent=2)\n  File \"C:\\Users\\Hsin.YH.Yang\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\json\\__init__.py\", line 180, in dump\n    fp.write(chunk)\nUnicodeEncodeError: 'utf-8' codec can't encode character '\\udcff' in position 4: surrogates not allowed\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.finger_io_un88t0za\\non2run\\tests\\test_finger_angle_io.py\", line 20, in test_channel_codepoints_reversible_and_utf8\n    except UnicodeEncodeError:self.fail('Source channel code points must be preserved through JSON escapes.')\n                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: Source channel code points must be preserved through JSON escapes.\n\n----------------------------------------------------------------------\nRan 2 tests in 0.041s\n\nFAILED (failures=1)\n",
+        "exit_code": 1,
+        "new_assertions": [
+          "test_finger_angle_io.ScoreStorageTests.test_channel_codepoints_reversible_and_utf8"
+        ],
+        "new_errors": []
+      },
+      "assertion_discriminated": true
+    },
+    {
+      "name": "stringified_metadata",
+      "repo": {
+        "run": 2,
+        "assertions": [
+          "test_finger_angle_io.ScoreStorageTests.test_channel_codepoints_reversible_and_utf8"
+        ],
+        "errors": [],
+        "skipped": [],
+        "log": "F.\n======================================================================\nFAIL: test_channel_codepoints_reversible_and_utf8 (test_finger_angle_io.ScoreStorageTests.test_channel_codepoints_reversible_and_utf8)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.finger_io_un88t0za\\non2run\\tests\\test_finger_angle_io.py\", line 22, in test_channel_codepoints_reversible_and_utf8\n    self.assertEqual(json.loads(text),data)\nAssertionError: \"{'name': 'EMG\\\\udcff', 'other': '貼點', 'value': 2.5}\" != {'name': 'EMG\\udcff', 'other': '貼點', 'value': 2.5}\n\n----------------------------------------------------------------------\nRan 2 tests in 0.041s\n\nFAILED (failures=1)\n",
+        "exit_code": 1,
+        "new_assertions": [
+          "test_finger_angle_io.ScoreStorageTests.test_channel_codepoints_reversible_and_utf8"
+        ],
+        "new_errors": []
+      },
+      "assertion_discriminated": true
+    },
+    {
+      "name": "allow_overwrite",
+      "repo": {
+        "run": 2,
+        "assertions": [
+          "test_finger_angle_io.ScoreStorageTests.test_channel_codepoints_reversible_and_utf8"
+        ],
+        "errors": [],
+        "skipped": [],
+        "log": "F.\n======================================================================\nFAIL: test_channel_codepoints_reversible_and_utf8 (test_finger_angle_io.ScoreStorageTests.test_channel_codepoints_reversible_and_utf8)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.finger_io_un88t0za\\non2run\\tests\\test_finger_angle_io.py\", line 24, in test_channel_codepoints_reversible_and_utf8\n    with self.assertRaises(FileExistsError):dump_channel_metadata(path,data)\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: FileExistsError not raised\n\n----------------------------------------------------------------------\nRan 2 tests in 0.044s\n\nFAILED (failures=1)\n",
+        "exit_code": 1,
+        "new_assertions": [
+          "test_finger_angle_io.ScoreStorageTests.test_channel_codepoints_reversible_and_utf8"
+        ],
+        "new_errors": []
+      },
+      "assertion_discriminated": true
+    }
+  ],
+  "numeric_functions_unchanged_AST": true,
+  "scope": "Only reversible channel-JSON serialization and acceptance evidence pointer.",
+  "all_discriminated": true,
+  "original_failure": "UnicodeEncodeError on a decoder-surrogate in C3D analog label; original analysis stage remains INCOMPLETE."
+}

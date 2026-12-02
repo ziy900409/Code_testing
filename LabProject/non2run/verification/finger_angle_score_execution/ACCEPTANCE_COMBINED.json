@@ -1,0 +1,644 @@
+{
+  "finger_angle_score_execution": {
+    "M0": {
+      "repo": {
+        "run": 13,
+        "assertions": [],
+        "errors": [],
+        "skipped": [],
+        "log": ".............\n----------------------------------------------------------------------\nRan 13 tests in 1.140s\n\nOK\n",
+        "exit_code": 0
+      },
+      "checks": {
+        "run": 7,
+        "assertions": [],
+        "errors": [],
+        "skipped": [],
+        "log": "......PASS cosine-distance oracle; max absolute degrees error = 2.842170943040401e-14\n.\n----------------------------------------------------------------------\nRan 7 tests in 0.060s\n\nOK\n",
+        "exit_code": 0
+      }
+    },
+    "mutants": [
+      {
+        "name": "fourth_ignored",
+        "repo": {
+          "run": 13,
+          "assertions": [
+            "test_finger_angle_score.FourMarkerTests.test_known_answers_and_fourth_point",
+            "test_finger_angle_score.FourMarkerTests.test_window_filter_order_and_sd"
+          ],
+          "errors": [],
+          "skipped": [],
+          "log": ".F....F......\n======================================================================\nFAIL: test_known_answers_and_fourth_point (test_finger_angle_score.FourMarkerTests.test_known_answers_and_fourth_point)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.finger_verification_tmp\\tmpavda67lx\\non2run\\tests\\test_finger_angle_score.py\", line 31, in test_known_answers_and_fourth_point\n    np.testing.assert_allclose(calculate(fixture(a))['angles'], a, atol=1e-6)\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.venv-analysis\\Lib\\site-packages\\numpy\\testing\\_private\\utils.py\", line 1504, in assert_allclose\n    assert_array_compare(compare, actual, desired, err_msg=str(err_msg),\n  File \"C:\\Users\\Hsin.YH.Yang\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\contextlib.py\", line 81, in inner\n    return func(*args, **kwds)\n           ^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.venv-analysis\\Lib\\site-packages\\numpy\\testing\\_private\\utils.py\", line 797, in assert_array_compare\n    raise AssertionError(msg)\nAssertionError: \nNot equal to tolerance rtol=1e-07, atol=1e-06\n\nMismatched elements: 2000 / 2000 (100%)\nMax absolute difference: 57.68846676\nMax relative difference: inf\n x: array([57.688467, 57.688467, 57.688467, ..., 57.688467, 57.688467,\n       57.688467])\n y: array(0)\n\n======================================================================\nFAIL: test_window_filter_order_and_sd (test_finger_angle_score.FourMarkerTests.test_window_filter_order_and_sd)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.finger_verification_tmp\\tmpavda67lx\\non2run\\tests\\test_finger_angle_score.py\", line 58, in test_window_filter_order_and_sd\n    np.testing.assert_allclose(r['angles'], ref, atol=1e-7)\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.venv-analysis\\Lib\\site-packages\\numpy\\testing\\_private\\utils.py\", line 1504, in assert_allclose\n    assert_array_compare(compare, actual, desired, err_msg=str(err_msg),\n  File \"C:\\Users\\Hsin.YH.Yang\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\contextlib.py\", line 81, in inner\n    return func(*args, **kwds)\n           ^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.venv-analysis\\Lib\\site-packages\\numpy\\testing\\_private\\utils.py\", line 797, in assert_array_compare\n    raise AssertionError(msg)\nAssertionError: \nNot equal to tolerance rtol=1e-07, atol=1e-07\n\nMismatched elements: 2000 / 2000 (100%)\nMax absolute difference: 20.58770147\nMax relative difference: 0.55491312\n x: array([57.688467, 57.688467, 57.688467, ..., 57.688467, 57.688467,\n       57.688467])\n y: array([40.007718, 40.027775, 39.988677, ..., 39.780372, 38.769834,\n       37.100765])\n\n----------------------------------------------------------------------\nRan 13 tests in 1.158s\n\nFAILED (failures=2)\n",
+          "exit_code": 1,
+          "new_assertions": [
+            "test_finger_angle_score.FourMarkerTests.test_known_answers_and_fourth_point",
+            "test_finger_angle_score.FourMarkerTests.test_window_filter_order_and_sd"
+          ],
+          "new_errors": []
+        },
+        "checks": {
+          "run": 7,
+          "assertions": [
+            "test_finger_angle_score.FourMarkerTests.test_known_answers_and_fourth_point",
+            "test_finger_angle_score.FourMarkerTests.test_window_filter_order_and_sd"
+          ],
+          "errors": [],
+          "skipped": [],
+          "log": "F....FPASS cosine-distance oracle; max absolute degrees error = 0.0\n.\n======================================================================\nFAIL: test_known_answers_and_fourth_point (test_finger_angle_score.FourMarkerTests.test_known_answers_and_fourth_point)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.finger_verification_tmp\\tmpavda67lx\\non2run\\tests\\test_finger_angle_score.py\", line 31, in test_known_answers_and_fourth_point\n    np.testing.assert_allclose(calculate(fixture(a))['angles'], a, atol=1e-6)\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.venv-analysis\\Lib\\site-packages\\numpy\\testing\\_private\\utils.py\", line 1504, in assert_allclose\n    assert_array_compare(compare, actual, desired, err_msg=str(err_msg),\n  File \"C:\\Users\\Hsin.YH.Yang\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\contextlib.py\", line 81, in inner\n    return func(*args, **kwds)\n           ^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.venv-analysis\\Lib\\site-packages\\numpy\\testing\\_private\\utils.py\", line 797, in assert_array_compare\n    raise AssertionError(msg)\nAssertionError: \nNot equal to tolerance rtol=1e-07, atol=1e-06\n\nMismatched elements: 2000 / 2000 (100%)\nMax absolute difference: 57.68846676\nMax relative difference: inf\n x: array([57.688467, 57.688467, 57.688467, ..., 57.688467, 57.688467,\n       57.688467])\n y: array(0)\n\n======================================================================\nFAIL: test_window_filter_order_and_sd (test_finger_angle_score.FourMarkerTests.test_window_filter_order_and_sd)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.finger_verification_tmp\\tmpavda67lx\\non2run\\tests\\test_finger_angle_score.py\", line 58, in test_window_filter_order_and_sd\n    np.testing.assert_allclose(r['angles'], ref, atol=1e-7)\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.venv-analysis\\Lib\\site-packages\\numpy\\testing\\_private\\utils.py\", line 1504, in assert_allclose\n    assert_array_compare(compare, actual, desired, err_msg=str(err_msg),\n  File \"C:\\Users\\Hsin.YH.Yang\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\contextlib.py\", line 81, in inner\n    return func(*args, **kwds)\n           ^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.venv-analysis\\Lib\\site-packages\\numpy\\testing\\_private\\utils.py\", line 797, in assert_array_compare\n    raise AssertionError(msg)\nAssertionError: \nNot equal to tolerance rtol=1e-07, atol=1e-07\n\nMismatched elements: 2000 / 2000 (100%)\nMax absolute difference: 20.58770147\nMax relative difference: 0.55491312\n x: array([57.688467, 57.688467, 57.688467, ..., 57.688467, 57.688467,\n       57.688467])\n y: array([40.007718, 40.027775, 39.988677, ..., 39.780372, 38.769834,\n       37.100765])\n\n----------------------------------------------------------------------\nRan 7 tests in 0.048s\n\nFAILED (failures=2)\n",
+          "exit_code": 1,
+          "new_assertions": [
+            "test_finger_angle_score.FourMarkerTests.test_known_answers_and_fourth_point",
+            "test_finger_angle_score.FourMarkerTests.test_window_filter_order_and_sd"
+          ],
+          "new_errors": []
+        },
+        "assertion_discriminated": true
+      },
+      {
+        "name": "reverse_one_vector",
+        "repo": {
+          "run": 13,
+          "assertions": [
+            "test_finger_angle_score.FourMarkerTests.test_known_answers_and_fourth_point",
+            "test_finger_angle_score.FourMarkerTests.test_window_filter_order_and_sd"
+          ],
+          "errors": [],
+          "skipped": [],
+          "log": ".F....F......\n======================================================================\nFAIL: test_known_answers_and_fourth_point (test_finger_angle_score.FourMarkerTests.test_known_answers_and_fourth_point)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.finger_verification_tmp\\tmpavda67lx\\non2run\\tests\\test_finger_angle_score.py\", line 31, in test_known_answers_and_fourth_point\n    np.testing.assert_allclose(calculate(fixture(a))['angles'], a, atol=1e-6)\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.venv-analysis\\Lib\\site-packages\\numpy\\testing\\_private\\utils.py\", line 1504, in assert_allclose\n    assert_array_compare(compare, actual, desired, err_msg=str(err_msg),\n  File \"C:\\Users\\Hsin.YH.Yang\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\contextlib.py\", line 81, in inner\n    return func(*args, **kwds)\n           ^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.venv-analysis\\Lib\\site-packages\\numpy\\testing\\_private\\utils.py\", line 797, in assert_array_compare\n    raise AssertionError(msg)\nAssertionError: \nNot equal to tolerance rtol=1e-07, atol=1e-06\n\nMismatched elements: 2000 / 2000 (100%)\nMax absolute difference: 180.\nMax relative difference: inf\n x: array([180., 180., 180., ..., 180., 180., 180.])\n y: array(0)\n\n======================================================================\nFAIL: test_window_filter_order_and_sd (test_finger_angle_score.FourMarkerTests.test_window_filter_order_and_sd)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.finger_verification_tmp\\tmpavda67lx\\non2run\\tests\\test_finger_angle_score.py\", line 58, in test_window_filter_order_and_sd\n    np.testing.assert_allclose(r['angles'], ref, atol=1e-7)\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.venv-analysis\\Lib\\site-packages\\numpy\\testing\\_private\\utils.py\", line 1504, in assert_allclose\n    assert_array_compare(compare, actual, desired, err_msg=str(err_msg),\n  File \"C:\\Users\\Hsin.YH.Yang\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\contextlib.py\", line 81, in inner\n    return func(*args, **kwds)\n           ^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.venv-analysis\\Lib\\site-packages\\numpy\\testing\\_private\\utils.py\", line 797, in assert_array_compare\n    raise AssertionError(msg)\nAssertionError: \nNot equal to tolerance rtol=1e-07, atol=1e-07\n\nMismatched elements: 2000 / 2000 (100%)\nMax absolute difference: 105.79846942\nMax relative difference: 2.85165194\n x: array([139.992282, 139.972225, 140.011323, ..., 140.219628, 141.230166,\n       142.899235])\n y: array([40.007718, 40.027775, 39.988677, ..., 39.780372, 38.769834,\n       37.100765])\n\n----------------------------------------------------------------------\nRan 13 tests in 1.177s\n\nFAILED (failures=2)\n",
+          "exit_code": 1,
+          "new_assertions": [
+            "test_finger_angle_score.FourMarkerTests.test_known_answers_and_fourth_point",
+            "test_finger_angle_score.FourMarkerTests.test_window_filter_order_and_sd"
+          ],
+          "new_errors": []
+        },
+        "checks": {
+          "run": 7,
+          "assertions": [
+            "test_finger_angle_score.FourMarkerTests.test_known_answers_and_fourth_point",
+            "test_finger_angle_score.FourMarkerTests.test_window_filter_order_and_sd"
+          ],
+          "errors": [],
+          "skipped": [],
+          "log": "F....FPASS cosine-distance oracle; max absolute degrees error = 5.684341886080802e-14\n.\n======================================================================\nFAIL: test_known_answers_and_fourth_point (test_finger_angle_score.FourMarkerTests.test_known_answers_and_fourth_point)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.finger_verification_tmp\\tmpavda67lx\\non2run\\tests\\test_finger_angle_score.py\", line 31, in test_known_answers_and_fourth_point\n    np.testing.assert_allclose(calculate(fixture(a))['angles'], a, atol=1e-6)\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.venv-analysis\\Lib\\site-packages\\numpy\\testing\\_private\\utils.py\", line 1504, in assert_allclose\n    assert_array_compare(compare, actual, desired, err_msg=str(err_msg),\n  File \"C:\\Users\\Hsin.YH.Yang\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\contextlib.py\", line 81, in inner\n    return func(*args, **kwds)\n           ^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.venv-analysis\\Lib\\site-packages\\numpy\\testing\\_private\\utils.py\", line 797, in assert_array_compare\n    raise AssertionError(msg)\nAssertionError: \nNot equal to tolerance rtol=1e-07, atol=1e-06\n\nMismatched elements: 2000 / 2000 (100%)\nMax absolute difference: 180.\nMax relative difference: inf\n x: array([180., 180., 180., ..., 180., 180., 180.])\n y: array(0)\n\n======================================================================\nFAIL: test_window_filter_order_and_sd (test_finger_angle_score.FourMarkerTests.test_window_filter_order_and_sd)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.finger_verification_tmp\\tmpavda67lx\\non2run\\tests\\test_finger_angle_score.py\", line 58, in test_window_filter_order_and_sd\n    np.testing.assert_allclose(r['angles'], ref, atol=1e-7)\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.venv-analysis\\Lib\\site-packages\\numpy\\testing\\_private\\utils.py\", line 1504, in assert_allclose\n    assert_array_compare(compare, actual, desired, err_msg=str(err_msg),\n  File \"C:\\Users\\Hsin.YH.Yang\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\contextlib.py\", line 81, in inner\n    return func(*args, **kwds)\n           ^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.venv-analysis\\Lib\\site-packages\\numpy\\testing\\_private\\utils.py\", line 797, in assert_array_compare\n    raise AssertionError(msg)\nAssertionError: \nNot equal to tolerance rtol=1e-07, atol=1e-07\n\nMismatched elements: 2000 / 2000 (100%)\nMax absolute difference: 105.79846942\nMax relative difference: 2.85165194\n x: array([139.992282, 139.972225, 140.011323, ..., 140.219628, 141.230166,\n       142.899235])\n y: array([40.007718, 40.027775, 39.988677, ..., 39.780372, 38.769834,\n       37.100765])\n\n----------------------------------------------------------------------\nRan 7 tests in 0.045s\n\nFAILED (failures=2)\n",
+          "exit_code": 1,
+          "new_assertions": [
+            "test_finger_angle_score.FourMarkerTests.test_known_answers_and_fourth_point",
+            "test_finger_angle_score.FourMarkerTests.test_window_filter_order_and_sd"
+          ],
+          "new_errors": []
+        },
+        "assertion_discriminated": true
+      },
+      {
+        "name": "unfiltered",
+        "repo": {
+          "run": 13,
+          "assertions": [
+            "test_finger_angle_score.FourMarkerTests.test_window_filter_order_and_sd"
+          ],
+          "errors": [],
+          "skipped": [],
+          "log": "......F......\n======================================================================\nFAIL: test_window_filter_order_and_sd (test_finger_angle_score.FourMarkerTests.test_window_filter_order_and_sd)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.finger_verification_tmp\\tmpavda67lx\\non2run\\tests\\test_finger_angle_score.py\", line 58, in test_window_filter_order_and_sd\n    np.testing.assert_allclose(r['angles'], ref, atol=1e-7)\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.venv-analysis\\Lib\\site-packages\\numpy\\testing\\_private\\utils.py\", line 1504, in assert_allclose\n    assert_array_compare(compare, actual, desired, err_msg=str(err_msg),\n  File \"C:\\Users\\Hsin.YH.Yang\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\contextlib.py\", line 81, in inner\n    return func(*args, **kwds)\n           ^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.venv-analysis\\Lib\\site-packages\\numpy\\testing\\_private\\utils.py\", line 797, in assert_array_compare\n    raise AssertionError(msg)\nAssertionError: \nNot equal to tolerance rtol=1e-07, atol=1e-07\n\nMismatched elements: 1607 / 2000 (80.3%)\nMax absolute difference: 3.06433775\nMax relative difference: 0.07629237\n x: array([40.      , 42.671949, 38.236214, ..., 41.677167, 41.677167,\n       37.101379])\n y: array([40.007718, 40.027775, 39.988677, ..., 39.780372, 38.769834,\n       37.100765])\n\n----------------------------------------------------------------------\nRan 13 tests in 1.077s\n\nFAILED (failures=1)\n",
+          "exit_code": 1,
+          "new_assertions": [
+            "test_finger_angle_score.FourMarkerTests.test_window_filter_order_and_sd"
+          ],
+          "new_errors": []
+        },
+        "checks": {
+          "run": 7,
+          "assertions": [
+            "test_finger_angle_score.FourMarkerTests.test_window_filter_order_and_sd"
+          ],
+          "errors": [],
+          "skipped": [],
+          "log": ".....FPASS cosine-distance oracle; max absolute degrees error = 2.1316282072803006e-14\n.\n======================================================================\nFAIL: test_window_filter_order_and_sd (test_finger_angle_score.FourMarkerTests.test_window_filter_order_and_sd)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.finger_verification_tmp\\tmpavda67lx\\non2run\\tests\\test_finger_angle_score.py\", line 58, in test_window_filter_order_and_sd\n    np.testing.assert_allclose(r['angles'], ref, atol=1e-7)\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.venv-analysis\\Lib\\site-packages\\numpy\\testing\\_private\\utils.py\", line 1504, in assert_allclose\n    assert_array_compare(compare, actual, desired, err_msg=str(err_msg),\n  File \"C:\\Users\\Hsin.YH.Yang\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\contextlib.py\", line 81, in inner\n    return func(*args, **kwds)\n           ^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.venv-analysis\\Lib\\site-packages\\numpy\\testing\\_private\\utils.py\", line 797, in assert_array_compare\n    raise AssertionError(msg)\nAssertionError: \nNot equal to tolerance rtol=1e-07, atol=1e-07\n\nMismatched elements: 1607 / 2000 (80.3%)\nMax absolute difference: 3.06433775\nMax relative difference: 0.07629237\n x: array([40.      , 42.671949, 38.236214, ..., 41.677167, 41.677167,\n       37.101379])\n y: array([40.007718, 40.027775, 39.988677, ..., 39.780372, 38.769834,\n       37.100765])\n\n----------------------------------------------------------------------\nRan 7 tests in 0.030s\n\nFAILED (failures=1)\n",
+          "exit_code": 1,
+          "new_assertions": [
+            "test_finger_angle_score.FourMarkerTests.test_window_filter_order_and_sd"
+          ],
+          "new_errors": []
+        },
+        "assertion_discriminated": true
+      },
+      {
+        "name": "max_instead_mean",
+        "repo": {
+          "run": 13,
+          "assertions": [
+            "test_finger_angle_score.FourMarkerTests.test_window_filter_order_and_sd"
+          ],
+          "errors": [],
+          "skipped": [],
+          "log": "......F......\n======================================================================\nFAIL: test_window_filter_order_and_sd (test_finger_angle_score.FourMarkerTests.test_window_filter_order_and_sd)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.finger_verification_tmp\\tmpavda67lx\\non2run\\tests\\test_finger_angle_score.py\", line 59, in test_window_filter_order_and_sd\n    self.assertAlmostEqual(r['mean_angle'], ref.mean(), places=8)\nAssertionError: 40.255029210006974 != 39.998167610288284 within 8 places (0.2568615997186896 difference)\n\n----------------------------------------------------------------------\nRan 13 tests in 1.099s\n\nFAILED (failures=1)\n",
+          "exit_code": 1,
+          "new_assertions": [
+            "test_finger_angle_score.FourMarkerTests.test_window_filter_order_and_sd"
+          ],
+          "new_errors": []
+        },
+        "checks": {
+          "run": 7,
+          "assertions": [
+            "test_finger_angle_score.FourMarkerTests.test_window_filter_order_and_sd",
+            "new_checks.IndependentAngle.test_distance_oracle"
+          ],
+          "errors": [],
+          "skipped": [],
+          "log": ".....FF\n======================================================================\nFAIL: test_window_filter_order_and_sd (test_finger_angle_score.FourMarkerTests.test_window_filter_order_and_sd)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.finger_verification_tmp\\tmpavda67lx\\non2run\\tests\\test_finger_angle_score.py\", line 59, in test_window_filter_order_and_sd\n    self.assertAlmostEqual(r['mean_angle'], ref.mean(), places=8)\nAssertionError: 40.255029210006974 != 39.998167610288284 within 8 places (0.2568615997186896 difference)\n\n======================================================================\nFAIL: test_distance_oracle (new_checks.IndependentAngle.test_distance_oracle)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.finger_verification_tmp\\tmpavda67lx\\non2run\\verification\\finger_angle_score_execution\\checks.py\", line 21, in test_distance_oracle\n    self.assertAlmostEqual(r['mean_angle'],oracle.mean(),places=9)\nAssertionError: 37.6616400438934 != 37.33310384913687 within 9 places (0.3285361947565306 difference)\n\n----------------------------------------------------------------------\nRan 7 tests in 0.079s\n\nFAILED (failures=2)\n",
+          "exit_code": 1,
+          "new_assertions": [
+            "new_checks.IndependentAngle.test_distance_oracle",
+            "test_finger_angle_score.FourMarkerTests.test_window_filter_order_and_sd"
+          ],
+          "new_errors": []
+        },
+        "assertion_discriminated": true
+      },
+      {
+        "name": "sample_instead_time_sd",
+        "repo": {
+          "run": 13,
+          "assertions": [
+            "test_finger_angle_score.FourMarkerTests.test_window_filter_order_and_sd"
+          ],
+          "errors": [],
+          "skipped": [],
+          "log": "......F......\n======================================================================\nFAIL: test_window_filter_order_and_sd (test_finger_angle_score.FourMarkerTests.test_window_filter_order_and_sd)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.finger_verification_tmp\\tmpavda67lx\\non2run\\tests\\test_finger_angle_score.py\", line 60, in test_window_filter_order_and_sd\n    self.assertAlmostEqual(r['sd_angle'], ref.std(ddof=0), places=8)\nAssertionError: 0.07299371027070649 != 0.07297545956151537 within 8 places (1.825070919111993e-05 difference)\n\n----------------------------------------------------------------------\nRan 13 tests in 1.059s\n\nFAILED (failures=1)\n",
+          "exit_code": 1,
+          "new_assertions": [
+            "test_finger_angle_score.FourMarkerTests.test_window_filter_order_and_sd"
+          ],
+          "new_errors": []
+        },
+        "checks": {
+          "run": 7,
+          "assertions": [
+            "test_finger_angle_score.FourMarkerTests.test_window_filter_order_and_sd",
+            "new_checks.IndependentAngle.test_distance_oracle"
+          ],
+          "errors": [],
+          "skipped": [],
+          "log": ".....FF\n======================================================================\nFAIL: test_window_filter_order_and_sd (test_finger_angle_score.FourMarkerTests.test_window_filter_order_and_sd)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.finger_verification_tmp\\tmpavda67lx\\non2run\\tests\\test_finger_angle_score.py\", line 60, in test_window_filter_order_and_sd\n    self.assertAlmostEqual(r['sd_angle'], ref.std(ddof=0), places=8)\nAssertionError: 0.07299371027070649 != 0.07297545956151537 within 8 places (1.825070919111993e-05 difference)\n\n======================================================================\nFAIL: test_distance_oracle (new_checks.IndependentAngle.test_distance_oracle)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.finger_verification_tmp\\tmpavda67lx\\non2run\\verification\\finger_angle_score_execution\\checks.py\", line 22, in test_distance_oracle\n    self.assertAlmostEqual(r['sd_angle'],oracle.std(ddof=0),places=9)\nAssertionError: 0.23413784889822226 != 0.23407930711736016 within 9 places (5.8541780862092496e-05 difference)\n\n----------------------------------------------------------------------\nRan 7 tests in 0.075s\n\nFAILED (failures=2)\n",
+          "exit_code": 1,
+          "new_assertions": [
+            "new_checks.IndependentAngle.test_distance_oracle",
+            "test_finger_angle_score.FourMarkerTests.test_window_filter_order_and_sd"
+          ],
+          "new_errors": []
+        },
+        "assertion_discriminated": true
+      },
+      {
+        "name": "allow_role_swap",
+        "repo": {
+          "run": 13,
+          "assertions": [
+            "test_finger_angle_score.FourMarkerTests.test_reject_contracts (alter=<function FourMarkerTests.test_reject_contracts.<locals>.<lambda> at 0x000002CCC9C66B60>)"
+          ],
+          "errors": [],
+          "skipped": [],
+          "log": "....F........\n======================================================================\nFAIL: test_reject_contracts (test_finger_angle_score.FourMarkerTests.test_reject_contracts) (alter=<function FourMarkerTests.test_reject_contracts.<locals>.<lambda> at 0x000002CCC9C66B60>)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.finger_verification_tmp\\tmpavda67lx\\non2run\\tests\\test_finger_angle_score.py\", line 76, in test_reject_contracts\n    with self.subTest(alter=alter), self.assertRaises(ValueError):\n                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: ValueError not raised\n\n----------------------------------------------------------------------\nRan 13 tests in 1.139s\n\nFAILED (failures=1)\n",
+          "exit_code": 1,
+          "new_assertions": [
+            "test_finger_angle_score.FourMarkerTests.test_reject_contracts (alter=<function FourMarkerTests.test_reject_contracts.<locals>.<lambda> at 0x000002CCC9C66B60>)"
+          ],
+          "new_errors": []
+        },
+        "checks": {
+          "run": 7,
+          "assertions": [
+            "test_finger_angle_score.FourMarkerTests.test_reject_contracts (alter=<function FourMarkerTests.test_reject_contracts.<locals>.<lambda> at 0x00000239980668E0>)"
+          ],
+          "errors": [],
+          "skipped": [],
+          "log": "...F..PASS cosine-distance oracle; max absolute degrees error = 2.842170943040401e-14\n.\n======================================================================\nFAIL: test_reject_contracts (test_finger_angle_score.FourMarkerTests.test_reject_contracts) (alter=<function FourMarkerTests.test_reject_contracts.<locals>.<lambda> at 0x00000239980668E0>)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.finger_verification_tmp\\tmpavda67lx\\non2run\\tests\\test_finger_angle_score.py\", line 76, in test_reject_contracts\n    with self.subTest(alter=alter), self.assertRaises(ValueError):\n                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: ValueError not raised\n\n----------------------------------------------------------------------\nRan 7 tests in 0.114s\n\nFAILED (failures=1)\n",
+          "exit_code": 1,
+          "new_assertions": [
+            "test_finger_angle_score.FourMarkerTests.test_reject_contracts (alter=<function FourMarkerTests.test_reject_contracts.<locals>.<lambda> at 0x00000239980668E0>)"
+          ],
+          "new_errors": []
+        },
+        "assertion_discriminated": true
+      },
+      {
+        "name": "allow_cross_source",
+        "repo": {
+          "run": 13,
+          "assertions": [
+            "test_finger_angle_score.FourMarkerTests.test_reject_contracts (alter=<function FourMarkerTests.test_reject_contracts.<locals>.<lambda> at 0x00000204A434E2A0>)"
+          ],
+          "errors": [],
+          "skipped": [],
+          "log": "....F........\n======================================================================\nFAIL: test_reject_contracts (test_finger_angle_score.FourMarkerTests.test_reject_contracts) (alter=<function FourMarkerTests.test_reject_contracts.<locals>.<lambda> at 0x00000204A434E2A0>)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.finger_verification_tmp\\tmpavda67lx\\non2run\\tests\\test_finger_angle_score.py\", line 76, in test_reject_contracts\n    with self.subTest(alter=alter), self.assertRaises(ValueError):\n                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: ValueError not raised\n\n----------------------------------------------------------------------\nRan 13 tests in 1.189s\n\nFAILED (failures=1)\n",
+          "exit_code": 1,
+          "new_assertions": [
+            "test_finger_angle_score.FourMarkerTests.test_reject_contracts (alter=<function FourMarkerTests.test_reject_contracts.<locals>.<lambda> at 0x00000204A434E2A0>)"
+          ],
+          "new_errors": []
+        },
+        "checks": {
+          "run": 7,
+          "assertions": [
+            "test_finger_angle_score.FourMarkerTests.test_reject_contracts (alter=<function FourMarkerTests.test_reject_contracts.<locals>.<lambda> at 0x0000024DA3DAD9E0>)"
+          ],
+          "errors": [],
+          "skipped": [],
+          "log": "...F..PASS cosine-distance oracle; max absolute degrees error = 2.842170943040401e-14\n.\n======================================================================\nFAIL: test_reject_contracts (test_finger_angle_score.FourMarkerTests.test_reject_contracts) (alter=<function FourMarkerTests.test_reject_contracts.<locals>.<lambda> at 0x0000024DA3DAD9E0>)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.finger_verification_tmp\\tmpavda67lx\\non2run\\tests\\test_finger_angle_score.py\", line 76, in test_reject_contracts\n    with self.subTest(alter=alter), self.assertRaises(ValueError):\n                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: ValueError not raised\n\n----------------------------------------------------------------------\nRan 7 tests in 0.068s\n\nFAILED (failures=1)\n",
+          "exit_code": 1,
+          "new_assertions": [
+            "test_finger_angle_score.FourMarkerTests.test_reject_contracts (alter=<function FourMarkerTests.test_reject_contracts.<locals>.<lambda> at 0x0000024DA3DAD9E0>)"
+          ],
+          "new_errors": []
+        },
+        "assertion_discriminated": true
+      },
+      {
+        "name": "allow_index_mismatch",
+        "repo": {
+          "run": 13,
+          "assertions": [
+            "test_finger_angle_score.FourMarkerTests.test_reject_contracts (alter=<function FourMarkerTests.test_reject_contracts.<locals>.<lambda> at 0x000001CCD3AC65C0>)",
+            "test_finger_angle_score.FourMarkerTests.test_reject_contracts (alter=<function FourMarkerTests.test_reject_contracts.<locals>.<lambda> at 0x000001CCD3AC5C60>)"
+          ],
+          "errors": [],
+          "skipped": [],
+          "log": "....FF........\n======================================================================\nFAIL: test_reject_contracts (test_finger_angle_score.FourMarkerTests.test_reject_contracts) (alter=<function FourMarkerTests.test_reject_contracts.<locals>.<lambda> at 0x000001CCD3AC65C0>)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.finger_verification_tmp\\tmpavda67lx\\non2run\\tests\\test_finger_angle_score.py\", line 76, in test_reject_contracts\n    with self.subTest(alter=alter), self.assertRaises(ValueError):\n                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: ValueError not raised\n\n======================================================================\nFAIL: test_reject_contracts (test_finger_angle_score.FourMarkerTests.test_reject_contracts) (alter=<function FourMarkerTests.test_reject_contracts.<locals>.<lambda> at 0x000001CCD3AC5C60>)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.finger_verification_tmp\\tmpavda67lx\\non2run\\tests\\test_finger_angle_score.py\", line 76, in test_reject_contracts\n    with self.subTest(alter=alter), self.assertRaises(ValueError):\n                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: ValueError not raised\n\n----------------------------------------------------------------------\nRan 13 tests in 1.226s\n\nFAILED (failures=2)\n",
+          "exit_code": 1,
+          "new_assertions": [
+            "test_finger_angle_score.FourMarkerTests.test_reject_contracts (alter=<function FourMarkerTests.test_reject_contracts.<locals>.<lambda> at 0x000001CCD3AC5C60>)",
+            "test_finger_angle_score.FourMarkerTests.test_reject_contracts (alter=<function FourMarkerTests.test_reject_contracts.<locals>.<lambda> at 0x000001CCD3AC65C0>)"
+          ],
+          "new_errors": []
+        },
+        "checks": {
+          "run": 7,
+          "assertions": [
+            "test_finger_angle_score.FourMarkerTests.test_reject_contracts (alter=<function FourMarkerTests.test_reject_contracts.<locals>.<lambda> at 0x000001D398CA1EE0>)",
+            "test_finger_angle_score.FourMarkerTests.test_reject_contracts (alter=<function FourMarkerTests.test_reject_contracts.<locals>.<lambda> at 0x000001D398CA2200>)"
+          ],
+          "errors": [],
+          "skipped": [],
+          "log": "...FF..PASS cosine-distance oracle; max absolute degrees error = 2.842170943040401e-14\n.\n======================================================================\nFAIL: test_reject_contracts (test_finger_angle_score.FourMarkerTests.test_reject_contracts) (alter=<function FourMarkerTests.test_reject_contracts.<locals>.<lambda> at 0x000001D398CA1EE0>)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.finger_verification_tmp\\tmpavda67lx\\non2run\\tests\\test_finger_angle_score.py\", line 76, in test_reject_contracts\n    with self.subTest(alter=alter), self.assertRaises(ValueError):\n                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: ValueError not raised\n\n======================================================================\nFAIL: test_reject_contracts (test_finger_angle_score.FourMarkerTests.test_reject_contracts) (alter=<function FourMarkerTests.test_reject_contracts.<locals>.<lambda> at 0x000001D398CA2200>)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.finger_verification_tmp\\tmpavda67lx\\non2run\\tests\\test_finger_angle_score.py\", line 76, in test_reject_contracts\n    with self.subTest(alter=alter), self.assertRaises(ValueError):\n                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: ValueError not raised\n\n----------------------------------------------------------------------\nRan 7 tests in 0.069s\n\nFAILED (failures=2)\n",
+          "exit_code": 1,
+          "new_assertions": [
+            "test_finger_angle_score.FourMarkerTests.test_reject_contracts (alter=<function FourMarkerTests.test_reject_contracts.<locals>.<lambda> at 0x000001D398CA1EE0>)",
+            "test_finger_angle_score.FourMarkerTests.test_reject_contracts (alter=<function FourMarkerTests.test_reject_contracts.<locals>.<lambda> at 0x000001D398CA2200>)"
+          ],
+          "new_errors": []
+        },
+        "assertion_discriminated": true
+      },
+      {
+        "name": "pair_by_position",
+        "repo": {
+          "run": 13,
+          "assertions": [
+            "test_finger_angle_score.FourMarkerTests.test_pairing_not_position"
+          ],
+          "errors": [],
+          "skipped": [],
+          "log": "...F.........\n======================================================================\nFAIL: test_pairing_not_position (test_finger_angle_score.FourMarkerTests.test_pairing_not_position)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.finger_verification_tmp\\tmpavda67lx\\non2run\\tests\\test_finger_angle_score.py\", line 92, in test_pairing_not_position\n    pairs = pair_records(scores, motions)\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.finger_verification_tmp\\tmpavda67lx\\non2run\\tools\\finger_angle_score.py\", line 96, in pair_records\n    raise ReproductionError('CAPTURE_STAGING_TRIAL_CONFLICT')\nreproduction_io.ReproductionError: CAPTURE_STAGING_TRIAL_CONFLICT\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.finger_verification_tmp\\tmpavda67lx\\non2run\\tests\\test_finger_angle_score.py\", line 95, in test_pairing_not_position\n    self.fail('A valid unique-key join must succeed independently of row order.')\nAssertionError: A valid unique-key join must succeed independently of row order.\n\n----------------------------------------------------------------------\nRan 13 tests in 1.207s\n\nFAILED (failures=1)\n",
+          "exit_code": 1,
+          "new_assertions": [
+            "test_finger_angle_score.FourMarkerTests.test_pairing_not_position"
+          ],
+          "new_errors": []
+        },
+        "checks": {
+          "run": 7,
+          "assertions": [
+            "test_finger_angle_score.FourMarkerTests.test_pairing_not_position"
+          ],
+          "errors": [],
+          "skipped": [],
+          "log": "..F...PASS cosine-distance oracle; max absolute degrees error = 2.842170943040401e-14\n.\n======================================================================\nFAIL: test_pairing_not_position (test_finger_angle_score.FourMarkerTests.test_pairing_not_position)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.finger_verification_tmp\\tmpavda67lx\\non2run\\tests\\test_finger_angle_score.py\", line 92, in test_pairing_not_position\n    pairs = pair_records(scores, motions)\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.finger_verification_tmp\\tmpavda67lx\\non2run\\tools\\finger_angle_score.py\", line 96, in pair_records\n    raise ReproductionError('CAPTURE_STAGING_TRIAL_CONFLICT')\nreproduction_io.ReproductionError: CAPTURE_STAGING_TRIAL_CONFLICT\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.finger_verification_tmp\\tmpavda67lx\\non2run\\tests\\test_finger_angle_score.py\", line 95, in test_pairing_not_position\n    self.fail('A valid unique-key join must succeed independently of row order.')\nAssertionError: A valid unique-key join must succeed independently of row order.\n\n----------------------------------------------------------------------\nRan 7 tests in 0.102s\n\nFAILED (failures=1)\n",
+          "exit_code": 1,
+          "new_assertions": [
+            "test_finger_angle_score.FourMarkerTests.test_pairing_not_position"
+          ],
+          "new_errors": []
+        },
+        "assertion_discriminated": true
+      },
+      {
+        "name": "ignore_instrument",
+        "repo": {
+          "run": 13,
+          "assertions": [
+            "test_finger_angle_score.FourMarkerTests.test_pairing_not_position"
+          ],
+          "errors": [],
+          "skipped": [],
+          "log": "...F.........\n======================================================================\nFAIL: test_pairing_not_position (test_finger_angle_score.FourMarkerTests.test_pairing_not_position)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.finger_verification_tmp\\tmpavda67lx\\non2run\\tests\\test_finger_angle_score.py\", line 103, in test_pairing_not_position\n    with self.assertRaises(ValueError):\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: ValueError not raised\n\n----------------------------------------------------------------------\nRan 13 tests in 1.238s\n\nFAILED (failures=1)\n",
+          "exit_code": 1,
+          "new_assertions": [
+            "test_finger_angle_score.FourMarkerTests.test_pairing_not_position"
+          ],
+          "new_errors": []
+        },
+        "checks": {
+          "run": 7,
+          "assertions": [
+            "test_finger_angle_score.FourMarkerTests.test_pairing_not_position"
+          ],
+          "errors": [],
+          "skipped": [],
+          "log": "..F...PASS cosine-distance oracle; max absolute degrees error = 2.842170943040401e-14\n.\n======================================================================\nFAIL: test_pairing_not_position (test_finger_angle_score.FourMarkerTests.test_pairing_not_position)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.finger_verification_tmp\\tmpavda67lx\\non2run\\tests\\test_finger_angle_score.py\", line 103, in test_pairing_not_position\n    with self.assertRaises(ValueError):\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: ValueError not raised\n\n----------------------------------------------------------------------\nRan 7 tests in 0.061s\n\nFAILED (failures=1)\n",
+          "exit_code": 1,
+          "new_assertions": [
+            "test_finger_angle_score.FourMarkerTests.test_pairing_not_position"
+          ],
+          "new_errors": []
+        },
+        "assertion_discriminated": true
+      },
+      {
+        "name": "ignore_stage_conflict",
+        "repo": {
+          "run": 13,
+          "assertions": [
+            "test_finger_angle_score.FourMarkerTests.test_pairing_not_position"
+          ],
+          "errors": [],
+          "skipped": [],
+          "log": "...F.........\n======================================================================\nFAIL: test_pairing_not_position (test_finger_angle_score.FourMarkerTests.test_pairing_not_position)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.finger_verification_tmp\\tmpavda67lx\\non2run\\tests\\test_finger_angle_score.py\", line 107, in test_pairing_not_position\n    with self.assertRaises(ValueError):\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: ValueError not raised\n\n----------------------------------------------------------------------\nRan 13 tests in 1.248s\n\nFAILED (failures=1)\n",
+          "exit_code": 1,
+          "new_assertions": [
+            "test_finger_angle_score.FourMarkerTests.test_pairing_not_position"
+          ],
+          "new_errors": []
+        },
+        "checks": {
+          "run": 7,
+          "assertions": [
+            "test_finger_angle_score.FourMarkerTests.test_pairing_not_position"
+          ],
+          "errors": [],
+          "skipped": [],
+          "log": "..F...PASS cosine-distance oracle; max absolute degrees error = 2.842170943040401e-14\n.\n======================================================================\nFAIL: test_pairing_not_position (test_finger_angle_score.FourMarkerTests.test_pairing_not_position)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.finger_verification_tmp\\tmpavda67lx\\non2run\\tests\\test_finger_angle_score.py\", line 107, in test_pairing_not_position\n    with self.assertRaises(ValueError):\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: ValueError not raised\n\n----------------------------------------------------------------------\nRan 7 tests in 0.065s\n\nFAILED (failures=1)\n",
+          "exit_code": 1,
+          "new_assertions": [
+            "test_finger_angle_score.FourMarkerTests.test_pairing_not_position"
+          ],
+          "new_errors": []
+        },
+        "assertion_discriminated": true
+      }
+    ],
+    "all_discriminated": true,
+    "crash_is_kill": false,
+    "M0_reds_subtracted": true
+  },
+  "finger_angle_statistics": {
+    "M0": {
+      "repo": {
+        "run": 13,
+        "assertions": [],
+        "errors": [],
+        "skipped": [],
+        "log": ".............\n----------------------------------------------------------------------\nRan 13 tests in 0.340s\n\nOK\n",
+        "exit_code": 0
+      },
+      "checks": {
+        "run": 7,
+        "assertions": [],
+        "errors": [],
+        "skipped": [],
+        "log": "......PASS scalar-profile REML / block GLS adjusted = False max beta error = 1.1102230246251565e-15\nPASS scalar-profile REML / block GLS adjusted = True max beta error = 4.1033842990145786e-13\n.\n----------------------------------------------------------------------\nRan 7 tests in 0.516s\n\nOK\n",
+        "exit_code": 0
+      }
+    },
+    "mutants": [
+      {
+        "name": "pooled_instead_within",
+        "repo": {
+          "run": 13,
+          "assertions": [
+            "test_finger_angle_statistics.StatisticsTests.test_between_only_has_zero_within",
+            "test_finger_angle_statistics.StatisticsTests.test_decomposition",
+            "test_finger_angle_statistics.StatisticsTests.test_known_within_and_wald"
+          ],
+          "errors": [],
+          "skipped": [],
+          "log": "........F.F.F\n======================================================================\nFAIL: test_between_only_has_zero_within (test_finger_angle_statistics.StatisticsTests.test_between_only_has_zero_within)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.finger_verification_tmp\\tmpg_l280kj\\non2run\\tests\\test_finger_angle_statistics.py\", line 81, in test_between_only_has_zero_within\n    self.assertAlmostEqual(r['coefficients']['theta_W']['estimate'], 0, places=8)\nAssertionError: -0.26403198622907864 != 0 within 8 places (0.26403198622907864 difference)\n\n======================================================================\nFAIL: test_decomposition (test_finger_angle_statistics.StatisticsTests.test_decomposition)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.finger_verification_tmp\\tmpg_l280kj\\non2run\\tests\\test_finger_angle_statistics.py\", line 49, in test_decomposition\n    self.assertAlmostEqual(group['theta_W'].sum(), 0, places=10)\nAssertionError: -33.0 != 0 within 10 places (33.0 difference)\n\n======================================================================\nFAIL: test_known_within_and_wald (test_finger_angle_statistics.StatisticsTests.test_known_within_and_wald)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.finger_verification_tmp\\tmpg_l280kj\\non2run\\tests\\test_finger_angle_statistics.py\", line 60, in test_known_within_and_wald\n    self.assertAlmostEqual(r['coefficients']['theta_W']['estimate'], expected, places=7)\nAssertionError: 2.473828471140432 != 0.3737345404884934 within 7 places (2.100093930651939 difference)\n\n----------------------------------------------------------------------\nRan 13 tests in 0.455s\n\nFAILED (failures=3)\n",
+          "exit_code": 1,
+          "new_assertions": [
+            "test_finger_angle_statistics.StatisticsTests.test_between_only_has_zero_within",
+            "test_finger_angle_statistics.StatisticsTests.test_decomposition",
+            "test_finger_angle_statistics.StatisticsTests.test_known_within_and_wald"
+          ],
+          "new_errors": []
+        },
+        "checks": {
+          "run": 7,
+          "assertions": [
+            "test_finger_angle_statistics.StatisticsTests.test_between_only_has_zero_within",
+            "test_finger_angle_statistics.StatisticsTests.test_decomposition",
+            "test_finger_angle_statistics.StatisticsTests.test_known_within_and_wald"
+          ],
+          "errors": [],
+          "skipped": [],
+          "log": ".F.F.FPASS scalar-profile REML / block GLS adjusted = False max beta error = 1.4210854715202004e-14\nPASS scalar-profile REML / block GLS adjusted = True max beta error = 1.2789769243681803e-13\n.\n======================================================================\nFAIL: test_between_only_has_zero_within (test_finger_angle_statistics.StatisticsTests.test_between_only_has_zero_within)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.finger_verification_tmp\\tmpg_l280kj\\non2run\\tests\\test_finger_angle_statistics.py\", line 81, in test_between_only_has_zero_within\n    self.assertAlmostEqual(r['coefficients']['theta_W']['estimate'], 0, places=8)\nAssertionError: -0.26403198622907864 != 0 within 8 places (0.26403198622907864 difference)\n\n======================================================================\nFAIL: test_decomposition (test_finger_angle_statistics.StatisticsTests.test_decomposition)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.finger_verification_tmp\\tmpg_l280kj\\non2run\\tests\\test_finger_angle_statistics.py\", line 49, in test_decomposition\n    self.assertAlmostEqual(group['theta_W'].sum(), 0, places=10)\nAssertionError: -33.0 != 0 within 10 places (33.0 difference)\n\n======================================================================\nFAIL: test_known_within_and_wald (test_finger_angle_statistics.StatisticsTests.test_known_within_and_wald)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.finger_verification_tmp\\tmpg_l280kj\\non2run\\tests\\test_finger_angle_statistics.py\", line 60, in test_known_within_and_wald\n    self.assertAlmostEqual(r['coefficients']['theta_W']['estimate'], expected, places=7)\nAssertionError: 2.473828471140432 != 0.3737345404884934 within 7 places (2.100093930651939 difference)\n\n----------------------------------------------------------------------\nRan 7 tests in 0.687s\n\nFAILED (failures=3)\n",
+          "exit_code": 1,
+          "new_assertions": [
+            "test_finger_angle_statistics.StatisticsTests.test_between_only_has_zero_within",
+            "test_finger_angle_statistics.StatisticsTests.test_decomposition",
+            "test_finger_angle_statistics.StatisticsTests.test_known_within_and_wald"
+          ],
+          "new_errors": []
+        },
+        "assertion_discriminated": true
+      },
+      {
+        "name": "wrong_trial_mean",
+        "repo": {
+          "run": 13,
+          "assertions": [
+            "test_finger_angle_statistics.StatisticsTests.test_equal_trial_aggregation_and_shuffle"
+          ],
+          "errors": [],
+          "skipped": [],
+          "log": "...........F.\n======================================================================\nFAIL: test_equal_trial_aggregation_and_shuffle (test_finger_angle_statistics.StatisticsTests.test_equal_trial_aggregation_and_shuffle)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.finger_verification_tmp\\tmpg_l280kj\\non2run\\tests\\test_finger_angle_statistics.py\", line 36, in test_equal_trial_aggregation_and_shuffle\n    self.assertEqual(result[0]['mean_angle'], 20)\nAssertionError: 40.0 != 20\n\n----------------------------------------------------------------------\nRan 13 tests in 0.432s\n\nFAILED (failures=1)\n",
+          "exit_code": 1,
+          "new_assertions": [
+            "test_finger_angle_statistics.StatisticsTests.test_equal_trial_aggregation_and_shuffle"
+          ],
+          "new_errors": []
+        },
+        "checks": {
+          "run": 7,
+          "assertions": [
+            "test_finger_angle_statistics.StatisticsTests.test_equal_trial_aggregation_and_shuffle"
+          ],
+          "errors": [],
+          "skipped": [],
+          "log": "....F.PASS scalar-profile REML / block GLS adjusted = False max beta error = 1.1102230246251565e-15\nPASS scalar-profile REML / block GLS adjusted = True max beta error = 4.1033842990145786e-13\n.\n======================================================================\nFAIL: test_equal_trial_aggregation_and_shuffle (test_finger_angle_statistics.StatisticsTests.test_equal_trial_aggregation_and_shuffle)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.finger_verification_tmp\\tmpg_l280kj\\non2run\\tests\\test_finger_angle_statistics.py\", line 36, in test_equal_trial_aggregation_and_shuffle\n    self.assertEqual(result[0]['mean_angle'], 20)\nAssertionError: 40.0 != 20\n\n----------------------------------------------------------------------\nRan 7 tests in 0.484s\n\nFAILED (failures=1)\n",
+          "exit_code": 1,
+          "new_assertions": [
+            "test_finger_angle_statistics.StatisticsTests.test_equal_trial_aggregation_and_shuffle"
+          ],
+          "new_errors": []
+        },
+        "assertion_discriminated": true
+      },
+      {
+        "name": "narrow_ci",
+        "repo": {
+          "run": 13,
+          "assertions": [
+            "test_finger_angle_statistics.StatisticsTests.test_known_within_and_wald"
+          ],
+          "errors": [],
+          "skipped": [],
+          "log": "............F\n======================================================================\nFAIL: test_known_within_and_wald (test_finger_angle_statistics.StatisticsTests.test_known_within_and_wald)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.finger_verification_tmp\\tmpg_l280kj\\non2run\\tests\\test_finger_angle_statistics.py\", line 62, in test_known_within_and_wald\n    np.testing.assert_allclose(c['ci95'], np.array([c['estimate']]*2) + stats.norm.ppf(.975)*c['se']*np.array([-1,1]), atol=1e-10)\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.venv-analysis\\Lib\\site-packages\\numpy\\testing\\_private\\utils.py\", line 1504, in assert_allclose\n    assert_array_compare(compare, actual, desired, err_msg=str(err_msg),\n  File \"C:\\Users\\Hsin.YH.Yang\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\contextlib.py\", line 81, in inner\n    return func(*args, **kwds)\n           ^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.venv-analysis\\Lib\\site-packages\\numpy\\testing\\_private\\utils.py\", line 797, in assert_array_compare\n    raise AssertionError(msg)\nAssertionError: \nNot equal to tolerance rtol=1e-07, atol=1e-10\n\nMismatched elements: 2 / 2 (100%)\nMax absolute difference: 0.04124179\nMax relative difference: 0.01859994\n x: array([2.258549, 2.689108])\n y: array([2.217307, 2.730349])\n\n----------------------------------------------------------------------\nRan 13 tests in 0.474s\n\nFAILED (failures=1)\n",
+          "exit_code": 1,
+          "new_assertions": [
+            "test_finger_angle_statistics.StatisticsTests.test_known_within_and_wald"
+          ],
+          "new_errors": []
+        },
+        "checks": {
+          "run": 7,
+          "assertions": [
+            "test_finger_angle_statistics.StatisticsTests.test_known_within_and_wald",
+            "new_checks.IndependentStatistics.test_profile_reml_and_ci"
+          ],
+          "errors": [],
+          "skipped": [],
+          "log": ".....FF\n======================================================================\nFAIL: test_known_within_and_wald (test_finger_angle_statistics.StatisticsTests.test_known_within_and_wald)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.finger_verification_tmp\\tmpg_l280kj\\non2run\\tests\\test_finger_angle_statistics.py\", line 62, in test_known_within_and_wald\n    np.testing.assert_allclose(c['ci95'], np.array([c['estimate']]*2) + stats.norm.ppf(.975)*c['se']*np.array([-1,1]), atol=1e-10)\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.venv-analysis\\Lib\\site-packages\\numpy\\testing\\_private\\utils.py\", line 1504, in assert_allclose\n    assert_array_compare(compare, actual, desired, err_msg=str(err_msg),\n  File \"C:\\Users\\Hsin.YH.Yang\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\contextlib.py\", line 81, in inner\n    return func(*args, **kwds)\n           ^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.venv-analysis\\Lib\\site-packages\\numpy\\testing\\_private\\utils.py\", line 797, in assert_array_compare\n    raise AssertionError(msg)\nAssertionError: \nNot equal to tolerance rtol=1e-07, atol=1e-10\n\nMismatched elements: 2 / 2 (100%)\nMax absolute difference: 0.04124179\nMax relative difference: 0.01859994\n x: array([2.258549, 2.689108])\n y: array([2.217307, 2.730349])\n\n======================================================================\nFAIL: test_profile_reml_and_ci (new_checks.IndependentStatistics.test_profile_reml_and_ci)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.finger_verification_tmp\\tmpg_l280kj\\non2run\\verification\\finger_angle_statistics\\checks.py\", line 25, in test_profile_reml_and_ci\n    np.testing.assert_allclose(ci,o['ci'],atol=2e-5,rtol=2e-5)\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.venv-analysis\\Lib\\site-packages\\numpy\\testing\\_private\\utils.py\", line 1504, in assert_allclose\n    assert_array_compare(compare, actual, desired, err_msg=str(err_msg),\n  File \"C:\\Users\\Hsin.YH.Yang\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\contextlib.py\", line 81, in inner\n    return func(*args, **kwds)\n           ^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.venv-analysis\\Lib\\site-packages\\numpy\\testing\\_private\\utils.py\", line 797, in assert_array_compare\n    raise AssertionError(msg)\nAssertionError: \nNot equal to tolerance rtol=2e-05, atol=2e-05\n\nMismatched elements: 6 / 6 (100%)\nMax absolute difference: 0.73558881\nMax relative difference: 1.58025453\n x: array([[61.60496 , 69.284403],\n       [ 2.258549,  2.689108],\n       [-1.751323, -0.236864]])\n y: array([[60.869372, 70.019992],\n       [ 2.217307,  2.730349],\n       [-1.896388, -0.091799]])\n\n----------------------------------------------------------------------\nRan 7 tests in 0.618s\n\nFAILED (failures=2)\n",
+          "exit_code": 1,
+          "new_assertions": [
+            "new_checks.IndependentStatistics.test_profile_reml_and_ci",
+            "test_finger_angle_statistics.StatisticsTests.test_known_within_and_wald"
+          ],
+          "new_errors": []
+        },
+        "assertion_discriminated": true
+      },
+      {
+        "name": "omit_between",
+        "repo": {
+          "run": 13,
+          "assertions": [
+            "test_finger_angle_statistics.StatisticsTests.test_adjusted_and_rank_rejection",
+            "test_finger_angle_statistics.StatisticsTests.test_between_only_has_zero_within",
+            "test_finger_angle_statistics.StatisticsTests.test_known_within_and_wald"
+          ],
+          "errors": [],
+          "skipped": [],
+          "log": ".......FF...F\n======================================================================\nFAIL: test_adjusted_and_rank_rejection (test_finger_angle_statistics.StatisticsTests.test_adjusted_and_rank_rejection)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.finger_verification_tmp\\tmpg_l280kj\\non2run\\tests\\test_finger_angle_statistics.py\", line 86, in test_adjusted_and_rank_rejection\n    self.assertEqual(r['status'], 'SUCCESS')\nAssertionError: 'FAILED' != 'SUCCESS'\n- FAILED\n+ SUCCESS\n\n\n======================================================================\nFAIL: test_between_only_has_zero_within (test_finger_angle_statistics.StatisticsTests.test_between_only_has_zero_within)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.finger_verification_tmp\\tmpg_l280kj\\non2run\\tests\\test_finger_angle_statistics.py\", line 80, in test_between_only_has_zero_within\n    self.assertEqual(r['status'], 'SUCCESS')\nAssertionError: 'FAILED' != 'SUCCESS'\n- FAILED\n+ SUCCESS\n\n\n======================================================================\nFAIL: test_known_within_and_wald (test_finger_angle_statistics.StatisticsTests.test_known_within_and_wald)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.finger_verification_tmp\\tmpg_l280kj\\non2run\\tests\\test_finger_angle_statistics.py\", line 59, in test_known_within_and_wald\n    self.assertEqual(r['status'], 'SUCCESS')\nAssertionError: 'FAILED' != 'SUCCESS'\n- FAILED\n+ SUCCESS\n\n\n----------------------------------------------------------------------\nRan 13 tests in 0.121s\n\nFAILED (failures=3)\n",
+          "exit_code": 1,
+          "new_assertions": [
+            "test_finger_angle_statistics.StatisticsTests.test_adjusted_and_rank_rejection",
+            "test_finger_angle_statistics.StatisticsTests.test_between_only_has_zero_within",
+            "test_finger_angle_statistics.StatisticsTests.test_known_within_and_wald"
+          ],
+          "new_errors": []
+        },
+        "checks": {
+          "run": 7,
+          "assertions": [
+            "test_finger_angle_statistics.StatisticsTests.test_adjusted_and_rank_rejection",
+            "test_finger_angle_statistics.StatisticsTests.test_between_only_has_zero_within",
+            "test_finger_angle_statistics.StatisticsTests.test_known_within_and_wald",
+            "new_checks.IndependentStatistics.test_profile_reml_and_ci"
+          ],
+          "errors": [],
+          "skipped": [],
+          "log": "FF...FF\n======================================================================\nFAIL: test_adjusted_and_rank_rejection (test_finger_angle_statistics.StatisticsTests.test_adjusted_and_rank_rejection)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.finger_verification_tmp\\tmpg_l280kj\\non2run\\tests\\test_finger_angle_statistics.py\", line 86, in test_adjusted_and_rank_rejection\n    self.assertEqual(r['status'], 'SUCCESS')\nAssertionError: 'FAILED' != 'SUCCESS'\n- FAILED\n+ SUCCESS\n\n\n======================================================================\nFAIL: test_between_only_has_zero_within (test_finger_angle_statistics.StatisticsTests.test_between_only_has_zero_within)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.finger_verification_tmp\\tmpg_l280kj\\non2run\\tests\\test_finger_angle_statistics.py\", line 80, in test_between_only_has_zero_within\n    self.assertEqual(r['status'], 'SUCCESS')\nAssertionError: 'FAILED' != 'SUCCESS'\n- FAILED\n+ SUCCESS\n\n\n======================================================================\nFAIL: test_known_within_and_wald (test_finger_angle_statistics.StatisticsTests.test_known_within_and_wald)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.finger_verification_tmp\\tmpg_l280kj\\non2run\\tests\\test_finger_angle_statistics.py\", line 59, in test_known_within_and_wald\n    self.assertEqual(r['status'], 'SUCCESS')\nAssertionError: 'FAILED' != 'SUCCESS'\n- FAILED\n+ SUCCESS\n\n\n======================================================================\nFAIL: test_profile_reml_and_ci (new_checks.IndependentStatistics.test_profile_reml_and_ci)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.finger_verification_tmp\\tmpg_l280kj\\non2run\\verification\\finger_angle_statistics\\checks.py\", line 20, in test_profile_reml_and_ci\n    self.assertEqual(r['status'],'SUCCESS')\nAssertionError: 'FAILED' != 'SUCCESS'\n- FAILED\n+ SUCCESS\n\n\n----------------------------------------------------------------------\nRan 7 tests in 0.105s\n\nFAILED (failures=4)\n",
+          "exit_code": 1,
+          "new_assertions": [
+            "new_checks.IndependentStatistics.test_profile_reml_and_ci",
+            "test_finger_angle_statistics.StatisticsTests.test_adjusted_and_rank_rejection",
+            "test_finger_angle_statistics.StatisticsTests.test_between_only_has_zero_within",
+            "test_finger_angle_statistics.StatisticsTests.test_known_within_and_wald"
+          ],
+          "new_errors": []
+        },
+        "assertion_discriminated": true
+      },
+      {
+        "name": "ignore_nonconvergence",
+        "repo": {
+          "run": 13,
+          "assertions": [
+            "test_finger_angle_statistics.StatisticsTests.test_adjusted_and_rank_rejection"
+          ],
+          "errors": [],
+          "skipped": [],
+          "log": ".......F.....\n======================================================================\nFAIL: test_adjusted_and_rank_rejection (test_finger_angle_statistics.StatisticsTests.test_adjusted_and_rank_rejection)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.finger_verification_tmp\\tmpg_l280kj\\non2run\\tests\\test_finger_angle_statistics.py\", line 92, in test_adjusted_and_rank_rejection\n    self.assertEqual(fit_association(rows, 'Score', maxiter=0)['status'], 'FAILED')\nAssertionError: 'SUCCESS' != 'FAILED'\n- SUCCESS\n+ FAILED\n\n\n----------------------------------------------------------------------\nRan 13 tests in 0.446s\n\nFAILED (failures=1)\n",
+          "exit_code": 1,
+          "new_assertions": [
+            "test_finger_angle_statistics.StatisticsTests.test_adjusted_and_rank_rejection"
+          ],
+          "new_errors": []
+        },
+        "checks": {
+          "run": 7,
+          "assertions": [
+            "test_finger_angle_statistics.StatisticsTests.test_adjusted_and_rank_rejection"
+          ],
+          "errors": [],
+          "skipped": [],
+          "log": "F.....PASS scalar-profile REML / block GLS adjusted = False max beta error = 1.1102230246251565e-15\nPASS scalar-profile REML / block GLS adjusted = True max beta error = 4.1033842990145786e-13\n.\n======================================================================\nFAIL: test_adjusted_and_rank_rejection (test_finger_angle_statistics.StatisticsTests.test_adjusted_and_rank_rejection)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.finger_verification_tmp\\tmpg_l280kj\\non2run\\tests\\test_finger_angle_statistics.py\", line 92, in test_adjusted_and_rank_rejection\n    self.assertEqual(fit_association(rows, 'Score', maxiter=0)['status'], 'FAILED')\nAssertionError: 'SUCCESS' != 'FAILED'\n- SUCCESS\n+ FAILED\n\n\n----------------------------------------------------------------------\nRan 7 tests in 0.556s\n\nFAILED (failures=1)\n",
+          "exit_code": 1,
+          "new_assertions": [
+            "test_finger_angle_statistics.StatisticsTests.test_adjusted_and_rank_rejection"
+          ],
+          "new_errors": []
+        },
+        "assertion_discriminated": true
+      },
+      {
+        "name": "wrong_contrast_adjustment",
+        "repo": {
+          "run": 13,
+          "assertions": [
+            "test_finger_angle_statistics.StatisticsTests.test_condition_comparison"
+          ],
+          "errors": [],
+          "skipped": [],
+          "log": ".........F...\n======================================================================\nFAIL: test_condition_comparison (test_finger_angle_statistics.StatisticsTests.test_condition_comparison)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.finger_verification_tmp\\tmpg_l280kj\\non2run\\tests\\test_finger_angle_statistics.py\", line 103, in test_condition_comparison\n    self.assertAlmostEqual(result['p_bonf'], min(1,6*stats.ttest_rel(frame[a],frame[b]).pvalue), places=10)\nAssertionError: 2.3466050323171236e-07 != 1.4079630193902741e-06 within 10 places (1.1733025161585617e-06 difference)\n\n----------------------------------------------------------------------\nRan 13 tests in 0.383s\n\nFAILED (failures=1)\n",
+          "exit_code": 1,
+          "new_assertions": [
+            "test_finger_angle_statistics.StatisticsTests.test_condition_comparison"
+          ],
+          "new_errors": []
+        },
+        "checks": {
+          "run": 7,
+          "assertions": [
+            "test_finger_angle_statistics.StatisticsTests.test_condition_comparison"
+          ],
+          "errors": [],
+          "skipped": [],
+          "log": "..F...PASS scalar-profile REML / block GLS adjusted = False max beta error = 1.1102230246251565e-15\nPASS scalar-profile REML / block GLS adjusted = True max beta error = 4.1033842990145786e-13\n.\n======================================================================\nFAIL: test_condition_comparison (test_finger_angle_statistics.StatisticsTests.test_condition_comparison)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.finger_verification_tmp\\tmpg_l280kj\\non2run\\tests\\test_finger_angle_statistics.py\", line 103, in test_condition_comparison\n    self.assertAlmostEqual(result['p_bonf'], min(1,6*stats.ttest_rel(frame[a],frame[b]).pvalue), places=10)\nAssertionError: 2.3466050323171236e-07 != 1.4079630193902741e-06 within 10 places (1.1733025161585617e-06 difference)\n\n----------------------------------------------------------------------\nRan 7 tests in 0.603s\n\nFAILED (failures=1)\n",
+          "exit_code": 1,
+          "new_assertions": [
+            "test_finger_angle_statistics.StatisticsTests.test_condition_comparison"
+          ],
+          "new_errors": []
+        },
+        "assertion_discriminated": true
+      }
+    ],
+    "all_discriminated": true,
+    "crash_is_kill": false,
+    "M0_reds_subtracted": true
+  },
+  "sources": {
+    "tools/finger_angle_score.py": "6d66b2dc5b0c68d1f83d1ed4edaffffb09f52e100363ad7ef0df7597dc87060c",
+    "tools/finger_angle_score_run.py": "35cef327b05d76044bff9b4f74a9e487b3945cf098842bb8de721ce18d77eb95",
+    "tools/finger_angle_statistics.py": "481479719a7167f4cac24be318f1b855ae9e18d2dce32dc310fe666202b4aa3c",
+    "tests/test_finger_angle_io.py": "84ca91b526806111438a24fc0b0b231c7bdfde5d02fbfc3f7cb73bc327bab3db",
+    "tests/test_finger_angle_score.py": "f3cf4b1d3b683c1c7bfa96562edc9059aff1f050e650c299d42c04ab58fb35f0",
+    "tests/test_finger_angle_statistics.py": "db45a86a9ecc57f1d8c8ff0bb6b5809f9d0b3c61363ffd658a5310aa97e2bad2"
+  },
+  "all_discriminated": true,
+  "prior_acceptance_sha256": "c644cf2b196023e643b742d0e4be6c8cd71f6eac0972a5138a5824fb35a2c4c0",
+  "io_increment_sha256": "b273df1337dd90f16dd4fcb868c106c391d24991482b95b6fba35a287cf28eb8",
+  "parent_acceptance_sha256": "f0bd7c0e314d348f04a48da7f41c853d002c39eda26756ab377f345d1e660735"
+}

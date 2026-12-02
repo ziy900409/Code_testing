@@ -1,0 +1,13 @@
+{
+  "synthetic_harness_diagnosis": {
+    "symptom": "Between-only synthetic test returned nonzero within slope.",
+    "hypotheses": ["sorted frame assigned to unsorted fixture by row position", "centering error", "MixedLM estimator error"],
+    "instrumented_sorted_key_mismatch": true,
+    "instrumented_center_sum_max_abs": 3.552713678800501e-15,
+    "independent_within_OLS_check_passed": true,
+    "cause": "Test harness assigned scores by post-sort index to pre-sort fixture.",
+    "fix": "Use explicit synthetic subject/condition key in fixture assignment.",
+    "regression": "All twelve new repository tests pass; no scientific estimator was changed for this failure.",
+    "reference_order": "SPEC and executable repository checks were written before implementation. Independent check modules and analytic reference discrimination finalized after implementation and before real angles; same agent, not blind independent implementation."
+  }
+}

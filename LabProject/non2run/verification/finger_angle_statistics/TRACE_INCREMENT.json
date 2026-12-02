@@ -1,0 +1,6 @@
+{
+  "trace_diff_exit": 1,
+  "reason": "Before real angles, primary completeness gate was narrowed to angle/Score; missing accuracy/hitcount blocks its own endpoint only.",
+  "numeric_expected": "Synthetic aggregate means and membership unchanged.",
+  "scope": "Current unit increment only; old scientific evidence generators not rerun."
+}

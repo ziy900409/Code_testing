@@ -1,0 +1,14 @@
+{
+  "logical_cpu": 28,
+  "memory": {
+    "total": 34049155072,
+    "available": 5578715136
+  },
+  "disk": {
+    "total": 2027270696960,
+    "free": 671263834112
+  },
+  "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU, 8188 MiB",
+  "detector_fallback": "psutil absent; no dependency installed",
+  "strategy": "Sequential trial reads, release C3D and GC per trial; independent scalar checks per trial. No GPU or parallel full-signal retention."
+}

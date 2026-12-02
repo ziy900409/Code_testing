@@ -1,0 +1,23 @@
+{
+  "numeric_reference_passed": true,
+  "mutants": [
+    {
+      "name": "fourth_ignored",
+      "assertion_discriminated": true,
+      "errors": 0
+    },
+    {
+      "name": "reverse_segment",
+      "assertion_discriminated": true,
+      "errors": 0
+    },
+    {
+      "name": "radians",
+      "assertion_discriminated": true,
+      "errors": 0
+    }
+  ],
+  "all_discriminated": true,
+  "scope": "Numerical known-answer subset only; no contract/source/mixed-model claim",
+  "chronology": "SPEC and repo checks before implementation; temporary reference discrimination after implementation and before real angle results; same agent, no blind implementation."
+}

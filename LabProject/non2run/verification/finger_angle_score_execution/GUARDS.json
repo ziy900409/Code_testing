@@ -1,0 +1,34 @@
+{
+  "utf8": true,
+  "python_ast": true,
+  "synthetic_only_new_evidence": true,
+  "old_scientific_evidence_unchanged": true,
+  "preexisting_staged_and_unstaged_preserved": true,
+  "historical_candidate_hashes_verified": true,
+  "old_score_preflight_seals_verified": true,
+  "new_study_archives": [
+    {
+      "path": "6.Reproducibility/finger_angle_score_acceptance_20261202_01",
+      "seal_sha256": "6d012f380fb9c5efca29e9e2f8a1e569fbb092fc1a86d7ee34ca4828b80b9f93"
+    },
+    {
+      "path": "6.Reproducibility/finger_angle_score_acceptance_20261202_02",
+      "seal_sha256": "a57ef5036ee6ed34fe9e8c066d24b8965cd6834996a7d11263d66b08816a1590"
+    },
+    {
+      "path": "6.Reproducibility/finger_angle_score_analysis_20261202_02",
+      "seal_sha256": "6b4ef7ccf957875b71dd7687d942d38dc4e097209321820865b6d8ef0fd4ca7a"
+    },
+    {
+      "path": "6.Reproducibility/finger_angle_score_analysis_20261202_03",
+      "seal_sha256": "df4663f635758e8caeabf90f478f603d74a1e2b3942c1a7ff7daeaae2819ebe5"
+    },
+    {
+      "path": "6.Reproducibility/finger_angle_score_report_20261202_01",
+      "seal_sha256": "bd6bbde2ba55175665684937b8c25bf192514ecf525e7229499e72a852b74ca2"
+    }
+  ],
+  "acceptance_sha256": "b457f68ca447c243997ca219d6b8b3d9349f74287572e84b55ab01618f795e15",
+  "formal_EMG_percent_MVC": false,
+  "method_judge": "NOT_PROMOTED"
+}

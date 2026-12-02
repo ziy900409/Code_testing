@@ -1,0 +1,472 @@
+{
+ "targets": [
+  "finger_angle_statistics:aggregate_pairs"
+ ],
+ "inputs": "LabProject\\non2run\\verification\\finger_angle_statistics\\inputs.py",
+ "cases": [
+  {
+   "name": "invented_equal_trial_means",
+   "steps": [
+    {
+     "func": "aggregate_pairs",
+     "file": "../../tools/finger_angle_statistics.py",
+     "line": 18,
+     "source": "def aggregate_pairs(rows, expected):",
+     "changes": {
+      "rows": [
+       {
+        "subject": "invented",
+        "condition": "I",
+        "trial": "a",
+        "mean_angle": 10,
+        "sd_angle": 1,
+        "Score": 20,
+        "accuracy": 0.5,
+        "hitcount": 3
+       },
+       {
+        "subject": "invented",
+        "condition": "I",
+        "trial": "b",
+        "mean_angle": 30,
+        "sd_angle": 3,
+        "Score": 40,
+        "accuracy": 0.7,
+        "hitcount": 5
+       }
+      ],
+      "expected": [
+       "a",
+       "b"
+      ]
+     }
+    },
+    {
+     "func": "aggregate_pairs",
+     "file": "../../tools/finger_angle_statistics.py",
+     "line": 19,
+     "source": "ids = [r['trial'] for r in rows]",
+     "changes": {
+      "r": {
+       "subject": "invented",
+       "condition": "I",
+       "trial": "a",
+       "mean_angle": 10,
+       "sd_angle": 1,
+       "Score": 20,
+       "accuracy": 0.5,
+       "hitcount": 3
+      }
+     }
+    },
+    {
+     "func": "aggregate_pairs",
+     "file": "../../tools/finger_angle_statistics.py",
+     "line": 19,
+     "source": "ids = [r['trial'] for r in rows]",
+     "changes": {
+      "r": {
+       "subject": "invented",
+       "condition": "I",
+       "trial": "b",
+       "mean_angle": 30,
+       "sd_angle": 3,
+       "Score": 40,
+       "accuracy": 0.7,
+       "hitcount": 5
+      }
+     }
+    },
+    {
+     "func": "aggregate_pairs",
+     "file": "../../tools/finger_angle_statistics.py",
+     "line": 19,
+     "source": "ids = [r['trial'] for r in rows]",
+     "changes": {
+      "ids": [
+       "a",
+       "b"
+      ]
+     }
+    },
+    {
+     "func": "aggregate_pairs",
+     "file": "../../tools/finger_angle_statistics.py",
+     "line": 22,
+     "source": "frame = pd.DataFrame(rows)",
+     "changes": {
+      "frame": {
+       "type": "DataFrame",
+       "repr": "    subject condition trial  mean_angle  sd_angle  Score  accuracy  hitcount\n0  invented         I     a          10         1     20       0.5         3\n1  invented         I     b          30    ..."
+      }
+     }
+    },
+    {
+     "func": "aggregate_pairs",
+     "file": "../../tools/finger_angle_statistics.py",
+     "line": 23,
+     "source": "required = ['mean_angle','sd_angle','Score']",
+     "changes": {
+      "required": [
+       "mean_angle",
+       "sd_angle",
+       "Score"
+      ]
+     }
+    },
+    {
+     "func": "aggregate_pairs",
+     "file": "../../tools/finger_angle_statistics.py",
+     "line": 26,
+     "source": "result = []",
+     "changes": {
+      "result": []
+     }
+    },
+    {
+     "func": "aggregate_pairs",
+     "file": "../../tools/finger_angle_statistics.py",
+     "line": 27,
+     "source": "for (subject,condition), group in frame.groupby(['subject','condition'],sort=True):",
+     "changes": {
+      "subject": "invented",
+      "condition": "I",
+      "group": {
+       "type": "DataFrame",
+       "repr": "    subject condition trial  mean_angle  sd_angle  Score  accuracy  hitcount\n0  invented         I     a          10         1     20       0.5         3\n1  invented         I     b          30    ..."
+      }
+     }
+    },
+    {
+     "func": "aggregate_pairs",
+     "file": "../../tools/finger_angle_statistics.py",
+     "line": 28,
+     "source": "row = dict(subject=subject,condition=condition,n_trials=len(group),trials=sorted(group.trial.tolist()))",
+     "changes": {
+      "row": {
+       "subject": "invented",
+       "condition": "I",
+       "n_trials": 2,
+       "trials": [
+        "a",
+        "b"
+       ]
+      }
+     }
+    },
+    {
+     "func": "aggregate_pairs",
+     "file": "../../tools/finger_angle_statistics.py",
+     "line": 29,
+     "source": "for endpoint in ENDPOINTS:",
+     "changes": {
+      "endpoint": "mean_angle"
+     }
+    },
+    {
+     "func": "aggregate_pairs",
+     "file": "../../tools/finger_angle_statistics.py",
+     "line": 32,
+     "source": "vals = group[endpoint].to_numpy(dtype=float)",
+     "changes": {
+      "vals": {
+       "type": "ndarray",
+       "shape": [
+        2
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 10.0,
+       "max": 30.0,
+       "values": [
+        10.0,
+        30.0
+       ]
+      }
+     }
+    },
+    {
+     "func": "aggregate_pairs",
+     "file": "../../tools/finger_angle_statistics.py",
+     "line": 34,
+     "source": "row[endpoint] = float(np.mean(vals)) if np.isfinite(vals).all() else None",
+     "changes": {
+      "row": {
+       "subject": "invented",
+       "condition": "I",
+       "n_trials": 2,
+       "trials": [
+        "a",
+        "b"
+       ],
+       "mean_angle": 20.0
+      }
+     }
+    },
+    {
+     "func": "aggregate_pairs",
+     "file": "../../tools/finger_angle_statistics.py",
+     "line": 29,
+     "source": "for endpoint in ENDPOINTS:",
+     "changes": {
+      "endpoint": "sd_angle"
+     }
+    },
+    {
+     "func": "aggregate_pairs",
+     "file": "../../tools/finger_angle_statistics.py",
+     "line": 32,
+     "source": "vals = group[endpoint].to_numpy(dtype=float)",
+     "changes": {
+      "vals": {
+       "type": "ndarray",
+       "shape": [
+        2
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 1.0,
+       "max": 3.0,
+       "values": [
+        1.0,
+        3.0
+       ]
+      }
+     }
+    },
+    {
+     "func": "aggregate_pairs",
+     "file": "../../tools/finger_angle_statistics.py",
+     "line": 34,
+     "source": "row[endpoint] = float(np.mean(vals)) if np.isfinite(vals).all() else None",
+     "changes": {
+      "row": {
+       "subject": "invented",
+       "condition": "I",
+       "n_trials": 2,
+       "trials": [
+        "a",
+        "b"
+       ],
+       "mean_angle": 20.0,
+       "sd_angle": 2.0
+      }
+     }
+    },
+    {
+     "func": "aggregate_pairs",
+     "file": "../../tools/finger_angle_statistics.py",
+     "line": 29,
+     "source": "for endpoint in ENDPOINTS:",
+     "changes": {
+      "endpoint": "Score"
+     }
+    },
+    {
+     "func": "aggregate_pairs",
+     "file": "../../tools/finger_angle_statistics.py",
+     "line": 32,
+     "source": "vals = group[endpoint].to_numpy(dtype=float)",
+     "changes": {
+      "vals": {
+       "type": "ndarray",
+       "shape": [
+        2
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 20.0,
+       "max": 40.0,
+       "values": [
+        20.0,
+        40.0
+       ]
+      }
+     }
+    },
+    {
+     "func": "aggregate_pairs",
+     "file": "../../tools/finger_angle_statistics.py",
+     "line": 34,
+     "source": "row[endpoint] = float(np.mean(vals)) if np.isfinite(vals).all() else None",
+     "changes": {
+      "row": {
+       "subject": "invented",
+       "condition": "I",
+       "n_trials": 2,
+       "trials": [
+        "a",
+        "b"
+       ],
+       "mean_angle": 20.0,
+       "sd_angle": 2.0,
+       "Score": 30.0
+      }
+     }
+    },
+    {
+     "func": "aggregate_pairs",
+     "file": "../../tools/finger_angle_statistics.py",
+     "line": 29,
+     "source": "for endpoint in ENDPOINTS:",
+     "changes": {
+      "endpoint": "accuracy"
+     }
+    },
+    {
+     "func": "aggregate_pairs",
+     "file": "../../tools/finger_angle_statistics.py",
+     "line": 32,
+     "source": "vals = group[endpoint].to_numpy(dtype=float)",
+     "changes": {
+      "vals": {
+       "type": "ndarray",
+       "shape": [
+        2
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 0.5,
+       "max": 0.7,
+       "values": [
+        0.5,
+        0.7
+       ]
+      }
+     }
+    },
+    {
+     "func": "aggregate_pairs",
+     "file": "../../tools/finger_angle_statistics.py",
+     "line": 34,
+     "source": "row[endpoint] = float(np.mean(vals)) if np.isfinite(vals).all() else None",
+     "changes": {
+      "row": {
+       "subject": "invented",
+       "condition": "I",
+       "n_trials": 2,
+       "trials": [
+        "a",
+        "b"
+       ],
+       "mean_angle": 20.0,
+       "sd_angle": 2.0,
+       "Score": 30.0,
+       "accuracy": 0.6
+      }
+     }
+    },
+    {
+     "func": "aggregate_pairs",
+     "file": "../../tools/finger_angle_statistics.py",
+     "line": 29,
+     "source": "for endpoint in ENDPOINTS:",
+     "changes": {
+      "endpoint": "hitcount"
+     }
+    },
+    {
+     "func": "aggregate_pairs",
+     "file": "../../tools/finger_angle_statistics.py",
+     "line": 32,
+     "source": "vals = group[endpoint].to_numpy(dtype=float)",
+     "changes": {
+      "vals": {
+       "type": "ndarray",
+       "shape": [
+        2
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 3.0,
+       "max": 5.0,
+       "values": [
+        3.0,
+        5.0
+       ]
+      }
+     }
+    },
+    {
+     "func": "aggregate_pairs",
+     "file": "../../tools/finger_angle_statistics.py",
+     "line": 34,
+     "source": "row[endpoint] = float(np.mean(vals)) if np.isfinite(vals).all() else None",
+     "changes": {
+      "row": {
+       "subject": "invented",
+       "condition": "I",
+       "n_trials": 2,
+       "trials": [
+        "a",
+        "b"
+       ],
+       "mean_angle": 20.0,
+       "sd_angle": 2.0,
+       "Score": 30.0,
+       "accuracy": 0.6,
+       "hitcount": 4.0
+      }
+     }
+    },
+    {
+     "func": "aggregate_pairs",
+     "file": "../../tools/finger_angle_statistics.py",
+     "line": 29,
+     "source": "for endpoint in ENDPOINTS:",
+     "changes": {
+      "endpoint": "heading_area"
+     }
+    },
+    {
+     "func": "aggregate_pairs",
+     "file": "../../tools/finger_angle_statistics.py",
+     "line": 35,
+     "source": "result.append(row)",
+     "changes": {
+      "result": [
+       {
+        "subject": "invented",
+        "condition": "I",
+        "n_trials": 2,
+        "trials": [
+         "a",
+         "b"
+        ],
+        "mean_angle": 20.0,
+        "sd_angle": 2.0,
+        "Score": 30.0,
+        "accuracy": 0.6,
+        "hitcount": 4.0
+       }
+      ]
+     }
+    },
+    {
+     "func": "aggregate_pairs",
+     "file": "../../tools/finger_angle_statistics.py",
+     "line": 36,
+     "source": "return",
+     "changes": {
+      "<return>": [
+       {
+        "subject": "invented",
+        "condition": "I",
+        "n_trials": 2,
+        "trials": [
+         "a",
+         "b"
+        ],
+        "mean_angle": 20.0,
+        "sd_angle": 2.0,
+        "Score": 30.0,
+        "accuracy": 0.6,
+        "hitcount": 4.0
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

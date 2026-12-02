@@ -1,0 +1,10 @@
+{
+  "assumption": "Invented coordinates, sample rate, oscillation and outside-window discontinuity; not study magnitudes.",
+  "primary_mean": 29.86749032506402,
+  "primary_time_sd": 3.526538803808888,
+  "maximum": 34.803919647928,
+  "no_filter_mean": 29.030886357004988,
+  "filter_full_before_crop_mean": 29.88901720867588,
+  "fourth_ignored_mean": 57.688466762576134,
+  "fourth_ignored_mean_difference": 27.820976437512115
+}

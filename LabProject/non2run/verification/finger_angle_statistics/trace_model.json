@@ -1,0 +1,4878 @@
+{
+ "targets": [
+  "finger_angle_statistics:fit_association",
+  "finger_angle_statistics:decompose"
+ ],
+ "inputs": "LabProject/non2run/verification/finger_angle_statistics/inputs_model.py",
+ "cases": [
+  {
+   "name": "invented_within_between_REML",
+   "steps": [
+    {
+     "func": "fit_association",
+     "file": "../../tools/finger_angle_statistics.py",
+     "line": 53,
+     "source": "def fit_association(table, outcome, adjusted=False, maxiter=2000):",
+     "changes": {
+      "table": [
+       {
+        "subject": "invented_0",
+        "condition": "I",
+        "mean_angle": 17.20336183332838,
+        "Score": 60.23196521624156,
+        "accuracy": 0.5125430479832839,
+        "hitcount": 17.20336183332838,
+        "heading_area": 44.40672366665676,
+        "trial": "t0_0",
+        "sd_angle": 1.0
+       },
+       {
+        "subject": "invented_0",
+        "condition": "B",
+        "mean_angle": 18.787208376847886,
+        "Score": 62.039359432285686,
+        "accuracy": 0.5044196512695234,
+        "hitcount": 18.787208376847886,
+        "heading_area": 47.57441675369577,
+        "trial": "t0_1",
+        "sd_angle": 1.0
+       },
+       {
+        "subject": "invented_0",
+        "condition": "HS",
+        "mean_angle": 21.405732018157032,
+        "Score": 67.03406206004712,
+        "accuracy": 0.5087196192223238,
+        "hitcount": 21.405732018157032,
+        "heading_area": 52.811464036314064,
+        "trial": "t0_2",
+        "sd_angle": 1.0
+       },
+       {
+        "subject": "invented_0",
+        "condition": "DA",
+        "mean_angle": 22.603697771666702,
+        "Score": 71.87945049572387,
+        "accuracy": 0.49067776477802555,
+        "hitcount": 22.603697771666702,
+        "heading_area": 55.207395543333405,
+        "trial": "t0_3",
+        "sd_angle": 1.0
+       },
+       {
+        "subject": "invented_1",
+        "condition": "I",
+        "mean_angle": 18.205117992487573,
+        "Score": 64.1442966628125,
+        "accuracy": 0.5019811620110385,
+        "hitcount": 17.10511799248757,
+        "heading_area": 44.21023598497514,
+        "trial": "t1_0",
+        "sd_angle": 1.0
+       },
+       {
+        "subject": "invented_1",
+        "condition": "B",
+        "mean_angle": 19.739582728377837,
+        "Score": 67.97795511142152,
+        "accuracy": 0.4770000598446538,
+        "hitcount": 18.639582728377835,
+        "heading_area": 47.27916545675567,
+        "trial": "t1_1",
+        "sd_angle": 1.0
+       },
+       {
+        "subject": "invented_1",
+        "condition": "HS",
+        "mean_angle": 22.107453242864167,
+        "Score": 73.81220032751708,
+        "accuracy": 0.5052140529029959,
+        "hitcount": 21.007453242864166,
+        "heading_area": 52.01490648572833,
+        "trial": "t1_2",
+        "sd_angle": 1.0
+       },
+       {
+        "subject": "invented_1",
+        "condition": "DA",
+        "mean_angle": 24.347846036270433,
+        "Score": 81.77131417760215,
+        "accuracy": 0.5149625102210308,
+        "hitcount": 23.24784603627043,
+        "heading_area": 56.49569207254086,
+        "trial": "t1_3",
+        "sd_angle": 1.0
+       },
+       {
+        "subject": "invented_2",
+        "condition": "I",
+        "mean_angle": 21.08138336243446,
+        "Score": 60.41295393613222,
+        "accuracy": 0.5002335920154737,
+        "hitcount": 18.881383362434462,
+        "heading_area": 47.762766724868925,
+        "trial": "t2_0",
+        "sd_angle": 1.0
+       },
+       {
+        "subject": "invented_2",
+        "condition": "B",
+        "mean_angle": 21.184867558080366,
+        "Score": 61.68856625943075,
+        "accuracy": 0.48600729365531514,
+        "hitcount": 18.984867558080367,
+        "heading_area": 47.969735116160734,
+        "trial": "t2_1",
+        "sd_angle": 1.0
+       },
+       {
+        "subject": "invented_2",
+        "condition": "HS",
+        "mean_angle": 22.137436972092857,
+        "Score": 63.6268910680457,
+        "accuracy": 0.4866509248567774,
+        "hitcount": 19.937436972092858,
+        "heading_area": 49.874873944185715,
+        "trial": "t2_2",
+        "sd_angle": 1.0
+       },
+       {
+        "subject": "invented_2",
+        "condition": "DA",
+        "mean_angle": 24.396312107392312,
+        "Score": 70.41083473230373,
+        "accuracy": 0.5007997207881186,
+        "hitcount": 22.196312107392313,
+        "heading_area": 54.392624214784625,
+        "trial": "t2_3",
+        "sd_angle": 1.0
+       },
+       {
+        "subject": "invented_3",
+        "condition": "I",
+        "mean_angle": 21.550516713155833,
+        "Score": 68.26684427770836,
+        "accuracy": 0.49598601893301625,
+        "hitcount": 18.250516713155832,
+        "heading_area": 46.501033426311665,
+        "trial": "t3_0",
+        "sd_angle": 1.0
+       },
+       {
+        "subject": "invented_3",
+        "condition": "B",
+        "mean_angle": 22.880581024975534,
+        "Score": 74.00898434813384,
+        "accuracy": 0.5040364801093256,
+        "hitcount": 19.580581024975533,
+        "heading_area": 49.161162049951066,
+        "trial": "t3_1",
+        "sd_angle": 1.0
+       },
+       {
+        "subject": "invented_3",
+        "condition": "HS",
+        "mean_angle": 23.802905569477264,
+        "Score": 72.02032126883417,
+        "accuracy": 0.5023243573419203,
+        "hitcount": 20.502905569477264,
+        "heading_area": 51.00581113895453,
+        "trial": "t3_2",
+        "sd_angle": 1.0
+       },
+       {
+        "subject": "invented_3",
+        "condition": "DA",
+        "mean_angle": 24.965996692391375,
+        "Score": 80.18468579115445,
+        "accuracy": 0.48209643957418674,
+        "hitcount": 21.665996692391374,
+        "heading_area": 53.33199338478275,
+        "trial": "t3_3",
+        "sd_angle": 1.0
+       },
+       {
+        "subject": "invented_4",
+        "condition": "I",
+        "mean_angle": 21.271115517180636,
+        "Score": 80.86851611509472,
+        "accuracy": 0.4936097086126061,
+        "hitcount": 16.871115517180638,
+        "heading_area": 43.742231034361275,
+        "trial": "t4_0",
+        "sd_angle": 1.0
+       },
+       {
+        "subject": "invented_4",
+        "condition": "B",
+        "mean_angle": 23.441434027501554,
+        "Score": 87.91749508346476,
+        "accuracy": 0.49575599172800755,
+        "hitcount": 19.041434027501555,
+        "heading_area": 48.08286805500311,
+        "trial": "t4_1",
+        "sd_angle": 1.0
+       },
+       {
+        "subject": "invented_4",
+        "condition": "HS",
+        "mean_angle": 25.431332962254775,
+        "Score": 87.23065524062726,
+        "accuracy": 0.5142229304899573,
+        "hitcount": 21.031332962254776,
+        "heading_area": 52.06266592450955,
+        "trial": "t4_2",
+        "sd_angle": 1.0
+       },
+       {
+        "subject": "invented_4",
+        "condition": "DA",
+        "mean_angle": 27.45611749306303,
+        "Score": 96.0359021976501,
+        "accuracy": 0.4946472167560065,
+        "hitcount": 23.05611749306303,
+        "heading_area": 56.11223498612606,
+        "trial": "t4_3",
+        "sd_angle": 1.0
+       },
+       {
+        "subject": "invented_5",
+        "condition": "I",
+        "mean_angle": 22.3217784856738,
+        "Score": 53.49879344136504,
+        "accuracy": 0.4902275424009402,
+        "hitcount": 16.8217784856738,
+        "heading_area": 43.6435569713476,
+        "trial": "t5_0",
+        "sd_angle": 1.0
+       },
+       {
+        "subject": "invented_5",
+        "condition": "B",
+        "mean_angle": 24.532495840565126,
+        "Score": 65.74428541675931,
+        "accuracy": 0.5133674536114589,
+        "hitcount": 19.032495840565126,
+        "heading_area": 48.06499168113025,
+        "trial": "t5_1",
+        "sd_angle": 1.0
+       },
+       {
+        "subject": "invented_5",
+        "condition": "HS",
+        "mean_angle": 27.074608492399634,
+        "Score": 68.72220773592768,
+        "accuracy": 0.5112892284972014,
+        "hitcount": 21.574608492399634,
+        "heading_area": 53.14921698479927,
+        "trial": "t5_2",
+        "sd_angle": 1.0
+       },
+       {
+        "subject": "invented_5",
+        "condition": "DA",
+        "mean_angle": 28.07111718136144,
+        "Score": 65.45384936172461,
+        "accuracy": 0.504302722486982,
+        "hitcount": 22.57111718136144,
+        "heading_area": 55.14223436272288,
+        "trial": "t5_3",
+        "sd_angle": 1.0
+       },
+       {
+        "subject": "invented_6",
+        "condition": "I",
+        "mean_angle": 23.372380165118365,
+        "Score": 66.70823734528645,
+        "accuracy": 0.4874576436113235,
+        "hitcount": 16.772380165118363,
+        "heading_area": 43.54476033023673,
+        "trial": "t6_0",
+        "sd_angle": 1.0
+       },
+       {
+        "subject": "invented_6",
+        "condition": "B",
+        "mean_angle": 25.890038351880246,
+        "Score": 75.97625619843544,
+        "accuracy": 0.516629686675845,
+        "hitcount": 19.290038351880245,
+        "heading_area": 48.58007670376049,
+        "trial": "t6_1",
+        "sd_angle": 1.0
+       },
+       {
+        "subject": "invented_6",
+        "condition": "HS",
+        "mean_angle": 27.566448540879893,
+        "Score": 73.9710857894966,
+        "accuracy": 0.5000738648041614,
+        "hitcount": 20.96644854087989,
+        "heading_area": 51.93289708175978,
+        "trial": "t6_2",
+        "sd_angle": 1.0
+       },
+       {
+        "subject": "invented_6",
+        "condition": "DA",
+        "mean_angle": 29.571132942121505,
+        "Score": 81.69783421691066,
+        "accuracy": 0.5040909562591491,
+        "hitcount": 22.971132942121503,
+        "heading_area": 55.94226588424301,
+        "trial": "t6_3",
+        "sd_angle": 1.0
+       },
+       {
+        "subject": "invented_7",
+        "condition": "I",
+        "mean_angle": 24.24318718335317,
+        "Score": 65.82200140442578,
+        "accuracy": 0.510006359082919,
+        "hitcount": 16.54318718335317,
+        "heading_area": 43.08637436670634,
+        "trial": "t7_0",
+        "sd_angle": 1.0
+       },
+       {
+        "subject": "invented_7",
+        "condition": "B",
+        "mean_angle": 26.30281042618023,
+        "Score": 70.85992060140856,
+        "accuracy": 0.5055632537898647,
+        "hitcount": 18.602810426180227,
+        "heading_area": 47.205620852360454,
+        "trial": "t7_1",
+        "sd_angle": 1.0
+       },
+       {
+        "subject": "invented_7",
+        "condition": "HS",
+        "mean_angle": 29.419519872905656,
+        "Score": 78.45267867801604,
+        "accuracy": 0.49242143422905144,
+        "hitcount": 21.719519872905654,
+        "heading_area": 53.43903974581131,
+        "trial": "t7_2",
+        "sd_angle": 1.0
+       },
+       {
+        "subject": "invented_7",
+        "condition": "DA",
+        "mean_angle": 30.834482517560957,
+        "Score": 81.40419816078621,
+        "accuracy": 0.5081317800378607,
+        "hitcount": 23.134482517560954,
+        "heading_area": 56.26896503512191,
+        "trial": "t7_3",
+        "sd_angle": 1.0
+       },
+       {
+        "subject": "invented_8",
+        "condition": "I",
+        "mean_angle": 25.77088413788121,
+        "Score": 53.952583869791,
+        "accuracy": 0.5036967688544803,
+        "hitcount": 16.97088413788121,
+        "heading_area": 43.94176827576242,
+        "trial": "t8_0",
+        "sd_angle": 1.0
+       },
+       {
+        "subject": "invented_8",
+        "condition": "B",
+        "mean_angle": 27.92664800122246,
+        "Score": 59.73507483428625,
+        "accuracy": 0.5034960817132631,
+        "hitcount": 19.12664800122246,
+        "heading_area": 48.25329600244492,
+        "trial": "t8_1",
+        "sd_angle": 1.0
+       },
+       {
+        "subject": "invented_8",
+        "condition": "HS",
+        "mean_angle": 30.163681326090575,
+        "Score": 64.10402347973178,
+        "accuracy": 0.4963599891307391,
+        "hitcount": 21.363681326090575,
+        "heading_area": 52.72736265218115,
+        "trial": "t8_2",
+        "sd_angle": 1.0
+       },
+       {
+        "subject": "invented_8",
+        "condition": "DA",
+        "mean_angle": 31.338786534805756,
+        "Score": 64.89117228202653,
+        "accuracy": 0.5017665024397651,
+        "hitcount": 22.538786534805755,
+        "heading_area": 55.07757306961151,
+        "trial": "t8_3",
+        "sd_angle": 1.0
+       },
+       {
+        "subject": "invented_9",
+        "condition": "I",
+        "mean_angle": 27.102646721680287,
+        "Score": 58.033476854242615,
+        "accuracy": 0.4858210186661084,
+        "hitcount": 17.20264672168029,
+        "heading_area": 44.40529344336058,
+        "trial": "t9_0",
+        "sd_angle": 1.0
+       },
+       {
+        "subject": "invented_9",
+        "condition": "B",
+        "mean_angle": 28.388336368284598,
+        "Score": 57.372812872680555,
+        "accuracy": 0.5056782069330792,
+        "hitcount": 18.4883363682846,
+        "heading_area": 46.9766727365692,
+        "trial": "t9_1",
+        "sd_angle": 1.0
+       },
+       {
+        "subject": "invented_9",
+        "condition": "HS",
+        "mean_angle": 30.85783974403393,
+        "Score": 62.71467008359083,
+        "accuracy": 0.5252360083112668,
+        "hitcount": 20.957839744033933,
+        "heading_area": 51.915679488067866,
+        "trial": "t9_2",
+        "sd_angle": 1.0
+       },
+       {
+        "subject": "invented_9",
+        "condition": "DA",
+        "mean_angle": 33.25117716600118,
+        "Score": 66.8975388632217,
+        "accuracy": 0.5090294893638942,
+        "hitcount": 23.35117716600118,
+        "heading_area": 56.70235433200236,
+        "trial": "t9_3",
+        "sd_angle": 1.0
+       },
+       {
+        "subject": "invented_10",
+        "condition": "I",
+        "mean_angle": 28.220760370945886,
+        "Score": 45.997709140325675,
+        "accuracy": 0.4922191445022789,
+        "hitcount": 17.220760370945886,
+        "heading_area": 44.44152074189177,
+        "trial": "t10_0",
+        "sd_angle": 1.0
+       },
+       {
+        "subject": "invented_10",
+        "condition": "B",
+        "mean_angle": 31.11728808100411,
+        "Score": 59.5936433644213,
+        "accuracy": 0.48500912843299526,
+        "hitcount": 20.11728808100411,
+        "heading_area": 50.23457616200822,
+        "trial": "t10_1",
+        "sd_angle": 1.0
+       },
+       {
+        "subject": "invented_10",
+        "condition": "HS",
+        "mean_angle": 31.1520553491908,
+        "Score": 52.43591970800466,
+        "accuracy": 0.49552510138110945,
+        "hitcount": 20.1520553491908,
+        "heading_area": 50.3041106983816,
+        "trial": "t10_2",
+        "sd_angle": 1.0
+       },
+       {
+        "subject": "invented_10",
+        "condition": "DA",
+        "mean_angle": 33.50989619885921,
+        "Score": 65.29863965867493,
+        "accuracy": 0.49827205345718434,
+        "hitcount": 22.50989619885921,
+        "heading_area": 55.01979239771842,
+        "trial": "t10_3",
+        "sd_angle": 1.0
+       },
+       {
+        "subject": "invented_11",
+        "condition": "I",
+        "mean_angle": 29.37765983841559,
+        "Score": 40.610747175044196,
+        "accuracy": 0.505162947061536,
+        "hitcount": 17.277659838415588,
+        "heading_area": 44.555319676831175,
+        "trial": "t11_0",
+        "sd_angle": 1.0
+       },
+       {
+        "subject": "invented_11",
+        "condition": "B",
+        "mean_angle": 31.02530325135525,
+        "Score": 45.014031146418,
+        "accuracy": 0.5032193892779528,
+        "hitcount": 18.92530325135525,
+        "heading_area": 47.8506065027105,
+        "trial": "t11_1",
+        "sd_angle": 1.0
+       },
+       {
+        "subject": "invented_11",
+        "condition": "HS",
+        "mean_angle": 33.19748819310218,
+        "Score": 52.51618048182639,
+        "accuracy": 0.4968044911249525,
+        "hitcount": 21.09748819310218,
+        "heading_area": 52.19497638620436,
+        "trial": "t11_2",
+        "sd_angle": 1.0
+       },
+       {
+        "subject": "invented_11",
+        "condition": "DA",
+        "mean_angle": 34.79954871712699,
+        "Score": 55.42475526510761,
+        "accuracy": 0.48808216171137386,
+        "hitcount": 22.699548717126984,
+        "heading_area": 55.39909743425397,
+        "trial": "t11_3",
+        "sd_angle": 1.0
+       },
+       {
+        "subject": "invented_12",
+        "condition": "I",
+        "mean_angle": 30.03257533042843,
+        "Score": 68.34143870745478,
+        "accuracy": 0.4905723851989053,
+        "hitcount": 16.832575330428426,
+        "heading_area": 43.66515066085685,
+        "trial": "t12_0",
+        "sd_angle": 1.0
+       },
+       {
+        "subject": "invented_12",
+        "condition": "B",
+        "mean_angle": 33.42575561905995,
+        "Score": 78.9140832264244,
+        "accuracy": 0.5138136277945713,
+        "hitcount": 20.225755619059946,
+        "heading_area": 50.45151123811989,
+        "trial": "t12_1",
+        "sd_angle": 1.0
+       },
+       {
+        "subject": "invented_12",
+        "condition": "HS",
+        "mean_angle": 33.27034262131439,
+        "Score": 72.31625929610591,
+        "accuracy": 0.5103564813740046,
+        "hitcount": 20.070342621314392,
+        "heading_area": 50.140685242628784,
+        "trial": "t12_2",
+        "sd_angle": 1.0
+       },
+       {
+        "subject": "invented_12",
+        "condition": "DA",
+        "mean_angle": 36.07132642919724,
+        "Score": 84.74907361679598,
+        "accuracy": 0.5094416717208687,
+        "hitcount": 22.871326429197236,
+        "heading_area": 55.74265285839447,
+        "trial": "t12_3",
+        "sd_angle": 1.0
+       },
+       {
+        "subject": "invented_13",
+        "condition": "I",
+        "mean_angle": 31.652230936750307,
+        "Score": 49.35690555642597,
+        "accuracy": 0.50104238875854,
+        "hitcount": 17.35223093675031,
+        "heading_area": 44.70446187350062,
+        "trial": "t13_0",
+        "sd_angle": 1.0
+       },
+       {
+        "subject": "invented_13",
+        "condition": "B",
+        "mean_angle": 33.38877612728932,
+        "Score": 55.450524745838734,
+        "accuracy": 0.5037760840799267,
+        "hitcount": 19.08877612728932,
+        "heading_area": 48.17755225457864,
+        "trial": "t13_1",
+        "sd_angle": 1.0
+       },
+       {
+        "subject": "invented_13",
+        "condition": "HS",
+        "mean_angle": 35.95244577450137,
+        "Score": 61.90156816986952,
+        "accuracy": 0.5297668197807148,
+        "hitcount": 21.652445774501373,
+        "heading_area": 53.30489154900275,
+        "trial": "t13_2",
+        "sd_angle": 1.0
+       },
+       {
+        "subject": "invented_13",
+        "condition": "DA",
+        "mean_angle": 36.20654716145899,
+        "Score": 59.22242370899149,
+        "accuracy": 0.49640061048334905,
+        "hitcount": 21.906547161458995,
+        "heading_area": 53.81309432291799,
+        "trial": "t13_3",
+        "sd_angle": 1.0
+       },
+       {
+        "subject": "invented_14",
+        "condition": "I",
+        "mean_angle": 32.81200122167406,
+        "Score": 44.45385562409295,
+        "accuracy": 0.5090415024170032,
+        "hitcount": 17.412001221674057,
+        "heading_area": 44.824002443348114,
+        "trial": "t14_0",
+        "sd_angle": 1.0
+       },
+       {
+        "subject": "invented_14",
+        "condition": "B",
+        "mean_angle": 33.27446086354287,
+        "Score": 44.06114766958044,
+        "accuracy": 0.5154740089499408,
+        "hitcount": 17.874460863542865,
+        "heading_area": 45.74892172708573,
+        "trial": "t14_1",
+        "sd_angle": 1.0
+       },
+       {
+        "subject": "invented_14",
+        "condition": "HS",
+        "mean_angle": 36.858398195432926,
+        "Score": 55.68335415685414,
+        "accuracy": 0.5094489104847153,
+        "hitcount": 21.45839819543292,
+        "heading_area": 52.91679639086584,
+        "trial": "t14_2",
+        "sd_angle": 1.0
+       },
+       {
+        "subject": "invented_14",
+        "condition": "DA",
+        "mean_angle": 38.65513971935017,
+        "Score": 58.30940695235533,
+        "accuracy": 0.49677622949189776,
+        "hitcount": 23.25513971935016,
+        "heading_area": 56.51027943870032,
+        "trial": "t14_3",
+        "sd_angle": 1.0
+       },
+       {
+        "subject": "invented_15",
+        "condition": "I",
+        "mean_angle": 33.429134676828724,
+        "Score": 53.247442388987764,
+        "accuracy": 0.49065064437183387,
+        "hitcount": 16.929134676828724,
+        "heading_area": 43.85826935365745,
+        "trial": "t15_0",
+        "sd_angle": 1.0
+       },
+       {
+        "subject": "invented_15",
+        "condition": "B",
+        "mean_angle": 35.728757660991924,
+        "Score": 59.63670146073407,
+        "accuracy": 0.49270158134041153,
+        "hitcount": 19.228757660991924,
+        "heading_area": 48.45751532198385,
+        "trial": "t15_1",
+        "sd_angle": 1.0
+       },
+       {
+        "subject": "invented_15",
+        "condition": "HS",
+        "mean_angle": 36.75889098372976,
+        "Score": 64.8879437288997,
+        "accuracy": 0.5095967690167785,
+        "hitcount": 20.258890983729763,
+        "heading_area": 50.51778196745953,
+        "trial": "t15_2",
+        "sd_angle": 1.0
+       },
+       {
+        "subject": "invented_15",
+        "condition": "DA",
+        "mean_angle": 40.08321667844959,
+        "Score": 73.45993013687865,
+        "accuracy": 0.5068186775738462,
+        "hitcount": 23.58321667844959,
+        "heading_area": 57.16643335689918,
+        "trial": "t15_3",
+        "sd_angle": 1.0
+       }
+      ],
+      "outcome": "Score",
+      "adjusted": false,
+      "maxiter": 2000
+     }
+    },
+    {
+     "func": "fit_association",
+     "file": "../../tools/finger_angle_statistics.py",
+     "line": 54,
+     "source": "result = dict(status='FAILED',outcome=outcome,adjusted=adjusted, estimator='REML',optimizer='bfgs',",
+     "changes": {
+      "result": {
+       "status": "FAILED",
+       "outcome": "Score",
+       "adjusted": false,
+       "estimator": "REML",
+       "optimizer": "bfgs",
+       "ci_method": "two-sided normal Wald",
+       "coefficients": {},
+       "warnings": []
+      }
+     }
+    },
+    {
+     "func": "decompose",
+     "file": "../../tools/finger_angle_statistics.py",
+     "line": 39,
+     "source": "def decompose(table):",
+     "changes": {
+      "table": [
+       {
+        "subject": "invented_0",
+        "condition": "I",
+        "mean_angle": 17.20336183332838,
+        "Score": 60.23196521624156,
+        "accuracy": 0.5125430479832839,
+        "hitcount": 17.20336183332838,
+        "heading_area": 44.40672366665676,
+        "trial": "t0_0",
+        "sd_angle": 1.0
+       },
+       {
+        "subject": "invented_0",
+        "condition": "B",
+        "mean_angle": 18.787208376847886,
+        "Score": 62.039359432285686,
+        "accuracy": 0.5044196512695234,
+        "hitcount": 18.787208376847886,
+        "heading_area": 47.57441675369577,
+        "trial": "t0_1",
+        "sd_angle": 1.0
+       },
+       {
+        "subject": "invented_0",
+        "condition": "HS",
+        "mean_angle": 21.405732018157032,
+        "Score": 67.03406206004712,
+        "accuracy": 0.5087196192223238,
+        "hitcount": 21.405732018157032,
+        "heading_area": 52.811464036314064,
+        "trial": "t0_2",
+        "sd_angle": 1.0
+       },
+       {
+        "subject": "invented_0",
+        "condition": "DA",
+        "mean_angle": 22.603697771666702,
+        "Score": 71.87945049572387,
+        "accuracy": 0.49067776477802555,
+        "hitcount": 22.603697771666702,
+        "heading_area": 55.207395543333405,
+        "trial": "t0_3",
+        "sd_angle": 1.0
+       },
+       {
+        "subject": "invented_1",
+        "condition": "I",
+        "mean_angle": 18.205117992487573,
+        "Score": 64.1442966628125,
+        "accuracy": 0.5019811620110385,
+        "hitcount": 17.10511799248757,
+        "heading_area": 44.21023598497514,
+        "trial": "t1_0",
+        "sd_angle": 1.0
+       },
+       {
+        "subject": "invented_1",
+        "condition": "B",
+        "mean_angle": 19.739582728377837,
+        "Score": 67.97795511142152,
+        "accuracy": 0.4770000598446538,
+        "hitcount": 18.639582728377835,
+        "heading_area": 47.27916545675567,
+        "trial": "t1_1",
+        "sd_angle": 1.0
+       },
+       {
+        "subject": "invented_1",
+        "condition": "HS",
+        "mean_angle": 22.107453242864167,
+        "Score": 73.81220032751708,
+        "accuracy": 0.5052140529029959,
+        "hitcount": 21.007453242864166,
+        "heading_area": 52.01490648572833,
+        "trial": "t1_2",
+        "sd_angle": 1.0
+       },
+       {
+        "subject": "invented_1",
+        "condition": "DA",
+        "mean_angle": 24.347846036270433,
+        "Score": 81.77131417760215,
+        "accuracy": 0.5149625102210308,
+        "hitcount": 23.24784603627043,
+        "heading_area": 56.49569207254086,
+        "trial": "t1_3",
+        "sd_angle": 1.0
+       },
+       {
+        "subject": "invented_2",
+        "condition": "I",
+        "mean_angle": 21.08138336243446,
+        "Score": 60.41295393613222,
+        "accuracy": 0.5002335920154737,
+        "hitcount": 18.881383362434462,
+        "heading_area": 47.762766724868925,
+        "trial": "t2_0",
+        "sd_angle": 1.0
+       },
+       {
+        "subject": "invented_2",
+        "condition": "B",
+        "mean_angle": 21.184867558080366,
+        "Score": 61.68856625943075,
+        "accuracy": 0.48600729365531514,
+        "hitcount": 18.984867558080367,
+        "heading_area": 47.969735116160734,
+        "trial": "t2_1",
+        "sd_angle": 1.0
+       },
+       {
+        "subject": "invented_2",
+        "condition": "HS",
+        "mean_angle": 22.137436972092857,
+        "Score": 63.6268910680457,
+        "accuracy": 0.4866509248567774,
+        "hitcount": 19.937436972092858,
+        "heading_area": 49.874873944185715,
+        "trial": "t2_2",
+        "sd_angle": 1.0
+       },
+       {
+        "subject": "invented_2",
+        "condition": "DA",
+        "mean_angle": 24.396312107392312,
+        "Score": 70.41083473230373,
+        "accuracy": 0.5007997207881186,
+        "hitcount": 22.196312107392313,
+        "heading_area": 54.392624214784625,
+        "trial": "t2_3",
+        "sd_angle": 1.0
+       },
+       {
+        "subject": "invented_3",
+        "condition": "I",
+        "mean_angle": 21.550516713155833,
+        "Score": 68.26684427770836,
+        "accuracy": 0.49598601893301625,
+        "hitcount": 18.250516713155832,
+        "heading_area": 46.501033426311665,
+        "trial": "t3_0",
+        "sd_angle": 1.0
+       },
+       {
+        "subject": "invented_3",
+        "condition": "B",
+        "mean_angle": 22.880581024975534,
+        "Score": 74.00898434813384,
+        "accuracy": 0.5040364801093256,
+        "hitcount": 19.580581024975533,
+        "heading_area": 49.161162049951066,
+        "trial": "t3_1",
+        "sd_angle": 1.0
+       },
+       {
+        "subject": "invented_3",
+        "condition": "HS",
+        "mean_angle": 23.802905569477264,
+        "Score": 72.02032126883417,
+        "accuracy": 0.5023243573419203,
+        "hitcount": 20.502905569477264,
+        "heading_area": 51.00581113895453,
+        "trial": "t3_2",
+        "sd_angle": 1.0
+       },
+       {
+        "subject": "invented_3",
+        "condition": "DA",
+        "mean_angle": 24.965996692391375,
+        "Score": 80.18468579115445,
+        "accuracy": 0.48209643957418674,
+        "hitcount": 21.665996692391374,
+        "heading_area": 53.33199338478275,
+        "trial": "t3_3",
+        "sd_angle": 1.0
+       },
+       {
+        "subject": "invented_4",
+        "condition": "I",
+        "mean_angle": 21.271115517180636,
+        "Score": 80.86851611509472,
+        "accuracy": 0.4936097086126061,
+        "hitcount": 16.871115517180638,
+        "heading_area": 43.742231034361275,
+        "trial": "t4_0",
+        "sd_angle": 1.0
+       },
+       {
+        "subject": "invented_4",
+        "condition": "B",
+        "mean_angle": 23.441434027501554,
+        "Score": 87.91749508346476,
+        "accuracy": 0.49575599172800755,
+        "hitcount": 19.041434027501555,
+        "heading_area": 48.08286805500311,
+        "trial": "t4_1",
+        "sd_angle": 1.0
+       },
+       {
+        "subject": "invented_4",
+        "condition": "HS",
+        "mean_angle": 25.431332962254775,
+        "Score": 87.23065524062726,
+        "accuracy": 0.5142229304899573,
+        "hitcount": 21.031332962254776,
+        "heading_area": 52.06266592450955,
+        "trial": "t4_2",
+        "sd_angle": 1.0
+       },
+       {
+        "subject": "invented_4",
+        "condition": "DA",
+        "mean_angle": 27.45611749306303,
+        "Score": 96.0359021976501,
+        "accuracy": 0.4946472167560065,
+        "hitcount": 23.05611749306303,
+        "heading_area": 56.11223498612606,
+        "trial": "t4_3",
+        "sd_angle": 1.0
+       },
+       {
+        "subject": "invented_5",
+        "condition": "I",
+        "mean_angle": 22.3217784856738,
+        "Score": 53.49879344136504,
+        "accuracy": 0.4902275424009402,
+        "hitcount": 16.8217784856738,
+        "heading_area": 43.6435569713476,
+        "trial": "t5_0",
+        "sd_angle": 1.0
+       },
+       {
+        "subject": "invented_5",
+        "condition": "B",
+        "mean_angle": 24.532495840565126,
+        "Score": 65.74428541675931,
+        "accuracy": 0.5133674536114589,
+        "hitcount": 19.032495840565126,
+        "heading_area": 48.06499168113025,
+        "trial": "t5_1",
+        "sd_angle": 1.0
+       },
+       {
+        "subject": "invented_5",
+        "condition": "HS",
+        "mean_angle": 27.074608492399634,
+        "Score": 68.72220773592768,
+        "accuracy": 0.5112892284972014,
+        "hitcount": 21.574608492399634,
+        "heading_area": 53.14921698479927,
+        "trial": "t5_2",
+        "sd_angle": 1.0
+       },
+       {
+        "subject": "invented_5",
+        "condition": "DA",
+        "mean_angle": 28.07111718136144,
+        "Score": 65.45384936172461,
+        "accuracy": 0.504302722486982,
+        "hitcount": 22.57111718136144,
+        "heading_area": 55.14223436272288,
+        "trial": "t5_3",
+        "sd_angle": 1.0
+       },
+       {
+        "subject": "invented_6",
+        "condition": "I",
+        "mean_angle": 23.372380165118365,
+        "Score": 66.70823734528645,
+        "accuracy": 0.4874576436113235,
+        "hitcount": 16.772380165118363,
+        "heading_area": 43.54476033023673,
+        "trial": "t6_0",
+        "sd_angle": 1.0
+       },
+       {
+        "subject": "invented_6",
+        "condition": "B",
+        "mean_angle": 25.890038351880246,
+        "Score": 75.97625619843544,
+        "accuracy": 0.516629686675845,
+        "hitcount": 19.290038351880245,
+        "heading_area": 48.58007670376049,
+        "trial": "t6_1",
+        "sd_angle": 1.0
+       },
+       {
+        "subject": "invented_6",
+        "condition": "HS",
+        "mean_angle": 27.566448540879893,
+        "Score": 73.9710857894966,
+        "accuracy": 0.5000738648041614,
+        "hitcount": 20.96644854087989,
+        "heading_area": 51.93289708175978,
+        "trial": "t6_2",
+        "sd_angle": 1.0
+       },
+       {
+        "subject": "invented_6",
+        "condition": "DA",
+        "mean_angle": 29.571132942121505,
+        "Score": 81.69783421691066,
+        "accuracy": 0.5040909562591491,
+        "hitcount": 22.971132942121503,
+        "heading_area": 55.94226588424301,
+        "trial": "t6_3",
+        "sd_angle": 1.0
+       },
+       {
+        "subject": "invented_7",
+        "condition": "I",
+        "mean_angle": 24.24318718335317,
+        "Score": 65.82200140442578,
+        "accuracy": 0.510006359082919,
+        "hitcount": 16.54318718335317,
+        "heading_area": 43.08637436670634,
+        "trial": "t7_0",
+        "sd_angle": 1.0
+       },
+       {
+        "subject": "invented_7",
+        "condition": "B",
+        "mean_angle": 26.30281042618023,
+        "Score": 70.85992060140856,
+        "accuracy": 0.5055632537898647,
+        "hitcount": 18.602810426180227,
+        "heading_area": 47.205620852360454,
+        "trial": "t7_1",
+        "sd_angle": 1.0
+       },
+       {
+        "subject": "invented_7",
+        "condition": "HS",
+        "mean_angle": 29.419519872905656,
+        "Score": 78.45267867801604,
+        "accuracy": 0.49242143422905144,
+        "hitcount": 21.719519872905654,
+        "heading_area": 53.43903974581131,
+        "trial": "t7_2",
+        "sd_angle": 1.0
+       },
+       {
+        "subject": "invented_7",
+        "condition": "DA",
+        "mean_angle": 30.834482517560957,
+        "Score": 81.40419816078621,
+        "accuracy": 0.5081317800378607,
+        "hitcount": 23.134482517560954,
+        "heading_area": 56.26896503512191,
+        "trial": "t7_3",
+        "sd_angle": 1.0
+       },
+       {
+        "subject": "invented_8",
+        "condition": "I",
+        "mean_angle": 25.77088413788121,
+        "Score": 53.952583869791,
+        "accuracy": 0.5036967688544803,
+        "hitcount": 16.97088413788121,
+        "heading_area": 43.94176827576242,
+        "trial": "t8_0",
+        "sd_angle": 1.0
+       },
+       {
+        "subject": "invented_8",
+        "condition": "B",
+        "mean_angle": 27.92664800122246,
+        "Score": 59.73507483428625,
+        "accuracy": 0.5034960817132631,
+        "hitcount": 19.12664800122246,
+        "heading_area": 48.25329600244492,
+        "trial": "t8_1",
+        "sd_angle": 1.0
+       },
+       {
+        "subject": "invented_8",
+        "condition": "HS",
+        "mean_angle": 30.163681326090575,
+        "Score": 64.10402347973178,
+        "accuracy": 0.4963599891307391,
+        "hitcount": 21.363681326090575,
+        "heading_area": 52.72736265218115,
+        "trial": "t8_2",
+        "sd_angle": 1.0
+       },
+       {
+        "subject": "invented_8",
+        "condition": "DA",
+        "mean_angle": 31.338786534805756,
+        "Score": 64.89117228202653,
+        "accuracy": 0.5017665024397651,
+        "hitcount": 22.538786534805755,
+        "heading_area": 55.07757306961151,
+        "trial": "t8_3",
+        "sd_angle": 1.0
+       },
+       {
+        "subject": "invented_9",
+        "condition": "I",
+        "mean_angle": 27.102646721680287,
+        "Score": 58.033476854242615,
+        "accuracy": 0.4858210186661084,
+        "hitcount": 17.20264672168029,
+        "heading_area": 44.40529344336058,
+        "trial": "t9_0",
+        "sd_angle": 1.0
+       },
+       {
+        "subject": "invented_9",
+        "condition": "B",
+        "mean_angle": 28.388336368284598,
+        "Score": 57.372812872680555,
+        "accuracy": 0.5056782069330792,
+        "hitcount": 18.4883363682846,
+        "heading_area": 46.9766727365692,
+        "trial": "t9_1",
+        "sd_angle": 1.0
+       },
+       {
+        "subject": "invented_9",
+        "condition": "HS",
+        "mean_angle": 30.85783974403393,
+        "Score": 62.71467008359083,
+        "accuracy": 0.5252360083112668,
+        "hitcount": 20.957839744033933,
+        "heading_area": 51.915679488067866,
+        "trial": "t9_2",
+        "sd_angle": 1.0
+       },
+       {
+        "subject": "invented_9",
+        "condition": "DA",
+        "mean_angle": 33.25117716600118,
+        "Score": 66.8975388632217,
+        "accuracy": 0.5090294893638942,
+        "hitcount": 23.35117716600118,
+        "heading_area": 56.70235433200236,
+        "trial": "t9_3",
+        "sd_angle": 1.0
+       },
+       {
+        "subject": "invented_10",
+        "condition": "I",
+        "mean_angle": 28.220760370945886,
+        "Score": 45.997709140325675,
+        "accuracy": 0.4922191445022789,
+        "hitcount": 17.220760370945886,
+        "heading_area": 44.44152074189177,
+        "trial": "t10_0",
+        "sd_angle": 1.0
+       },
+       {
+        "subject": "invented_10",
+        "condition": "B",
+        "mean_angle": 31.11728808100411,
+        "Score": 59.5936433644213,
+        "accuracy": 0.48500912843299526,
+        "hitcount": 20.11728808100411,
+        "heading_area": 50.23457616200822,
+        "trial": "t10_1",
+        "sd_angle": 1.0
+       },
+       {
+        "subject": "invented_10",
+        "condition": "HS",
+        "mean_angle": 31.1520553491908,
+        "Score": 52.43591970800466,
+        "accuracy": 0.49552510138110945,
+        "hitcount": 20.1520553491908,
+        "heading_area": 50.3041106983816,
+        "trial": "t10_2",
+        "sd_angle": 1.0
+       },
+       {
+        "subject": "invented_10",
+        "condition": "DA",
+        "mean_angle": 33.50989619885921,
+        "Score": 65.29863965867493,
+        "accuracy": 0.49827205345718434,
+        "hitcount": 22.50989619885921,
+        "heading_area": 55.01979239771842,
+        "trial": "t10_3",
+        "sd_angle": 1.0
+       },
+       {
+        "subject": "invented_11",
+        "condition": "I",
+        "mean_angle": 29.37765983841559,
+        "Score": 40.610747175044196,
+        "accuracy": 0.505162947061536,
+        "hitcount": 17.277659838415588,
+        "heading_area": 44.555319676831175,
+        "trial": "t11_0",
+        "sd_angle": 1.0
+       },
+       {
+        "subject": "invented_11",
+        "condition": "B",
+        "mean_angle": 31.02530325135525,
+        "Score": 45.014031146418,
+        "accuracy": 0.5032193892779528,
+        "hitcount": 18.92530325135525,
+        "heading_area": 47.8506065027105,
+        "trial": "t11_1",
+        "sd_angle": 1.0
+       },
+       {
+        "subject": "invented_11",
+        "condition": "HS",
+        "mean_angle": 33.19748819310218,
+        "Score": 52.51618048182639,
+        "accuracy": 0.4968044911249525,
+        "hitcount": 21.09748819310218,
+        "heading_area": 52.19497638620436,
+        "trial": "t11_2",
+        "sd_angle": 1.0
+       },
+       {
+        "subject": "invented_11",
+        "condition": "DA",
+        "mean_angle": 34.79954871712699,
+        "Score": 55.42475526510761,
+        "accuracy": 0.48808216171137386,
+        "hitcount": 22.699548717126984,
+        "heading_area": 55.39909743425397,
+        "trial": "t11_3",
+        "sd_angle": 1.0
+       },
+       {
+        "subject": "invented_12",
+        "condition": "I",
+        "mean_angle": 30.03257533042843,
+        "Score": 68.34143870745478,
+        "accuracy": 0.4905723851989053,
+        "hitcount": 16.832575330428426,
+        "heading_area": 43.66515066085685,
+        "trial": "t12_0",
+        "sd_angle": 1.0
+       },
+       {
+        "subject": "invented_12",
+        "condition": "B",
+        "mean_angle": 33.42575561905995,
+        "Score": 78.9140832264244,
+        "accuracy": 0.5138136277945713,
+        "hitcount": 20.225755619059946,
+        "heading_area": 50.45151123811989,
+        "trial": "t12_1",
+        "sd_angle": 1.0
+       },
+       {
+        "subject": "invented_12",
+        "condition": "HS",
+        "mean_angle": 33.27034262131439,
+        "Score": 72.31625929610591,
+        "accuracy": 0.5103564813740046,
+        "hitcount": 20.070342621314392,
+        "heading_area": 50.140685242628784,
+        "trial": "t12_2",
+        "sd_angle": 1.0
+       },
+       {
+        "subject": "invented_12",
+        "condition": "DA",
+        "mean_angle": 36.07132642919724,
+        "Score": 84.74907361679598,
+        "accuracy": 0.5094416717208687,
+        "hitcount": 22.871326429197236,
+        "heading_area": 55.74265285839447,
+        "trial": "t12_3",
+        "sd_angle": 1.0
+       },
+       {
+        "subject": "invented_13",
+        "condition": "I",
+        "mean_angle": 31.652230936750307,
+        "Score": 49.35690555642597,
+        "accuracy": 0.50104238875854,
+        "hitcount": 17.35223093675031,
+        "heading_area": 44.70446187350062,
+        "trial": "t13_0",
+        "sd_angle": 1.0
+       },
+       {
+        "subject": "invented_13",
+        "condition": "B",
+        "mean_angle": 33.38877612728932,
+        "Score": 55.450524745838734,
+        "accuracy": 0.5037760840799267,
+        "hitcount": 19.08877612728932,
+        "heading_area": 48.17755225457864,
+        "trial": "t13_1",
+        "sd_angle": 1.0
+       },
+       {
+        "subject": "invented_13",
+        "condition": "HS",
+        "mean_angle": 35.95244577450137,
+        "Score": 61.90156816986952,
+        "accuracy": 0.5297668197807148,
+        "hitcount": 21.652445774501373,
+        "heading_area": 53.30489154900275,
+        "trial": "t13_2",
+        "sd_angle": 1.0
+       },
+       {
+        "subject": "invented_13",
+        "condition": "DA",
+        "mean_angle": 36.20654716145899,
+        "Score": 59.22242370899149,
+        "accuracy": 0.49640061048334905,
+        "hitcount": 21.906547161458995,
+        "heading_area": 53.81309432291799,
+        "trial": "t13_3",
+        "sd_angle": 1.0
+       },
+       {
+        "subject": "invented_14",
+        "condition": "I",
+        "mean_angle": 32.81200122167406,
+        "Score": 44.45385562409295,
+        "accuracy": 0.5090415024170032,
+        "hitcount": 17.412001221674057,
+        "heading_area": 44.824002443348114,
+        "trial": "t14_0",
+        "sd_angle": 1.0
+       },
+       {
+        "subject": "invented_14",
+        "condition": "B",
+        "mean_angle": 33.27446086354287,
+        "Score": 44.06114766958044,
+        "accuracy": 0.5154740089499408,
+        "hitcount": 17.874460863542865,
+        "heading_area": 45.74892172708573,
+        "trial": "t14_1",
+        "sd_angle": 1.0
+       },
+       {
+        "subject": "invented_14",
+        "condition": "HS",
+        "mean_angle": 36.858398195432926,
+        "Score": 55.68335415685414,
+        "accuracy": 0.5094489104847153,
+        "hitcount": 21.45839819543292,
+        "heading_area": 52.91679639086584,
+        "trial": "t14_2",
+        "sd_angle": 1.0
+       },
+       {
+        "subject": "invented_14",
+        "condition": "DA",
+        "mean_angle": 38.65513971935017,
+        "Score": 58.30940695235533,
+        "accuracy": 0.49677622949189776,
+        "hitcount": 23.25513971935016,
+        "heading_area": 56.51027943870032,
+        "trial": "t14_3",
+        "sd_angle": 1.0
+       },
+       {
+        "subject": "invented_15",
+        "condition": "I",
+        "mean_angle": 33.429134676828724,
+        "Score": 53.247442388987764,
+        "accuracy": 0.49065064437183387,
+        "hitcount": 16.929134676828724,
+        "heading_area": 43.85826935365745,
+        "trial": "t15_0",
+        "sd_angle": 1.0
+       },
+       {
+        "subject": "invented_15",
+        "condition": "B",
+        "mean_angle": 35.728757660991924,
+        "Score": 59.63670146073407,
+        "accuracy": 0.49270158134041153,
+        "hitcount": 19.228757660991924,
+        "heading_area": 48.45751532198385,
+        "trial": "t15_1",
+        "sd_angle": 1.0
+       },
+       {
+        "subject": "invented_15",
+        "condition": "HS",
+        "mean_angle": 36.75889098372976,
+        "Score": 64.8879437288997,
+        "accuracy": 0.5095967690167785,
+        "hitcount": 20.258890983729763,
+        "heading_area": 50.51778196745953,
+        "trial": "t15_2",
+        "sd_angle": 1.0
+       },
+       {
+        "subject": "invented_15",
+        "condition": "DA",
+        "mean_angle": 40.08321667844959,
+        "Score": 73.45993013687865,
+        "accuracy": 0.5068186775738462,
+        "hitcount": 23.58321667844959,
+        "heading_area": 57.16643335689918,
+        "trial": "t15_3",
+        "sd_angle": 1.0
+       }
+      ]
+     }
+    },
+    {
+     "func": "decompose",
+     "file": "../../tools/finger_angle_statistics.py",
+     "line": 40,
+     "source": "frame = pd.DataFrame(table).copy().sort_values(['subject','condition']).reset_index(drop=True)",
+     "changes": {
+      "frame": {
+       "type": "DataFrame",
+       "repr": "       subject condition  mean_angle  ...  heading_area  trial  sd_angle\n0   invented_0         B   18.787208  ...     47.574417   t0_1       1.0\n1   invented_0        DA   22.603698  ...     55.20..."
+      }
+     }
+    },
+    {
+     "func": "decompose",
+     "file": "../../tools/finger_angle_statistics.py",
+     "line": 47,
+     "source": "individual_mean = frame.groupby('subject').mean_angle.transform('mean')",
+     "changes": {
+      "individual_mean": {
+       "type": "Series",
+       "repr": "0     20.0\n1     20.0\n2     20.0\n3     20.0\n4     21.1\n      ... \n59    28.8\n60    29.9\n61    29.9\n62    29.9\n63    29.9\nName: mean_angle, Length: 64, dtype: float64"
+      }
+     }
+    },
+    {
+     "func": "decompose",
+     "file": "../../tools/finger_angle_statistics.py",
+     "line": 48,
+     "source": "frame['theta_W'] = frame.mean_angle-individual_mean",
+     "changes": {
+      "frame": {
+       "type": "DataFrame",
+       "repr": "       subject condition  mean_angle  ...  trial  sd_angle   theta_W\n0   invented_0         B   18.787208  ...   t0_1       1.0 -1.212792\n1   invented_0        DA   22.603698  ...   t0_3       1.0 ..."
+      }
+     }
+    },
+    {
+     "func": "decompose",
+     "file": "../../tools/finger_angle_statistics.py",
+     "line": 49,
+     "source": "frame['theta_B'] = individual_mean-individual_mean.groupby(frame.subject).first().mean()",
+     "changes": {
+      "frame": {
+       "type": "DataFrame",
+       "repr": "       subject condition  mean_angle  ...  sd_angle   theta_W  theta_B\n0   invented_0         B   18.787208  ...       1.0 -1.212792    -8.25\n1   invented_0        DA   22.603698  ...       1.0  2...."
+      }
+     }
+    },
+    {
+     "func": "decompose",
+     "file": "../../tools/finger_angle_statistics.py",
+     "line": 50,
+     "source": "return",
+     "changes": {
+      "<return>": {
+       "type": "DataFrame",
+       "repr": "       subject condition  mean_angle  ...  sd_angle   theta_W  theta_B\n0   invented_0         B   18.787208  ...       1.0 -1.212792    -8.25\n1   invented_0        DA   22.603698  ...       1.0  2...."
+      }
+     }
+    },
+    {
+     "func": "fit_association",
+     "file": "../../tools/finger_angle_statistics.py",
+     "line": 57,
+     "source": "frame = decompose(table)",
+     "changes": {
+      "frame": {
+       "type": "DataFrame",
+       "repr": "       subject condition  mean_angle  ...  sd_angle   theta_W  theta_B\n0   invented_0         B   18.787208  ...       1.0 -1.212792    -8.25\n1   invented_0        DA   22.603698  ...       1.0  2...."
+      }
+     }
+    },
+    {
+     "func": "fit_association",
+     "file": "../../tools/finger_angle_statistics.py",
+     "line": 58,
+     "source": "y = frame[outcome].to_numpy(dtype=float)",
+     "changes": {
+      "y": {
+       "type": "ndarray",
+       "shape": [
+        64
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 40.610747175044196,
+       "max": 96.0359021976501,
+       "values": [
+        62.039359432285686,
+        71.87945049572387,
+        67.03406206004712,
+        60.23196521624156,
+        67.97795511142152,
+        81.77131417760215,
+        73.81220032751708,
+        64.1442966628125,
+        59.5936433644213,
+        65.29863965867493,
+        52.43591970800466,
+        45.997709140325675,
+        45.014031146418,
+        55.42475526510761,
+        52.51618048182639,
+        40.610747175044196,
+        78.9140832264244,
+        84.74907361679598,
+        72.31625929610591,
+        68.34143870745478,
+        55.450524745838734,
+        59.22242370899149,
+        61.90156816986952,
+        49.35690555642597,
+        44.06114766958044,
+        58.30940695235533,
+        55.68335415685414,
+        44.45385562409295,
+        59.63670146073407,
+        73.45993013687865,
+        64.8879437288997,
+        53.247442388987764,
+        61.68856625943075,
+        70.41083473230373,
+        63.6268910680457,
+        60.41295393613222,
+        74.00898434813384,
+        80.18468579115445,
+        72.02032126883417,
+        68.26684427770836,
+        87.91749508346476,
+        96.0359021976501,
+        87.23065524062726,
+        80.86851611509472,
+        65.74428541675931,
+        65.45384936172461,
+        68.72220773592768,
+        53.49879344136504,
+        75.97625619843544,
+        81.69783421691066,
+        73.9710857894966,
+        66.70823734528645,
+        70.85992060140856,
+        81.40419816078621,
+        78.45267867801604,
+        65.82200140442578,
+        59.73507483428625,
+        64.89117228202653,
+        64.10402347973178,
+        53.952583869791,
+        57.372812872680555,
+        66.8975388632217,
+        62.71467008359083,
+        58.033476854242615
+       ]
+      }
+     }
+    },
+    {
+     "func": "fit_association",
+     "file": "../../tools/finger_angle_statistics.py",
+     "line": 61,
+     "source": "design = pd.DataFrame(dict(Intercept=np.ones(len(frame)),theta_W=frame.theta_W,theta_B=frame.theta_B))",
+     "changes": {
+      "design": {
+       "type": "DataFrame",
+       "repr": "    Intercept   theta_W  theta_B\n0         1.0 -1.212792    -8.25\n1         1.0  2.603698    -8.25\n2         1.0  1.405732    -8.25\n3         1.0 -2.796638    -8.25\n4         1.0 -1.360417    -7.15..."
+      }
+     }
+    },
+    {
+     "func": "fit_association",
+     "file": "../../tools/finger_angle_statistics.py",
+     "line": 65,
+     "source": "x = design.to_numpy(dtype=float)",
+     "changes": {
+      "x": {
+       "type": "ndarray",
+       "shape": [
+        64,
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": -8.250000000000004,
+       "max": 8.249999999999996
+      }
+     }
+    },
+    {
+     "func": "fit_association",
+     "file": "../../tools/finger_angle_statistics.py",
+     "line": 68,
+     "source": "with warnings.catch_warnings(record=True) as caught:",
+     "changes": {
+      "caught": []
+     }
+    },
+    {
+     "func": "fit_association",
+     "file": "../../tools/finger_angle_statistics.py",
+     "line": 70,
+     "source": "model = MixedLM(y,design,groups=frame.subject.to_numpy(),missing='raise')",
+     "changes": {
+      "model": {
+       "type": "MixedLM",
+       "repr": "<statsmodels.regression.mixed_linear_model.MixedLM object at 0x000002D9AF377F50>"
+      }
+     }
+    },
+    {
+     "func": "fit_association",
+     "file": "../../tools/finger_angle_statistics.py",
+     "line": 71,
+     "source": "fit = model.fit(reml=True,method='bfgs',maxiter=maxiter,gtol=1e-8,disp=False,full_output=True)",
+     "changes": {
+      "fit": {
+       "type": "MixedLMResultsWrapper",
+       "repr": "<statsmodels.regression.mixed_linear_model.MixedLMResultsWrapper object at 0x000002D9AF207D10>"
+      }
+     }
+    },
+    {
+     "func": "fit_association",
+     "file": "../../tools/finger_angle_statistics.py",
+     "line": 73,
+     "source": "result['converged'] = bool(fit.converged)",
+     "changes": {
+      "result": {
+       "status": "FAILED",
+       "outcome": "Score",
+       "adjusted": false,
+       "estimator": "REML",
+       "optimizer": "bfgs",
+       "ci_method": "two-sided normal Wald",
+       "coefficients": {},
+       "warnings": [],
+       "converged": true
+      }
+     }
+    },
+    {
+     "func": "fit_association",
+     "file": "../../tools/finger_angle_statistics.py",
+     "line": 75,
+     "source": "for k,v in h.items() if k != 'allvecs'} for h in fit.hist]",
+     "changes": {
+      "h": {
+       "fopt": 2.7196438021692906,
+       "gopt": {
+        "type": "ndarray",
+        "shape": [
+         1
+        ],
+        "dtype": "float64",
+        "nan": 0,
+        "min": -5.185266626547823e-10,
+        "max": -5.185266626547823e-10,
+        "values": [
+         -5.185266626547823e-10
+        ]
+       },
+       "Hinv": {
+        "type": "ndarray",
+        "shape": [
+         1,
+         1
+        ],
+        "dtype": "float64",
+        "nan": 0,
+        "min": 52.26174010976923,
+        "max": 52.26174010976923,
+        "values": [
+         [
+          52.26174010976923
+         ]
+        ]
+       },
+       "fcalls": 11,
+       "gcalls": 11,
+       "warnflag": 0,
+       "converged": true,
+       "allvecs": [
+        {
+         "type": "ndarray",
+         "shape": [
+          1
+         ],
+         "dtype": "float64",
+         "nan": 0,
+         "min": 1.0,
+         "max": 1.0,
+         "values": [
+          1.0
+         ]
+        },
+        {
+         "type": "ndarray",
+         "shape": [
+          1
+         ],
+         "dtype": "float64",
+         "nan": 0,
+         "min": 1.4392049312263353,
+         "max": 1.4392049312263353,
+         "values": [
+          1.4392049312263353
+         ]
+        },
+        {
+         "type": "ndarray",
+         "shape": [
+          1
+         ],
+         "dtype": "float64",
+         "nan": 0,
+         "min": 2.1562747996440166,
+         "max": 2.1562747996440166,
+         "values": [
+          2.1562747996440166
+         ]
+        },
+        {
+         "type": "ndarray",
+         "shape": [
+          1
+         ],
+         "dtype": "float64",
+         "nan": 0,
+         "min": 2.7146520973045596,
+         "max": 2.7146520973045596,
+         "values": [
+          2.7146520973045596
+         ]
+        },
+        {
+         "type": "ndarray",
+         "shape": [
+          1
+         ],
+         "dtype": "float64",
+         "nan": 0,
+         "min": 3.2698496619270268,
+         "max": 3.2698496619270268,
+         "values": [
+          3.2698496619270268
+         ]
+        },
+        {
+         "type": "ndarray",
+         "shape": [
+          1
+         ],
+         "dtype": "float64",
+         "nan": 0,
+         "min": 3.7046956464819294,
+         "max": 3.7046956464819294,
+         "values": [
+          3.7046956464819294
+         ]
+        },
+        {
+         "type": "ndarray",
+         "shape": [
+          1
+         ],
+         "dtype": "float64",
+         "nan": 0,
+         "min": 3.9885322662571143,
+         "max": 3.9885322662571143,
+         "values": [
+          3.9885322662571143
+         ]
+        },
+        {
+         "type": "ndarray",
+         "shape": [
+          1
+         ],
+         "dtype": "float64",
+         "nan": 0,
+         "min": 4.110149669298932,
+         "max": 4.110149669298932,
+         "values": [
+          4.110149669298932
+         ]
+        },
+        {
+         "type": "ndarray",
+         "shape": [
+          1
+         ],
+         "dtype": "float64",
+         "nan": 0,
+         "min": 4.136896404424327,
+         "max": 4.136896404424327,
+         "values": [
+          4.136896404424327
+         ]
+        },
+        {
+         "type": "ndarray",
+         "shape": [
+          1
+         ],
+         "dtype": "float64",
+         "nan": 0,
+         "min": 4.138893049258298,
+         "max": 4.138893049258298,
+         "values": [
+          4.138893049258298
+         ]
+        },
+        {
+         "type": "ndarray",
+         "shape": [
+          1
+         ],
+         "dtype": "float64",
+         "nan": 0,
+         "min": 4.138920897483002,
+         "max": 4.138920897483002,
+         "values": [
+          4.138920897483002
+         ]
+        }
+       ]
+      }
+     }
+    },
+    {
+     "func": "fit_association",
+     "file": "../../tools/finger_angle_statistics.py",
+     "line": 75,
+     "source": "for k,v in h.items() if k != 'allvecs'} for h in fit.hist]",
+     "changes": {
+      "k": "fopt",
+      "v": 2.7196438021692906
+     }
+    },
+    {
+     "func": "fit_association",
+     "file": "../../tools/finger_angle_statistics.py",
+     "line": 75,
+     "source": "for k,v in h.items() if k != 'allvecs'} for h in fit.hist]",
+     "changes": {
+      "k": "gopt",
+      "v": {
+       "type": "ndarray",
+       "shape": [
+        1
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": -5.185266626547823e-10,
+       "max": -5.185266626547823e-10,
+       "values": [
+        -5.185266626547823e-10
+       ]
+      }
+     }
+    },
+    {
+     "func": "fit_association",
+     "file": "../../tools/finger_angle_statistics.py",
+     "line": 75,
+     "source": "for k,v in h.items() if k != 'allvecs'} for h in fit.hist]",
+     "changes": {
+      "k": "Hinv",
+      "v": {
+       "type": "ndarray",
+       "shape": [
+        1,
+        1
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 52.26174010976923,
+       "max": 52.26174010976923,
+       "values": [
+        [
+         52.26174010976923
+        ]
+       ]
+      }
+     }
+    },
+    {
+     "func": "fit_association",
+     "file": "../../tools/finger_angle_statistics.py",
+     "line": 75,
+     "source": "for k,v in h.items() if k != 'allvecs'} for h in fit.hist]",
+     "changes": {
+      "k": "fcalls",
+      "v": 11
+     }
+    },
+    {
+     "func": "fit_association",
+     "file": "../../tools/finger_angle_statistics.py",
+     "line": 75,
+     "source": "for k,v in h.items() if k != 'allvecs'} for h in fit.hist]",
+     "changes": {
+      "k": "gcalls"
+     }
+    },
+    {
+     "func": "fit_association",
+     "file": "../../tools/finger_angle_statistics.py",
+     "line": 75,
+     "source": "for k,v in h.items() if k != 'allvecs'} for h in fit.hist]",
+     "changes": {
+      "k": "warnflag",
+      "v": 0
+     }
+    },
+    {
+     "func": "fit_association",
+     "file": "../../tools/finger_angle_statistics.py",
+     "line": 75,
+     "source": "for k,v in h.items() if k != 'allvecs'} for h in fit.hist]",
+     "changes": {
+      "k": "converged",
+      "v": true
+     }
+    },
+    {
+     "func": "fit_association",
+     "file": "../../tools/finger_angle_statistics.py",
+     "line": 75,
+     "source": "for k,v in h.items() if k != 'allvecs'} for h in fit.hist]",
+     "changes": {
+      "k": "allvecs",
+      "v": [
+       {
+        "type": "ndarray",
+        "shape": [
+         1
+        ],
+        "dtype": "float64",
+        "nan": 0,
+        "min": 1.0,
+        "max": 1.0,
+        "values": [
+         1.0
+        ]
+       },
+       {
+        "type": "ndarray",
+        "shape": [
+         1
+        ],
+        "dtype": "float64",
+        "nan": 0,
+        "min": 1.4392049312263353,
+        "max": 1.4392049312263353,
+        "values": [
+         1.4392049312263353
+        ]
+       },
+       {
+        "type": "ndarray",
+        "shape": [
+         1
+        ],
+        "dtype": "float64",
+        "nan": 0,
+        "min": 2.1562747996440166,
+        "max": 2.1562747996440166,
+        "values": [
+         2.1562747996440166
+        ]
+       },
+       {
+        "type": "ndarray",
+        "shape": [
+         1
+        ],
+        "dtype": "float64",
+        "nan": 0,
+        "min": 2.7146520973045596,
+        "max": 2.7146520973045596,
+        "values": [
+         2.7146520973045596
+        ]
+       },
+       {
+        "type": "ndarray",
+        "shape": [
+         1
+        ],
+        "dtype": "float64",
+        "nan": 0,
+        "min": 3.2698496619270268,
+        "max": 3.2698496619270268,
+        "values": [
+         3.2698496619270268
+        ]
+       },
+       {
+        "type": "ndarray",
+        "shape": [
+         1
+        ],
+        "dtype": "float64",
+        "nan": 0,
+        "min": 3.7046956464819294,
+        "max": 3.7046956464819294,
+        "values": [
+         3.7046956464819294
+        ]
+       },
+       {
+        "type": "ndarray",
+        "shape": [
+         1
+        ],
+        "dtype": "float64",
+        "nan": 0,
+        "min": 3.9885322662571143,
+        "max": 3.9885322662571143,
+        "values": [
+         3.9885322662571143
+        ]
+       },
+       {
+        "type": "ndarray",
+        "shape": [
+         1
+        ],
+        "dtype": "float64",
+        "nan": 0,
+        "min": 4.110149669298932,
+        "max": 4.110149669298932,
+        "values": [
+         4.110149669298932
+        ]
+       },
+       {
+        "type": "ndarray",
+        "shape": [
+         1
+        ],
+        "dtype": "float64",
+        "nan": 0,
+        "min": 4.136896404424327,
+        "max": 4.136896404424327,
+        "values": [
+         4.136896404424327
+        ]
+       },
+       {
+        "type": "ndarray",
+        "shape": [
+         1
+        ],
+        "dtype": "float64",
+        "nan": 0,
+        "min": 4.138893049258298,
+        "max": 4.138893049258298,
+        "values": [
+         4.138893049258298
+        ]
+       },
+       {
+        "type": "ndarray",
+        "shape": [
+         1
+        ],
+        "dtype": "float64",
+        "nan": 0,
+        "min": 4.138920897483002,
+        "max": 4.138920897483002,
+        "values": [
+         4.138920897483002
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "func": "fit_association",
+     "file": "../../tools/finger_angle_statistics.py",
+     "line": 74,
+     "source": "result['optimizer_history'] = [{k:(v.tolist() if isinstance(v,np.ndarray) else v)",
+     "changes": {
+      "result": {
+       "status": "FAILED",
+       "outcome": "Score",
+       "adjusted": false,
+       "estimator": "REML",
+       "optimizer": "bfgs",
+       "ci_method": "two-sided normal Wald",
+       "coefficients": {},
+       "warnings": [],
+       "converged": true,
+       "optimizer_history": [
+        {
+         "fopt": 2.7196438021692906,
+         "gopt": {
+          "type": "list",
+          "repr": "[-5.185266626547823e-10]"
+         },
+         "Hinv": {
+          "type": "list",
+          "repr": "[[52.26174010976923]]"
+         },
+         "fcalls": 11,
+         "gcalls": 11,
+         "warnflag": 0,
+         "converged": true
+        }
+       ]
+      }
+     }
+    },
+    {
+     "func": "fit_association",
+     "file": "../../tools/finger_angle_statistics.py",
+     "line": 78,
+     "source": "covariance = np.asarray(fit.cov_params())[:x.shape[1],:x.shape[1]]",
+     "changes": {
+      "covariance": {
+       "type": "ndarray",
+       "shape": [
+        3,
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": -5.8103044398901155e-18,
+       "max": 5.449352773085702,
+       "values": [
+        [
+         5.449352773085702,
+         6.201527767987954e-33,
+         4.089566433292368e-16
+        ],
+        [
+         -5.8103044398901155e-18,
+         0.017129697412479616,
+         3.2138236625330713e-19
+        ],
+        [
+         6.357997814259244e-16,
+         3.2138236625330755e-18,
+         0.2119339921472321
+        ]
+       ]
+      }
+     }
+    },
+    {
+     "func": "fit_association",
+     "file": "../../tools/finger_angle_statistics.py",
+     "line": 79,
+     "source": "information = -model.hessian(fit.params_object)[0]",
+     "changes": {
+      "information": {
+       "type": "ndarray",
+       "shape": [
+        4,
+        4
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": -8.852618190277519e-16,
+       "max": 58.37814737296312,
+       "values": [
+        [
+         0.18350803143796998,
+         -0.0,
+         -3.5410472761110077e-16,
+         -1.199944731260273e-16
+        ],
+        [
+         6.22449716503888e-17,
+         58.37814737296312,
+         -8.852618190277519e-17,
+         0.0
+        ],
+        [
+         -5.505221937078832e-16,
+         -8.852618190277519e-16,
+         4.718450258348801,
+         3.637872787567168e-16
+        ],
+        [
+         -1.199944731260273e-16,
+         0.0,
+         3.637872787567168e-16,
+         0.01785390559174359
+        ]
+       ]
+      }
+     }
+    },
+    {
+     "func": "fit_association",
+     "file": "../../tools/finger_angle_statistics.py",
+     "line": 83,
+     "source": "parameters = np.asarray(fit.fe_params)",
+     "changes": {
+      "parameters": {
+       "type": "ndarray",
+       "shape": [
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": -0.9940932478773414,
+       "max": 65.44468188091341,
+       "values": [
+        65.44468188091341,
+        2.473828471140432,
+        -0.9940932478773414
+       ]
+      }
+     }
+    },
+    {
+     "func": "fit_association",
+     "file": "../../tools/finger_angle_statistics.py",
+     "line": 86,
+     "source": "se = np.sqrt(np.diag(covariance))",
+     "changes": {
+      "se": {
+       "type": "ndarray",
+       "shape": [
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 0.1308804699429201,
+       "max": 2.334384881095168,
+       "values": [
+        2.334384881095168,
+        0.1308804699429201,
+        0.4603628918008402
+       ]
+      }
+     }
+    },
+    {
+     "func": "fit_association",
+     "file": "../../tools/finger_angle_statistics.py",
+     "line": 87,
+     "source": "for name,b,s in zip(design.columns,parameters,se):",
+     "changes": {
+      "name": "Intercept",
+      "b": 65.44468188091341,
+      "s": 2.334384881095168
+     }
+    },
+    {
+     "func": "fit_association",
+     "file": "../../tools/finger_angle_statistics.py",
+     "line": 88,
+     "source": "result['coefficients'][name] = dict(estimate=float(b),se=float(s),",
+     "changes": {
+      "result": {
+       "status": "FAILED",
+       "outcome": "Score",
+       "adjusted": false,
+       "estimator": "REML",
+       "optimizer": "bfgs",
+       "ci_method": "two-sided normal Wald",
+       "coefficients": {
+        "Intercept": {
+         "estimate": 65.44468188091341,
+         "se": 2.334384881095168,
+         "ci95": {
+          "type": "list",
+          "repr": "[60.86937158791206, 70.01999217391476]"
+         },
+         "p": 6.071886299482614e-173
+        }
+       },
+       "warnings": [],
+       "converged": true,
+       "optimizer_history": [
+        {
+         "fopt": 2.7196438021692906,
+         "gopt": {
+          "type": "list",
+          "repr": "[-5.185266626547823e-10]"
+         },
+         "Hinv": {
+          "type": "list",
+          "repr": "[[52.26174010976923]]"
+         },
+         "fcalls": 11,
+         "gcalls": 11,
+         "warnflag": 0,
+         "converged": true
+        }
+       ]
+      }
+     }
+    },
+    {
+     "func": "fit_association",
+     "file": "../../tools/finger_angle_statistics.py",
+     "line": 87,
+     "source": "for name,b,s in zip(design.columns,parameters,se):",
+     "changes": {
+      "name": "theta_W",
+      "b": 2.473828471140432,
+      "s": 0.1308804699429201
+     }
+    },
+    {
+     "func": "fit_association",
+     "file": "../../tools/finger_angle_statistics.py",
+     "line": 88,
+     "source": "result['coefficients'][name] = dict(estimate=float(b),se=float(s),",
+     "changes": {
+      "result": {
+       "status": "FAILED",
+       "outcome": "Score",
+       "adjusted": false,
+       "estimator": "REML",
+       "optimizer": "bfgs",
+       "ci_method": "two-sided normal Wald",
+       "coefficients": {
+        "Intercept": {
+         "estimate": 65.44468188091341,
+         "se": 2.334384881095168,
+         "ci95": {
+          "type": "list",
+          "repr": "[60.86937158791206, 70.01999217391476]"
+         },
+         "p": 6.071886299482614e-173
+        },
+        "theta_W": {
+         "estimate": 2.473828471140432,
+         "se": 0.1308804699429201,
+         "ci95": {
+          "type": "list",
+          "repr": "[2.2173074637726318, 2.7303494785082325]"
+         },
+         "p": 1.1099593228165579e-79
+        }
+       },
+       "warnings": [],
+       "converged": true,
+       "optimizer_history": [
+        {
+         "fopt": 2.7196438021692906,
+         "gopt": {
+          "type": "list",
+          "repr": "[-5.185266626547823e-10]"
+         },
+         "Hinv": {
+          "type": "list",
+          "repr": "[[52.26174010976923]]"
+         },
+         "fcalls": 11,
+         "gcalls": 11,
+         "warnflag": 0,
+         "converged": true
+        }
+       ]
+      }
+     }
+    },
+    {
+     "func": "fit_association",
+     "file": "../../tools/finger_angle_statistics.py",
+     "line": 87,
+     "source": "for name,b,s in zip(design.columns,parameters,se):",
+     "changes": {
+      "name": "theta_B",
+      "b": -0.9940932478773414,
+      "s": 0.4603628918008402
+     }
+    },
+    {
+     "func": "fit_association",
+     "file": "../../tools/finger_angle_statistics.py",
+     "line": 88,
+     "source": "result['coefficients'][name] = dict(estimate=float(b),se=float(s),",
+     "changes": {
+      "result": {
+       "status": "FAILED",
+       "outcome": "Score",
+       "adjusted": false,
+       "estimator": "REML",
+       "optimizer": "bfgs",
+       "ci_method": "two-sided normal Wald",
+       "coefficients": {
+        "Intercept": {
+         "estimate": 65.44468188091341,
+         "se": 2.334384881095168,
+         "ci95": {
+          "type": "list",
+          "repr": "[60.86937158791206, 70.01999217391476]"
+         },
+         "p": 6.071886299482614e-173
+        },
+        "theta_W": {
+         "estimate": 2.473828471140432,
+         "se": 0.1308804699429201,
+         "ci95": {
+          "type": "list",
+          "repr": "[2.2173074637726318, 2.7303494785082325]"
+         },
+         "p": 1.1099593228165579e-79
+        },
+        "theta_B": {
+         "estimate": -0.9940932478773414,
+         "se": 0.4603628918008402,
+         "ci95": {
+          "type": "list",
+          "repr": "[-1.896387935625698, -0.0917985601289848]"
+         },
+         "p": 0.03082156934741537
+        }
+       },
+       "warnings": [],
+       "converged": true,
+       "optimizer_history": [
+        {
+         "fopt": 2.7196438021692906,
+         "gopt": {
+          "type": "list",
+          "repr": "[-5.185266626547823e-10]"
+         },
+         "Hinv": {
+          "type": "list",
+          "repr": "[[52.26174010976923]]"
+         },
+         "fcalls": 11,
+         "gcalls": 11,
+         "warnflag": 0,
+         "converged": true
+        }
+       ]
+      }
+     }
+    },
+    {
+     "func": "fit_association",
+     "file": "../../tools/finger_angle_statistics.py",
+     "line": 91,
+     "source": "ratio = float(np.asarray(fit.cov_re)[0,0]/fit.scale)",
+     "changes": {
+      "ratio": 17.1306661956215
+     }
+    },
+    {
+     "func": "fit_association",
+     "file": "../../tools/finger_angle_statistics.py",
+     "line": 92,
+     "source": "residuals = np.asarray(fit.resid)",
+     "changes": {
+      "residuals": {
+       "type": "ndarray",
+       "shape": [
+        64
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": -4.330819984836566,
+       "max": 4.7135582916451995,
+       "values": [
+        -0.37671242635928337,
+        0.022038512370599506,
+        -1.8597881348227219,
+        1.734058030872518,
+        -0.592051838261952,
+        1.801254254342183,
+        -0.61551211687663,
+        -0.6297077352646596,
+        3.373062216227524,
+        3.1591564282494744,
+        -3.870669698093124,
+        -3.057359291278871,
+        -0.9090219936015416,
+        0.16486623478925821,
+        1.219514388330765,
+        -1.2363187797582142,
+        2.49914742624685,
+        1.789449424082747,
+        -3.714211405463388,
+        0.3206489130063943,
+        1.1794836199624612,
+        -2.01929962636855,
+        1.2884480801215261,
+        -0.6182206356729054,
+        -1.4184729119812332,
+        -0.48109017676576116,
+        1.3376873648797627,
+        0.11828087133974918,
+        -1.1833417440632985,
+        1.86770223828033,
+        1.519527381242959,
+        -1.8837280046977583,
+        0.058231042263429345,
+        0.8359365555597691,
+        -0.35993748624326827,
+        -0.9613791315331923,
+        1.4731619189545029,
+        2.489902709759477,
+        -2.7971738781651823,
+        -0.9786271884435962,
+        2.545250380880333,
+        0.7320192353429604,
+        -3.0642581014416947,
+        0.8652671347852703,
+        4.7135582916451995,
+        -4.330819984836566,
+        1.4027299558590585,
+        -2.0629981495746534,
+        3.2521537967918164,
+        -0.13266478703280882,
+        -2.9001678670042565,
+        0.21238944665415715,
+        0.2987593424791726,
+        -0.3675425396733374,
+        0.18131285350494863,
+        0.3559947634245475,
+        1.1640808205874507,
+        -2.120867183526002,
+        -0.0010072639157101548,
+        0.7145798782814765,
+        -0.17889112242750826,
+        -2.6839991479008916,
+        -0.9461616720233508,
+        3.662348511954775
+       ]
+      }
+     }
+    },
+    {
+     "func": "fit_association",
+     "file": "../../tools/finger_angle_statistics.py",
+     "line": 93,
+     "source": "fitted = np.asarray(fit.fittedvalues)",
+     "changes": {
+      "fitted": {
+       "type": "ndarray",
+       "shape": [
+        64
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 41.84706595480241,
+       "max": 95.30388296230714,
+       "values": [
+        62.41607185864497,
+        71.85741198335327,
+        68.89385019486984,
+        58.497907185369044,
+        68.57000694968347,
+        79.97005992325997,
+        74.4277124443937,
+        64.77400439807715,
+        56.22058114819377,
+        62.139483230425455,
+        56.306589406097785,
+        49.055068431604546,
+        45.92305314001954,
+        55.259889030318355,
+        51.296666093495624,
+        41.84706595480241,
+        76.41493580017755,
+        82.95962419271324,
+        76.0304707015693,
+        68.02078979444839,
+        54.27104112587627,
+        61.24172333536004,
+        60.613120089747994,
+        49.97512619209888,
+        45.479620581561676,
+        58.79049712912109,
+        54.34566679197438,
+        44.3355747527532,
+        60.82004320479737,
+        71.59222789859832,
+        63.36841634765674,
+        55.13117039368552,
+        61.63033521716732,
+        69.57489817674396,
+        63.98682855428897,
+        61.37433306766541,
+        72.53582242917933,
+        77.69478308139497,
+        74.81749514699935,
+        69.24547146615195,
+        85.37224470258442,
+        95.30388296230714,
+        90.29491334206895,
+        80.00324898030945,
+        61.03072712511411,
+        69.78466934656117,
+        67.31947778006862,
+        55.56179159093969,
+        72.72410240164362,
+        81.83049900394347,
+        76.87125365650085,
+        66.49584789863229,
+        70.56116125892939,
+        81.77174070045955,
+        78.2713658245111,
+        65.46600664100123,
+        58.5709940136988,
+        67.01203946555253,
+        64.10503074364749,
+        53.23800399150952,
+        57.55170399510806,
+        69.58153801112259,
+        63.66083175561418,
+        54.37112834228784
+       ]
+      }
+     }
+    },
+    {
+     "func": "fit_association",
+     "file": "../../tools/finger_angle_statistics.py",
+     "line": 103,
+     "source": "angle_range=float(np.ptp(g.mean_angle))) for s,g in frame.groupby('subject')])",
+     "changes": {
+      "s": "invented_0",
+      "g": {
+       "type": "DataFrame",
+       "repr": "      subject condition  mean_angle  ...  sd_angle   theta_W  theta_B\n0  invented_0         B   18.787208  ...       1.0 -1.212792    -8.25\n1  invented_0        DA   22.603698  ...       1.0  2.603..."
+      }
+     }
+    },
+    {
+     "func": "fit_association",
+     "file": "../../tools/finger_angle_statistics.py",
+     "line": 103,
+     "source": "angle_range=float(np.ptp(g.mean_angle))) for s,g in frame.groupby('subject')])",
+     "changes": {
+      "s": "invented_1",
+      "g": {
+       "type": "DataFrame",
+       "repr": "      subject condition  mean_angle  ...  sd_angle   theta_W  theta_B\n4  invented_1         B   19.739583  ...       1.0 -1.360417    -7.15\n5  invented_1        DA   24.347846  ...       1.0  3.247..."
+      }
+     }
+    },
+    {
+     "func": "fit_association",
+     "file": "../../tools/finger_angle_statistics.py",
+     "line": 103,
+     "source": "angle_range=float(np.ptp(g.mean_angle))) for s,g in frame.groupby('subject')])",
+     "changes": {
+      "s": "invented_10",
+      "g": {
+       "type": "DataFrame",
+       "repr": "        subject condition  mean_angle  ...  sd_angle   theta_W  theta_B\n8   invented_10         B   31.117288  ...       1.0  0.117288     2.75\n9   invented_10        DA   33.509896  ...       1.0 ..."
+      }
+     }
+    },
+    {
+     "func": "fit_association",
+     "file": "../../tools/finger_angle_statistics.py",
+     "line": 103,
+     "source": "angle_range=float(np.ptp(g.mean_angle))) for s,g in frame.groupby('subject')])",
+     "changes": {
+      "s": "invented_11",
+      "g": {
+       "type": "DataFrame",
+       "repr": "        subject condition  mean_angle  ...  sd_angle   theta_W  theta_B\n12  invented_11         B   31.025303  ...       1.0 -1.074697     3.85\n13  invented_11        DA   34.799549  ...       1.0 ..."
+      }
+     }
+    },
+    {
+     "func": "fit_association",
+     "file": "../../tools/finger_angle_statistics.py",
+     "line": 103,
+     "source": "angle_range=float(np.ptp(g.mean_angle))) for s,g in frame.groupby('subject')])",
+     "changes": {
+      "s": "invented_12",
+      "g": {
+       "type": "DataFrame",
+       "repr": "        subject condition  mean_angle  ...  sd_angle   theta_W  theta_B\n16  invented_12         B   33.425756  ...       1.0  0.225756     4.95\n17  invented_12        DA   36.071326  ...       1.0 ..."
+      }
+     }
+    },
+    {
+     "func": "fit_association",
+     "file": "../../tools/finger_angle_statistics.py",
+     "line": 103,
+     "source": "angle_range=float(np.ptp(g.mean_angle))) for s,g in frame.groupby('subject')])",
+     "changes": {
+      "s": "invented_13",
+      "g": {
+       "type": "DataFrame",
+       "repr": "        subject condition  mean_angle  ...  sd_angle   theta_W  theta_B\n20  invented_13         B   33.388776  ...       1.0 -0.911224     6.05\n21  invented_13        DA   36.206547  ...       1.0 ..."
+      }
+     }
+    },
+    {
+     "func": "fit_association",
+     "file": "../../tools/finger_angle_statistics.py",
+     "line": 103,
+     "source": "angle_range=float(np.ptp(g.mean_angle))) for s,g in frame.groupby('subject')])",
+     "changes": {
+      "s": "invented_14",
+      "g": {
+       "type": "DataFrame",
+       "repr": "        subject condition  mean_angle  ...  sd_angle   theta_W  theta_B\n24  invented_14         B   33.274461  ...       1.0 -2.125539     7.15\n25  invented_14        DA   38.655140  ...       1.0 ..."
+      }
+     }
+    },
+    {
+     "func": "fit_association",
+     "file": "../../tools/finger_angle_statistics.py",
+     "line": 103,
+     "source": "angle_range=float(np.ptp(g.mean_angle))) for s,g in frame.groupby('subject')])",
+     "changes": {
+      "s": "invented_15",
+      "g": {
+       "type": "DataFrame",
+       "repr": "        subject condition  mean_angle  ...  sd_angle   theta_W  theta_B\n28  invented_15         B   35.728758  ...       1.0 -0.771242     8.25\n29  invented_15        DA   40.083217  ...       1.0 ..."
+      }
+     }
+    },
+    {
+     "func": "fit_association",
+     "file": "../../tools/finger_angle_statistics.py",
+     "line": 103,
+     "source": "angle_range=float(np.ptp(g.mean_angle))) for s,g in frame.groupby('subject')])",
+     "changes": {
+      "s": "invented_2",
+      "g": {
+       "type": "DataFrame",
+       "repr": "       subject condition  mean_angle  ...  sd_angle   theta_W  theta_B\n32  invented_2         B   21.184868  ...       1.0 -1.015132    -6.05\n33  invented_2        DA   24.396312  ...       1.0  2...."
+      }
+     }
+    },
+    {
+     "func": "fit_association",
+     "file": "../../tools/finger_angle_statistics.py",
+     "line": 103,
+     "source": "angle_range=float(np.ptp(g.mean_angle))) for s,g in frame.groupby('subject')])",
+     "changes": {
+      "s": "invented_3",
+      "g": {
+       "type": "DataFrame",
+       "repr": "       subject condition  mean_angle  ...  sd_angle   theta_W  theta_B\n36  invented_3         B   22.880581  ...       1.0 -0.419419    -4.95\n37  invented_3        DA   24.965997  ...       1.0  1...."
+      }
+     }
+    },
+    {
+     "func": "fit_association",
+     "file": "../../tools/finger_angle_statistics.py",
+     "line": 103,
+     "source": "angle_range=float(np.ptp(g.mean_angle))) for s,g in frame.groupby('subject')])",
+     "changes": {
+      "s": "invented_4",
+      "g": {
+       "type": "DataFrame",
+       "repr": "       subject condition  mean_angle  ...  sd_angle   theta_W  theta_B\n40  invented_4         B   23.441434  ...       1.0 -0.958566    -3.85\n41  invented_4        DA   27.456117  ...       1.0  3...."
+      }
+     }
+    },
+    {
+     "func": "fit_association",
+     "file": "../../tools/finger_angle_statistics.py",
+     "line": 103,
+     "source": "angle_range=float(np.ptp(g.mean_angle))) for s,g in frame.groupby('subject')])",
+     "changes": {
+      "s": "invented_5",
+      "g": {
+       "type": "DataFrame",
+       "repr": "       subject condition  mean_angle  ...  sd_angle   theta_W  theta_B\n44  invented_5         B   24.532496  ...       1.0 -0.967504    -2.75\n45  invented_5        DA   28.071117  ...       1.0  2...."
+      }
+     }
+    },
+    {
+     "func": "fit_association",
+     "file": "../../tools/finger_angle_statistics.py",
+     "line": 103,
+     "source": "angle_range=float(np.ptp(g.mean_angle))) for s,g in frame.groupby('subject')])",
+     "changes": {
+      "s": "invented_6",
+      "g": {
+       "type": "DataFrame",
+       "repr": "       subject condition  mean_angle  ...  sd_angle   theta_W  theta_B\n48  invented_6         B   25.890038  ...       1.0 -0.709962    -1.65\n49  invented_6        DA   29.571133  ...       1.0  2...."
+      }
+     }
+    },
+    {
+     "func": "fit_association",
+     "file": "../../tools/finger_angle_statistics.py",
+     "line": 103,
+     "source": "angle_range=float(np.ptp(g.mean_angle))) for s,g in frame.groupby('subject')])",
+     "changes": {
+      "s": "invented_7",
+      "g": {
+       "type": "DataFrame",
+       "repr": "       subject condition  mean_angle  ...  sd_angle   theta_W  theta_B\n52  invented_7         B   26.302810  ...       1.0 -1.397190    -0.55\n53  invented_7        DA   30.834483  ...       1.0  3...."
+      }
+     }
+    },
+    {
+     "func": "fit_association",
+     "file": "../../tools/finger_angle_statistics.py",
+     "line": 103,
+     "source": "angle_range=float(np.ptp(g.mean_angle))) for s,g in frame.groupby('subject')])",
+     "changes": {
+      "s": "invented_8",
+      "g": {
+       "type": "DataFrame",
+       "repr": "       subject condition  mean_angle  ...  sd_angle   theta_W  theta_B\n56  invented_8         B   27.926648  ...       1.0 -0.873352     0.55\n57  invented_8        DA   31.338787  ...       1.0  2...."
+      }
+     }
+    },
+    {
+     "func": "fit_association",
+     "file": "../../tools/finger_angle_statistics.py",
+     "line": 103,
+     "source": "angle_range=float(np.ptp(g.mean_angle))) for s,g in frame.groupby('subject')])",
+     "changes": {
+      "s": "invented_9",
+      "g": {
+       "type": "DataFrame",
+       "repr": "       subject condition  mean_angle  ...  sd_angle   theta_W  theta_B\n60  invented_9         B   28.388336  ...       1.0 -1.511664     1.65\n61  invented_9        DA   33.251177  ...       1.0  3...."
+      }
+     }
+    },
+    {
+     "func": "fit_association",
+     "file": "../../tools/finger_angle_statistics.py",
+     "line": 102,
+     "source": "residual_groups=[dict(subject=s,mean=float(residuals[g.index].mean()),sd=float(residuals[g.index].std(ddof=0)),",
+     "changes": {
+      "s": 0.4603628918008402
+     }
+    },
+    {
+     "func": "fit_association",
+     "file": "../../tools/finger_angle_statistics.py",
+     "line": 94,
+     "source": "result.update(status='BOUNDARY' if ratio <= 1e-8 else 'SUCCESS',n_subjects=frame.subject.nunique(),",
+     "changes": {
+      "result": {
+       "status": "SUCCESS",
+       "outcome": "Score",
+       "adjusted": false,
+       "estimator": "REML",
+       "optimizer": "bfgs",
+       "ci_method": "two-sided normal Wald",
+       "coefficients": {
+        "Intercept": {
+         "estimate": 65.44468188091341,
+         "se": 2.334384881095168,
+         "ci95": {
+          "type": "list",
+          "repr": "[60.86937158791206, 70.01999217391476]"
+         },
+         "p": 6.071886299482614e-173
+        },
+        "theta_W": {
+         "estimate": 2.473828471140432,
+         "se": 0.1308804699429201,
+         "ci95": {
+          "type": "list",
+          "repr": "[2.2173074637726318, 2.7303494785082325]"
+         },
+         "p": 1.1099593228165579e-79
+        },
+        "theta_B": {
+         "estimate": -0.9940932478773414,
+         "se": 0.4603628918008402,
+         "ci95": {
+          "type": "list",
+          "repr": "[-1.896387935625698, -0.0917985601289848]"
+         },
+         "p": 0.03082156934741537
+        }
+       },
+       "warnings": [],
+       "converged": true,
+       "optimizer_history": [
+        {
+         "fopt": 2.7196438021692906,
+         "gopt": {
+          "type": "list",
+          "repr": "[-5.185266626547823e-10]"
+         },
+         "Hinv": {
+          "type": "list",
+          "repr": "[[52.26174010976923]]"
+         },
+         "fcalls": 11,
+         "gcalls": 11,
+         "warnflag": 0,
+         "converged": true
+        }
+       ],
+       "n_subjects": 16,
+       "n_cells": 64,
+       "subjects": [
+        "invented_0",
+        "invented_1",
+        "invented_10",
+        "invented_11",
+        "invented_12",
+        "invented_13",
+        "invented_14",
+        "invented_15",
+        "invented_2",
+        "invented_3",
+        "invented_4",
+        "invented_5",
+        "invented_6",
+        "invented_7",
+        "invented_8",
+        "invented_9"
+       ],
+       "included_cells": [
+        {
+         "subject": "invented_0",
+         "condition": "B"
+        },
+        {
+         "subject": "invented_0",
+         "condition": "DA"
+        },
+        {
+         "subject": "invented_0",
+         "condition": "HS"
+        },
+        {
+         "subject": "invented_0",
+         "condition": "I"
+        },
+        {
+         "subject": "invented_1",
+         "condition": "B"
+        },
+        {
+         "subject": "invented_1",
+         "condition": "DA"
+        },
+        {
+         "subject": "invented_1",
+         "condition": "HS"
+        },
+        {
+         "subject": "invented_1",
+         "condition": "I"
+        },
+        {
+         "subject": "invented_10",
+         "condition": "B"
+        },
+        {
+         "subject": "invented_10",
+         "condition": "DA"
+        },
+        {
+         "subject": "invented_10",
+         "condition": "HS"
+        },
+        {
+         "subject": "invented_10",
+         "condition": "I"
+        },
+        {
+         "subject": "invented_11",
+         "condition": "B"
+        },
+        {
+         "subject": "invented_11",
+         "condition": "DA"
+        },
+        {
+         "subject": "invented_11",
+         "condition": "HS"
+        },
+        {
+         "subject": "invented_11",
+         "condition": "I"
+        },
+        {
+         "subject": "invented_12",
+         "condition": "B"
+        },
+        {
+         "subject": "invented_12",
+         "condition": "DA"
+        },
+        {
+         "subject": "invented_12",
+         "condition": "HS"
+        },
+        {
+         "subject": "invented_12",
+         "condition": "I"
+        },
+        {
+         "subject": "invented_13",
+         "condition": "B"
+        },
+        {
+         "subject": "invented_13",
+         "condition": "DA"
+        },
+        {
+         "subject": "invented_13",
+         "condition": "HS"
+        },
+        {
+         "subject": "invented_13",
+         "condition": "I"
+        },
+        {
+         "subject": "invented_14",
+         "condition": "B"
+        },
+        {
+         "subject": "invented_14",
+         "condition": "DA"
+        },
+        {
+         "subject": "invented_14",
+         "condition": "HS"
+        },
+        {
+         "subject": "invented_14",
+         "condition": "I"
+        },
+        {
+         "subject": "invented_15",
+         "condition": "B"
+        },
+        {
+         "subject": "invented_15",
+         "condition": "DA"
+        },
+        {
+         "subject": "invented_15",
+         "condition": "HS"
+        },
+        {
+         "subject": "invented_15",
+         "condition": "I"
+        },
+        {
+         "subject": "invented_2",
+         "condition": "B"
+        },
+        {
+         "subject": "invented_2",
+         "condition": "DA"
+        },
+        {
+         "subject": "invented_2",
+         "condition": "HS"
+        },
+        {
+         "subject": "invented_2",
+         "condition": "I"
+        },
+        {
+         "subject": "invented_3",
+         "condition": "B"
+        },
+        {
+         "subject": "invented_3",
+         "condition": "DA"
+        },
+        {
+         "subject": "invented_3",
+         "condition": "HS"
+        },
+        {
+         "subject": "invented_3",
+         "condition": "I"
+        },
+        {
+         "subject": "invented_4",
+         "condition": "B"
+        },
+        {
+         "subject": "invented_4",
+         "condition": "DA"
+        },
+        {
+         "subject": "invented_4",
+         "condition": "HS"
+        },
+        {
+         "subject": "invented_4",
+         "condition": "I"
+        },
+        {
+         "subject": "invented_5",
+         "condition": "B"
+        },
+        {
+         "subject": "invented_5",
+         "condition": "DA"
+        },
+        {
+         "subject": "invented_5",
+         "condition": "HS"
+        },
+        {
+         "subject": "invented_5",
+         "condition": "I"
+        },
+        {
+         "subject": "invented_6",
+         "condition": "B"
+        },
+        {
+         "subject": "invented_6",
+         "condition": "DA"
+        },
+        {
+         "subject": "invented_6",
+         "condition": "HS"
+        },
+        {
+         "subject": "invented_6",
+         "condition": "I"
+        },
+        {
+         "subject": "invented_7",
+         "condition": "B"
+        },
+        {
+         "subject": "invented_7",
+         "condition": "DA"
+        },
+        {
+         "subject": "invented_7",
+         "condition": "HS"
+        },
+        {
+         "subject": "invented_7",
+         "condition": "I"
+        },
+        {
+         "subject": "invented_8",
+         "condition": "B"
+        },
+        {
+         "subject": "invented_8",
+         "condition": "DA"
+        },
+        {
+         "subject": "invented_8",
+         "condition": "HS"
+        },
+        {
+         "subject": "invented_8",
+         "condition": "I"
+        },
+        {
+         "subject": "invented_9",
+         "condition": "B"
+        },
+        {
+         "subject": "invented_9",
+         "condition": "DA"
+        },
+        {
+         "subject": "invented_9",
+         "condition": "HS"
+        },
+        {
+         "subject": "invented_9",
+         "condition": "I"
+        }
+       ],
+       "random_intercept_variance": 85.93552609524937,
+       "residual_variance": 5.016473096487864,
+       "variance_ratio": 17.1306661956215,
+       "design_columns": [
+        "Intercept",
+        "theta_W",
+        "theta_B"
+       ],
+       "design": [
+        [
+         1.0,
+         -1.212791623152114,
+         -8.250000000000004
+        ],
+        [
+         1.0,
+         2.6036977716667025,
+         -8.250000000000004
+        ],
+        [
+         1.0,
+         1.4057320181570319,
+         -8.250000000000004
+        ],
+        [
+         1.0,
+         -2.7966381666716202,
+         -8.250000000000004
+        ],
+        [
+         1.0,
+         -1.3604172716221647,
+         -7.150000000000002
+        ],
+        [
+         1.0,
+         3.247846036270431,
+         -7.150000000000002
+        ],
+        [
+         1.0,
+         1.007453242864166,
+         -7.150000000000002
+        ],
+        [
+         1.0,
+         -2.894882007512429,
+         -7.150000000000002
+        ],
+        [
+         1.0,
+         0.11728808100410859,
+         2.7499999999999964
+        ],
+        [
+         1.0,
+         2.5098961988592094,
+         2.7499999999999964
+        ],
+        [
+         1.0,
+         0.15205534919079966,
+         2.7499999999999964
+        ],
+        [
+         1.0,
+         -2.779239629054114,
+         2.7499999999999964
+        ],
+        [
+         1.0,
+         -1.074696748644751,
+         3.849999999999998
+        ],
+        [
+         1.0,
+         2.699548717126987,
+         3.849999999999998
+        ],
+        [
+         1.0,
+         1.0974881931021798,
+         3.849999999999998
+        ],
+        [
+         1.0,
+         -2.7223401615844125,
+         3.849999999999998
+        ],
+        [
+         1.0,
+         0.2257556190599459,
+         4.949999999999999
+        ],
+        [
+         1.0,
+         2.8713264291972393,
+         4.949999999999999
+        ],
+        [
+         1.0,
+         0.07034262131438851,
+         4.949999999999999
+        ],
+        [
+         1.0,
+         -3.1674246695715738,
+         4.949999999999999
+        ],
+        [
+         1.0,
+         -0.9112238727106785,
+         6.049999999999994
+        ],
+        [
+         1.0,
+         1.9065471614589953,
+         6.049999999999994
+        ],
+        [
+         1.0,
+         1.6524457745013734,
+         6.049999999999994
+        ],
+        [
+         1.0,
+         -2.64776906324969,
+         6.049999999999994
+        ],
+        [
+         1.0,
+         -2.125539136457135,
+         7.150000000000002
+        ],
+        [
+         1.0,
+         3.2551397193501614,
+         7.150000000000002
+        ],
+        [
+         1.0,
+         1.4583981954329204,
+         7.150000000000002
+        ],
+        [
+         1.0,
+         -2.5879987783259466,
+         7.150000000000002
+        ],
+        [
+         1.0,
+         -0.7712423390080758,
+         8.249999999999996
+        ],
+        [
+         1.0,
+         3.5832166784495882,
+         8.249999999999996
+        ],
+        [
+         1.0,
+         0.2588909837297635,
+         8.249999999999996
+        ],
+        [
+         1.0,
+         -3.070865323171276,
+         8.249999999999996
+        ],
+        [
+         1.0,
+         -1.0151324419196328,
+         -6.050000000000004
+        ],
+        [
+         1.0,
+         2.1963121073923126,
+         -6.050000000000004
+        ],
+        [
+         1.0,
+         -0.0625630279071423,
+         -6.050000000000004
+        ],
+        [
+         1.0,
+         -1.1186166375655375,
+         -6.050000000000004
+        ],
+        [
+         1.0,
+         -0.4194189750244668,
+         -4.950000000000003
+        ],
+        [
+         1.0,
+         1.6659966923913743,
+         -4.950000000000003
+        ],
+        [
+         1.0,
+         0.5029055694772637,
+         -4.950000000000003
+        ],
+        [
+         1.0,
+         -1.7494832868441677,
+         -4.950000000000003
+        ],
+        [
+         1.0,
+         -0.9585659724984446,
+         -3.850000000000005
+        ],
+        [
+         1.0,
+         3.056117493063031,
+         -3.850000000000005
+        ],
+        [
+         1.0,
+         1.0313329622547762,
+         -3.850000000000005
+        ],
+        [
+         1.0,
+         -3.1288844828193625,
+         -3.850000000000005
+        ],
+        [
+         1.0,
+         -0.9675041594348741,
+         -2.7500000000000036
+        ],
+        [
+         1.0,
+         2.5711171813614406,
+         -2.7500000000000036
+        ],
+        [
+         1.0,
+         1.5746084923996335,
+         -2.7500000000000036
+        ],
+        [
+         1.0,
+         -3.1782215143262,
+         -2.7500000000000036
+        ],
+        [
+         1.0,
+         -0.709961648119755,
+         -1.6500000000000021
+        ],
+        [
+         1.0,
+         2.9711329421215034,
+         -1.6500000000000021
+        ],
+        [
+         1.0,
+         0.9664485408798917,
+         -1.6500000000000021
+        ],
+        [
+         1.0,
+         -3.2276198348816365,
+         -1.6500000000000021
+        ],
+        [
+         1.0,
+         -1.397189573819773,
+         -0.5500000000000007
+        ],
+        [
+         1.0,
+         3.1344825175609543,
+         -0.5500000000000007
+        ],
+        [
+         1.0,
+         1.7195198729056536,
+         -0.5500000000000007
+        ],
+        [
+         1.0,
+         -3.4568128166468313,
+         -0.5500000000000007
+        ],
+        [
+         1.0,
+         -0.8733519987775402,
+         0.5499999999999972
+        ],
+        [
+         1.0,
+         2.5387865348057552,
+         0.5499999999999972
+        ],
+        [
+         1.0,
+         1.3636813260905747,
+         0.5499999999999972
+        ],
+        [
+         1.0,
+         -3.0291158621187897,
+         0.5499999999999972
+        ],
+        [
+         1.0,
+         -1.5116636317154004,
+         1.649999999999995
+        ],
+        [
+         1.0,
+         3.351177166001179,
+         1.649999999999995
+        ],
+        [
+         1.0,
+         0.957839744033933,
+         1.649999999999995
+        ],
+        [
+         1.0,
+         -2.7973532783197115,
+         1.649999999999995
+        ]
+       ],
+       "response": [
+        62.039359432285686,
+        71.87945049572387,
+        67.03406206004712,
+        60.23196521624156,
+        67.97795511142152,
+        81.77131417760215,
+        73.81220032751708,
+        64.1442966628125,
+        59.5936433644213,
+        65.29863965867493,
+        52.43591970800466,
+        45.997709140325675,
+        45.014031146418,
+        55.42475526510761,
+        52.51618048182639,
+        40.610747175044196,
+        78.9140832264244,
+        84.74907361679598,
+        72.31625929610591,
+        68.34143870745478,
+        55.450524745838734,
+        59.22242370899149,
+        61.90156816986952,
+        49.35690555642597,
+        44.06114766958044,
+        58.30940695235533,
+        55.68335415685414,
+        44.45385562409295,
+        59.63670146073407,
+        73.45993013687865,
+        64.8879437288997,
+        53.247442388987764,
+        61.68856625943075,
+        70.41083473230373,
+        63.6268910680457,
+        60.41295393613222,
+        74.00898434813384,
+        80.18468579115445,
+        72.02032126883417,
+        68.26684427770836,
+        87.91749508346476,
+        96.0359021976501,
+        87.23065524062726,
+        80.86851611509472,
+        65.74428541675931,
+        65.45384936172461,
+        68.72220773592768,
+        53.49879344136504,
+        75.97625619843544,
+        81.69783421691066,
+        73.9710857894966,
+        66.70823734528645,
+        70.85992060140856,
+        81.40419816078621,
+        78.45267867801604,
+        65.82200140442578,
+        59.73507483428625,
+        64.89117228202653,
+        64.10402347973178,
+        53.952583869791,
+        57.372812872680555,
+        66.8975388632217,
+        62.71467008359083,
+        58.033476854242615
+       ],
+       "covariance": [
+        [
+         5.449352773085702,
+         6.201527767987954e-33,
+         4.089566433292368e-16
+        ],
+        [
+         -5.8103044398901155e-18,
+         0.017129697412479616,
+         3.2138236625330713e-19
+        ],
+        [
+         6.357997814259244e-16,
+         3.2138236625330755e-18,
+         0.2119339921472321
+        ]
+       ],
+       "fitted": [
+        62.41607185864497,
+        71.85741198335327,
+        68.89385019486984,
+        58.497907185369044,
+        68.57000694968347,
+        79.97005992325997,
+        74.4277124443937,
+        64.77400439807715,
+        56.22058114819377,
+        62.139483230425455,
+        56.306589406097785,
+        49.055068431604546,
+        45.92305314001954,
+        55.259889030318355,
+        51.296666093495624,
+        41.84706595480241,
+        76.41493580017755,
+        82.95962419271324,
+        76.0304707015693,
+        68.02078979444839,
+        54.27104112587627,
+        61.24172333536004,
+        60.613120089747994,
+        49.97512619209888,
+        45.479620581561676,
+        58.79049712912109,
+        54.34566679197438,
+        44.3355747527532,
+        60.82004320479737,
+        71.59222789859832,
+        63.36841634765674,
+        55.13117039368552,
+        61.63033521716732,
+        69.57489817674396,
+        63.98682855428897,
+        61.37433306766541,
+        72.53582242917933,
+        77.69478308139497,
+        74.81749514699935,
+        69.24547146615195,
+        85.37224470258442,
+        95.30388296230714,
+        90.29491334206895,
+        80.00324898030945,
+        61.03072712511411,
+        69.78466934656117,
+        67.31947778006862,
+        55.56179159093969,
+        72.72410240164362,
+        81.83049900394347,
+        76.87125365650085,
+        66.49584789863229,
+        70.56116125892939,
+        81.77174070045955,
+        78.2713658245111,
+        65.46600664100123,
+        58.5709940136988,
+        67.01203946555253,
+        64.10503074364749,
+        53.23800399150952,
+        57.55170399510806,
+        69.58153801112259,
+        63.66083175561418,
+        54.37112834228784
+       ],
+       "residuals": [
+        -0.37671242635928337,
+        0.022038512370599506,
+        -1.8597881348227219,
+        1.734058030872518,
+        -0.592051838261952,
+        1.801254254342183,
+        -0.61551211687663,
+        -0.6297077352646596,
+        3.373062216227524,
+        3.1591564282494744,
+        -3.870669698093124,
+        -3.057359291278871,
+        -0.9090219936015416,
+        0.16486623478925821,
+        1.219514388330765,
+        -1.2363187797582142,
+        2.49914742624685,
+        1.789449424082747,
+        -3.714211405463388,
+        0.3206489130063943,
+        1.1794836199624612,
+        -2.01929962636855,
+        1.2884480801215261,
+        -0.6182206356729054,
+        -1.4184729119812332,
+        -0.48109017676576116,
+        1.3376873648797627,
+        0.11828087133974918,
+        -1.1833417440632985,
+        1.86770223828033,
+        1.519527381242959,
+        -1.8837280046977583,
+        0.058231042263429345,
+        0.8359365555597691,
+        -0.35993748624326827,
+        -0.9613791315331923,
+        1.4731619189545029,
+        2.489902709759477,
+        -2.7971738781651823,
+        -0.9786271884435962,
+        2.545250380880333,
+        0.7320192353429604,
+        -3.0642581014416947,
+        0.8652671347852703,
+        4.7135582916451995,
+        -4.330819984836566,
+        1.4027299558590585,
+        -2.0629981495746534,
+        3.2521537967918164,
+        -0.13266478703280882,
+        -2.9001678670042565,
+        0.21238944665415715,
+        0.2987593424791726,
+        -0.3675425396733374,
+        0.18131285350494863,
+        0.3559947634245475,
+        1.1640808205874507,
+        -2.120867183526002,
+        -0.0010072639157101548,
+        0.7145798782814765,
+        -0.17889112242750826,
+        -2.6839991479008916,
+        -0.9461616720233508,
+        3.662348511954775
+       ],
+       "condition_number": 5.070749451511087,
+       "information_min_eigenvalue": 0.017853905591744122,
+       "residual_shapiro": {
+        "W": 0.9915567385471727,
+        "p": 0.9421171085290247
+       },
+       "residual_groups": [
+        {
+         "subject": "invented_0",
+         "mean": -0.12010100448472194,
+         "sd": 1.2796943095861708,
+         "angle_range": 5.400335938338323
+        },
+        {
+         "subject": "invented_1",
+         "mean": -0.00900435901526464,
+         "sd": 1.0452397992714595,
+         "angle_range": 6.14272804378286
+        },
+        {
+         "subject": "invented_10",
+         "mean": -0.09895258622374925,
+         "sd": 3.3781718925742887,
+         "angle_range": 5.289135827913324
+        },
+        {
+         "subject": "invented_11",
+         "mean": -0.19024003755993313,
+         "sd": 0.9649399257454176,
+         "angle_range": 5.4218888787114
+        },
+        {
+         "subject": "invented_12",
+         "mean": 0.22375858946815086,
+         "sd": 2.4055029392992706,
+         "angle_range": 6.038751098768813
+        },
+        {
+         "subject": "invented_13",
+         "mean": -0.04239714048936705,
+         "sd": 1.3696585094710538,
+         "angle_range": 4.5543162247086855
+        },
+        {
+         "subject": "invented_14",
+         "mean": -0.11089871313187061,
+         "sd": 0.9997145733397689,
+         "angle_range": 5.843138497676108
+        },
+        {
+         "subject": "invented_15",
+         "mean": 0.0800399676905581,
+         "sd": 1.637099447684699,
+         "angle_range": 6.654082001620864
+        },
+        {
+         "subject": "invented_2",
+         "mean": -0.10678725498831554,
+         "sd": 0.6539058679280788,
+         "angle_range": 3.31492874495785
+        },
+        {
+         "subject": "invented_3",
+         "mean": 0.04681589052630031,
+         "sd": 2.070202134560348,
+         "angle_range": 3.415479979235542
+        },
+        {
+         "subject": "invented_4",
+         "mean": 0.2695696623917172,
+         "sd": 2.0531588697386645,
+         "angle_range": 6.185001975882393
+        },
+        {
+         "subject": "invented_5",
+         "mean": -0.06938247172674039,
+         "sd": 3.4343118122295677,
+         "angle_range": 5.749338695687641
+        },
+        {
+         "subject": "invented_6",
+         "mean": 0.10792764735222704,
+         "sd": 2.1796555742426382,
+         "angle_range": 6.19875277700314
+        },
+        {
+         "subject": "invented_7",
+         "mean": 0.11713110493383283,
+         "sd": 0.2868242068967674,
+         "angle_range": 6.591295334207786
+        },
+        {
+         "subject": "invented_8",
+         "mean": -0.06080343714319625,
+         "sd": 1.2598609994924765,
+         "angle_range": 5.567902396924545
+        },
+        {
+         "subject": "invented_9",
+         "mean": -0.036675857599243855,
+         "sd": 2.3204790194115583,
+         "angle_range": 6.14853044432089
+        }
+       ]
+      }
+     }
+    },
+    {
+     "func": "fit_association",
+     "file": "../../tools/finger_angle_statistics.py",
+     "line": 109,
+     "source": "return",
+     "changes": {
+      "<return>": {
+       "status": "SUCCESS",
+       "outcome": "Score",
+       "adjusted": false,
+       "estimator": "REML",
+       "optimizer": "bfgs",
+       "ci_method": "two-sided normal Wald",
+       "coefficients": {
+        "Intercept": {
+         "estimate": 65.44468188091341,
+         "se": 2.334384881095168,
+         "ci95": {
+          "type": "list",
+          "repr": "[60.86937158791206, 70.01999217391476]"
+         },
+         "p": 6.071886299482614e-173
+        },
+        "theta_W": {
+         "estimate": 2.473828471140432,
+         "se": 0.1308804699429201,
+         "ci95": {
+          "type": "list",
+          "repr": "[2.2173074637726318, 2.7303494785082325]"
+         },
+         "p": 1.1099593228165579e-79
+        },
+        "theta_B": {
+         "estimate": -0.9940932478773414,
+         "se": 0.4603628918008402,
+         "ci95": {
+          "type": "list",
+          "repr": "[-1.896387935625698, -0.0917985601289848]"
+         },
+         "p": 0.03082156934741537
+        }
+       },
+       "warnings": [],
+       "converged": true,
+       "optimizer_history": [
+        {
+         "fopt": 2.7196438021692906,
+         "gopt": {
+          "type": "list",
+          "repr": "[-5.185266626547823e-10]"
+         },
+         "Hinv": {
+          "type": "list",
+          "repr": "[[52.26174010976923]]"
+         },
+         "fcalls": 11,
+         "gcalls": 11,
+         "warnflag": 0,
+         "converged": true
+        }
+       ],
+       "n_subjects": 16,
+       "n_cells": 64,
+       "subjects": [
+        "invented_0",
+        "invented_1",
+        "invented_10",
+        "invented_11",
+        "invented_12",
+        "invented_13",
+        "invented_14",
+        "invented_15",
+        "invented_2",
+        "invented_3",
+        "invented_4",
+        "invented_5",
+        "invented_6",
+        "invented_7",
+        "invented_8",
+        "invented_9"
+       ],
+       "included_cells": [
+        {
+         "subject": "invented_0",
+         "condition": "B"
+        },
+        {
+         "subject": "invented_0",
+         "condition": "DA"
+        },
+        {
+         "subject": "invented_0",
+         "condition": "HS"
+        },
+        {
+         "subject": "invented_0",
+         "condition": "I"
+        },
+        {
+         "subject": "invented_1",
+         "condition": "B"
+        },
+        {
+         "subject": "invented_1",
+         "condition": "DA"
+        },
+        {
+         "subject": "invented_1",
+         "condition": "HS"
+        },
+        {
+         "subject": "invented_1",
+         "condition": "I"
+        },
+        {
+         "subject": "invented_10",
+         "condition": "B"
+        },
+        {
+         "subject": "invented_10",
+         "condition": "DA"
+        },
+        {
+         "subject": "invented_10",
+         "condition": "HS"
+        },
+        {
+         "subject": "invented_10",
+         "condition": "I"
+        },
+        {
+         "subject": "invented_11",
+         "condition": "B"
+        },
+        {
+         "subject": "invented_11",
+         "condition": "DA"
+        },
+        {
+         "subject": "invented_11",
+         "condition": "HS"
+        },
+        {
+         "subject": "invented_11",
+         "condition": "I"
+        },
+        {
+         "subject": "invented_12",
+         "condition": "B"
+        },
+        {
+         "subject": "invented_12",
+         "condition": "DA"
+        },
+        {
+         "subject": "invented_12",
+         "condition": "HS"
+        },
+        {
+         "subject": "invented_12",
+         "condition": "I"
+        },
+        {
+         "subject": "invented_13",
+         "condition": "B"
+        },
+        {
+         "subject": "invented_13",
+         "condition": "DA"
+        },
+        {
+         "subject": "invented_13",
+         "condition": "HS"
+        },
+        {
+         "subject": "invented_13",
+         "condition": "I"
+        },
+        {
+         "subject": "invented_14",
+         "condition": "B"
+        },
+        {
+         "subject": "invented_14",
+         "condition": "DA"
+        },
+        {
+         "subject": "invented_14",
+         "condition": "HS"
+        },
+        {
+         "subject": "invented_14",
+         "condition": "I"
+        },
+        {
+         "subject": "invented_15",
+         "condition": "B"
+        },
+        {
+         "subject": "invented_15",
+         "condition": "DA"
+        },
+        {
+         "subject": "invented_15",
+         "condition": "HS"
+        },
+        {
+         "subject": "invented_15",
+         "condition": "I"
+        },
+        {
+         "subject": "invented_2",
+         "condition": "B"
+        },
+        {
+         "subject": "invented_2",
+         "condition": "DA"
+        },
+        {
+         "subject": "invented_2",
+         "condition": "HS"
+        },
+        {
+         "subject": "invented_2",
+         "condition": "I"
+        },
+        {
+         "subject": "invented_3",
+         "condition": "B"
+        },
+        {
+         "subject": "invented_3",
+         "condition": "DA"
+        },
+        {
+         "subject": "invented_3",
+         "condition": "HS"
+        },
+        {
+         "subject": "invented_3",
+         "condition": "I"
+        },
+        {
+         "subject": "invented_4",
+         "condition": "B"
+        },
+        {
+         "subject": "invented_4",
+         "condition": "DA"
+        },
+        {
+         "subject": "invented_4",
+         "condition": "HS"
+        },
+        {
+         "subject": "invented_4",
+         "condition": "I"
+        },
+        {
+         "subject": "invented_5",
+         "condition": "B"
+        },
+        {
+         "subject": "invented_5",
+         "condition": "DA"
+        },
+        {
+         "subject": "invented_5",
+         "condition": "HS"
+        },
+        {
+         "subject": "invented_5",
+         "condition": "I"
+        },
+        {
+         "subject": "invented_6",
+         "condition": "B"
+        },
+        {
+         "subject": "invented_6",
+         "condition": "DA"
+        },
+        {
+         "subject": "invented_6",
+         "condition": "HS"
+        },
+        {
+         "subject": "invented_6",
+         "condition": "I"
+        },
+        {
+         "subject": "invented_7",
+         "condition": "B"
+        },
+        {
+         "subject": "invented_7",
+         "condition": "DA"
+        },
+        {
+         "subject": "invented_7",
+         "condition": "HS"
+        },
+        {
+         "subject": "invented_7",
+         "condition": "I"
+        },
+        {
+         "subject": "invented_8",
+         "condition": "B"
+        },
+        {
+         "subject": "invented_8",
+         "condition": "DA"
+        },
+        {
+         "subject": "invented_8",
+         "condition": "HS"
+        },
+        {
+         "subject": "invented_8",
+         "condition": "I"
+        },
+        {
+         "subject": "invented_9",
+         "condition": "B"
+        },
+        {
+         "subject": "invented_9",
+         "condition": "DA"
+        },
+        {
+         "subject": "invented_9",
+         "condition": "HS"
+        },
+        {
+         "subject": "invented_9",
+         "condition": "I"
+        }
+       ],
+       "random_intercept_variance": 85.93552609524937,
+       "residual_variance": 5.016473096487864,
+       "variance_ratio": 17.1306661956215,
+       "design_columns": [
+        "Intercept",
+        "theta_W",
+        "theta_B"
+       ],
+       "design": [
+        [
+         1.0,
+         -1.212791623152114,
+         -8.250000000000004
+        ],
+        [
+         1.0,
+         2.6036977716667025,
+         -8.250000000000004
+        ],
+        [
+         1.0,
+         1.4057320181570319,
+         -8.250000000000004
+        ],
+        [
+         1.0,
+         -2.7966381666716202,
+         -8.250000000000004
+        ],
+        [
+         1.0,
+         -1.3604172716221647,
+         -7.150000000000002
+        ],
+        [
+         1.0,
+         3.247846036270431,
+         -7.150000000000002
+        ],
+        [
+         1.0,
+         1.007453242864166,
+         -7.150000000000002
+        ],
+        [
+         1.0,
+         -2.894882007512429,
+         -7.150000000000002
+        ],
+        [
+         1.0,
+         0.11728808100410859,
+         2.7499999999999964
+        ],
+        [
+         1.0,
+         2.5098961988592094,
+         2.7499999999999964
+        ],
+        [
+         1.0,
+         0.15205534919079966,
+         2.7499999999999964
+        ],
+        [
+         1.0,
+         -2.779239629054114,
+         2.7499999999999964
+        ],
+        [
+         1.0,
+         -1.074696748644751,
+         3.849999999999998
+        ],
+        [
+         1.0,
+         2.699548717126987,
+         3.849999999999998
+        ],
+        [
+         1.0,
+         1.0974881931021798,
+         3.849999999999998
+        ],
+        [
+         1.0,
+         -2.7223401615844125,
+         3.849999999999998
+        ],
+        [
+         1.0,
+         0.2257556190599459,
+         4.949999999999999
+        ],
+        [
+         1.0,
+         2.8713264291972393,
+         4.949999999999999
+        ],
+        [
+         1.0,
+         0.07034262131438851,
+         4.949999999999999
+        ],
+        [
+         1.0,
+         -3.1674246695715738,
+         4.949999999999999
+        ],
+        [
+         1.0,
+         -0.9112238727106785,
+         6.049999999999994
+        ],
+        [
+         1.0,
+         1.9065471614589953,
+         6.049999999999994
+        ],
+        [
+         1.0,
+         1.6524457745013734,
+         6.049999999999994
+        ],
+        [
+         1.0,
+         -2.64776906324969,
+         6.049999999999994
+        ],
+        [
+         1.0,
+         -2.125539136457135,
+         7.150000000000002
+        ],
+        [
+         1.0,
+         3.2551397193501614,
+         7.150000000000002
+        ],
+        [
+         1.0,
+         1.4583981954329204,
+         7.150000000000002
+        ],
+        [
+         1.0,
+         -2.5879987783259466,
+         7.150000000000002
+        ],
+        [
+         1.0,
+         -0.7712423390080758,
+         8.249999999999996
+        ],
+        [
+         1.0,
+         3.5832166784495882,
+         8.249999999999996
+        ],
+        [
+         1.0,
+         0.2588909837297635,
+         8.249999999999996
+        ],
+        [
+         1.0,
+         -3.070865323171276,
+         8.249999999999996
+        ],
+        [
+         1.0,
+         -1.0151324419196328,
+         -6.050000000000004
+        ],
+        [
+         1.0,
+         2.1963121073923126,
+         -6.050000000000004
+        ],
+        [
+         1.0,
+         -0.0625630279071423,
+         -6.050000000000004
+        ],
+        [
+         1.0,
+         -1.1186166375655375,
+         -6.050000000000004
+        ],
+        [
+         1.0,
+         -0.4194189750244668,
+         -4.950000000000003
+        ],
+        [
+         1.0,
+         1.6659966923913743,
+         -4.950000000000003
+        ],
+        [
+         1.0,
+         0.5029055694772637,
+         -4.950000000000003
+        ],
+        [
+         1.0,
+         -1.7494832868441677,
+         -4.950000000000003
+        ],
+        [
+         1.0,
+         -0.9585659724984446,
+         -3.850000000000005
+        ],
+        [
+         1.0,
+         3.056117493063031,
+         -3.850000000000005
+        ],
+        [
+         1.0,
+         1.0313329622547762,
+         -3.850000000000005
+        ],
+        [
+         1.0,
+         -3.1288844828193625,
+         -3.850000000000005
+        ],
+        [
+         1.0,
+         -0.9675041594348741,
+         -2.7500000000000036
+        ],
+        [
+         1.0,
+         2.5711171813614406,
+         -2.7500000000000036
+        ],
+        [
+         1.0,
+         1.5746084923996335,
+         -2.7500000000000036
+        ],
+        [
+         1.0,
+         -3.1782215143262,
+         -2.7500000000000036
+        ],
+        [
+         1.0,
+         -0.709961648119755,
+         -1.6500000000000021
+        ],
+        [
+         1.0,
+         2.9711329421215034,
+         -1.6500000000000021
+        ],
+        [
+         1.0,
+         0.9664485408798917,
+         -1.6500000000000021
+        ],
+        [
+         1.0,
+         -3.2276198348816365,
+         -1.6500000000000021
+        ],
+        [
+         1.0,
+         -1.397189573819773,
+         -0.5500000000000007
+        ],
+        [
+         1.0,
+         3.1344825175609543,
+         -0.5500000000000007
+        ],
+        [
+         1.0,
+         1.7195198729056536,
+         -0.5500000000000007
+        ],
+        [
+         1.0,
+         -3.4568128166468313,
+         -0.5500000000000007
+        ],
+        [
+         1.0,
+         -0.8733519987775402,
+         0.5499999999999972
+        ],
+        [
+         1.0,
+         2.5387865348057552,
+         0.5499999999999972
+        ],
+        [
+         1.0,
+         1.3636813260905747,
+         0.5499999999999972
+        ],
+        [
+         1.0,
+         -3.0291158621187897,
+         0.5499999999999972
+        ],
+        [
+         1.0,
+         -1.5116636317154004,
+         1.649999999999995
+        ],
+        [
+         1.0,
+         3.351177166001179,
+         1.649999999999995
+        ],
+        [
+         1.0,
+         0.957839744033933,
+         1.649999999999995
+        ],
+        [
+         1.0,
+         -2.7973532783197115,
+         1.649999999999995
+        ]
+       ],
+       "response": [
+        62.039359432285686,
+        71.87945049572387,
+        67.03406206004712,
+        60.23196521624156,
+        67.97795511142152,
+        81.77131417760215,
+        73.81220032751708,
+        64.1442966628125,
+        59.5936433644213,
+        65.29863965867493,
+        52.43591970800466,
+        45.997709140325675,
+        45.014031146418,
+        55.42475526510761,
+        52.51618048182639,
+        40.610747175044196,
+        78.9140832264244,
+        84.74907361679598,
+        72.31625929610591,
+        68.34143870745478,
+        55.450524745838734,
+        59.22242370899149,
+        61.90156816986952,
+        49.35690555642597,
+        44.06114766958044,
+        58.30940695235533,
+        55.68335415685414,
+        44.45385562409295,
+        59.63670146073407,
+        73.45993013687865,
+        64.8879437288997,
+        53.247442388987764,
+        61.68856625943075,
+        70.41083473230373,
+        63.6268910680457,
+        60.41295393613222,
+        74.00898434813384,
+        80.18468579115445,
+        72.02032126883417,
+        68.26684427770836,
+        87.91749508346476,
+        96.0359021976501,
+        87.23065524062726,
+        80.86851611509472,
+        65.74428541675931,
+        65.45384936172461,
+        68.72220773592768,
+        53.49879344136504,
+        75.97625619843544,
+        81.69783421691066,
+        73.9710857894966,
+        66.70823734528645,
+        70.85992060140856,
+        81.40419816078621,
+        78.45267867801604,
+        65.82200140442578,
+        59.73507483428625,
+        64.89117228202653,
+        64.10402347973178,
+        53.952583869791,
+        57.372812872680555,
+        66.8975388632217,
+        62.71467008359083,
+        58.033476854242615
+       ],
+       "covariance": [
+        [
+         5.449352773085702,
+         6.201527767987954e-33,
+         4.089566433292368e-16
+        ],
+        [
+         -5.8103044398901155e-18,
+         0.017129697412479616,
+         3.2138236625330713e-19
+        ],
+        [
+         6.357997814259244e-16,
+         3.2138236625330755e-18,
+         0.2119339921472321
+        ]
+       ],
+       "fitted": [
+        62.41607185864497,
+        71.85741198335327,
+        68.89385019486984,
+        58.497907185369044,
+        68.57000694968347,
+        79.97005992325997,
+        74.4277124443937,
+        64.77400439807715,
+        56.22058114819377,
+        62.139483230425455,
+        56.306589406097785,
+        49.055068431604546,
+        45.92305314001954,
+        55.259889030318355,
+        51.296666093495624,
+        41.84706595480241,
+        76.41493580017755,
+        82.95962419271324,
+        76.0304707015693,
+        68.02078979444839,
+        54.27104112587627,
+        61.24172333536004,
+        60.613120089747994,
+        49.97512619209888,
+        45.479620581561676,
+        58.79049712912109,
+        54.34566679197438,
+        44.3355747527532,
+        60.82004320479737,
+        71.59222789859832,
+        63.36841634765674,
+        55.13117039368552,
+        61.63033521716732,
+        69.57489817674396,
+        63.98682855428897,
+        61.37433306766541,
+        72.53582242917933,
+        77.69478308139497,
+        74.81749514699935,
+        69.24547146615195,
+        85.37224470258442,
+        95.30388296230714,
+        90.29491334206895,
+        80.00324898030945,
+        61.03072712511411,
+        69.78466934656117,
+        67.31947778006862,
+        55.56179159093969,
+        72.72410240164362,
+        81.83049900394347,
+        76.87125365650085,
+        66.49584789863229,
+        70.56116125892939,
+        81.77174070045955,
+        78.2713658245111,
+        65.46600664100123,
+        58.5709940136988,
+        67.01203946555253,
+        64.10503074364749,
+        53.23800399150952,
+        57.55170399510806,
+        69.58153801112259,
+        63.66083175561418,
+        54.37112834228784
+       ],
+       "residuals": [
+        -0.37671242635928337,
+        0.022038512370599506,
+        -1.8597881348227219,
+        1.734058030872518,
+        -0.592051838261952,
+        1.801254254342183,
+        -0.61551211687663,
+        -0.6297077352646596,
+        3.373062216227524,
+        3.1591564282494744,
+        -3.870669698093124,
+        -3.057359291278871,
+        -0.9090219936015416,
+        0.16486623478925821,
+        1.219514388330765,
+        -1.2363187797582142,
+        2.49914742624685,
+        1.789449424082747,
+        -3.714211405463388,
+        0.3206489130063943,
+        1.1794836199624612,
+        -2.01929962636855,
+        1.2884480801215261,
+        -0.6182206356729054,
+        -1.4184729119812332,
+        -0.48109017676576116,
+        1.3376873648797627,
+        0.11828087133974918,
+        -1.1833417440632985,
+        1.86770223828033,
+        1.519527381242959,
+        -1.8837280046977583,
+        0.058231042263429345,
+        0.8359365555597691,
+        -0.35993748624326827,
+        -0.9613791315331923,
+        1.4731619189545029,
+        2.489902709759477,
+        -2.7971738781651823,
+        -0.9786271884435962,
+        2.545250380880333,
+        0.7320192353429604,
+        -3.0642581014416947,
+        0.8652671347852703,
+        4.7135582916451995,
+        -4.330819984836566,
+        1.4027299558590585,
+        -2.0629981495746534,
+        3.2521537967918164,
+        -0.13266478703280882,
+        -2.9001678670042565,
+        0.21238944665415715,
+        0.2987593424791726,
+        -0.3675425396733374,
+        0.18131285350494863,
+        0.3559947634245475,
+        1.1640808205874507,
+        -2.120867183526002,
+        -0.0010072639157101548,
+        0.7145798782814765,
+        -0.17889112242750826,
+        -2.6839991479008916,
+        -0.9461616720233508,
+        3.662348511954775
+       ],
+       "condition_number": 5.070749451511087,
+       "information_min_eigenvalue": 0.017853905591744122,
+       "residual_shapiro": {
+        "W": 0.9915567385471727,
+        "p": 0.9421171085290247
+       },
+       "residual_groups": [
+        {
+         "subject": "invented_0",
+         "mean": -0.12010100448472194,
+         "sd": 1.2796943095861708,
+         "angle_range": 5.400335938338323
+        },
+        {
+         "subject": "invented_1",
+         "mean": -0.00900435901526464,
+         "sd": 1.0452397992714595,
+         "angle_range": 6.14272804378286
+        },
+        {
+         "subject": "invented_10",
+         "mean": -0.09895258622374925,
+         "sd": 3.3781718925742887,
+         "angle_range": 5.289135827913324
+        },
+        {
+         "subject": "invented_11",
+         "mean": -0.19024003755993313,
+         "sd": 0.9649399257454176,
+         "angle_range": 5.4218888787114
+        },
+        {
+         "subject": "invented_12",
+         "mean": 0.22375858946815086,
+         "sd": 2.4055029392992706,
+         "angle_range": 6.038751098768813
+        },
+        {
+         "subject": "invented_13",
+         "mean": -0.04239714048936705,
+         "sd": 1.3696585094710538,
+         "angle_range": 4.5543162247086855
+        },
+        {
+         "subject": "invented_14",
+         "mean": -0.11089871313187061,
+         "sd": 0.9997145733397689,
+         "angle_range": 5.843138497676108
+        },
+        {
+         "subject": "invented_15",
+         "mean": 0.0800399676905581,
+         "sd": 1.637099447684699,
+         "angle_range": 6.654082001620864
+        },
+        {
+         "subject": "invented_2",
+         "mean": -0.10678725498831554,
+         "sd": 0.6539058679280788,
+         "angle_range": 3.31492874495785
+        },
+        {
+         "subject": "invented_3",
+         "mean": 0.04681589052630031,
+         "sd": 2.070202134560348,
+         "angle_range": 3.415479979235542
+        },
+        {
+         "subject": "invented_4",
+         "mean": 0.2695696623917172,
+         "sd": 2.0531588697386645,
+         "angle_range": 6.185001975882393
+        },
+        {
+         "subject": "invented_5",
+         "mean": -0.06938247172674039,
+         "sd": 3.4343118122295677,
+         "angle_range": 5.749338695687641
+        },
+        {
+         "subject": "invented_6",
+         "mean": 0.10792764735222704,
+         "sd": 2.1796555742426382,
+         "angle_range": 6.19875277700314
+        },
+        {
+         "subject": "invented_7",
+         "mean": 0.11713110493383283,
+         "sd": 0.2868242068967674,
+         "angle_range": 6.591295334207786
+        },
+        {
+         "subject": "invented_8",
+         "mean": -0.06080343714319625,
+         "sd": 1.2598609994924765,
+         "angle_range": 5.567902396924545
+        },
+        {
+         "subject": "invented_9",
+         "mean": -0.036675857599243855,
+         "sd": 2.3204790194115583,
+         "angle_range": 6.14853044432089
+        }
+       ]
+      }
+     }
+    }
+   ]
+  }
+ ]
+}

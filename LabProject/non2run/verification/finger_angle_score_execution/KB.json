@@ -1,0 +1,14 @@
+{
+  "origin_main": "a5cb69ab9edaba5d951831fd12896ad221bfeb51",
+  "session_fetch_completed": true,
+  "read": [
+    "AGENTS.md",
+    "docs/STATUS.md",
+    "docs/learner.md",
+    "concepts/residual-analysis-cutoff.md",
+    "docs/queue/from-code-verify.md"
+  ],
+  "residual_analysis_cutoff_judge": null,
+  "other_new_concepts": "not established",
+  "KB_written": false
+}
