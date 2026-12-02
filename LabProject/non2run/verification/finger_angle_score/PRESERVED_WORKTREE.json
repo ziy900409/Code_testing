@@ -1,0 +1,42 @@
+{
+  "LabProject/non2run/PROGRESS.md": {
+    "worktree_sha256": "a38e16f4eeea2d902ad23bc1bcc9b2e2883e60251c23c37ae6c07b614b4737d9",
+    "index_oid": "1e35d2c027deec061140b8ffc86ee473e2d2e776"
+  },
+  "LabProject/non2run/tests/test_heading_analysis.py": {
+    "worktree_sha256": "c00dc48efd6c23cf7df5dd37e32c7126f46c32dec41f5f8708c847c36da68ed7",
+    "index_oid": "f06b05d1ddd6121f8848550d0d8ae4551024a1b8"
+  },
+  "LabProject/non2run/tools/heading_analysis.py": {
+    "worktree_sha256": "eb6155001b3b919f9e023e86e77c410021bc606271373ab3c9c0ff57f69e2b34",
+    "index_oid": "04925ea1be73c585af63214532bdac52d22015ac"
+  },
+  "LabProject/non2run/tools/heading_analysis_run.py": {
+    "worktree_sha256": "56d9ad438b21e4ee57898c97dd6b0a20ceaa95b0ddfd406c6b14ef4a0728101a",
+    "index_oid": "d960fd874ca18464df85557ae2adef1324e5ba49"
+  },
+  "LabProject/non2run/verification/heading_analysis/MUTATION.json": {
+    "worktree_sha256": "e0c2758e46f72cf51b3f9ce203cf13186b0c2761a06507e25deb514cdcd6af79",
+    "index_oid": "edcf77febd6532c838bfacfb2cab4b8a9cb71403"
+  },
+  "LabProject/non2run/verification/heading_analysis/SPEC.md": {
+    "worktree_sha256": "2c4fc7ad417b0e8ea0ec3c3cad00831056c3dd2e1b6e0fbe4d76c88dbf200dc0",
+    "index_oid": "725ec1ca017b8c6785b90654fe5749b77bb0725a"
+  },
+  "LabProject/non2run/verification/heading_analysis/VERIFY.md": {
+    "worktree_sha256": "897ecf0706d66d20e750c932cdab4b93ff3fde0e5d0cb4369d8dca4087f23426",
+    "index_oid": "4dd16cfbf7b5e44e02b6a7f2b7ab5fd4d4d6fb18"
+  },
+  "LabProject/non2run/verification/heading_analysis/mutation.py": {
+    "worktree_sha256": "03198af7fc2d524b8f26b249e90697f15b262fdce9a510b4a73042a528671939",
+    "index_oid": "6eb2d655b15bbb71d0c931a9c713db82495980ac"
+  },
+  "LabProject/non2run/verification/heading_analysis/verify_real.py": {
+    "worktree_sha256": "907e3203a2e6e73ab81ac882d4160b9cf9fa2fdd850e05a905b805eea8c3c46d",
+    "index_oid": "b14b221878e413e40aa6d7408b4331725210ae92"
+  },
+  "LabProject/non2run/verification/mouse_frame_dispersion/VERIFY.md": {
+    "worktree_sha256": "7b59a0244f1c989b7f15bf8702e37a7427312ed9811604d27e45b769581bae3b",
+    "index_oid": "ad4270375b61ddc48ec171684524fe936c7ecde9"
+  }
+}

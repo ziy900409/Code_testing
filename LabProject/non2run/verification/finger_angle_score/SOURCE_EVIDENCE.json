@@ -1,0 +1,31 @@
+{
+  "candidate_sources": {
+    "LabProject/non2run/non2run_SmallFlick_main.py": {
+      "commit": "2ec841e6373529f807b6a1c1b56a57ead5189eef",
+      "sha256": "2cf33d3841fa188f8b0bdd6d81dd9bc2f78eaae20bb20ea7e04b72b38ee75a81",
+      "locator": "302-305;327-330"
+    },
+    "LabProject/function/Kinematic_function.py": {
+      "commit": "2ec841e6373529f807b6a1c1b56a57ead5189eef",
+      "sha256": "5a2aff4a93db3496ec4d544fd29c7c8efe024455273b907fafe3bcc7c0a4cdee",
+      "locator": "796-858;829-836"
+    },
+    "LabProject/function/gen_function_001.py": {
+      "commit": "2ec841e6373529f807b6a1c1b56a57ead5189eef",
+      "sha256": "7ae6913ee56ab3fccf84fbd2789a6dac08365c46e745a9b0c5c12a5f8347fbd9",
+      "locator": "vicon2cortex literal"
+    }
+  },
+  "unchanged_existing_evidence": {
+    "verification/kinematic_angles/SPEC.md": "cdf2f4077a71fe9ec0294c8014547355069d52ecd253e43f8e34cb46a324b994",
+    "verification/kinematic_angles/CHECKS.json": "2a54c89bc7d28da6dccb9fb75b21ce50ee3e3f7ebfe81e5bd5a902bd3f98cbc6",
+    "verification/kinematic_angles/IMPACT.json": "ec667433e82b221e2d81ce00fdbd67f35087ff5f6e079e0e46959c36a015ba8e",
+    "tools/kinematic_angles.py": "bda1525aa1f81eccb32541f7f2433738ad0bc4f040cd69a9731c50b18f97425d"
+  },
+  "method_approval": "NONE_ADDED",
+  "researcher_defined_vectors": [
+    "R.I.Finger2 - R.I.Finger1",
+    "R.M.Finger2 - R.M.Finger1"
+  ],
+  "new_scientific_computation": false
+}

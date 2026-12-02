@@ -1,0 +1,6 @@
+{
+  "baseline_sha256": "8c0e3ca4fc1619c0ad5929b82b65b78bd068d1291451cf015d6a2ec4d9ac4a97",
+  "baseline_copy": "assess_pairing_baseline.py",
+  "observation": "Score trial is an integer; capture/staging fields are strings. Initial candidate matching did not decode integer representations. No scientific calculation or approved join was produced.",
+  "reason": "Strict integer decoding is representation handling, not trial relabeling; originals retained."
+}

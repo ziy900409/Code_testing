@@ -1,5 +1,10 @@
 # 階段 B：環境與入口
 
+## 指間角度與分數的來源預檢（2026-12-02）
+
+沿用現有環境，沒有安裝／更新。`verification/finger_angle_score` 的工具僅唯讀盤點工作簿、保留公式／cache、來源hash與候選配對；真正的角度／模型尚未實作驗收。新真實預檢只存研究根目錄，既有計算與封存不變。
+首次候選比對未解析字串型試次，保留baseline／PAIRING_INCREMENT；增量只處理表示型態。一次PowerShell JSON參數傳遞失敗保留INCOMPLETE，新階段記其檔案hash；不可重用既存輸出。中文預覽字型可能缺字，中文內容以原儲存格JSON查核，不依缺字圖推定欄位或身分。
+
 ## 高面積診斷入口（2026-12-01）
 
 沿用 `.venv-analysis` 與鎖定依賴，沒有安裝／更新。`tools/dispersion_diagnosis_run.py` 需要明示研究根目錄、既存batch封存、新目的地與研究區限定的targets參數；通用原始診斷及獨立核對入口見 `verification/dispersion_diagnosis`。所有例外內容只寫研究階段，console只回一般狀態。

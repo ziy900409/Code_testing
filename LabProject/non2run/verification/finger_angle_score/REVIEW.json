@@ -1,0 +1,33 @@
+{
+  "scope": "SOURCE_INSPECTION_AND_PROPOSAL_ONLY",
+  "utf8": true,
+  "python_ast_valid": true,
+  "existing_scientific_evidence_unchanged": true,
+  "source_workbook_unchanged": true,
+  "formula_cache_separate": true,
+  "instrument_policy_applied": true,
+  "unique_candidate_identity_and_capture_keys": true,
+  "capture_staging_agree_when_available": true,
+  "approved_numeric_pairs": false,
+  "new_scientific_computation": false,
+  "real_angle_or_model_results": false,
+  "diagnostic_issues_retained": [
+    "integer_string_trial_representation",
+    "PowerShell_JSON_argument_failure",
+    "CJK_preview_font_limit"
+  ],
+  "study_seals": {
+    "01": "7f4fd476a0a12e06a37c4f57f9cf19384ad5ed054b914b62c8dc23d8377d9aa7",
+    "02": "aab6838ed5fdb621c7446a6ed838a1db6624f79ad816d52be274ab6cd6877d1c",
+    "03": "d48457032b477cf5d454e7ed9bc1fcfc01106d6e851824cff6a494bf989a6a95",
+    "04": "2bca4e7ee1de0625f524182e35b88e351b278e7b635964ee2f98de5328f4c8eb",
+    "06": "8e46f4d4fe38a923f631cbe18d888945b1014c69e7b85ff9d729ca46d5ed4f0c"
+  },
+  "missing_acceptance": [
+    "Four-marker validity/landmark provenance",
+    "Formal score-motion pair/window manifest",
+    "Scientific adapter and statistical SPEC/verification"
+  ],
+  "method_approval": "NONE_ADDED",
+  "unrelated_worktree_preserved": true
+}

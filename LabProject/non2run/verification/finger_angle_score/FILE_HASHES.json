@@ -1,0 +1,15 @@
+{
+  "ANALYSIS_ENVIRONMENT.md": "e6602534887ad4b327c74b38658228f6cd0052e56a4221a7998bd211fa89c925",
+  "REPRODUCTION_PLAN.md": "7a3535a277dec8973d8646657eb8054aae2ee92839b7e030e6169ef565653678",
+  "verification/finger_angle_score/apply_instrument_policy.py": "249a386c79447e95f8b2e05796a1482a9e42cafdcb21fbd6296639e8c540c8ba",
+  "verification/finger_angle_score/assess_pairing.py": "4dfb238eae573f9080143be155fc1df55ae8dc0501e871bb34bad7596de8316d",
+  "verification/finger_angle_score/assess_pairing_baseline.py": "8c0e3ca4fc1619c0ad5929b82b65b78bd068d1291451cf015d6a2ec4d9ac4a97",
+  "verification/finger_angle_score/inspect_motion_mappings.py": "709555f6c0b4e18cacc69ab7ae3572f14bbe18a9dd65c46f8badd230e12e068a",
+  "verification/finger_angle_score/inspect_scores.py": "6f92217eb20715ced56987e9f08b883674459b68d89f4b4043ef56a8f88b7835",
+  "verification/finger_angle_score/PAIRING_INCREMENT.json": "4db01806afbda5ae2e4600eb13270baa033f36fe919bf20b125123478883538a",
+  "verification/finger_angle_score/PRESERVED_WORKTREE.json": "e5032ac1494155ed3712324a25351a5ad885fbaf98c05b7bad3a976cc64078ad",
+  "verification/finger_angle_score/REVIEW.json": "5585b1ab70b36ed67fd1ea9f2b6058c3eefaa792bebb798cb16ccfadd766a9b5",
+  "verification/finger_angle_score/review.py": "67cce073c0d67c32c9fd86e2225be6f16f981743564caf3aade1ec08ddf51be8",
+  "verification/finger_angle_score/SOURCE_EVIDENCE.json": "32ec7fc783fd5fa46f5d7f7009fcfc7d5769080fbe0c8468cea54c318440dec0",
+  "verification/finger_angle_score/SPEC.md": "4349071cee50b5c653255be3eff2d13ce77eae45a87c871bcd4be918858cd6c5"
+}
