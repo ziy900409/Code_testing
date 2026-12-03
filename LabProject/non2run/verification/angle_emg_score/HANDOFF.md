@@ -49,12 +49,12 @@
 - 通道依Sensor Name文件與研究者明確編號差異確認；Vicon共錄製／任務起點有依據，Cortex延遲／漂移無紀錄。儀器與個人／批次不能分離時只描述，不稱完全校正。
 - 小群組CR1/t推論、濾波／噪音適用性與生理解讀仍有限制；方法judge維持provisional。未通過多重比較或區間寬不等於沒有關聯。
 
-## 待續：accuracy／hittcount
+## 後續已完成：accuracy／hittcount
 
-本輪只完成唯讀欄位覆蓋查核及執行prompt，沒有新增端點的模型、圖或完整驗收。[SECONDARY_ENDPOINTS](SECONDARY_ENDPOINTS.md)保存續作要求。
+前輪只完成唯讀欄位覆蓋查核與執行prompt；後續次要探索已實作、執行、封存並通過獨立驗證，最新入口為[次要端點HANDOFF](../accuracy_hittcount/HANDOFF.md)、[規格](../accuracy_hittcount/SPEC.md)與[操作說明](../accuracy_hittcount/README.md)。[SECONDARY_ENDPOINTS](SECONDARY_ENDPOINTS.md)保存當時續作要求，不代表目前尚未執行。
 
-1. 先確認accuracy定義／尺度／方向與真實分母，hittcount計數語意與時長；保留原名，不以四捨五入值反推分母，不沿用Score方向當確認。
-2. 在看新關聯結果前另訂小樣本重複量測模型、納入規則與比較家族；保留Score主要結果，按新端點各自串接，B角度—EMG在來源與集合相同時重用。
-3. 執行必要合成／獨立核對，真實運算與報告另建研究階段；不因顯著性改端點、肌群或排除。
+1. 研究者另確認四任務accuracy＝100×擊殺數／開槍數、hittcount＝擊殺數；實際開槍數及計分時長仍未取得，不反推分母或以分析窗作exposure。
+2. 新端點有自身人內固定截距／群聚模型、固定A／C家族與計數log-mean敏感度；Score維持主要結果，新端點為看過Score後的次要探索。角度、原始EMG與端點無關的B角度—EMG結果沿已驗來源重用。
+3. 合成／獨立模型核對、圖表與繁中報告均已完成。實際科學判讀與有效集合只在研究區，正式MVC、Cortex同步、計分時長與小樣本限制未解除。
 
-本輪開始前即有來源完整性工具、run、測試及verification的未追蹤檔案；整理進度期間另出現accuracy_hittcount工具／verification的未追蹤工作。這些都不屬本輪新寫的整合工具，本輪未驗收它們，不納入本輪commit、不刪除或回復。上方新端點「待執行」只指本輪範圍，不能取代其他工作階段的最新狀態。續作先讀本檔，再核對git status及研究區固定seal，避免重做或覆蓋其他進行中的端點工作。
+前輪整合提交時另有來源完整性與accuracy_hittcount未追蹤工作，當時未納入該commit；後者現已由自身階段完成驗收並整理提交，前者仍保留為獨立工作。續接先核對git status及研究區固定seal，避免重做或覆蓋其他工作。

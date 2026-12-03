@@ -13,7 +13,22 @@
 | `verification/angle_emg_score/verify_report.py`、`inputs.py` | 獨立原成績cell、角度陣列、EMG來源鍵、分析集合、設計矩陣／群聚區間重播及純合成line trace |
 | `tests/test_angle_emg_score.py` | 十項合成已知答案與獨立statsmodels判準；型態／全域身分、粒度、缺值獨立性、置中、單位／方向與人內估計 |
 
-沒有修改舊四點角／濾波／EMG處理或封存。正式 MVC 與 Cortex 同步限制保留，方法 provisional，不作因果中介；accuracy／hittcount 新端點尚未實作。下方歷史候選盤點與較早支線的限制仍依其當時範圍判讀。
+沒有修改舊四點角／濾波／EMG處理或封存。正式 MVC 與 Cortex 同步限制保留，方法 provisional，不作因果中介；accuracy／hittcount 新端點現已完成，見下節。下方歷史候選盤點與較早支線的限制仍依其當時範圍判讀。
+
+## 已執行的 accuracy／hittcount 次要探索（2026-12-03）
+
+規格、操作與驗收交接見 [SPEC](verification/accuracy_hittcount/SPEC.md)、[README](verification/accuracy_hittcount/README.md)、[HANDOFF](verification/accuracy_hittcount/HANDOFF.md)。來源與科學數值不進repo。
+
+| 程式／證據 | 範圍 |
+|---|---|
+| `tools/accuracy_hittcount.py` | 端點獨立集合、逐筆原cell附接、人內變異門檻、原單位效果與人內秩敏感度 |
+| `tools/accuracy_hittcount_count.py` | 固定Poisson log-mean QMLE敏感度、個人截距、群聚CR1／t、無offset及非計數率解讀 |
+| `tools/accuracy_hittcount_run.py` | 來源鏈／版本／雜湊與定義預檢、既有特徵重用、模型／診斷／敏感度、候選數值重新驗收及新階段封存 |
+| `tools/accuracy_hittcount_report.py` | 原始人內與調整圖分開、係數／診斷／逐人移除、Score描述比較、繁中HTML及圖檔／字形／連結驗收 |
+| `tests/test_accuracy_hittcount.py` | 八項合成判準；端點缺失、原cell／串接、試次／粒度、置中、單位、已知斜率、獨立OLS與計數score求解 |
+| `verification/accuracy_hittcount/verify.py`、`inputs.py` | 實際候選排序、原cell／角度與EMG來源鍵、集合與全部主模型的獨立重播、純合成逐行trace與封存驗證 |
+
+主結果保留Score，本單元是在看過Score後的次要探索；原角度—EMG模型及同批B對照候選不重選、不重算。計分時長／實際分母、正式MVC與Cortex同步的限制分開保留。
 
 ## 新增原始 EMG 流程清單（2026-12-03）
 

@@ -1,10 +1,12 @@
-## 已落實的三方關聯整合與待續端點（2026-12-03）
+## 已落實的三方關聯整合與次要端點（2026-12-03）
 
 M–R 夾角、十二人一致原始 EMG 與 Score 的整合已依 [事前規格](verification/angle_emg_score/SPEC.md) 實作、執行及封存；入口與續作見 [HANDOFF](verification/angle_emg_score/HANDOFF.md)。此範圍不再是「尚須另立規格」的提案，也不是正式因果中介或 MVC 方法核可。
 
 已完成唯一鍵／時間窗驗證、端點獨立集合、四任務人內條件調整模型、CR1／t 區間、逐人移除與既定敏感度、繁中圖表／報告、獨立來源及模型重播。研究者確認 Score 越高越好；計分公式／實際時段、正式 MVC、Cortex 延遲漂移仍未解。
 
-後續 accuracy 與 hittcount 僅完成唯讀來源覆蓋查核及執行 prompt，尚無本輪新模型。先確認指標語意、尺度／方向、真實分母與時長；不由四捨五入百分比反推分母、不把分析窗視為計分時長。另訂模型及新增端點比較家族，保留既有 Score 主要結果，不依顯著性選端點。具體研究來源與未決值只留研究區。
+後續 accuracy 與 hittcount 的次要探索已依 [自身規格](verification/accuracy_hittcount/SPEC.md) 實作、執行、封存並通過獨立驗證，入口見 [HANDOFF](verification/accuracy_hittcount/HANDOFF.md)。研究者確認accuracy＝100×擊殺數／開槍數、hittcount＝擊殺數；未取得逐筆開槍總數與計分時長，不反推分母、不以分析窗當exposure。A／C固定比較家族、個人固定截距／群聚區間與計數log-mean敏感度均已落實；保留Score主要結果，不依顯著性選端點或肌群。
+
+續接先核對交付run、seal、publication_provenance與獨立驗證的report引用，不依日期選版本，不重做已完成訊號處理。下一個增量限於有新證據的計分分母／時長、正式MVC或同步等問題；變更方法前另訂規格、另建階段。具體研究來源、結果及未決值只留研究區。
 
 ## 已落實的原始 EMG 範圍（2026-12-03）
 

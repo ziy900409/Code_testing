@@ -1,6 +1,6 @@
-# accuracy／hittcount 次要端點 · 待執行要求
+# accuracy／hittcount 次要端點 · 原續作要求
 
-本輪狀態：只完成成績欄位覆蓋唯讀查核與研究者所需執行prompt。以下是續作要求，不是已執行或已驗收的新分析規格；具體有效人數／筆數只在研究區。
+本檔保留前輪只完成成績欄位覆蓋查核與執行prompt時的要求；後續分析現已實際完成並封存，最新狀態見[次要端點HANDOFF](../accuracy_hittcount/HANDOFF.md)、[已執行規格](../accuracy_hittcount/SPEC.md)與[操作說明](../accuracy_hittcount/README.md)。以下歷史要求不再表示尚未執行；具體結果與有效人數／筆數仍只在研究區。
 
 ## 研究範圍
 

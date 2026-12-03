@@ -10,7 +10,19 @@
 
 # 專案進度
 
-## 目前接續：M–R 夾角、EMG 與 Score 整合（2026-12-03）
+## 目前接續：accuracy／hittcount 次要探索已交付（2026-12-03）
+
+最新入口為 [次要端點 HANDOFF](verification/accuracy_hittcount/HANDOFF.md)、[操作說明](verification/accuracy_hittcount/README.md) 與 [事前規格](verification/accuracy_hittcount/SPEC.md)。本輪已完成各端點獨立整合、A／C 主模型、固定敏感度、診斷／逐人移除、PNG／SVG、繁中報告及封存後獨立驗證。實際科學判讀、有效人數／筆數、係數／區間與來源 seal 只存研究區。
+
+研究者在新關聯結果前確認四任務 accuracy＝100×擊殺數／開槍數、原始 hittcount＝擊殺數。accuracy 效果為百分點，hittcount 主效果為擊殺數差；沒有實際開槍數，不反推分母；實際計分時長未確認，不使用分析窗或 offset 冒充 exposure。
+
+主模型採個人固定截距、B參考、人內預測變數與受試者群聚CR1／t區間；A家族固定6項、C固定18項。擊殺數另做Poisson log-mean QMLE敏感度，並非命中率或每秒率。沿用既定肌群、原始RMS／B參考與已驗M–R角度；不重算訊號、不重選候選，Score及端點獨立的角度—EMG結果直接重用。
+
+八項新增合成測試與十項沿用測試通過；M0及突變以assertion／errors分開判定。最終報告22項產物驗收通過，封存後獨立驗證38項通過，全部主模型可估；少人數儀器分層等敏感度保留不可估狀態。數值／圖檔沿完成的候選產物逐bytes複製後重新驗原cell、集合、模型與全部正式來源，INCOMPLETE不是已驗上游，亦未被續寫或改成功。
+
+Score維持主要結果，新端點為看過Score後的次要探索。正式MVC、Cortex延遲／漂移、計分時長、同批候選選擇與小群組推論限制仍在，無因果中介或已驗預測增益結論。下節保留前輪整合範圍；其新端點待執行狀態由本節更新。
+
+## 前輪：M–R 夾角、EMG 與 Score 整合（2026-12-03）
 
 已完成來源串接、三組探索關聯、診斷／敏感度、PNG／SVG、繁中 HTML 與獨立驗證，成功階段均已封存。先讀 [本輪 HANDOFF](verification/angle_emg_score/HANDOFF.md)、[操作說明](verification/angle_emg_score/README.md) 與 [事前規格](verification/angle_emg_score/SPEC.md)。實際研究階段、seal、個別有效集合、科學數值與判讀只在研究根目錄。
 
@@ -23,11 +35,11 @@
 | 實作驗收 | 十項合成測試通過；M0 通過、六種突變由 assertion 揭露且無 errors；獨立來源／陣列／EMG／子集／模型重播十一項通過 |
 | 出版／封存 | 字型、負號／下標、PNG／SVG與連結驗收通過；出版數值表逐檔與分析封存完全相同，未重新選擇或估計結果 |
 | 成績版本 | 指定工作簿 bytes hash 與上游不同，全部原 cell／type／cache／location 完全一致才允許使用目前檔案；新舊 snapshot 及未知變動原因只存研究區 |
-| 新端點 | accuracy／hittcount 僅唯讀查核與執行 prompt 已完成；新增整合、模型、圖表與報告尚未執行 |
+| 新端點 | 前輪僅來源查核；後續次要探索、圖表／報告及獨立驗證已完成，見上方最新交接 |
 
-研究者確認 Score 越高越好；accuracy／hittcount 的方向與定義不由此延伸推定。Score 演算法／實際計分時段、正式 MVC 分母、Cortex 延遲／漂移仍未確認。原任務窗不能冒充成績涵蓋時段；工程通過不授予方法 judge。
+研究者確認 Score 越高越好；後續新端點的公式與尺度另由研究者確認，見上節，不由Score方向延伸推定。Score 演算法／實際計分時段、正式 MVC 分母、Cortex 延遲／漂移仍未確認。原任務窗不能冒充成績涵蓋時段；工程通過不授予方法 judge。
 
-下一步先核對本輪 HANDOFF 的封存鏈，再依 accuracy／hittcount 定義與可用分母另訂次要探索規格。既有 Score 結果保留，夾角—EMG 在來源／集合不變時重用；不重跑舊證據產生器。來源完整性工具原有未追蹤檔案不屬本輪提交。
+續接先讀最新次要端點HANDOFF並核對封存鏈；不再重做已交付分析。新來源、端點定義或方法變更須另立增量規格及新階段，不覆寫舊封存或重跑舊證據產生器。來源完整性工具原有未追蹤檔案不屬本輪提交。
 
 ## 原始 EMG 與 M–R 探索的實作紀錄（2026-12-03）
 

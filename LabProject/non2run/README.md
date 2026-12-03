@@ -6,7 +6,7 @@
 
 目前整合入口為 [角度—EMG—成績 HANDOFF](verification/angle_emg_score/HANDOFF.md)，再讀該單元 [操作說明](verification/angle_emg_score/README.md) 與 [規格](verification/angle_emg_score/SPEC.md)。三組關聯依各自有效資料建模；四任務分開、條件 B 為參考、人內與人間分開，沒有因果中介結論。
 
-accuracy／原欄名 hittcount 已完成唯讀欄位覆蓋查核，並提供後續執行 prompt；本輪尚未實作或估計這兩個新增端點。續作須先確認其定義、尺度、分母與計分時長，另訂模型與多重比較範圍，不能直接把 Score 換欄名視為驗收完成。
+accuracy／原欄名 hittcount 的次要探索分析現已實作、執行、封存並通過獨立驗證；最新接續讀 [次要端點 HANDOFF](verification/accuracy_hittcount/HANDOFF.md)、[操作說明](verification/accuracy_hittcount/README.md) 與 [規格](verification/accuracy_hittcount/SPEC.md)。研究者確認 accuracy＝100×擊殺數／開槍數、hittcount＝擊殺數；原始逐筆開槍數及實際計分時長未取得，不反推分母或以分析窗作 exposure。Score 保留主要結果，本輪明列看過 Score 後的次要探索，不當成獨立佐證。
 
 需要追溯原始訊號重算、MVC 候選、B 對照與先前 M–R 角度探索時，讀 [原始 EMG 操作說明](verification/emg_cohort/README.md)。以下條件活動是其後獨立支線；各支線的估計對象、驗收與方法限制分別保留。
 
