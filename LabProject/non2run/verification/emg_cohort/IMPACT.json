@@ -1,0 +1,9 @@
+{
+  "assumption": "Synthetic stationary mixture: amplitude 1 at 50 Hz plus .25 at 100 Hz, 10 seconds, 2000 Hz",
+  "main_rms": 0.702429396076995,
+  "historic_notch_rms": 0.03254373574559419,
+  "edge_trim_rms": 0.7024270077240129,
+  "notch_div_main": 0.046330258852132364,
+  "rectified_mean_div_rms": 0.8695680428186214,
+  "fixed_denominator_B_ratio_invariance": 2.0
+}

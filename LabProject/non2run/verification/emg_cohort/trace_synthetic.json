@@ -1,0 +1,60 @@
+{
+ "targets": [
+  "emg_cohort:task_emg_start"
+ ],
+ "inputs": "LabProject/non2run/verification/emg_cohort/inputs.py",
+ "cases": [
+  {
+   "name": "different_events",
+   "steps": [
+    {
+     "func": "task_emg_start",
+     "file": "../../tools/emg_cohort.py",
+     "line": 88,
+     "source": "def task_emg_start(start_1based, motion_rate, trigger_index, analog_rate):",
+     "changes": {
+      "start_1based": 101,
+      "motion_rate": 100.0,
+      "trigger_index": 400,
+      "analog_rate": 2000.0
+     }
+    },
+    {
+     "func": "task_emg_start",
+     "file": "../../tools/emg_cohort.py",
+     "line": 90,
+     "source": "return",
+     "changes": {
+      "<return>": 0.8
+     }
+    }
+   ]
+  },
+  {
+   "name": "recording_zero",
+   "steps": [
+    {
+     "func": "task_emg_start",
+     "file": "../../tools/emg_cohort.py",
+     "line": 88,
+     "source": "def task_emg_start(start_1based, motion_rate, trigger_index, analog_rate):",
+     "changes": {
+      "start_1based": 1,
+      "motion_rate": 100.0,
+      "trigger_index": 0,
+      "analog_rate": 2000.0
+     }
+    },
+    {
+     "func": "task_emg_start",
+     "file": "../../tools/emg_cohort.py",
+     "line": 90,
+     "source": "return",
+     "changes": {
+      "<return>": 0.0
+     }
+    }
+   ]
+  }
+ ]
+}

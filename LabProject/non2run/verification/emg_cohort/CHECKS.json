@@ -1,0 +1,50 @@
+[
+  {
+    "case": "M0",
+    "tests": 6,
+    "exit_code": 0,
+    "assertion_failures": 0,
+    "errors": 0,
+    "accepted": true
+  },
+  {
+    "case": "stage_one_based",
+    "tests": 6,
+    "exit_code": 1,
+    "assertion_failures": 1,
+    "errors": 0,
+    "accepted": true
+  },
+  {
+    "case": "trigger_sign",
+    "tests": 6,
+    "exit_code": 1,
+    "assertion_failures": 1,
+    "errors": 0,
+    "accepted": true
+  },
+  {
+    "case": "c3d_offset_sign",
+    "tests": 6,
+    "exit_code": 1,
+    "assertion_failures": 1,
+    "errors": 0,
+    "accepted": true
+  },
+  {
+    "case": "rectified_mean_as_rms",
+    "tests": 6,
+    "exit_code": 1,
+    "assertion_failures": 1,
+    "errors": 0,
+    "accepted": true
+  },
+  {
+    "case": "mvc_missing_percent",
+    "tests": 6,
+    "exit_code": 1,
+    "assertion_failures": 1,
+    "errors": 0,
+    "accepted": true
+  }
+]
