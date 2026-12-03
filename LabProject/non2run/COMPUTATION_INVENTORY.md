@@ -1,5 +1,10 @@
 # Asymmetry 計算清單與依賴
 
+## 新增原始 EMG 流程清單（2026-12-03）
+
+十二人原始一致處理、B／M–R 探索的全部程式對照、測試、已提交版本與封存追溯，見 [原始 EMG HANDOFF](verification/emg_cohort/HANDOFF.md)；後續僅條件活動另見 [其 HANDOFF](verification/emg_condition_activity/HANDOFF.md)。各有自己的 SPEC／VERIFY，不能以本文件下方舊候選碼清單中的「沒有新驅動／沒有真實計算」概括當前狀態。
+下方仍為固定候選的靜態盤點；新流程並非已證明與當年每份 Excel 同方法、同分母。候選來源證據與新實作／方法適用性分開保存。
+
 2026-12-01；續接 HEAD `adc7dca`；候選 `2ec841e6373529f807b6a1c1b56a57ead5189eef`。
 本表為 ai-extracted 靜態碼事實，不是當年產出版本／方法核可；完整 blob、SHA-256、函式與 call 行號見 `verification/computation_inventory/SOURCES.json`。
 原碼數值參數與算式見 NUMERIC_PARAMETERS.json；路徑／測試／時窗賦值的遮蔽 locator 見 OVERRIDE_LOCATORS.json（locator 候選不等於已證明覆蓋缺陷）。候選 statistic.R 為空 bytes，另存 SUPPLEMENTAL_SOURCES，不能作為統計方法定義。

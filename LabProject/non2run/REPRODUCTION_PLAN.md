@@ -1,3 +1,9 @@
+## 已落實的原始 EMG 範圍（2026-12-03）
+
+十二人一致原始 EMG 處理、B 與 M–R 夾角探索已實作執行並提交 `3602347`，不再只是提案。完整程式／驗收／來源追溯見 [原始 EMG HANDOFF](verification/emg_cohort/HANDOFF.md) 與其 [SPEC](verification/emg_cohort/SPEC.md)；後續僅條件活動支線依 [自身規格](verification/emg_condition_activity/SPEC.md) 重用原始結果，不新增角度／成績計算。
+原始處理不因成績缺失篩選、不混舊摘要，分開保存原始振幅、新 MVC 候選比值與正式正規化缺口。後續重點為正式 MVC 分母、濾波／雜訊適用性及 Cortex 同步／時鐘限制；不得自行重建時間或放寬規則湊人數。EMG 解釋角度與成績關聯仍須另立規格及同集合驗收。
+以下早期階段條件與 I–M 提案保留為歷史，不能覆蓋現行 M–R／EMG 支線已完成的工程範圍，也不能據此提升未核可方法。
+
 ## 當前導航優先（2026-12-02）
 
 先按研究區 `6.Reproducibility/navigation/CURRENT.md` 與主題頁選適用階段，再核對 CATALOG 固定來源及 SPEC／VERIFY。[導航操作](ARCHIVE_NAVIGATION.md) 可重跑建立、查詢與唯讀檢查；本次只整理導航，不重算研究結果或重跑舊證據產生器。現行角度為 M–R，以下 I–M 提案保持歷史；來源證據重用須按具體用途判斷。
