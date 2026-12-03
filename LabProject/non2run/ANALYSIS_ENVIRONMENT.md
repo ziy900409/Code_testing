@@ -1,6 +1,6 @@
 ## 原始 EMG 重算與角度探索入口（2026-12-03）
 
-提交 `3602347` 的原始流程已執行；程式與證據清單見 [原始 HANDOFF](verification/emg_cohort/HANDOFF.md)，可重跑命令見 [README](verification/emg_cohort/README.md)。沿用 `.venv-analysis` 與鎖定依賴；C3D 採 memory map、CSV 各通道保留自身時間，未匯入歷史 driver。
+提交 `3602347` 的原始流程已執行；流程與可重跑命令見 [README](verification/emg_cohort/README.md)，合成驗收見 [VERIFY](verification/emg_cohort/VERIFY.md)。沿用 `.venv-analysis` 與鎖定依賴；C3D 採 memory map、CSV 各通道保留自身時間，未匯入歷史 driver。
 順序為 `emg_cohort_run.py` → `emg_cohort_validate.py` → `emg_cohort_report.py` → `emg_cohort_publish.py`，各使用研究 root 下新的 output。一般回歸只執行 unittest；CHECKS／trace／VERIFY 產生器須在完整暫存副本或新驗證單元重建，不能原地覆寫。下列條件流程則只讀既有原始結果，不取代原始重算或角度探索。
 
 ## 條件活動執行與接續（2026-12-03）

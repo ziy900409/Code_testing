@@ -4,7 +4,7 @@
 
 ## 目前接續入口（2026-12-03）
 
-需要追溯原始訊號重算、MVC 候選、B 對照與 M–R 角度探索時，讀 [原始 EMG HANDOFF](verification/emg_cohort/HANDOFF.md) 與 [操作說明](verification/emg_cohort/README.md)。以下條件活動是後續獨立支線，不取代已完成的角度—EMG 探索，也不代表三方角度—EMG—成績整合已完成。
+需要追溯原始訊號重算、MVC 候選、B 對照與 M–R 角度探索時，讀 [原始 EMG 操作說明](verification/emg_cohort/README.md)。以下條件活動是後續獨立支線，不取代已完成的角度—EMG 探索，也不代表三方角度—EMG—成績整合已完成。
 
 先讀 [條件活動續作交接](verification/emg_condition_activity/HANDOFF.md)，再讀該單元 [操作說明](verification/emg_condition_activity/README.md)、[規格](verification/emg_condition_activity/SPEC.md) 與 [實作檢核](verification/emg_condition_activity/VERIFY.md)。專案狀態分見 [PROGRESS.md](PROGRESS.md) 與 [READINESS.md](READINESS.md)。
 

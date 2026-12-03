@@ -1,6 +1,6 @@
 # 研究導航交接
 
-追溯原始 EMG 重算及已完成的 M–R 角度探索時，先讀 [原始流程 HANDOFF](verification/emg_cohort/HANDOFF.md)。下列條件活動交接是後續支線；兩者出版 metadata 欄名及檢定不同，不能猜同一 schema 或混用 p 值。原始／條件流程均不因舊導航尚未列入就視為未完成。
+追溯原始 EMG 重算及已完成的 M–R 角度探索時，先讀 [原始流程操作說明](verification/emg_cohort/README.md)。下列條件活動交接是後續支線；兩者出版 metadata 欄名及檢定不同，不能猜同一 schema 或混用 p 值。原始／條件流程均不因舊導航尚未列入就視為未完成。
 
 ## 條件活動補充：下一輪先讀（2026-12-03）
 
