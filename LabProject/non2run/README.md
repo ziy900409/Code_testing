@@ -1,6 +1,16 @@
 # Asymmetry 分析重現
 
-這裡保存重現工具、操作說明與不含受試者資料的進度。目標是恢復完整 12 人的可追溯流程。原始科學分析尚未重跑；既有 Excel 尚未被指定為正確基準。
+這裡保存重現工具、操作說明與不含受試者資料的進度。十二人已完成同規格原始 EMG 探索性重算，另完成四任務的 B 對照條件活動分析、圖表、繁中報告及獨立實作核對；正式 MVC 正規化主指標仍不可估計，既有 Excel 未被指定為正確基準。
+
+## 目前接續入口（2026-12-03）
+
+需要追溯原始訊號重算、MVC 候選、B 對照與 M–R 角度探索時，讀 [原始 EMG HANDOFF](verification/emg_cohort/HANDOFF.md) 與 [操作說明](verification/emg_cohort/README.md)。以下條件活動是後續獨立支線，不取代已完成的角度—EMG 探索，也不代表三方角度—EMG—成績整合已完成。
+
+先讀 [條件活動續作交接](verification/emg_condition_activity/HANDOFF.md)，再讀該單元 [操作說明](verification/emg_condition_activity/README.md)、[規格](verification/emg_condition_activity/SPEC.md) 與 [實作檢核](verification/emg_condition_activity/VERIFY.md)。專案狀態分見 [PROGRESS.md](PROGRESS.md) 與 [READINESS.md](READINESS.md)。
+
+實作提交為 `c4a4c01`，必要的原始 EMG 核心已在 `3602347`。本輪只分析條件與活動量，沒有新增夾角、成績或中介分析。研究者已提供 Sensor Name 對應文件並確認部分 Vicon 僅編號不同、肌群名稱正確；Cortex 延遲／漂移確認無紀錄，MVC 有效分母仍未補齊。
+
+研究區舊導航快照不保證已收錄本輪階段。依交接內的 run 狀態、上下游引用及固定 seal 找到已交付報告，不依日期選最新版；真實階段路徑、來源、科學數值與判讀維持只在研究區。下方早期盤點內容保留其歷史範圍。
 
 ## 資料存放規則
 

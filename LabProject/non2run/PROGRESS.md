@@ -10,6 +10,29 @@
 
 # 專案進度
 
+## 原始 EMG 與 M–R 探索的實作紀錄（2026-12-03）
+
+提交 `3602347` 已完成原始一致處理、MVC 候選、品質／時間支撐拒絕、B 配對、人內 M–R 角度模型、敏感度、繁中報告及代表實檔獨立核對。全部程式、測試、驗收檔案與封存 metadata 對照見 [原始 EMG HANDOFF](verification/emg_cohort/HANDOFF.md)；真實數值與有效集合只在研究區。
+本支線使用 sign-flip 與角度模型；後續條件活動改採符號檢定並增加共同肌群集合等分析，兩者假設與範圍不可混寫。原始角度—EMG 探索已做，EMG 解釋角度—成績關聯仍未做。正式 `%MVC`、Cortex 同步及濾波適用性限制依各階段保留，不由工程驗收提升。
+
+## 條件與肌群活動：目前接續狀態（2026-12-03）
+
+已完成本輪實作與研究區交付；工程提交 `c4a4c01`，前置原始 EMG 核心提交 `3602347`。續作先讀 [HANDOFF](verification/emg_condition_activity/HANDOFF.md)；下方較早的「尚未重跑／沒有正式指標」只保留當時範圍，不能據此否認本輪探索性產物。
+
+| 項目 | 目前狀態 | 可追溯入口 |
+|---|---|---|
+| 十二人同規格原始 EMG | 已有可追溯探索性重算；與正式正規化分開 | [原始流程說明](verification/emg_cohort/README.md) |
+| 四任務 B 對照條件活動 | 已完成人內等權試次彙整、獨立 B 配對、方向／區間、敏感度與共同肌群集合 | `tools/emg_condition_activity.py`、`tools/emg_condition_run.py` |
+| 圖、繁中報告與出版 | 已交付；出版版僅調整圖表版面，既有 CSV hash 保持一致 | `tools/emg_condition_figures.py`、`emg_condition_report.py`、`emg_condition_publish.py` |
+| 獨立核對 | 已驗收表格、配對、區間、符號檢定、多重比較、連結與圖檔；不代表方法核可 | `tools/emg_condition_validate.py`；真實 checks 與 seal 在研究區 |
+| 正式正規化主指標 | NOT_ESTIMABLE；保留缺口表，未以暫定原始 MVC 比值替代 %MVC | [SPEC](verification/emg_condition_activity/SPEC.md)、研究區 `primary_normalized_unavailable.csv` |
+| 通道對應 | Sensor Name 文件加研究者明確確認；文件與原檔名稱並列 | 研究區 `sensor_mapping.csv`、`researcher_supplement.json` |
+| Cortex 時間對齊 | 依既有嚴格時間欄契約；延遲／漂移仍暫定，研究者確認沒有紀錄 | 研究區 `source_selection.json`、`config.json` |
+
+本輪合成單元測試七項通過；統計合成 M0 六項通過，四個錯誤突變均由 assertion 揭露且無 errors。研究區獨立核對十項通過，適用範圍為實作／檔案，不能稱新的獨立研究驗證。實測樣本數、方向、p 值、候選排序及科學判讀只留研究報告，不複製至本檔。
+
+下一步：先按 HANDOFF 核對研究區封存與當前工作樹，再取得 MVC 有效收縮時段／每通道分母及接受規則；若續做整合分析，先另訂同試次夾角／EMG／表現的品質與指標規格。本輪並未授予新整合分析結果的方法核可，也不重跑舊證據產生器。現有來源完整性工具的未追蹤檔案仍保留，不能誤列為本輪提交。
+
 ## I–M 四點夾角與 SmallFlick 分數整合提案（2026-12-02）
 
 研究者明示向量I1→I2與M1→M2，並提供分數來源及對象儀器範圍；本輪以四點定義為準，保留先前口述指別不同的註記。規格與來源hash在 `verification/finger_angle_score`。

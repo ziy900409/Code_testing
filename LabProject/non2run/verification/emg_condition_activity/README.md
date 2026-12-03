@@ -1,12 +1,13 @@
 # 條件與肌群活動入口
 
+目前交付狀態、實作提交、來源鏈定位與下一輪順序見 [HANDOFF.md](HANDOFF.md)。實測數值與實際階段路徑仍只在研究區。
+
 沿用 `.venv-analysis` 與鎖定依賴，不安裝或更新。所有資料與真實產物只寫研究root的新階段。
 程式庫根目錄執行；每次必須提供尚不存在的output，INCOMPLETE也不得重用。
 
 ```powershell
 $py = 'LabProject/non2run/.venv-analysis/Scripts/python.exe'
-& $py -B -m unittest discover -s LabProject/non2run/tests -p test_emg_condition_activity.py -v
-& $py -B LabProject/non2run/verification/emg_condition_activity/verify_synthetic.py
+& $py -B -m unittest discover -s LabProject/non2run/tests -p 'test_emg_condition*.py' -v
 $dataRoot = '<研究資料根目錄>'
 & $py -u -B LabProject/non2run/tools/emg_condition_run.py `
   --data-root $dataRoot `
@@ -26,6 +27,8 @@ $dataRoot = '<研究資料根目錄>'
 報告含每人B／C／C−B、各肌群平均log2比值與CI、方向人數、精確符號檢定、多重比較及敏感度。
 研究者本輪提供的通道對應另存sensor_mapping.csv與來源hash；不能單憑程式具名通道宣稱貼點核實。
 confirm-vicon-numbering-variants只限本輪研究者明確確認肌群不變而編號不同的來源；其他研究資料不可直接沿用此確認。
+
+`verify_synthetic.py` 是會寫 CHECKS 的證據產生器；原 CHECKS／trace 已提交，不列入一般原地重跑。若要重建，先使用完整暫存副本／新驗證單元，保留既有證據 bytes；讀取既有 VERIFY／CHECKS 與上列 unittest 均不覆寫舊證據。
 
 ## 出版與獨立核對
 

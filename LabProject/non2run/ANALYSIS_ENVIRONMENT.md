@@ -1,3 +1,25 @@
+## 原始 EMG 重算與角度探索入口（2026-12-03）
+
+提交 `3602347` 的原始流程已執行；程式與證據清單見 [原始 HANDOFF](verification/emg_cohort/HANDOFF.md)，可重跑命令見 [README](verification/emg_cohort/README.md)。沿用 `.venv-analysis` 與鎖定依賴；C3D 採 memory map、CSV 各通道保留自身時間，未匯入歷史 driver。
+順序為 `emg_cohort_run.py` → `emg_cohort_validate.py` → `emg_cohort_report.py` → `emg_cohort_publish.py`，各使用研究 root 下新的 output。一般回歸只執行 unittest；CHECKS／trace／VERIFY 產生器須在完整暫存副本或新驗證單元重建，不能原地覆寫。下列條件流程則只讀既有原始結果，不取代原始重算或角度探索。
+
+## 條件活動執行與接續（2026-12-03）
+
+沿用 `.venv-analysis` 與既有鎖定依賴，沒有安裝／更新。本輪工程提交 `c4a4c01`，原始 EMG 核心前置提交 `3602347`。接續先讀 [HANDOFF](verification/emg_condition_activity/HANDOFF.md) 與 [單元操作說明](verification/emg_condition_activity/README.md)，其中列明分析、圖表出版、獨立核對及不覆寫舊證據的操作。
+
+入口依序為 `tools/emg_condition_run.py` → `emg_condition_publish.py` → `emg_condition_validate.py`；每步只寫研究root內尚不存在的新階段。分析只讀封存原始 RMS、核對來源／驗證引用與 Sensor Name 對應，沒有重新濾波、估新 MVC 或執行夾角／成績／中介分析；出版只改版面並逐檔核對數值 CSV 不變，獨立核對另存新階段。
+
+可唯讀重跑合成回歸：
+
+```powershell
+$py = 'LabProject/non2run/.venv-analysis/Scripts/python.exe'
+& $py -B -m unittest discover -s LabProject/non2run/tests -p 'test_emg_condition*.py' -v
+```
+
+已執行七項通過；原合成 M0／四個 assertion mutation 與研究區十項獨立核對見 HANDOFF 引用的證據。`verify_synthetic.py` 會寫 CHECKS，不能對既存驗證單元直接重跑；不要重建舊 trace。分析執行先於提交，研究區 metadata 的 HEAD 可能是較早版本，應按工具快照／工具 hash 核對實際 bytes，不把較早 HEAD 視為選錯輸入的充分理由。
+
+正式正規化主指標保持 NOT_ESTIMABLE；未決事項與原始來源 hash 查核範圍見 SPEC／HANDOFF。真實參數、輸入路徑、雜湊、狀態與重跑指令保存在研究封存，工程文件不複製受試者或科學數值。
+
 ## 封存導航入口（2026-12-02）
 
 [archive_navigation.py](tools/archive_navigation.py) 僅用標準函式庫，沿用現有 Python，不安裝或更新。操作與 agent 啟動指示見 [ARCHIVE_NAVIGATION.md](ARCHIVE_NAVIGATION.md)。研究區 README／CURRENT／CATALOG／topics 與唯一新快照由 reviewed policy 產生；check 完全唯讀，不執行任何科學模組或歷史證據產生器。研究區寫入依權限工具申請，真實詳細例外只留研究快照。
