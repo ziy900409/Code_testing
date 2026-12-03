@@ -1,0 +1,14 @@
+{
+  "tests_run": 8,
+  "failures": 0,
+  "errors": 0,
+  "passed": true,
+  "output": "test_averages_and_invalid_channels_not_trial_complete (test_emg_source_completeness.CompletenessTests.test_averages_and_invalid_channels_not_trial_complete) ... ok\ntest_bare_subject_not_source_and_ambiguous_stems (test_emg_source_completeness.CompletenessTests.test_bare_subject_not_source_and_ambiguous_stems) ... ok\ntest_conflicting_columns_and_metadata (test_emg_source_completeness.CompletenessTests.test_conflicting_columns_and_metadata) ... ok\ntest_duplicate_headers_preserve_coordinates_without_alias_guess (test_emg_source_completeness.CompletenessTests.test_duplicate_headers_preserve_coordinates_without_alias_guess) ... ok\ntest_exact_agreement_and_changed_version_no_selection (test_emg_source_completeness.CompletenessTests.test_exact_agreement_and_changed_version_no_selection) ... ok\ntest_native_suffix_and_source_override_misleading_workbook_label (test_emg_source_completeness.CompletenessTests.test_native_suffix_and_source_override_misleading_workbook_label) ... ok\ntest_trial_filename_in_subject_and_missing_metadata (test_emg_source_completeness.CompletenessTests.test_trial_filename_in_subject_and_missing_metadata) ... ok\ntest_workbook_reader_keeps_duplicate_source_cells (test_emg_source_completeness.CompletenessTests.test_workbook_reader_keeps_duplicate_source_cells) ... ok\n\n----------------------------------------------------------------------\nRan 8 tests in 10.913s\n\nOK\n",
+  "utf8_ast_passed": true,
+  "source_hashes": {
+    "tools/emg_source_completeness.py": "73d1a45de9f15848e911d38bb4b7daaacbf1ac8fe8156efbffed1bce42704e4e",
+    "tools/emg_source_completeness_run.py": "4bfeedfffcf9572ec3d9862fd2eae9dbc9eef3531ecb10cfc2b1a1a12d69a3c3",
+    "tests/test_emg_source_completeness.py": "b9b597db42aa872c796d0a594b8d31bd4a086007f16c89cef8cf9491b272d6a6",
+    "verification/emg_source_completeness/SPEC.md": "7d443e3ac84ed5b6133b6b4e2e564f968aa7e29ee410827385084f50f9ff0bae"
+  }
+}
