@@ -1,0 +1,42 @@
+[
+  {
+    "case": "M0",
+    "tests": 6,
+    "exit_code": 0,
+    "assertion_failures": 0,
+    "errors": 0,
+    "accepted": true
+  },
+  {
+    "case": "trial_sum_instead_of_mean",
+    "tests": 6,
+    "exit_code": 1,
+    "assertion_failures": 1,
+    "errors": 0,
+    "accepted": true
+  },
+  {
+    "case": "ratio_inversion",
+    "tests": 6,
+    "exit_code": 1,
+    "assertion_failures": 1,
+    "errors": 0,
+    "accepted": true
+  },
+  {
+    "case": "zero_baseline_gate_removed",
+    "tests": 6,
+    "exit_code": 1,
+    "assertion_failures": 1,
+    "errors": 0,
+    "accepted": true
+  },
+  {
+    "case": "multiplicity_family_wrong",
+    "tests": 6,
+    "exit_code": 1,
+    "assertion_failures": 1,
+    "errors": 0,
+    "accepted": true
+  }
+]
