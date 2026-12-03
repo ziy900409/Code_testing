@@ -1,0 +1,553 @@
+{
+ "targets": [
+  "asymmetry_exploration:duration_angles"
+ ],
+ "inputs": "LabProject/non2run/verification/asymmetry_exploration/inputs.py",
+ "cases": [
+  {
+   "name": "explicit_long_task",
+   "steps": [
+    {
+     "func": "duration_angles",
+     "file": "../../tools/asymmetry_exploration.py",
+     "line": 70,
+     "source": "def duration_angles(points, residuals, fs, start_1based, seconds):",
+     "changes": {
+      "points": {
+       "type": "ndarray",
+       "shape": [
+        15000,
+        4,
+        3
+       ],
+       "dtype": "int32",
+       "nan": 0,
+       "min": 0.0,
+       "max": 4.0
+      },
+      "residuals": {
+       "type": "ndarray",
+       "shape": [
+        15000,
+        4
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 0.0,
+       "max": 0.0
+      },
+      "fs": 100,
+      "start_1based": 1,
+      "seconds": 150
+     }
+    },
+    {
+     "func": "duration_angles",
+     "file": "../../tools/asymmetry_exploration.py",
+     "line": 74,
+     "source": "p, r = np.asarray(points, dtype=float), np.asarray(residuals, dtype=float)",
+     "changes": {
+      "p": {
+       "type": "ndarray",
+       "shape": [
+        15000,
+        4,
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 0.0,
+       "max": 4.0
+      },
+      "r": {
+       "type": "ndarray",
+       "shape": [
+        15000,
+        4
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 0.0,
+       "max": 0.0
+      }
+     }
+    },
+    {
+     "func": "duration_angles",
+     "file": "../../tools/asymmetry_exploration.py",
+     "line": 77,
+     "source": "start = integer(start_1based) - 1",
+     "changes": {
+      "start": 0
+     }
+    },
+    {
+     "func": "duration_angles",
+     "file": "../../tools/asymmetry_exploration.py",
+     "line": 79,
+     "source": "lo, hi = interval(SampleAxis(fs, len(p)), start/fs, start/fs + seconds)",
+     "changes": {
+      "lo": 0,
+      "hi": 15000
+     }
+    },
+    {
+     "func": "duration_angles",
+     "file": "../../tools/asymmetry_exploration.py",
+     "line": 82,
+     "source": "raw, residual = p[lo:hi].copy(), r[lo:hi].copy()",
+     "changes": {
+      "raw": {
+       "type": "ndarray",
+       "shape": [
+        15000,
+        4,
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 0.0,
+       "max": 4.0
+      },
+      "residual": {
+       "type": "ndarray",
+       "shape": [
+        15000,
+        4
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 0.0,
+       "max": 0.0
+      }
+     }
+    },
+    {
+     "func": "duration_angles",
+     "file": "../../tools/asymmetry_exploration.py",
+     "line": 85,
+     "source": "for a, b in ((0, 1), (2, 3)):",
+     "changes": {
+      "a": 0,
+      "b": 1
+     }
+    },
+    {
+     "func": "duration_angles",
+     "file": "../../tools/asymmetry_exploration.py",
+     "line": 85,
+     "source": "for a, b in ((0, 1), (2, 3)):",
+     "changes": {
+      "a": 2,
+      "b": 3
+     }
+    },
+    {
+     "func": "duration_angles",
+     "file": "../../tools/asymmetry_exploration.py",
+     "line": 88,
+     "source": "sos = butter_sos(fs, FILTER['order'], FILTER['cutoff_hz'], 'lowpass')",
+     "changes": {
+      "sos": {
+       "type": "ndarray",
+       "shape": [
+        1,
+        6
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": -0.9452715567183002,
+       "max": 1.0,
+       "values": [
+        [
+         0.09723342168246131,
+         0.19446684336492262,
+         0.09723342168246131,
+         1.0,
+         -0.9452715567183002,
+         0.3342052434481455
+        ]
+       ]
+      }
+     }
+    },
+    {
+     "func": "duration_angles",
+     "file": "../../tools/asymmetry_exploration.py",
+     "line": 89,
+     "source": "filtered = np.empty_like(raw)",
+     "changes": {
+      "filtered": {
+       "type": "ndarray",
+       "shape": [
+        15000,
+        4,
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 0.0,
+       "max": 0.0
+      }
+     }
+    },
+    {
+     "func": "duration_angles",
+     "file": "../../tools/asymmetry_exploration.py",
+     "line": 90,
+     "source": "for marker in range(4):",
+     "changes": {
+      "marker": 0
+     }
+    },
+    {
+     "func": "duration_angles",
+     "file": "../../tools/asymmetry_exploration.py",
+     "line": 91,
+     "source": "for coordinate in range(3):",
+     "changes": {
+      "coordinate": 0
+     }
+    },
+    {
+     "func": "duration_angles",
+     "file": "../../tools/asymmetry_exploration.py",
+     "line": 91,
+     "source": "for coordinate in range(3):",
+     "changes": {
+      "coordinate": 1
+     }
+    },
+    {
+     "func": "duration_angles",
+     "file": "../../tools/asymmetry_exploration.py",
+     "line": 91,
+     "source": "for coordinate in range(3):",
+     "changes": {
+      "coordinate": 2
+     }
+    },
+    {
+     "func": "duration_angles",
+     "file": "../../tools/asymmetry_exploration.py",
+     "line": 90,
+     "source": "for marker in range(4):",
+     "changes": {
+      "marker": 1
+     }
+    },
+    {
+     "func": "duration_angles",
+     "file": "../../tools/asymmetry_exploration.py",
+     "line": 91,
+     "source": "for coordinate in range(3):",
+     "changes": {
+      "coordinate": 0
+     }
+    },
+    {
+     "func": "duration_angles",
+     "file": "../../tools/asymmetry_exploration.py",
+     "line": 92,
+     "source": "filtered[:, marker, coordinate] = zero_phase(",
+     "changes": {
+      "filtered": {
+       "type": "ndarray",
+       "shape": [
+        15000,
+        4,
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 0.0,
+       "max": 0.9999999999999997
+      }
+     }
+    },
+    {
+     "func": "duration_angles",
+     "file": "../../tools/asymmetry_exploration.py",
+     "line": 91,
+     "source": "for coordinate in range(3):",
+     "changes": {
+      "coordinate": 1
+     }
+    },
+    {
+     "func": "duration_angles",
+     "file": "../../tools/asymmetry_exploration.py",
+     "line": 91,
+     "source": "for coordinate in range(3):",
+     "changes": {
+      "coordinate": 2
+     }
+    },
+    {
+     "func": "duration_angles",
+     "file": "../../tools/asymmetry_exploration.py",
+     "line": 90,
+     "source": "for marker in range(4):",
+     "changes": {
+      "marker": 2
+     }
+    },
+    {
+     "func": "duration_angles",
+     "file": "../../tools/asymmetry_exploration.py",
+     "line": 91,
+     "source": "for coordinate in range(3):",
+     "changes": {
+      "coordinate": 0
+     }
+    },
+    {
+     "func": "duration_angles",
+     "file": "../../tools/asymmetry_exploration.py",
+     "line": 92,
+     "source": "filtered[:, marker, coordinate] = zero_phase(",
+     "changes": {
+      "filtered": {
+       "type": "ndarray",
+       "shape": [
+        15000,
+        4,
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 0.0,
+       "max": 2.999999999999999
+      }
+     }
+    },
+    {
+     "func": "duration_angles",
+     "file": "../../tools/asymmetry_exploration.py",
+     "line": 91,
+     "source": "for coordinate in range(3):",
+     "changes": {
+      "coordinate": 1
+     }
+    },
+    {
+     "func": "duration_angles",
+     "file": "../../tools/asymmetry_exploration.py",
+     "line": 91,
+     "source": "for coordinate in range(3):",
+     "changes": {
+      "coordinate": 2
+     }
+    },
+    {
+     "func": "duration_angles",
+     "file": "../../tools/asymmetry_exploration.py",
+     "line": 90,
+     "source": "for marker in range(4):",
+     "changes": {
+      "marker": 3
+     }
+    },
+    {
+     "func": "duration_angles",
+     "file": "../../tools/asymmetry_exploration.py",
+     "line": 91,
+     "source": "for coordinate in range(3):",
+     "changes": {
+      "coordinate": 0
+     }
+    },
+    {
+     "func": "duration_angles",
+     "file": "../../tools/asymmetry_exploration.py",
+     "line": 92,
+     "source": "filtered[:, marker, coordinate] = zero_phase(",
+     "changes": {
+      "filtered": {
+       "type": "ndarray",
+       "shape": [
+        15000,
+        4,
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 0.0,
+       "max": 3.9999999999999987
+      }
+     }
+    },
+    {
+     "func": "duration_angles",
+     "file": "../../tools/asymmetry_exploration.py",
+     "line": 91,
+     "source": "for coordinate in range(3):",
+     "changes": {
+      "coordinate": 1
+     }
+    },
+    {
+     "func": "duration_angles",
+     "file": "../../tools/asymmetry_exploration.py",
+     "line": 91,
+     "source": "for coordinate in range(3):",
+     "changes": {
+      "coordinate": 2
+     }
+    },
+    {
+     "func": "duration_angles",
+     "file": "../../tools/asymmetry_exploration.py",
+     "line": 94,
+     "source": "u, v = filtered[:, 1]-filtered[:, 0], filtered[:, 3]-filtered[:, 2]",
+     "changes": {
+      "u": {
+       "type": "ndarray",
+       "shape": [
+        15000,
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 0.0,
+       "max": 0.9999999999999997
+      },
+      "v": {
+       "type": "ndarray",
+       "shape": [
+        15000,
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 0.0,
+       "max": 0.9999999999999997
+      }
+     }
+    },
+    {
+     "func": "duration_angles",
+     "file": "../../tools/asymmetry_exploration.py",
+     "line": 95,
+     "source": "angles = angle_between(u, v)",
+     "changes": {
+      "angles": {
+       "type": "ndarray",
+       "shape": [
+        15000
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 45.00000000000001,
+       "max": 45.00000000000001
+      }
+     }
+    },
+    {
+     "func": "duration_angles",
+     "file": "../../tools/asymmetry_exploration.py",
+     "line": 98,
+     "source": "return",
+     "changes": {
+      "<return>": {
+       "raw": {
+        "type": "ndarray",
+        "shape": [
+         15000,
+         4,
+         3
+        ],
+        "dtype": "float64",
+        "nan": 0,
+        "min": 0.0,
+        "max": 4.0
+       },
+       "residuals": {
+        "type": "ndarray",
+        "shape": [
+         15000,
+         4
+        ],
+        "dtype": "float64",
+        "nan": 0,
+        "min": 0.0,
+        "max": 0.0
+       },
+       "filtered": {
+        "type": "ndarray",
+        "shape": [
+         15000,
+         4,
+         3
+        ],
+        "dtype": "float64",
+        "nan": 0,
+        "min": 0.0,
+        "max": 3.9999999999999987
+       },
+       "angles": {
+        "type": "ndarray",
+        "shape": [
+         15000
+        ],
+        "dtype": "float64",
+        "nan": 0,
+        "min": 45.00000000000001,
+        "max": 45.00000000000001
+       },
+       "u": {
+        "type": "ndarray",
+        "shape": [
+         15000,
+         3
+        ],
+        "dtype": "float64",
+        "nan": 0,
+        "min": 0.0,
+        "max": 0.9999999999999997
+       },
+       "v": {
+        "type": "ndarray",
+        "shape": [
+         15000,
+         3
+        ],
+        "dtype": "float64",
+        "nan": 0,
+        "min": 0.0,
+        "max": 0.9999999999999997
+       },
+       "sos": {
+        "type": "ndarray",
+        "shape": [
+         1,
+         6
+        ],
+        "dtype": "float64",
+        "nan": 0,
+        "min": -0.9452715567183002,
+        "max": 1.0,
+        "values": [
+         [
+          0.09723342168246131,
+          0.19446684336492262,
+          0.09723342168246131,
+          1.0,
+          -0.9452715567183002,
+          0.3342052434481455
+         ]
+        ]
+       },
+       "raw_indices": [
+        0,
+        15000
+       ],
+       "mean_angle": 45.00000000000001,
+       "sd_angle": 0.0
+      }
+     }
+    }
+   ]
+  }
+ ]
+}

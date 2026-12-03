@@ -1,0 +1,22 @@
+[
+  {
+    "seconds": 20,
+    "mean_angle": 29.999999999999996,
+    "sd_angle": 3.552713678800501e-15,
+    "original_indices": [
+      0,
+      2000
+    ],
+    "basis": "Assumed synthetic two-posture sequence."
+  },
+  {
+    "seconds": 150,
+    "mean_angle": 82.00000000000003,
+    "sd_angle": 20.39290460264142,
+    "original_indices": [
+      0,
+      15000
+    ],
+    "basis": "Assumed synthetic two-posture sequence."
+  }
+]

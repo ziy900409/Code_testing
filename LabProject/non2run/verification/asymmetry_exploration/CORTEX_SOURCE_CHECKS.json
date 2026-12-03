@@ -1,0 +1,15 @@
+{
+  "utf8_ast_json_passed": true,
+  "synthetic_mutations_passed": true,
+  "source_hashes": {
+    "tools/cortex_staging_exploration.py": "ddb493421e59efa3771c5765d5fef98a13ae8fa55a5705db554fe5f920265f41",
+    "tools/cortex_staging_exploration_run.py": "6840b798eeb750dfe3fe45bad0cc040a722efdb173cdd008d5fda8dc85eacdf1",
+    "tools/asymmetry_exploration_report.py": "9035070efc3d13d3c2f6901776a364ace02f6f0f25993ced869c4353b391c1f4",
+    "tests/test_cortex_staging_exploration.py": "3e4931aa3306deffd69a9b746594998747be8ee732a7cc27fa8b514e5583c86a",
+    "verification/asymmetry_exploration/CORTEX_CHECKS.json": "15e11c81590bdce5d8d8f415003c724390147a99936f17846e1cdbfd6d35f4f3",
+    "verification/asymmetry_exploration/cortex_checks.py": "e393bb4558aac9fe234d3d17ca998966cda0fe73be8ee6e761d8beb3c264221a",
+    "verification/asymmetry_exploration/CORTEX_STAGING_SPEC.md": "f54f753c322989022800833f6797003143cc5841012ef9ecc7ecf0adb07f3936",
+    "verification/asymmetry_exploration/CORTEX_VERIFY.md": "e98f8bb59628a60b32bd54c44146109c158d1e90bf037fdf8eccd249a41ff63b",
+    "verification/asymmetry_exploration/compose_cortex_verify.py": "8e6dc98d5a9c753d96e39c4e2a8f8506c9b14f843307c8dd770833311ec2365f"
+  }
+}

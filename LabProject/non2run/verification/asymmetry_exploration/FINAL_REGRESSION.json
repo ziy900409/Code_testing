@@ -1,0 +1,26 @@
+{
+  "exit_code": 0,
+  "output": "CORRECTED_EXPLORATORY_REPORT_SEALED\nINCOMPLETE_EXPLORATORY_STAGE\ntest_delivery_preserves_sealed_models_and_corrects_flags (test_asymmetry_emg_semantics.SemanticChecks.test_delivery_preserves_sealed_models_and_corrects_flags) ... ok\ntest_negative_slopes_are_valid_signs (test_asymmetry_emg_semantics.SemanticChecks.test_negative_slopes_are_valid_signs) ... ok\ntest_other_metadata_unchanged (test_asymmetry_emg_semantics.SemanticChecks.test_other_metadata_unchanged) ... ok\ntest_simultaneous_labels_do_not_cascade (test_asymmetry_emg_semantics.SemanticChecks.test_simultaneous_labels_do_not_cascade) ... ok\ntest_20_second_equivalence (test_asymmetry_exploration.ExplorationChecks.test_20_second_equivalence) ... ok\ntest_cells_use_same_trials (test_asymmetry_exploration.ExplorationChecks.test_cells_use_same_trials) ... ok\ntest_exact_task_aliases (test_asymmetry_exploration.ExplorationChecks.test_exact_task_aliases) ... ok\ntest_joint_model_independent_profile (test_asymmetry_exploration.ExplorationChecks.test_joint_model_independent_profile) ... ok\ntest_known_angles_both_durations (test_asymmetry_exploration.ExplorationChecks.test_known_angles_both_durations) ... ok\ntest_numeric_cells_do_not_promote_formula_cache (test_asymmetry_exploration.ExplorationChecks.test_numeric_cells_do_not_promote_formula_cache) ... ok\ntest_pairing_not_row_order (test_asymmetry_exploration.ExplorationChecks.test_pairing_not_row_order) ... ok\ntest_retry_records_old_attempt_before_analysis (test_asymmetry_exploration.ExplorationChecks.test_retry_records_old_attempt_before_analysis) ... ok\ntest_rotation_translation_fourth_marker_and_boundary (test_asymmetry_exploration.ExplorationChecks.test_rotation_translation_fourth_marker_and_boundary) ... ok\ntest_workbook_missing_cells_and_formula_evidence (test_asymmetry_exploration.ExplorationChecks.test_workbook_missing_cells_and_formula_evidence) ... ok\n\n----------------------------------------------------------------------\nRan 14 tests in 3.311s\n\nOK\n",
+  "utf8_ast_json_passed": true,
+  "source_hashes": {
+    "tools/asymmetry_emg_semantics.py": "25679f55cbead40c5b8bfde591b2fb848758e0c181eb1db259be81847de63402",
+    "tools/asymmetry_exploration.py": "2f367cbfd6da4b11bce66b7e2d1f8dfd0b3861351ceaa4f3b707b95b8007aa2d",
+    "tools/asymmetry_exploration_report.py": "6f7b9c15487fe4dbd299e52b7882c392b27a7d80a476246e9cf6eeaac2e6ff9e",
+    "tools/asymmetry_exploration_run.py": "eeee2ee932b79f5f4be1ef2d89d902463d9dfe72ad92adcc38659872b4f08603",
+    "tests/test_asymmetry_emg_semantics.py": "63ed4dbacad8d5569dcbf28fed8e165c2321a8ab88aa4dcf3df0ffd9b0167eeb",
+    "tests/test_asymmetry_exploration.py": "1725a28f0c4d911d4453d3fd7a870a488ef84b4476a1a1510ff94ee6b000f3a8",
+    "verification/asymmetry_exploration/CHECKS.json": "ab13f6490c663aca118bd1cad9a2835296655aec1c53975d28655d009f6b84e1",
+    "verification/asymmetry_exploration/checks.py": "fc976893ccdd0706f4ba183349cf1c277554b172141f5e402f4ff17567f8d36d",
+    "verification/asymmetry_exploration/compose_verify.py": "582e03aad3707e4a345325e3b684322f27f946fe8b86fa3e5ce3f1c397d5ad3e",
+    "verification/asymmetry_exploration/HANDOFF.md": "51c12a9ed6186604511facb2a5bdfbb53317c200957cb38768fbe46aee164946",
+    "verification/asymmetry_exploration/IMPACT.json": "659c30a10b185816d9d523d9fedb07b5ccc97f5a7871f8f4b18570e31ac3cef8",
+    "verification/asymmetry_exploration/impact.py": "1db1558df40126bbddeeb4ded8be94554d2b18afd99b1b7316d048915812762e",
+    "verification/asymmetry_exploration/inputs.py": "5b7939bacd7bcb58cdfe2a21b222852822437a9f33a7a546cd58a08309b9cc19",
+    "verification/asymmetry_exploration/SEMANTICS.md": "c1ffaff65171cb90d1262a30e2a83ff6ba7e3c1e3854bf05918074e277791e3d",
+    "verification/asymmetry_exploration/SPEC.md": "54e4652abb54aa32bb1731f17d08b0785eae70908ab955b5b11fd8040a958f10",
+    "verification/asymmetry_exploration/SYNTHETIC_REGRESSION.json": "9eb9e54569012e8d4b878e6688b8b5c9cdd903f4562e805f353bb60ddfdf4e3a",
+    "verification/asymmetry_exploration/trace_synthetic.json": "ac7b50b65d7179902230196dede7fb3cce52fa1f0bc846580d3c5dd06c16ed18",
+    "verification/asymmetry_exploration/VERIFY.md": "ffeb01170c2f6744d827e8edb29e9001f45cb1c302289c3543c933a89a96cb5d",
+    "verification/asymmetry_exploration/kb-drafts/KB-WRITES.md": "fb6ca33fa9e7de03e7bab29cdf2874100f5588093956ed692f4495f3570994c8"
+  }
+}
