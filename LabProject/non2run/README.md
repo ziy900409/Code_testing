@@ -1,14 +1,18 @@
 # Asymmetry 分析重現
 
-這裡保存重現工具、操作說明與不含受試者資料的進度。十二人已完成同規格原始 EMG 探索性重算，另完成四任務的 B 對照條件活動分析、圖表、繁中報告及獨立實作核對；正式 MVC 正規化主指標仍不可估計，既有 Excel 未被指定為正確基準。
+這裡保存重現工具、操作說明與不含受試者資料的進度。十二人已完成同規格原始 EMG 探索性重算、四任務 B 對照條件活動，以及 M–R 夾角—EMG—Score 的來源整合、探索模型、圖表、繁中報告與獨立核對。正式 MVC 正規化仍未建立；工程驗收不代表方法核可。
 
 ## 目前接續入口（2026-12-03）
 
-需要追溯原始訊號重算、MVC 候選、B 對照與 M–R 角度探索時，讀 [原始 EMG 操作說明](verification/emg_cohort/README.md)。以下條件活動是後續獨立支線，不取代已完成的角度—EMG 探索，也不代表三方角度—EMG—成績整合已完成。
+目前整合入口為 [角度—EMG—成績 HANDOFF](verification/angle_emg_score/HANDOFF.md)，再讀該單元 [操作說明](verification/angle_emg_score/README.md) 與 [規格](verification/angle_emg_score/SPEC.md)。三組關聯依各自有效資料建模；四任務分開、條件 B 為參考、人內與人間分開，沒有因果中介結論。
+
+accuracy／原欄名 hittcount 已完成唯讀欄位覆蓋查核，並提供後續執行 prompt；本輪尚未實作或估計這兩個新增端點。續作須先確認其定義、尺度、分母與計分時長，另訂模型與多重比較範圍，不能直接把 Score 換欄名視為驗收完成。
+
+需要追溯原始訊號重算、MVC 候選、B 對照與先前 M–R 角度探索時，讀 [原始 EMG 操作說明](verification/emg_cohort/README.md)。以下條件活動是其後獨立支線；各支線的估計對象、驗收與方法限制分別保留。
 
 先讀 [條件活動續作交接](verification/emg_condition_activity/HANDOFF.md)，再讀該單元 [操作說明](verification/emg_condition_activity/README.md)、[規格](verification/emg_condition_activity/SPEC.md) 與 [實作檢核](verification/emg_condition_activity/VERIFY.md)。專案狀態分見 [PROGRESS.md](PROGRESS.md) 與 [READINESS.md](READINESS.md)。
 
-實作提交為 `c4a4c01`，必要的原始 EMG 核心已在 `3602347`。本輪只分析條件與活動量，沒有新增夾角、成績或中介分析。研究者已提供 Sensor Name 對應文件並確認部分 Vicon 僅編號不同、肌群名稱正確；Cortex 延遲／漂移確認無紀錄，MVC 有效分母仍未補齊。
+條件活動實作提交為 `c4a4c01`，必要的原始 EMG 核心已在 `3602347`。該支線只分析條件與活動量；後續三方關聯整合見上方新單元。研究者已提供 Sensor Name 對應文件並確認部分 Vicon 僅編號不同、肌群名稱正確；Cortex 延遲／漂移確認無紀錄，MVC 有效分母仍未補齊。
 
 研究區舊導航快照不保證已收錄本輪階段。依交接內的 run 狀態、上下游引用及固定 seal 找到已交付報告，不依日期選最新版；真實階段路徑、來源、科學數值與判讀維持只在研究區。下方早期盤點內容保留其歷史範圍。
 

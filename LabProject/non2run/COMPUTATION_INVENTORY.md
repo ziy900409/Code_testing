@@ -1,5 +1,20 @@
 # Asymmetry 計算清單與依賴
 
+## 已執行的角度—EMG—Score 整合（2026-12-03）
+
+本輪已完成來源整合、三組探索關聯、敏感度、報告與獨立核對。規格與續作見 [SPEC](verification/angle_emg_score/SPEC.md)、[HANDOFF](verification/angle_emg_score/HANDOFF.md)；實際數值／來源／seal 只留研究區。
+
+| 程式／證據 | 範圍 |
+|---|---|
+| `tools/angle_emg_score.py` | 歧義鍵隔離、試次型態正規化、成績粒度對齊、人內置中、B 參考對數比、固定截距／CR1模型與人間描述 |
+| `tools/angle_emg_score_run.py` | 上游封存／來源／cell核對、同錄製同窗串接、端點獨立集合、主模型／診斷／逐人移除／固定敏感度、版本與前後hash、M0／突變與封存 |
+| `tools/angle_emg_score_report.py` | 個人內描述與部分調整圖、係數／診斷／人間圖、PNG／SVG、繁中HTML及產物驗收 |
+| `verification/angle_emg_score/publish.py` | 重出圖與報告；數值表逐檔沿封存複製，不重新選指標或估計結果 |
+| `verification/angle_emg_score/verify_report.py`、`inputs.py` | 獨立原成績cell、角度陣列、EMG來源鍵、分析集合、設計矩陣／群聚區間重播及純合成line trace |
+| `tests/test_angle_emg_score.py` | 十項合成已知答案與獨立statsmodels判準；型態／全域身分、粒度、缺值獨立性、置中、單位／方向與人內估計 |
+
+沒有修改舊四點角／濾波／EMG處理或封存。正式 MVC 與 Cortex 同步限制保留，方法 provisional，不作因果中介；accuracy／hittcount 新端點尚未實作。下方歷史候選盤點與較早支線的限制仍依其當時範圍判讀。
+
 ## 新增原始 EMG 流程清單（2026-12-03）
 
 十二人原始一致處理、B／M–R 探索的全部程式對照、測試、已提交版本與封存追溯，見 [原始 EMG HANDOFF](verification/emg_cohort/HANDOFF.md)；後續僅條件活動另見 [其 HANDOFF](verification/emg_condition_activity/HANDOFF.md)。各有自己的 SPEC／VERIFY，不能以本文件下方舊候選碼清單中的「沒有新驅動／沒有真實計算」概括當前狀態。
