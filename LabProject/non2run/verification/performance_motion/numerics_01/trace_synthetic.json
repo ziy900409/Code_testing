@@ -1,0 +1,1932 @@
+{
+ "targets": [
+  "performance_motion:svd_cluster_estimate"
+ ],
+ "inputs": "LabProject/non2run/verification/performance_motion/numerics_01/inputs.py",
+ "cases": [
+  {
+   "name": "clustered_SVD",
+   "steps": [
+    {
+     "func": "svd_cluster_estimate",
+     "file": "../../../tools/performance_motion.py",
+     "line": 108,
+     "source": "def svd_cluster_estimate(X, y, groups, family):",
+     "changes": {
+      "X": {
+       "type": "ndarray",
+       "shape": [
+        9,
+        4
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": -1.0,
+       "max": 1.0,
+       "values": [
+        [
+         1.0,
+         0.0,
+         0.0,
+         -1.0
+        ],
+        [
+         1.0,
+         0.0,
+         0.0,
+         0.0
+        ],
+        [
+         1.0,
+         0.0,
+         0.0,
+         1.0
+        ],
+        [
+         1.0,
+         1.0,
+         0.0,
+         -1.0
+        ],
+        [
+         1.0,
+         1.0,
+         0.0,
+         0.0
+        ],
+        [
+         1.0,
+         1.0,
+         0.0,
+         1.0
+        ],
+        [
+         1.0,
+         0.0,
+         1.0,
+         -1.0
+        ],
+        [
+         1.0,
+         0.0,
+         1.0,
+         0.0
+        ],
+        [
+         1.0,
+         0.0,
+         1.0,
+         1.0
+        ]
+       ]
+      },
+      "y": {
+       "type": "ndarray",
+       "shape": [
+        9
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 8.1,
+       "max": 32.1,
+       "values": [
+        8.1,
+        9.8,
+        12.1,
+        18.3,
+        19.6,
+        22.1,
+        27.8,
+        30.1,
+        32.1
+       ]
+      },
+      "groups": {
+       "type": "ndarray",
+       "shape": [
+        9
+       ],
+       "dtype": "<U11",
+       "values": [
+        "synthetic_A",
+        "synthetic_A",
+        "synthetic_A",
+        "synthetic_B",
+        "synthetic_B",
+        "synthetic_B",
+        "synthetic_C",
+        "synthetic_C",
+        "synthetic_C"
+       ]
+      },
+      "family": 6
+     }
+    },
+    {
+     "func": "svd_cluster_estimate",
+     "file": "../../../tools/performance_motion.py",
+     "line": 113,
+     "source": "n, k = X.shape",
+     "changes": {
+      "n": 9,
+      "k": 4
+     }
+    },
+    {
+     "func": "svd_cluster_estimate",
+     "file": "../../../tools/performance_motion.py",
+     "line": 114,
+     "source": "levels, group_index = np.unique(groups, return_inverse=True)",
+     "changes": {
+      "levels": {
+       "type": "ndarray",
+       "shape": [
+        3
+       ],
+       "dtype": "<U11",
+       "values": [
+        "synthetic_A",
+        "synthetic_B",
+        "synthetic_C"
+       ]
+      },
+      "group_index": {
+       "type": "ndarray",
+       "shape": [
+        9
+       ],
+       "dtype": "int64",
+       "nan": 0,
+       "min": 0.0,
+       "max": 2.0,
+       "values": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        2,
+        2,
+        2
+       ]
+      }
+     }
+    },
+    {
+     "func": "svd_cluster_estimate",
+     "file": "../../../tools/performance_motion.py",
+     "line": 117,
+     "source": "inverse = np.linalg.pinv(X)",
+     "changes": {
+      "inverse": {
+       "type": "ndarray",
+       "shape": [
+        4,
+        9
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": -0.3333333333333334,
+       "max": 0.3333333333333335,
+       "values": [
+        [
+         0.3333333333333334,
+         0.33333333333333337,
+         0.3333333333333335,
+         2.7755575615628914e-17,
+         2.7755575615628914e-17,
+         2.7755575615628914e-17,
+         -8.326672684688674e-17,
+         -8.326672684688674e-17,
+         -8.326672684688674e-17
+        ],
+        [
+         -0.33333333333333326,
+         -0.3333333333333332,
+         -0.33333333333333326,
+         0.33333333333333315,
+         0.33333333333333315,
+         0.33333333333333315,
+         1.6653345369377348e-16,
+         1.6653345369377348e-16,
+         1.6653345369377348e-16
+        ],
+        [
+         -0.33333333333333337,
+         -0.33333333333333326,
+         -0.3333333333333334,
+         0.0,
+         0.0,
+         0.0,
+         0.3333333333333333,
+         0.3333333333333333,
+         0.3333333333333333
+        ],
+        [
+         -0.16666666666666655,
+         1.1331166295920982e-17,
+         0.1666666666666666,
+         -0.16666666666666657,
+         -3.1524943499128144e-19,
+         0.16666666666666655,
+         -0.16666666666666657,
+         -5.35033371296921e-18,
+         0.1666666666666666
+        ]
+       ]
+      }
+     }
+    },
+    {
+     "func": "svd_cluster_estimate",
+     "file": "../../../tools/performance_motion.py",
+     "line": 118,
+     "source": "beta = inverse @ y",
+     "changes": {
+      "beta": {
+       "type": "ndarray",
+       "shape": [
+        4
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 2.016666666666666,
+       "max": 20.0,
+       "values": [
+        9.999999999999996,
+        10.000000000000009,
+        20.0,
+        2.016666666666666
+       ]
+      }
+     }
+    },
+    {
+     "func": "svd_cluster_estimate",
+     "file": "../../../tools/performance_motion.py",
+     "line": 119,
+     "source": "residual = y-X@beta",
+     "changes": {
+      "residual": {
+       "type": "ndarray",
+       "shape": [
+        9
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": -0.4000000000000057,
+       "max": 0.3166666666666593,
+       "values": [
+        0.11666666666666892,
+        -0.19999999999999574,
+        0.08333333333333748,
+        0.3166666666666593,
+        -0.4000000000000057,
+        0.0833333333333286,
+        -0.18333333333333002,
+        0.10000000000000497,
+        0.0833333333333357
+       ]
+      }
+     }
+    },
+    {
+     "func": "svd_cluster_estimate",
+     "file": "../../../tools/performance_motion.py",
+     "line": 120,
+     "source": "scores = np.stack([np.bincount(group_index, weights=column) for column in (X*residual[:, None]).T], axis=1)",
+     "changes": {
+      "column": {
+       "type": "ndarray",
+       "shape": [
+        9
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": -0.4000000000000057,
+       "max": 0.3166666666666593,
+       "values": [
+        0.11666666666666892,
+        -0.19999999999999574,
+        0.08333333333333748,
+        0.3166666666666593,
+        -0.4000000000000057,
+        0.0833333333333286,
+        -0.18333333333333002,
+        0.10000000000000497,
+        0.0833333333333357
+       ]
+      }
+     }
+    },
+    {
+     "func": "svd_cluster_estimate",
+     "file": "../../../tools/performance_motion.py",
+     "line": 120,
+     "source": "scores = np.stack([np.bincount(group_index, weights=column) for column in (X*residual[:, None]).T], axis=1)",
+     "changes": {
+      "column": {
+       "type": "ndarray",
+       "shape": [
+        9
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": -0.4000000000000057,
+       "max": 0.3166666666666593,
+       "values": [
+        0.0,
+        -0.0,
+        0.0,
+        0.3166666666666593,
+        -0.4000000000000057,
+        0.0833333333333286,
+        -0.0,
+        0.0,
+        0.0
+       ]
+      }
+     }
+    },
+    {
+     "func": "svd_cluster_estimate",
+     "file": "../../../tools/performance_motion.py",
+     "line": 120,
+     "source": "scores = np.stack([np.bincount(group_index, weights=column) for column in (X*residual[:, None]).T], axis=1)",
+     "changes": {
+      "column": {
+       "type": "ndarray",
+       "shape": [
+        9
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": -0.18333333333333002,
+       "max": 0.10000000000000497,
+       "values": [
+        0.0,
+        -0.0,
+        0.0,
+        0.0,
+        -0.0,
+        0.0,
+        -0.18333333333333002,
+        0.10000000000000497,
+        0.0833333333333357
+       ]
+      }
+     }
+    },
+    {
+     "func": "svd_cluster_estimate",
+     "file": "../../../tools/performance_motion.py",
+     "line": 120,
+     "source": "scores = np.stack([np.bincount(group_index, weights=column) for column in (X*residual[:, None]).T], axis=1)",
+     "changes": {
+      "column": {
+       "type": "ndarray",
+       "shape": [
+        9
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": -0.3166666666666593,
+       "max": 0.18333333333333002,
+       "values": [
+        -0.11666666666666892,
+        -0.0,
+        0.08333333333333748,
+        -0.3166666666666593,
+        -0.0,
+        0.0833333333333286,
+        0.18333333333333002,
+        0.0,
+        0.0833333333333357
+       ]
+      }
+     }
+    },
+    {
+     "func": "svd_cluster_estimate",
+     "file": "../../../tools/performance_motion.py",
+     "line": 120,
+     "source": "scores = np.stack([np.bincount(group_index, weights=column) for column in (X*residual[:, None]).T], axis=1)",
+     "changes": {
+      "scores": {
+       "type": "ndarray",
+       "shape": [
+        3,
+        4
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": -0.23333333333333073,
+       "max": 0.2666666666666657,
+       "values": [
+        [
+         1.0658141036401503e-14,
+         0.0,
+         0.0,
+         -0.03333333333333144
+        ],
+        [
+         -1.7763568394002505e-14,
+         -1.7763568394002505e-14,
+         0.0,
+         -0.23333333333333073
+        ],
+        [
+         1.0658141036401503e-14,
+         0.0,
+         1.0658141036401503e-14,
+         0.2666666666666657
+        ]
+       ]
+      }
+     }
+    },
+    {
+     "func": "svd_cluster_estimate",
+     "file": "../../../tools/performance_motion.py",
+     "line": 121,
+     "source": "bread = inverse @ inverse.T",
+     "changes": {
+      "bread": {
+       "type": "ndarray",
+       "shape": [
+        4,
+        4
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": -0.3333333333333335,
+       "max": 0.6666666666666667,
+       "values": [
+        [
+         0.33333333333333354,
+         -0.33333333333333337,
+         -0.3333333333333335,
+         3.469446951953614e-17
+        ],
+        [
+         -0.33333333333333337,
+         0.6666666666666661,
+         0.3333333333333334,
+         -4.163336342344337e-17
+        ],
+        [
+         -0.3333333333333335,
+         0.3333333333333334,
+         0.6666666666666667,
+         -2.7755575615628914e-17
+        ],
+        [
+         3.469446951953614e-17,
+         -4.163336342344337e-17,
+         -2.7755575615628914e-17,
+         0.1666666666666665
+        ]
+       ]
+      }
+     }
+    },
+    {
+     "func": "svd_cluster_estimate",
+     "file": "../../../tools/performance_motion.py",
+     "line": 122,
+     "source": "correction = len(levels)/(len(levels)-1) * (n-1)/(n-k)",
+     "changes": {
+      "correction": 2.4
+     }
+    },
+    {
+     "func": "svd_cluster_estimate",
+     "file": "../../../tools/performance_motion.py",
+     "line": 123,
+     "source": "covariance = correction * (bread @ (scores.T @ scores) @ bread.T)",
+     "changes": {
+      "covariance": {
+       "type": "ndarray",
+       "shape": [
+        4,
+        4
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": -4.5611662595013864e-17,
+       "max": 0.008444444444444303,
+       "values": [
+        [
+         3.0272903164545794e-29,
+         -3.015596198227583e-29,
+         -3.019591604094885e-29,
+         -4.5611662595013735e-17
+        ],
+        [
+         -3.015596198227586e-29,
+         1.1413818177450992e-28,
+         3.0086191446575895e-29,
+         5.97904442006175e-16
+        ],
+        [
+         -3.0195916040948844e-29,
+         3.0086191446575873e-29,
+         6.044275675111516e-29,
+         4.24919358958197e-16
+        ],
+        [
+         -4.5611662595013864e-17,
+         5.979044420061752e-16,
+         4.24919358958197e-16,
+         0.008444444444444303
+        ]
+       ]
+      }
+     }
+    },
+    {
+     "func": "svd_cluster_estimate",
+     "file": "../../../tools/performance_motion.py",
+     "line": 124,
+     "source": "se = np.sqrt(np.maximum(0, np.diag(covariance)))",
+     "changes": {
+      "se": {
+       "type": "ndarray",
+       "shape": [
+        4
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 5.502081711911028e-15,
+       "max": 0.09189365834726737,
+       "values": [
+        5.502081711911028e-15,
+        1.0683547246795415e-14,
+        7.774493986820954e-15,
+        0.09189365834726737
+       ]
+      }
+     }
+    },
+    {
+     "func": "svd_cluster_estimate",
+     "file": "../../../tools/performance_motion.py",
+     "line": 125,
+     "source": "critical = stats.t.ppf(.975, len(levels)-1)",
+     "changes": {
+      "critical": 4.302652729749462
+     }
+    },
+    {
+     "func": "svd_cluster_estimate",
+     "file": "../../../tools/performance_motion.py",
+     "line": 126,
+     "source": "simultaneous = stats.t.ppf(1-.05/(2*family), len(levels)-1)",
+     "changes": {
+      "simultaneous": 10.885866619163108
+     }
+    },
+    {
+     "func": "svd_cluster_estimate",
+     "file": "../../../tools/performance_motion.py",
+     "line": 127,
+     "source": "coefficients = []",
+     "changes": {
+      "coefficients": []
+     }
+    },
+    {
+     "func": "svd_cluster_estimate",
+     "file": "../../../tools/performance_motion.py",
+     "line": 128,
+     "source": "for b, s in zip(beta, se):",
+     "changes": {
+      "b": 9.999999999999996,
+      "s": 5.502081711911028e-15
+     }
+    },
+    {
+     "func": "svd_cluster_estimate",
+     "file": "../../../tools/performance_motion.py",
+     "line": 129,
+     "source": "p = float(2*stats.t.sf(abs(b/s), len(levels)-1)) if s > 0 else None",
+     "changes": {
+      "p": 3.0272903164545813e-31
+     }
+    },
+    {
+     "func": "svd_cluster_estimate",
+     "file": "../../../tools/performance_motion.py",
+     "line": 130,
+     "source": "coefficients.append(dict(estimate=float(b), se=float(s), ci_low=float(b-critical*s),",
+     "changes": {
+      "coefficients": [
+       {
+        "estimate": 9.999999999999996,
+        "se": 5.502081711911028e-15,
+        "ci_low": 9.999999999999973,
+        "ci_high": 10.00000000000002,
+        "simultaneous_ci_low": 9.999999999999936,
+        "simultaneous_ci_high": 10.000000000000057,
+        "p": 3.0272903164545813e-31,
+        "p_bonferroni": 1.816374189872749e-30
+       }
+      ]
+     }
+    },
+    {
+     "func": "svd_cluster_estimate",
+     "file": "../../../tools/performance_motion.py",
+     "line": 128,
+     "source": "for b, s in zip(beta, se):",
+     "changes": {
+      "b": 10.000000000000009,
+      "s": 1.0683547246795415e-14
+     }
+    },
+    {
+     "func": "svd_cluster_estimate",
+     "file": "../../../tools/performance_motion.py",
+     "line": 129,
+     "source": "p = float(2*stats.t.sf(abs(b/s), len(levels)-1)) if s > 0 else None",
+     "changes": {
+      "p": 1.141381817745097e-30
+     }
+    },
+    {
+     "func": "svd_cluster_estimate",
+     "file": "../../../tools/performance_motion.py",
+     "line": 130,
+     "source": "coefficients.append(dict(estimate=float(b), se=float(s), ci_low=float(b-critical*s),",
+     "changes": {
+      "coefficients": [
+       {
+        "estimate": 9.999999999999996,
+        "se": 5.502081711911028e-15,
+        "ci_low": 9.999999999999973,
+        "ci_high": 10.00000000000002,
+        "simultaneous_ci_low": 9.999999999999936,
+        "simultaneous_ci_high": 10.000000000000057,
+        "p": 3.0272903164545813e-31,
+        "p_bonferroni": 1.816374189872749e-30
+       },
+       {
+        "estimate": 10.000000000000009,
+        "se": 1.0683547246795415e-14,
+        "ci_low": 9.999999999999963,
+        "ci_high": 10.000000000000055,
+        "simultaneous_ci_low": 9.999999999999893,
+        "simultaneous_ci_high": 10.000000000000124,
+        "p": 1.141381817745097e-30,
+        "p_bonferroni": 6.848290906470582e-30
+       }
+      ]
+     }
+    },
+    {
+     "func": "svd_cluster_estimate",
+     "file": "../../../tools/performance_motion.py",
+     "line": 128,
+     "source": "for b, s in zip(beta, se):",
+     "changes": {
+      "b": 20.0,
+      "s": 7.774493986820954e-15
+     }
+    },
+    {
+     "func": "svd_cluster_estimate",
+     "file": "../../../tools/performance_motion.py",
+     "line": 129,
+     "source": "p = float(2*stats.t.sf(abs(b/s), len(levels)-1)) if s > 0 else None",
+     "changes": {
+      "p": 1.5110689187778791e-31
+     }
+    },
+    {
+     "func": "svd_cluster_estimate",
+     "file": "../../../tools/performance_motion.py",
+     "line": 130,
+     "source": "coefficients.append(dict(estimate=float(b), se=float(s), ci_low=float(b-critical*s),",
+     "changes": {
+      "coefficients": [
+       {
+        "estimate": 9.999999999999996,
+        "se": 5.502081711911028e-15,
+        "ci_low": 9.999999999999973,
+        "ci_high": 10.00000000000002,
+        "simultaneous_ci_low": 9.999999999999936,
+        "simultaneous_ci_high": 10.000000000000057,
+        "p": 3.0272903164545813e-31,
+        "p_bonferroni": 1.816374189872749e-30
+       },
+       {
+        "estimate": 10.000000000000009,
+        "se": 1.0683547246795415e-14,
+        "ci_low": 9.999999999999963,
+        "ci_high": 10.000000000000055,
+        "simultaneous_ci_low": 9.999999999999893,
+        "simultaneous_ci_high": 10.000000000000124,
+        "p": 1.141381817745097e-30,
+        "p_bonferroni": 6.848290906470582e-30
+       },
+       {
+        "estimate": 20.0,
+        "se": 7.774493986820954e-15,
+        "ci_low": 19.999999999999968,
+        "ci_high": 20.000000000000032,
+        "simultaneous_ci_low": 19.999999999999915,
+        "simultaneous_ci_high": 20.000000000000085,
+        "p": 1.5110689187778791e-31,
+        "p_bonferroni": 9.066413512667275e-31
+       }
+      ]
+     }
+    },
+    {
+     "func": "svd_cluster_estimate",
+     "file": "../../../tools/performance_motion.py",
+     "line": 128,
+     "source": "for b, s in zip(beta, se):",
+     "changes": {
+      "b": 2.016666666666666,
+      "s": 0.09189365834726737
+     }
+    },
+    {
+     "func": "svd_cluster_estimate",
+     "file": "../../../tools/performance_motion.py",
+     "line": 129,
+     "source": "p = float(2*stats.t.sf(abs(b/s), len(levels)-1)) if s > 0 else None",
+     "changes": {
+      "p": 0.0020699162907917134
+     }
+    },
+    {
+     "func": "svd_cluster_estimate",
+     "file": "../../../tools/performance_motion.py",
+     "line": 130,
+     "source": "coefficients.append(dict(estimate=float(b), se=float(s), ci_low=float(b-critical*s),",
+     "changes": {
+      "coefficients": [
+       {
+        "estimate": 9.999999999999996,
+        "se": 5.502081711911028e-15,
+        "ci_low": 9.999999999999973,
+        "ci_high": 10.00000000000002,
+        "simultaneous_ci_low": 9.999999999999936,
+        "simultaneous_ci_high": 10.000000000000057,
+        "p": 3.0272903164545813e-31,
+        "p_bonferroni": 1.816374189872749e-30
+       },
+       {
+        "estimate": 10.000000000000009,
+        "se": 1.0683547246795415e-14,
+        "ci_low": 9.999999999999963,
+        "ci_high": 10.000000000000055,
+        "simultaneous_ci_low": 9.999999999999893,
+        "simultaneous_ci_high": 10.000000000000124,
+        "p": 1.141381817745097e-30,
+        "p_bonferroni": 6.848290906470582e-30
+       },
+       {
+        "estimate": 20.0,
+        "se": 7.774493986820954e-15,
+        "ci_low": 19.999999999999968,
+        "ci_high": 20.000000000000032,
+        "simultaneous_ci_low": 19.999999999999915,
+        "simultaneous_ci_high": 20.000000000000085,
+        "p": 1.5110689187778791e-31,
+        "p_bonferroni": 9.066413512667275e-31
+       },
+       {
+        "estimate": 2.016666666666666,
+        "se": 0.09189365834726737,
+        "ci_low": 1.6212801667321317,
+        "ci_high": 2.4120531666012006,
+        "simultaneous_ci_low": 1.016324558751369,
+        "simultaneous_ci_high": 3.0170087745819636,
+        "p": 0.0020699162907917134,
+        "p_bonferroni": 0.01241949774475028
+       }
+      ]
+     }
+    },
+    {
+     "func": "svd_cluster_estimate",
+     "file": "../../../tools/performance_motion.py",
+     "line": 134,
+     "source": "return",
+     "changes": {
+      "<return>": {
+       "coefficients": [
+        {
+         "estimate": 9.999999999999996,
+         "se": 5.502081711911028e-15,
+         "ci_low": 9.999999999999973,
+         "ci_high": 10.00000000000002,
+         "simultaneous_ci_low": 9.999999999999936,
+         "simultaneous_ci_high": 10.000000000000057,
+         "p": 3.0272903164545813e-31,
+         "p_bonferroni": 1.816374189872749e-30
+        },
+        {
+         "estimate": 10.000000000000009,
+         "se": 1.0683547246795415e-14,
+         "ci_low": 9.999999999999963,
+         "ci_high": 10.000000000000055,
+         "simultaneous_ci_low": 9.999999999999893,
+         "simultaneous_ci_high": 10.000000000000124,
+         "p": 1.141381817745097e-30,
+         "p_bonferroni": 6.848290906470582e-30
+        },
+        {
+         "estimate": 20.0,
+         "se": 7.774493986820954e-15,
+         "ci_low": 19.999999999999968,
+         "ci_high": 20.000000000000032,
+         "simultaneous_ci_low": 19.999999999999915,
+         "simultaneous_ci_high": 20.000000000000085,
+         "p": 1.5110689187778791e-31,
+         "p_bonferroni": 9.066413512667275e-31
+        },
+        {
+         "estimate": 2.016666666666666,
+         "se": 0.09189365834726737,
+         "ci_low": 1.6212801667321317,
+         "ci_high": 2.4120531666012006,
+         "simultaneous_ci_low": 1.016324558751369,
+         "simultaneous_ci_high": 3.0170087745819636,
+         "p": 0.0020699162907917134,
+         "p_bonferroni": 0.01241949774475028
+        }
+       ],
+       "covariance": {
+        "type": "ndarray",
+        "shape": [
+         4,
+         4
+        ],
+        "dtype": "float64",
+        "nan": 0,
+        "min": -4.5611662595013864e-17,
+        "max": 0.008444444444444303,
+        "values": [
+         [
+          3.0272903164545794e-29,
+          -3.015596198227583e-29,
+          -3.019591604094885e-29,
+          -4.5611662595013735e-17
+         ],
+         [
+          -3.015596198227586e-29,
+          1.1413818177450992e-28,
+          3.0086191446575895e-29,
+          5.97904442006175e-16
+         ],
+         [
+          -3.0195916040948844e-29,
+          3.0086191446575873e-29,
+          6.044275675111516e-29,
+          4.24919358958197e-16
+         ],
+         [
+          -4.5611662595013864e-17,
+          5.979044420061752e-16,
+          4.24919358958197e-16,
+          0.008444444444444303
+         ]
+        ]
+       },
+       "fitted": {
+        "type": "ndarray",
+        "shape": [
+         9
+        ],
+        "dtype": "float64",
+        "nan": 0,
+        "min": 7.983333333333331,
+        "max": 32.016666666666666,
+        "values": [
+         7.983333333333331,
+         9.999999999999996,
+         12.016666666666662,
+         17.98333333333334,
+         20.000000000000007,
+         22.016666666666673,
+         27.98333333333333,
+         29.999999999999996,
+         32.016666666666666
+        ]
+       },
+       "residual": {
+        "type": "ndarray",
+        "shape": [
+         9
+        ],
+        "dtype": "float64",
+        "nan": 0,
+        "min": -0.4000000000000057,
+        "max": 0.3166666666666593,
+        "values": [
+         0.11666666666666892,
+         -0.19999999999999574,
+         0.08333333333333748,
+         0.3166666666666593,
+         -0.4000000000000057,
+         0.0833333333333286,
+         -0.18333333333333002,
+         0.10000000000000497,
+         0.0833333333333357
+        ]
+       },
+       "leverage": {
+        "type": "ndarray",
+        "shape": [
+         9
+        ],
+        "dtype": "float64",
+        "nan": 0,
+        "min": 0.33333333333333315,
+        "max": 0.5000000000000001,
+        "values": [
+         0.5,
+         0.33333333333333337,
+         0.5000000000000001,
+         0.4999999999999997,
+         0.33333333333333315,
+         0.49999999999999967,
+         0.49999999999999983,
+         0.33333333333333326,
+         0.4999999999999999
+        ]
+       }
+      }
+     }
+    }
+   ]
+  },
+  {
+   "name": "large_endpoint_units",
+   "steps": [
+    {
+     "func": "svd_cluster_estimate",
+     "file": "../../../tools/performance_motion.py",
+     "line": 108,
+     "source": "def svd_cluster_estimate(X, y, groups, family):",
+     "changes": {
+      "X": {
+       "type": "ndarray",
+       "shape": [
+        9,
+        4
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": -1.0,
+       "max": 1.0,
+       "values": [
+        [
+         1.0,
+         0.0,
+         0.0,
+         -1.0
+        ],
+        [
+         1.0,
+         0.0,
+         0.0,
+         0.0
+        ],
+        [
+         1.0,
+         0.0,
+         0.0,
+         1.0
+        ],
+        [
+         1.0,
+         1.0,
+         0.0,
+         -1.0
+        ],
+        [
+         1.0,
+         1.0,
+         0.0,
+         0.0
+        ],
+        [
+         1.0,
+         1.0,
+         0.0,
+         1.0
+        ],
+        [
+         1.0,
+         0.0,
+         1.0,
+         -1.0
+        ],
+        [
+         1.0,
+         0.0,
+         1.0,
+         0.0
+        ],
+        [
+         1.0,
+         0.0,
+         1.0,
+         1.0
+        ]
+       ]
+      },
+      "y": {
+       "type": "ndarray",
+       "shape": [
+        9
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 810000.0,
+       "max": 3210000.0,
+       "values": [
+        810000.0,
+        980000.0000000001,
+        1210000.0,
+        1830000.0,
+        1960000.0000000002,
+        2210000.0,
+        2780000.0,
+        3010000.0,
+        3210000.0
+       ]
+      },
+      "groups": {
+       "type": "ndarray",
+       "shape": [
+        9
+       ],
+       "dtype": "<U11",
+       "values": [
+        "synthetic_A",
+        "synthetic_A",
+        "synthetic_A",
+        "synthetic_B",
+        "synthetic_B",
+        "synthetic_B",
+        "synthetic_C",
+        "synthetic_C",
+        "synthetic_C"
+       ]
+      },
+      "family": 6
+     }
+    },
+    {
+     "func": "svd_cluster_estimate",
+     "file": "../../../tools/performance_motion.py",
+     "line": 113,
+     "source": "n, k = X.shape",
+     "changes": {
+      "n": 9,
+      "k": 4
+     }
+    },
+    {
+     "func": "svd_cluster_estimate",
+     "file": "../../../tools/performance_motion.py",
+     "line": 114,
+     "source": "levels, group_index = np.unique(groups, return_inverse=True)",
+     "changes": {
+      "levels": {
+       "type": "ndarray",
+       "shape": [
+        3
+       ],
+       "dtype": "<U11",
+       "values": [
+        "synthetic_A",
+        "synthetic_B",
+        "synthetic_C"
+       ]
+      },
+      "group_index": {
+       "type": "ndarray",
+       "shape": [
+        9
+       ],
+       "dtype": "int64",
+       "nan": 0,
+       "min": 0.0,
+       "max": 2.0,
+       "values": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        2,
+        2,
+        2
+       ]
+      }
+     }
+    },
+    {
+     "func": "svd_cluster_estimate",
+     "file": "../../../tools/performance_motion.py",
+     "line": 117,
+     "source": "inverse = np.linalg.pinv(X)",
+     "changes": {
+      "inverse": {
+       "type": "ndarray",
+       "shape": [
+        4,
+        9
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": -0.3333333333333334,
+       "max": 0.3333333333333335,
+       "values": [
+        [
+         0.3333333333333334,
+         0.33333333333333337,
+         0.3333333333333335,
+         2.7755575615628914e-17,
+         2.7755575615628914e-17,
+         2.7755575615628914e-17,
+         -8.326672684688674e-17,
+         -8.326672684688674e-17,
+         -8.326672684688674e-17
+        ],
+        [
+         -0.33333333333333326,
+         -0.3333333333333332,
+         -0.33333333333333326,
+         0.33333333333333315,
+         0.33333333333333315,
+         0.33333333333333315,
+         1.6653345369377348e-16,
+         1.6653345369377348e-16,
+         1.6653345369377348e-16
+        ],
+        [
+         -0.33333333333333337,
+         -0.33333333333333326,
+         -0.3333333333333334,
+         0.0,
+         0.0,
+         0.0,
+         0.3333333333333333,
+         0.3333333333333333,
+         0.3333333333333333
+        ],
+        [
+         -0.16666666666666655,
+         1.1331166295920982e-17,
+         0.1666666666666666,
+         -0.16666666666666657,
+         -3.1524943499128144e-19,
+         0.16666666666666655,
+         -0.16666666666666657,
+         -5.35033371296921e-18,
+         0.1666666666666666
+        ]
+       ]
+      }
+     }
+    },
+    {
+     "func": "svd_cluster_estimate",
+     "file": "../../../tools/performance_motion.py",
+     "line": 118,
+     "source": "beta = inverse @ y",
+     "changes": {
+      "beta": {
+       "type": "ndarray",
+       "shape": [
+        4
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 201666.66666666663,
+       "max": 1999999.9999999995,
+       "values": [
+        999999.9999999997,
+        1000000.0000000006,
+        1999999.9999999995,
+        201666.66666666663
+       ]
+      }
+     }
+    },
+    {
+     "func": "svd_cluster_estimate",
+     "file": "../../../tools/performance_motion.py",
+     "line": 119,
+     "source": "residual = y-X@beta",
+     "changes": {
+      "residual": {
+       "type": "ndarray",
+       "shape": [
+        9
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": -40000.0,
+       "max": 31666.66666666651,
+       "values": [
+        11666.666666666977,
+        -19999.999999999534,
+        8333.333333333721,
+        31666.66666666651,
+        -40000.0,
+        8333.333333333023,
+        -18333.333333332557,
+        10000.000000000931,
+        8333.33333333442
+       ]
+      }
+     }
+    },
+    {
+     "func": "svd_cluster_estimate",
+     "file": "../../../tools/performance_motion.py",
+     "line": 120,
+     "source": "scores = np.stack([np.bincount(group_index, weights=column) for column in (X*residual[:, None]).T], axis=1)",
+     "changes": {
+      "column": {
+       "type": "ndarray",
+       "shape": [
+        9
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": -40000.0,
+       "max": 31666.66666666651,
+       "values": [
+        11666.666666666977,
+        -19999.999999999534,
+        8333.333333333721,
+        31666.66666666651,
+        -40000.0,
+        8333.333333333023,
+        -18333.333333332557,
+        10000.000000000931,
+        8333.33333333442
+       ]
+      }
+     }
+    },
+    {
+     "func": "svd_cluster_estimate",
+     "file": "../../../tools/performance_motion.py",
+     "line": 120,
+     "source": "scores = np.stack([np.bincount(group_index, weights=column) for column in (X*residual[:, None]).T], axis=1)",
+     "changes": {
+      "column": {
+       "type": "ndarray",
+       "shape": [
+        9
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": -40000.0,
+       "max": 31666.66666666651,
+       "values": [
+        0.0,
+        -0.0,
+        0.0,
+        31666.66666666651,
+        -40000.0,
+        8333.333333333023,
+        -0.0,
+        0.0,
+        0.0
+       ]
+      }
+     }
+    },
+    {
+     "func": "svd_cluster_estimate",
+     "file": "../../../tools/performance_motion.py",
+     "line": 120,
+     "source": "scores = np.stack([np.bincount(group_index, weights=column) for column in (X*residual[:, None]).T], axis=1)",
+     "changes": {
+      "column": {
+       "type": "ndarray",
+       "shape": [
+        9
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": -18333.333333332557,
+       "max": 10000.000000000931,
+       "values": [
+        0.0,
+        -0.0,
+        0.0,
+        0.0,
+        -0.0,
+        0.0,
+        -18333.333333332557,
+        10000.000000000931,
+        8333.33333333442
+       ]
+      }
+     }
+    },
+    {
+     "func": "svd_cluster_estimate",
+     "file": "../../../tools/performance_motion.py",
+     "line": 120,
+     "source": "scores = np.stack([np.bincount(group_index, weights=column) for column in (X*residual[:, None]).T], axis=1)",
+     "changes": {
+      "column": {
+       "type": "ndarray",
+       "shape": [
+        9
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": -31666.66666666651,
+       "max": 18333.333333332557,
+       "values": [
+        -11666.666666666977,
+        -0.0,
+        8333.333333333721,
+        -31666.66666666651,
+        -0.0,
+        8333.333333333023,
+        18333.333333332557,
+        0.0,
+        8333.33333333442
+       ]
+      }
+     }
+    },
+    {
+     "func": "svd_cluster_estimate",
+     "file": "../../../tools/performance_motion.py",
+     "line": 120,
+     "source": "scores = np.stack([np.bincount(group_index, weights=column) for column in (X*residual[:, None]).T], axis=1)",
+     "changes": {
+      "scores": {
+       "type": "ndarray",
+       "shape": [
+        3,
+        4
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": -23333.33333333349,
+       "max": 26666.666666666977,
+       "values": [
+        [
+         1.1641532182693481e-09,
+         0.0,
+         0.0,
+         -3333.3333333332557
+        ],
+        [
+         -4.656612873077393e-10,
+         -4.656612873077393e-10,
+         0.0,
+         -23333.33333333349
+        ],
+        [
+         2.7939677238464355e-09,
+         0.0,
+         2.7939677238464355e-09,
+         26666.666666666977
+        ]
+       ]
+      }
+     }
+    },
+    {
+     "func": "svd_cluster_estimate",
+     "file": "../../../tools/performance_motion.py",
+     "line": 121,
+     "source": "bread = inverse @ inverse.T",
+     "changes": {
+      "bread": {
+       "type": "ndarray",
+       "shape": [
+        4,
+        4
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": -0.3333333333333335,
+       "max": 0.6666666666666667,
+       "values": [
+        [
+         0.33333333333333354,
+         -0.33333333333333337,
+         -0.3333333333333335,
+         3.469446951953614e-17
+        ],
+        [
+         -0.33333333333333337,
+         0.6666666666666661,
+         0.3333333333333334,
+         -4.163336342344337e-17
+        ],
+        [
+         -0.3333333333333335,
+         0.3333333333333334,
+         0.6666666666666667,
+         -2.7755575615628914e-17
+        ],
+        [
+         3.469446951953614e-17,
+         -4.163336342344337e-17,
+         -2.7755575615628914e-17,
+         0.1666666666666665
+        ]
+       ]
+      }
+     }
+    },
+    {
+     "func": "svd_cluster_estimate",
+     "file": "../../../tools/performance_motion.py",
+     "line": 122,
+     "source": "correction = len(levels)/(len(levels)-1) * (n-1)/(n-k)",
+     "changes": {
+      "correction": 2.4
+     }
+    },
+    {
+     "func": "svd_cluster_estimate",
+     "file": "../../../tools/performance_motion.py",
+     "line": 123,
+     "source": "covariance = correction * (bread @ (scores.T @ scores) @ bread.T)",
+     "changes": {
+      "covariance": {
+       "type": "ndarray",
+       "shape": [
+        4,
+        4
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": -4.998228991186857e-07,
+       "max": 84444444.44444582,
+       "values": [
+        [
+         3.6118897181087704e-19,
+         -3.608665862374772e-19,
+         -3.591418295879004e-19,
+         -4.998228991186857e-07
+        ],
+        [
+         -3.608665862374773e-19,
+         4.182478323946492e-19,
+         3.5846602259054763e-19,
+         1.945031197831459e-06
+        ],
+        [
+         -3.591418295879005e-19,
+         3.584660225905475e-19,
+         2.439590185520321e-18,
+         1.0437446067928541e-05
+        ],
+        [
+         -4.998228991186849e-07,
+         1.9450311978314577e-06,
+         1.043744606792854e-05,
+         84444444.44444582
+        ]
+       ]
+      }
+     }
+    },
+    {
+     "func": "svd_cluster_estimate",
+     "file": "../../../tools/performance_motion.py",
+     "line": 124,
+     "source": "se = np.sqrt(np.maximum(0, np.diag(covariance)))",
+     "changes": {
+      "se": {
+       "type": "ndarray",
+       "shape": [
+        4
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 6.009899931037762e-10,
+       "max": 9189.36583472689,
+       "values": [
+        6.009899931037762e-10,
+        6.467208303392192e-10,
+        1.5619187512544694e-09,
+        9189.36583472689
+       ]
+      }
+     }
+    },
+    {
+     "func": "svd_cluster_estimate",
+     "file": "../../../tools/performance_motion.py",
+     "line": 125,
+     "source": "critical = stats.t.ppf(.975, len(levels)-1)",
+     "changes": {
+      "critical": 4.302652729749462
+     }
+    },
+    {
+     "func": "svd_cluster_estimate",
+     "file": "../../../tools/performance_motion.py",
+     "line": 126,
+     "source": "simultaneous = stats.t.ppf(1-.05/(2*family), len(levels)-1)",
+     "changes": {
+      "simultaneous": 10.885866619163108
+     }
+    },
+    {
+     "func": "svd_cluster_estimate",
+     "file": "../../../tools/performance_motion.py",
+     "line": 127,
+     "source": "coefficients = []",
+     "changes": {
+      "coefficients": []
+     }
+    },
+    {
+     "func": "svd_cluster_estimate",
+     "file": "../../../tools/performance_motion.py",
+     "line": 128,
+     "source": "for b, s in zip(beta, se):",
+     "changes": {
+      "b": 999999.9999999997,
+      "s": 6.009899931037762e-10
+     }
+    },
+    {
+     "func": "svd_cluster_estimate",
+     "file": "../../../tools/performance_motion.py",
+     "line": 129,
+     "source": "p = float(2*stats.t.sf(abs(b/s), len(levels)-1)) if s > 0 else None",
+     "changes": {
+      "p": 3.611889718108772e-31
+     }
+    },
+    {
+     "func": "svd_cluster_estimate",
+     "file": "../../../tools/performance_motion.py",
+     "line": 130,
+     "source": "coefficients.append(dict(estimate=float(b), se=float(s), ci_low=float(b-critical*s),",
+     "changes": {
+      "coefficients": [
+       {
+        "estimate": 999999.9999999997,
+        "se": 6.009899931037762e-10,
+        "ci_low": 999999.9999999971,
+        "ci_high": 1000000.0000000022,
+        "simultaneous_ci_low": 999999.9999999931,
+        "simultaneous_ci_high": 1000000.0000000062,
+        "p": 3.611889718108772e-31,
+        "p_bonferroni": 2.167133830865263e-30
+       }
+      ]
+     }
+    },
+    {
+     "func": "svd_cluster_estimate",
+     "file": "../../../tools/performance_motion.py",
+     "line": 128,
+     "source": "for b, s in zip(beta, se):",
+     "changes": {
+      "b": 1000000.0000000006,
+      "s": 6.467208303392192e-10
+     }
+    },
+    {
+     "func": "svd_cluster_estimate",
+     "file": "../../../tools/performance_motion.py",
+     "line": 129,
+     "source": "p = float(2*stats.t.sf(abs(b/s), len(levels)-1)) if s > 0 else None",
+     "changes": {
+      "p": 4.182478323946487e-31
+     }
+    },
+    {
+     "func": "svd_cluster_estimate",
+     "file": "../../../tools/performance_motion.py",
+     "line": 130,
+     "source": "coefficients.append(dict(estimate=float(b), se=float(s), ci_low=float(b-critical*s),",
+     "changes": {
+      "coefficients": [
+       {
+        "estimate": 999999.9999999997,
+        "se": 6.009899931037762e-10,
+        "ci_low": 999999.9999999971,
+        "ci_high": 1000000.0000000022,
+        "simultaneous_ci_low": 999999.9999999931,
+        "simultaneous_ci_high": 1000000.0000000062,
+        "p": 3.611889718108772e-31,
+        "p_bonferroni": 2.167133830865263e-30
+       },
+       {
+        "estimate": 1000000.0000000006,
+        "se": 6.467208303392192e-10,
+        "ci_low": 999999.9999999978,
+        "ci_high": 1000000.0000000034,
+        "simultaneous_ci_low": 999999.9999999936,
+        "simultaneous_ci_high": 1000000.0000000076,
+        "p": 4.182478323946487e-31,
+        "p_bonferroni": 2.509486994367892e-30
+       }
+      ]
+     }
+    },
+    {
+     "func": "svd_cluster_estimate",
+     "file": "../../../tools/performance_motion.py",
+     "line": 128,
+     "source": "for b, s in zip(beta, se):",
+     "changes": {
+      "b": 1999999.9999999995,
+      "s": 1.5619187512544694e-09
+     }
+    },
+    {
+     "func": "svd_cluster_estimate",
+     "file": "../../../tools/performance_motion.py",
+     "line": 129,
+     "source": "p = float(2*stats.t.sf(abs(b/s), len(levels)-1)) if s > 0 else None",
+     "changes": {
+      "p": 6.0989754638008055e-31
+     }
+    },
+    {
+     "func": "svd_cluster_estimate",
+     "file": "../../../tools/performance_motion.py",
+     "line": 130,
+     "source": "coefficients.append(dict(estimate=float(b), se=float(s), ci_low=float(b-critical*s),",
+     "changes": {
+      "coefficients": [
+       {
+        "estimate": 999999.9999999997,
+        "se": 6.009899931037762e-10,
+        "ci_low": 999999.9999999971,
+        "ci_high": 1000000.0000000022,
+        "simultaneous_ci_low": 999999.9999999931,
+        "simultaneous_ci_high": 1000000.0000000062,
+        "p": 3.611889718108772e-31,
+        "p_bonferroni": 2.167133830865263e-30
+       },
+       {
+        "estimate": 1000000.0000000006,
+        "se": 6.467208303392192e-10,
+        "ci_low": 999999.9999999978,
+        "ci_high": 1000000.0000000034,
+        "simultaneous_ci_low": 999999.9999999936,
+        "simultaneous_ci_high": 1000000.0000000076,
+        "p": 4.182478323946487e-31,
+        "p_bonferroni": 2.509486994367892e-30
+       },
+       {
+        "estimate": 1999999.9999999995,
+        "se": 1.5619187512544694e-09,
+        "ci_low": 1999999.9999999928,
+        "ci_high": 2000000.0000000063,
+        "simultaneous_ci_low": 1999999.9999999825,
+        "simultaneous_ci_high": 2000000.0000000165,
+        "p": 6.0989754638008055e-31,
+        "p_bonferroni": 3.6593852782804835e-30
+       }
+      ]
+     }
+    },
+    {
+     "func": "svd_cluster_estimate",
+     "file": "../../../tools/performance_motion.py",
+     "line": 128,
+     "source": "for b, s in zip(beta, se):",
+     "changes": {
+      "b": 201666.66666666663,
+      "s": 9189.36583472689
+     }
+    },
+    {
+     "func": "svd_cluster_estimate",
+     "file": "../../../tools/performance_motion.py",
+     "line": 129,
+     "source": "p = float(2*stats.t.sf(abs(b/s), len(levels)-1)) if s > 0 else None",
+     "changes": {
+      "p": 0.0020699162907917815
+     }
+    },
+    {
+     "func": "svd_cluster_estimate",
+     "file": "../../../tools/performance_motion.py",
+     "line": 130,
+     "source": "coefficients.append(dict(estimate=float(b), se=float(s), ci_low=float(b-critical*s),",
+     "changes": {
+      "coefficients": [
+       {
+        "estimate": 999999.9999999997,
+        "se": 6.009899931037762e-10,
+        "ci_low": 999999.9999999971,
+        "ci_high": 1000000.0000000022,
+        "simultaneous_ci_low": 999999.9999999931,
+        "simultaneous_ci_high": 1000000.0000000062,
+        "p": 3.611889718108772e-31,
+        "p_bonferroni": 2.167133830865263e-30
+       },
+       {
+        "estimate": 1000000.0000000006,
+        "se": 6.467208303392192e-10,
+        "ci_low": 999999.9999999978,
+        "ci_high": 1000000.0000000034,
+        "simultaneous_ci_low": 999999.9999999936,
+        "simultaneous_ci_high": 1000000.0000000076,
+        "p": 4.182478323946487e-31,
+        "p_bonferroni": 2.509486994367892e-30
+       },
+       {
+        "estimate": 1999999.9999999995,
+        "se": 1.5619187512544694e-09,
+        "ci_low": 1999999.9999999928,
+        "ci_high": 2000000.0000000063,
+        "simultaneous_ci_low": 1999999.9999999825,
+        "simultaneous_ci_high": 2000000.0000000165,
+        "p": 6.0989754638008055e-31,
+        "p_bonferroni": 3.6593852782804835e-30
+       },
+       {
+        "estimate": 201666.66666666663,
+        "se": 9189.36583472689,
+        "ci_low": 162128.01667321252,
+        "ci_high": 241205.31666012073,
+        "simultaneous_ci_low": 101632.45587513525,
+        "simultaneous_ci_high": 301700.877458198,
+        "p": 0.0020699162907917815,
+        "p_bonferroni": 0.01241949774475069
+       }
+      ]
+     }
+    },
+    {
+     "func": "svd_cluster_estimate",
+     "file": "../../../tools/performance_motion.py",
+     "line": 134,
+     "source": "return",
+     "changes": {
+      "<return>": {
+       "coefficients": [
+        {
+         "estimate": 999999.9999999997,
+         "se": 6.009899931037762e-10,
+         "ci_low": 999999.9999999971,
+         "ci_high": 1000000.0000000022,
+         "simultaneous_ci_low": 999999.9999999931,
+         "simultaneous_ci_high": 1000000.0000000062,
+         "p": 3.611889718108772e-31,
+         "p_bonferroni": 2.167133830865263e-30
+        },
+        {
+         "estimate": 1000000.0000000006,
+         "se": 6.467208303392192e-10,
+         "ci_low": 999999.9999999978,
+         "ci_high": 1000000.0000000034,
+         "simultaneous_ci_low": 999999.9999999936,
+         "simultaneous_ci_high": 1000000.0000000076,
+         "p": 4.182478323946487e-31,
+         "p_bonferroni": 2.509486994367892e-30
+        },
+        {
+         "estimate": 1999999.9999999995,
+         "se": 1.5619187512544694e-09,
+         "ci_low": 1999999.9999999928,
+         "ci_high": 2000000.0000000063,
+         "simultaneous_ci_low": 1999999.9999999825,
+         "simultaneous_ci_high": 2000000.0000000165,
+         "p": 6.0989754638008055e-31,
+         "p_bonferroni": 3.6593852782804835e-30
+        },
+        {
+         "estimate": 201666.66666666663,
+         "se": 9189.36583472689,
+         "ci_low": 162128.01667321252,
+         "ci_high": 241205.31666012073,
+         "simultaneous_ci_low": 101632.45587513525,
+         "simultaneous_ci_high": 301700.877458198,
+         "p": 0.0020699162907917815,
+         "p_bonferroni": 0.01241949774475069
+        }
+       ],
+       "covariance": {
+        "type": "ndarray",
+        "shape": [
+         4,
+         4
+        ],
+        "dtype": "float64",
+        "nan": 0,
+        "min": -4.998228991186857e-07,
+        "max": 84444444.44444582,
+        "values": [
+         [
+          3.6118897181087704e-19,
+          -3.608665862374772e-19,
+          -3.591418295879004e-19,
+          -4.998228991186857e-07
+         ],
+         [
+          -3.608665862374773e-19,
+          4.182478323946492e-19,
+          3.5846602259054763e-19,
+          1.945031197831459e-06
+         ],
+         [
+          -3.591418295879005e-19,
+          3.584660225905475e-19,
+          2.439590185520321e-18,
+          1.0437446067928541e-05
+         ],
+         [
+          -4.998228991186849e-07,
+          1.9450311978314577e-06,
+          1.043744606792854e-05,
+          84444444.44444582
+         ]
+        ]
+       },
+       "fitted": {
+        "type": "ndarray",
+        "shape": [
+         9
+        ],
+        "dtype": "float64",
+        "nan": 0,
+        "min": 798333.333333333,
+        "max": 3201666.6666666656,
+        "values": [
+         798333.333333333,
+         999999.9999999997,
+         1201666.6666666663,
+         1798333.3333333335,
+         2000000.0000000002,
+         2201666.666666667,
+         2798333.3333333326,
+         2999999.999999999,
+         3201666.6666666656
+        ]
+       },
+       "residual": {
+        "type": "ndarray",
+        "shape": [
+         9
+        ],
+        "dtype": "float64",
+        "nan": 0,
+        "min": -40000.0,
+        "max": 31666.66666666651,
+        "values": [
+         11666.666666666977,
+         -19999.999999999534,
+         8333.333333333721,
+         31666.66666666651,
+         -40000.0,
+         8333.333333333023,
+         -18333.333333332557,
+         10000.000000000931,
+         8333.33333333442
+        ]
+       },
+       "leverage": {
+        "type": "ndarray",
+        "shape": [
+         9
+        ],
+        "dtype": "float64",
+        "nan": 0,
+        "min": 0.33333333333333315,
+        "max": 0.5000000000000001,
+        "values": [
+         0.5,
+         0.33333333333333337,
+         0.5000000000000001,
+         0.4999999999999997,
+         0.33333333333333315,
+         0.49999999999999967,
+         0.49999999999999983,
+         0.33333333333333326,
+         0.4999999999999999
+        ]
+       }
+      }
+     }
+    }
+   ]
+  }
+ ]
+}

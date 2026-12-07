@@ -1,0 +1,56 @@
+{
+  "synthetic_only": true,
+  "assumed_trajectories": true,
+  "primary_occluded_window_accepted": false,
+  "reconstructed_area": 23.994787237101136,
+  "filled_frames": 40,
+  "families": [
+    {
+      "old": 6,
+      "new": 8,
+      "raw_p": 0.01,
+      "old_corrected_p": 0.06,
+      "new_corrected_p": 0.08,
+      "old_t_critical": 3.2081223331681152,
+      "new_t_critical": 3.370201394919319
+    },
+    {
+      "old": 8,
+      "new": 12,
+      "raw_p": 0.01,
+      "old_corrected_p": 0.08,
+      "new_corrected_p": 0.12,
+      "old_t_critical": 3.370201394919319,
+      "new_t_critical": 3.600446714413349
+    },
+    {
+      "old": 9,
+      "new": 12,
+      "raw_p": 0.01,
+      "old_corrected_p": 0.09,
+      "new_corrected_p": 0.12,
+      "old_t_critical": 3.436841338533798,
+      "new_t_critical": 3.600446714413349
+    },
+    {
+      "old": 12,
+      "new": 18,
+      "raw_p": 0.01,
+      "old_corrected_p": 0.12,
+      "new_corrected_p": 0.18,
+      "old_t_critical": 3.600446714413349,
+      "new_t_critical": 3.8334520563829226
+    },
+    {
+      "old": 18,
+      "new": 24,
+      "raw_p": 0.01,
+      "old_corrected_p": 0.18,
+      "new_corrected_p": 0.24,
+      "old_t_critical": 3.8334520563829226,
+      "new_t_critical": 4.000802517572916
+    }
+  ],
+  "sample_sd": 10.0,
+  "mistaken_ddof0": 8.16496580927726
+}

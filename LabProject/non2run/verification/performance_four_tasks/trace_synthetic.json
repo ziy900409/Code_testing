@@ -1,0 +1,782 @@
+{
+ "targets": [
+  "performance_occlusion:reconstruction_window",
+  "performance_occlusion:gap_ranges"
+ ],
+ "inputs": "LabProject/non2run/verification/performance_four_tasks/inputs.py",
+ "cases": [
+  {
+   "name": "M2_gap_with_source_origin",
+   "steps": [
+    {
+     "func": "reconstruction_window",
+     "file": "../../tools/performance_occlusion.py",
+     "line": 18,
+     "source": "def reconstruction_window(points, residuals, labels, system, fs, start_1based, seconds, length_to_mm):",
+     "changes": {
+      "points": {
+       "type": "ndarray",
+       "shape": [
+        1007,
+        5,
+        3
+       ],
+       "dtype": "float64",
+       "nan": 120,
+       "min": -0.999999230697499,
+       "max": 31.98
+      },
+      "residuals": {
+       "type": "ndarray",
+       "shape": [
+        1007,
+        5
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": -1.0,
+       "max": 0.0
+      },
+      "labels": [
+       "M1",
+       "M2",
+       "M3",
+       "R.M.Finger1",
+       "M4"
+      ],
+      "system": "Cortex",
+      "fs": 50,
+      "start_1based": 8,
+      "seconds": 20,
+      "length_to_mm": 1.0
+     }
+    },
+    {
+     "func": "reconstruction_window",
+     "file": "../../tools/performance_occlusion.py",
+     "line": 22,
+     "source": "indices = locate_heading(labels, system)",
+     "changes": {
+      "indices": [
+       0,
+       1,
+       2,
+       3
+      ]
+     }
+    },
+    {
+     "func": "reconstruction_window",
+     "file": "../../tools/performance_occlusion.py",
+     "line": 23,
+     "source": "start = integer(start_1based)-1",
+     "changes": {
+      "start": 7
+     }
+    },
+    {
+     "func": "reconstruction_window",
+     "file": "../../tools/performance_occlusion.py",
+     "line": 24,
+     "source": "lo, hi = interval(SampleAxis(fs, len(points)), start/fs, start/fs+seconds)",
+     "changes": {
+      "lo": 7,
+      "hi": 1007
+     }
+    },
+    {
+     "func": "reconstruction_window",
+     "file": "../../tools/performance_occlusion.py",
+     "line": 25,
+     "source": "raw = np.asarray(points[lo:hi, indices], float).copy()",
+     "changes": {
+      "raw": {
+       "type": "ndarray",
+       "shape": [
+        1000,
+        4,
+        3
+       ],
+       "dtype": "float64",
+       "nan": 120,
+       "min": -0.999999230697499,
+       "max": 31.98
+      }
+     }
+    },
+    {
+     "func": "reconstruction_window",
+     "file": "../../tools/performance_occlusion.py",
+     "line": 26,
+     "source": "residual = np.asarray(residuals[lo:hi, indices], float).copy()",
+     "changes": {
+      "residual": {
+       "type": "ndarray",
+       "shape": [
+        1000,
+        4
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": -1.0,
+       "max": 0.0
+      }
+     }
+    },
+    {
+     "func": "reconstruction_window",
+     "file": "../../tools/performance_occlusion.py",
+     "line": 27,
+     "source": "bad = ~np.isfinite(raw).all(axis=2) | ~np.isfinite(residual) | (residual < 0)",
+     "changes": {
+      "bad": {
+       "type": "ndarray",
+       "shape": [
+        1000,
+        4
+       ],
+       "dtype": "bool",
+       "nan": 0,
+       "min": 0.0,
+       "max": 1.0
+      }
+     }
+    },
+    {
+     "func": "reconstruction_window",
+     "file": "../../tools/performance_occlusion.py",
+     "line": 30,
+     "source": "audit = dict(status='UNCHANGED_NO_M2_GAP', filled_frames=0, longest_gap=0,",
+     "changes": {
+      "audit": {
+       "status": "UNCHANGED_NO_M2_GAP",
+       "filled_frames": 0,
+       "longest_gap": 0,
+       "source_ranges": [],
+       "seconds_ranges": [],
+       "marker_indices": [
+        0,
+        1,
+        2,
+        3
+       ],
+       "raw_indices": [
+        7,
+        1007
+       ],
+       "minimum_valid": 100,
+       "excluded_subjects": []
+      }
+     }
+    },
+    {
+     "func": "reconstruction_window",
+     "file": "../../tools/performance_occlusion.py",
+     "line": 33,
+     "source": "original_m2, original_residual = raw[:,1].copy(), residual[:,1].copy()",
+     "changes": {
+      "original_m2": {
+       "type": "ndarray",
+       "shape": [
+        1000,
+        3
+       ],
+       "dtype": "float64",
+       "nan": 120,
+       "min": -0.999999230697499,
+       "max": 31.98
+      },
+      "original_residual": {
+       "type": "ndarray",
+       "shape": [
+        1000
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": -1.0,
+       "max": 0.0
+      }
+     }
+    },
+    {
+     "func": "reconstruction_window",
+     "file": "../../tools/performance_occlusion.py",
+     "line": 34,
+     "source": "mask = bad[:,1].copy()",
+     "changes": {
+      "mask": {
+       "type": "ndarray",
+       "shape": [
+        1000
+       ],
+       "dtype": "bool",
+       "nan": 0,
+       "min": 0.0,
+       "max": 1.0
+      }
+     }
+    },
+    {
+     "func": "reconstruction_window",
+     "file": "../../tools/performance_occlusion.py",
+     "line": 36,
+     "source": "allowed = {'M4', 'MOS4'} if system == 'Vicon' else {'M4'}",
+     "changes": {
+      "allowed": {
+       "type": "set",
+       "repr": "{'M4'}"
+      }
+     }
+    },
+    {
+     "func": "reconstruction_window",
+     "file": "../../tools/performance_occlusion.py",
+     "line": 37,
+     "source": "hits = [i for i,label in enumerate(labels) if label.split(':')[-1] in allowed]",
+     "changes": {
+      "i": 0,
+      "label": "M1"
+     }
+    },
+    {
+     "func": "reconstruction_window",
+     "file": "../../tools/performance_occlusion.py",
+     "line": 37,
+     "source": "hits = [i for i,label in enumerate(labels) if label.split(':')[-1] in allowed]",
+     "changes": {
+      "i": 1,
+      "label": "M2"
+     }
+    },
+    {
+     "func": "reconstruction_window",
+     "file": "../../tools/performance_occlusion.py",
+     "line": 37,
+     "source": "hits = [i for i,label in enumerate(labels) if label.split(':')[-1] in allowed]",
+     "changes": {
+      "i": 2,
+      "label": "M3"
+     }
+    },
+    {
+     "func": "reconstruction_window",
+     "file": "../../tools/performance_occlusion.py",
+     "line": 37,
+     "source": "hits = [i for i,label in enumerate(labels) if label.split(':')[-1] in allowed]",
+     "changes": {
+      "i": 3,
+      "label": "R.M.Finger1"
+     }
+    },
+    {
+     "func": "reconstruction_window",
+     "file": "../../tools/performance_occlusion.py",
+     "line": 37,
+     "source": "hits = [i for i,label in enumerate(labels) if label.split(':')[-1] in allowed]",
+     "changes": {
+      "i": 4,
+      "label": "M4"
+     }
+    },
+    {
+     "func": "reconstruction_window",
+     "file": "../../tools/performance_occlusion.py",
+     "line": 37,
+     "source": "hits = [i for i,label in enumerate(labels) if label.split(':')[-1] in allowed]",
+     "changes": {
+      "hits": [
+       4
+      ]
+     }
+    },
+    {
+     "func": "reconstruction_window",
+     "file": "../../tools/performance_occlusion.py",
+     "line": 40,
+     "source": "anchors_ix = [indices[0], indices[2], hits[0]]",
+     "changes": {
+      "anchors_ix": [
+       0,
+       2,
+       4
+      ]
+     }
+    },
+    {
+     "func": "reconstruction_window",
+     "file": "../../tools/performance_occlusion.py",
+     "line": 41,
+     "source": "anchors = np.asarray(points[lo:hi, anchors_ix], float)",
+     "changes": {
+      "anchors": {
+       "type": "ndarray",
+       "shape": [
+        1000,
+        3,
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": -0.999999230697499,
+       "max": 24.98
+      }
+     }
+    },
+    {
+     "func": "reconstruction_window",
+     "file": "../../tools/performance_occlusion.py",
+     "line": 42,
+     "source": "ar = np.asarray(residuals[lo:hi, anchors_ix], float)",
+     "changes": {
+      "ar": {
+       "type": "ndarray",
+       "shape": [
+        1000,
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 0.0,
+       "max": 0.0
+      }
+     }
+    },
+    {
+     "func": "reconstruction_window",
+     "file": "../../tools/performance_occlusion.py",
+     "line": 45,
+     "source": "filled, quality = rigid_fill(raw[:,1], anchors, mask, minimum_valid=100)",
+     "changes": {
+      "filled": {
+       "type": "ndarray",
+       "shape": [
+        1000,
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": -0.999999230697499,
+       "max": 31.98
+      },
+      "quality": {
+       "filled_frames": 40,
+       "longest_gap": 40,
+       "rigidity_rms": 8.612339091712356e-15,
+       "rigidity_max": 1.5280799322856756e-14,
+       "local": [
+        10.33333333333334,
+        -9.0,
+        -3.0
+       ],
+       "template_frame": 0
+      }
+     }
+    },
+    {
+     "func": "reconstruction_window",
+     "file": "../../tools/performance_occlusion.py",
+     "line": 46,
+     "source": "raw[:,1] = filled",
+     "changes": {
+      "raw": {
+       "type": "ndarray",
+       "shape": [
+        1000,
+        4,
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": -0.999999230697499,
+       "max": 31.98
+      }
+     }
+    },
+    {
+     "func": "reconstruction_window",
+     "file": "../../tools/performance_occlusion.py",
+     "line": 47,
+     "source": "residual[mask,1] = 0.",
+     "changes": {
+      "residual": {
+       "type": "ndarray",
+       "shape": [
+        1000,
+        4
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 0.0,
+       "max": 0.0
+      }
+     }
+    },
+    {
+     "func": "gap_ranges",
+     "file": "../../tools/performance_occlusion.py",
+     "line": 10,
+     "source": "def gap_ranges(mask, offset=0):",
+     "changes": {
+      "mask": {
+       "type": "ndarray",
+       "shape": [
+        1000
+       ],
+       "dtype": "bool",
+       "nan": 0,
+       "min": 0.0,
+       "max": 1.0
+      },
+      "offset": 7
+     }
+    },
+    {
+     "func": "gap_ranges",
+     "file": "../../tools/performance_occlusion.py",
+     "line": 13,
+     "source": "changes = np.diff(np.r_[False, mask, False].astype(int))",
+     "changes": {
+      "changes": {
+       "type": "ndarray",
+       "shape": [
+        1001
+       ],
+       "dtype": "int32",
+       "nan": 0,
+       "min": -1.0,
+       "max": 1.0
+      }
+     }
+    },
+    {
+     "func": "gap_ranges",
+     "file": "../../tools/performance_occlusion.py",
+     "line": 15,
+     "source": "for a, b in zip(np.flatnonzero(changes == 1), np.flatnonzero(changes == -1))]",
+     "changes": {
+      "a": 200,
+      "b": 240
+     }
+    },
+    {
+     "func": "gap_ranges",
+     "file": "../../tools/performance_occlusion.py",
+     "line": 14,
+     "source": "return",
+     "changes": {
+      "<return>": [
+       [
+        207,
+        247
+       ]
+      ]
+     }
+    },
+    {
+     "func": "reconstruction_window",
+     "file": "../../tools/performance_occlusion.py",
+     "line": 48,
+     "source": "ranges = gap_ranges(mask, lo)",
+     "changes": {
+      "ranges": [
+       [
+        207,
+        247
+       ]
+      ]
+     }
+    },
+    {
+     "func": "reconstruction_window",
+     "file": "../../tools/performance_occlusion.py",
+     "line": 50,
+     "source": "source_ranges=ranges, seconds_ranges=[[a/fs,b/fs] for a,b in ranges],",
+     "changes": {
+      "a": 207,
+      "b": 247
+     }
+    },
+    {
+     "func": "reconstruction_window",
+     "file": "../../tools/performance_occlusion.py",
+     "line": 49,
+     "source": "audit.update(quality, status='RECONSTRUCTED_M2_ONLY', anchor_indices=anchors_ix,",
+     "changes": {
+      "audit": {
+       "status": "RECONSTRUCTED_M2_ONLY",
+       "filled_frames": 40,
+       "longest_gap": 40,
+       "source_ranges": [
+        [
+         207,
+         247
+        ]
+       ],
+       "seconds_ranges": [
+        [
+         4.14,
+         4.94
+        ]
+       ],
+       "marker_indices": [
+        0,
+        1,
+        2,
+        3
+       ],
+       "raw_indices": [
+        7,
+        1007
+       ],
+       "minimum_valid": 100,
+       "excluded_subjects": [],
+       "rigidity_rms": 8.612339091712356e-15,
+       "rigidity_max": 1.5280799322856756e-14,
+       "local": [
+        10.33333333333334,
+        -9.0,
+        -3.0
+       ],
+       "template_frame": 0,
+       "anchor_indices": [
+        0,
+        2,
+        4
+       ],
+       "template_source_index": 7,
+       "rigidity_rms_mm": 8.612339091712356e-15,
+       "rigidity_max_mm": 1.5280799322856756e-14
+      }
+     }
+    },
+    {
+     "func": "reconstruction_window",
+     "file": "../../tools/performance_occlusion.py",
+     "line": 55,
+     "source": "w = heading_window(raw, residual, fs, 1, seconds)",
+     "changes": {
+      "w": {
+       "raw": {
+        "type": "ndarray",
+        "shape": [
+         1000,
+         4,
+         3
+        ],
+        "dtype": "float64",
+        "nan": 0,
+        "min": -0.999999230697499,
+        "max": 31.98
+       },
+       "residuals": {
+        "type": "ndarray",
+        "shape": [
+         1000,
+         4
+        ],
+        "dtype": "float64",
+        "nan": 0,
+        "min": 0.0,
+        "max": 0.0
+       },
+       "raw_indices": [
+        0,
+        1000
+       ],
+       "times": {
+        "type": "ndarray",
+        "shape": [
+         1000
+        ],
+        "dtype": "float64",
+        "nan": 0,
+        "min": 0.0,
+        "max": 19.98
+       },
+       "fs": 50.0,
+       "seconds": 20
+      }
+     }
+    },
+    {
+     "func": "reconstruction_window",
+     "file": "../../tools/performance_occlusion.py",
+     "line": 56,
+     "source": "w.update(raw_indices=[lo,hi], times=np.arange(lo,hi)/fs)",
+     "changes": {
+      "w": {
+       "raw": {
+        "type": "ndarray",
+        "shape": [
+         1000,
+         4,
+         3
+        ],
+        "dtype": "float64",
+        "nan": 0,
+        "min": -0.999999230697499,
+        "max": 31.98
+       },
+       "residuals": {
+        "type": "ndarray",
+        "shape": [
+         1000,
+         4
+        ],
+        "dtype": "float64",
+        "nan": 0,
+        "min": 0.0,
+        "max": 0.0
+       },
+       "raw_indices": [
+        7,
+        1007
+       ],
+       "times": {
+        "type": "ndarray",
+        "shape": [
+         1000
+        ],
+        "dtype": "float64",
+        "nan": 0,
+        "min": 0.14,
+        "max": 20.12
+       },
+       "fs": 50.0,
+       "seconds": 20
+      }
+     }
+    },
+    {
+     "func": "reconstruction_window",
+     "file": "../../tools/performance_occlusion.py",
+     "line": 57,
+     "source": "return",
+     "changes": {
+      "<return>": [
+       {
+        "raw": {
+         "type": "ndarray",
+         "shape": [
+          1000,
+          4,
+          3
+         ],
+         "dtype": "float64",
+         "nan": 0,
+         "min": -0.999999230697499,
+         "max": 31.98
+        },
+        "residuals": {
+         "type": "ndarray",
+         "shape": [
+          1000,
+          4
+         ],
+         "dtype": "float64",
+         "nan": 0,
+         "min": 0.0,
+         "max": 0.0
+        },
+        "raw_indices": [
+         7,
+         1007
+        ],
+        "times": {
+         "type": "ndarray",
+         "shape": [
+          1000
+         ],
+         "dtype": "float64",
+         "nan": 0,
+         "min": 0.14,
+         "max": 20.12
+        },
+        "fs": 50.0,
+        "seconds": 20
+       },
+       {
+        "status": "RECONSTRUCTED_M2_ONLY",
+        "filled_frames": 40,
+        "longest_gap": 40,
+        "source_ranges": [
+         {
+          "type": "list",
+          "repr": "[207, 247]"
+         }
+        ],
+        "seconds_ranges": [
+         {
+          "type": "list",
+          "repr": "[4.14, 4.94]"
+         }
+        ],
+        "marker_indices": [
+         0,
+         1,
+         2,
+         3
+        ],
+        "raw_indices": [
+         7,
+         1007
+        ],
+        "minimum_valid": 100,
+        "excluded_subjects": [],
+        "rigidity_rms": 8.612339091712356e-15,
+        "rigidity_max": 1.5280799322856756e-14,
+        "local": [
+         10.33333333333334,
+         -9.0,
+         -3.0
+        ],
+        "template_frame": 0,
+        "anchor_indices": [
+         0,
+         2,
+         4
+        ],
+        "template_source_index": 7,
+        "rigidity_rms_mm": 8.612339091712356e-15,
+        "rigidity_max_mm": 1.5280799322856756e-14
+       },
+       {
+        "mask": {
+         "type": "ndarray",
+         "shape": [
+          1000
+         ],
+         "dtype": "bool",
+         "nan": 0,
+         "min": 0.0,
+         "max": 1.0
+        },
+        "original_m2": {
+         "type": "ndarray",
+         "shape": [
+          1000,
+          3
+         ],
+         "dtype": "float64",
+         "nan": 120,
+         "min": -0.999999230697499,
+         "max": 31.98
+        },
+        "original_m2_residual": {
+         "type": "ndarray",
+         "shape": [
+          1000
+         ],
+         "dtype": "float64",
+         "nan": 0,
+         "min": -1.0,
+         "max": 0.0
+        }
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

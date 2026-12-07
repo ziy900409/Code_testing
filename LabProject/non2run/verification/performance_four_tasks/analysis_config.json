@@ -1,0 +1,18 @@
+{
+  "schema_version": 2,
+  "tasks": {"LargeFlick": 20, "SmallFlick": 20, "SmallTrack": 20, "GridShot": 150},
+  "conditions": ["B", "I", "DA", "HS"],
+  "primary_metrics": ["heading_area", "mr_angle_sd"],
+  "descriptive_metrics": ["mr_angle_mean"],
+  "endpoints": {"LargeFlick": ["Score", "accuracy", "hittcount"], "SmallFlick": ["Score", "accuracy", "hittcount"], "SmallTrack": ["Score", "accuracy"], "GridShot": ["Score", "accuracy"]},
+  "families": {"A1": 8, "A2": 12, "B1": 12, "B2": 18, "B3": 24},
+  "filter": {"order": 2, "cutoff_hz": 12.468827930174562, "padtype": "odd", "padlen": 9},
+  "ellipse": {"area_factor": 5.99, "radius_factor": 2.45, "covariance_ddof": 1},
+  "minimum_people": 6,
+  "noninferiority_margin": null,
+  "method_judge": "PROVISIONAL",
+  "chronological_order": "UNCONFIRMED_CAPTURE_IS_PAIRING_ONLY",
+  "sensitivity": ["unadjusted", "condition_mean_same_set", "leave_one_subject_out", "Vicon", "Cortex"],
+  "smallflick_m2_reconstruction": {"role": "SENSITIVITY_ONLY", "minimum_valid": 100, "anchors": ["M1", "M3", "M4"], "fill_finger": false, "individual_exclusions": [], "residual_exclusion_threshold": null},
+  "numerical_tolerance": {"rtol": 1e-9, "atol": 1e-9, "model_covariance_atol": 1e-8}
+}

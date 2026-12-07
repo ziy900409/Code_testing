@@ -1,0 +1,5 @@
+{
+  "status": "INCOMPLETE_SYNTHETIC_SMOKE",
+  "reason": "Fixture omitted recordings.csv; report link guard rejected; production export unchanged",
+  "replacement": "report_smoke_02"
+}

@@ -1,0 +1,33 @@
+{
+  "figure_pairs": 53,
+  "links": 124,
+  "all_links_resolved": true,
+  "png_nonblank": true,
+  "svg_present": true,
+  "font": "Microsoft JhengHei",
+  "glyphs": true,
+  "task_panels": [
+    "LargeFlick",
+    "SmallFlick",
+    "SmallTrack",
+    "GridShot"
+  ],
+  "smallflick_figures": [
+    "SmallFlick_Score_heading_area_within",
+    "SmallFlick_Score_heading_area_diagnostics",
+    "SmallFlick_Score_mr_angle_sd_within",
+    "SmallFlick_Score_mr_angle_sd_diagnostics",
+    "SmallFlick_Score_contrasts",
+    "SmallFlick_accuracy_contrasts",
+    "SmallFlick_hittcount_contrasts",
+    "SmallFlick_heading_area_contrasts",
+    "SmallFlick_mr_angle_sd_contrasts",
+    "SmallFlick_Score_trials",
+    "SmallFlick_Score_sd",
+    "SmallFlick_accuracy_trials",
+    "SmallFlick_accuracy_sd",
+    "SmallFlick_hittcount_trials",
+    "SmallFlick_hittcount_sd",
+    "SmallFlick_M2_sensitivity"
+  ]
+}

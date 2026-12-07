@@ -1,0 +1,946 @@
+{
+ "targets": [
+  "heading_duration:analyse_heading_window"
+ ],
+ "inputs": "LabProject/non2run/verification/heading_duration/inputs.py",
+ "cases": [
+  {
+   "name": "yaw_and_local_motion",
+   "steps": [
+    {
+     "func": "analyse_heading_window",
+     "file": "../../tools/heading_duration.py",
+     "line": 46,
+     "source": "def analyse_heading_window(window, length_to_mm=1.):",
+     "changes": {
+      "window": {
+       "raw": {
+        "type": "ndarray",
+        "shape": [
+         1000,
+         4,
+         3
+        ],
+        "dtype": "float64",
+        "nan": 0,
+        "min": -12.613953927849321,
+        "max": 20.0
+       },
+       "residuals": {
+        "type": "ndarray",
+        "shape": [
+         1000,
+         4
+        ],
+        "dtype": "float64",
+        "nan": 0,
+        "min": 0.0,
+        "max": 0.0
+       },
+       "raw_indices": [
+        0,
+        1000
+       ],
+       "times": {
+        "type": "ndarray",
+        "shape": [
+         1000
+        ],
+        "dtype": "float64",
+        "nan": 0,
+        "min": 0.0,
+        "max": 19.98
+       },
+       "fs": 50.0,
+       "seconds": 20
+      },
+      "length_to_mm": 1.0
+     }
+    },
+    {
+     "func": "analyse_heading_window",
+     "file": "../../tools/heading_duration.py",
+     "line": 52,
+     "source": "raw = np.asarray(window['raw'], float)",
+     "changes": {
+      "raw": {
+       "type": "ndarray",
+       "shape": [
+        1000,
+        4,
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": -12.613953927849321,
+       "max": 20.0
+      }
+     }
+    },
+    {
+     "func": "analyse_heading_window",
+     "file": "../../tools/heading_duration.py",
+     "line": 56,
+     "source": "sos = butter_sos(window['fs'], FILTER['order'], FILTER['cutoff_hz'], 'lowpass')",
+     "changes": {
+      "sos": {
+       "type": "ndarray",
+       "shape": [
+        1,
+        6
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": -0.004589285563554765,
+       "max": 1.0,
+       "values": [
+        [
+         0.29174682822062376,
+         0.5834936564412475,
+         0.29174682822062376,
+         1.0,
+         -0.004589285563554765,
+         0.17157659844605017
+        ]
+       ]
+      }
+     }
+    },
+    {
+     "func": "analyse_heading_window",
+     "file": "../../tools/heading_duration.py",
+     "line": 57,
+     "source": "filtered = np.empty_like(raw)",
+     "changes": {
+      "filtered": {
+       "type": "ndarray",
+       "shape": [
+        1000,
+        4,
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": -12.613953927849321,
+       "max": 20.0
+      }
+     }
+    },
+    {
+     "func": "analyse_heading_window",
+     "file": "../../tools/heading_duration.py",
+     "line": 58,
+     "source": "for marker in range(4):",
+     "changes": {
+      "marker": 0
+     }
+    },
+    {
+     "func": "analyse_heading_window",
+     "file": "../../tools/heading_duration.py",
+     "line": 59,
+     "source": "for coordinate in range(3):",
+     "changes": {
+      "coordinate": 0
+     }
+    },
+    {
+     "func": "analyse_heading_window",
+     "file": "../../tools/heading_duration.py",
+     "line": 59,
+     "source": "for coordinate in range(3):",
+     "changes": {
+      "coordinate": 1
+     }
+    },
+    {
+     "func": "analyse_heading_window",
+     "file": "../../tools/heading_duration.py",
+     "line": 59,
+     "source": "for coordinate in range(3):",
+     "changes": {
+      "coordinate": 2
+     }
+    },
+    {
+     "func": "analyse_heading_window",
+     "file": "../../tools/heading_duration.py",
+     "line": 58,
+     "source": "for marker in range(4):",
+     "changes": {
+      "marker": 1
+     }
+    },
+    {
+     "func": "analyse_heading_window",
+     "file": "../../tools/heading_duration.py",
+     "line": 59,
+     "source": "for coordinate in range(3):",
+     "changes": {
+      "coordinate": 0
+     }
+    },
+    {
+     "func": "analyse_heading_window",
+     "file": "../../tools/heading_duration.py",
+     "line": 60,
+     "source": "filtered[:, marker, coordinate] = zero_phase(",
+     "changes": {
+      "filtered": {
+       "type": "ndarray",
+       "shape": [
+        1000,
+        4,
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": -12.613953927849321,
+       "max": 20.000000011784692
+      }
+     }
+    },
+    {
+     "func": "analyse_heading_window",
+     "file": "../../tools/heading_duration.py",
+     "line": 59,
+     "source": "for coordinate in range(3):",
+     "changes": {
+      "coordinate": 1
+     }
+    },
+    {
+     "func": "analyse_heading_window",
+     "file": "../../tools/heading_duration.py",
+     "line": 59,
+     "source": "for coordinate in range(3):",
+     "changes": {
+      "coordinate": 2
+     }
+    },
+    {
+     "func": "analyse_heading_window",
+     "file": "../../tools/heading_duration.py",
+     "line": 58,
+     "source": "for marker in range(4):",
+     "changes": {
+      "marker": 2
+     }
+    },
+    {
+     "func": "analyse_heading_window",
+     "file": "../../tools/heading_duration.py",
+     "line": 59,
+     "source": "for coordinate in range(3):",
+     "changes": {
+      "coordinate": 0
+     }
+    },
+    {
+     "func": "analyse_heading_window",
+     "file": "../../tools/heading_duration.py",
+     "line": 60,
+     "source": "filtered[:, marker, coordinate] = zero_phase(",
+     "changes": {
+      "filtered": {
+       "type": "ndarray",
+       "shape": [
+        1000,
+        4,
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": -12.613953824514569,
+       "max": 20.000000011784692
+      }
+     }
+    },
+    {
+     "func": "analyse_heading_window",
+     "file": "../../tools/heading_duration.py",
+     "line": 59,
+     "source": "for coordinate in range(3):",
+     "changes": {
+      "coordinate": 1
+     }
+    },
+    {
+     "func": "analyse_heading_window",
+     "file": "../../tools/heading_duration.py",
+     "line": 59,
+     "source": "for coordinate in range(3):",
+     "changes": {
+      "coordinate": 2
+     }
+    },
+    {
+     "func": "analyse_heading_window",
+     "file": "../../tools/heading_duration.py",
+     "line": 58,
+     "source": "for marker in range(4):",
+     "changes": {
+      "marker": 3
+     }
+    },
+    {
+     "func": "analyse_heading_window",
+     "file": "../../tools/heading_duration.py",
+     "line": 59,
+     "source": "for coordinate in range(3):",
+     "changes": {
+      "coordinate": 0
+     }
+    },
+    {
+     "func": "analyse_heading_window",
+     "file": "../../tools/heading_duration.py",
+     "line": 59,
+     "source": "for coordinate in range(3):",
+     "changes": {
+      "coordinate": 1
+     }
+    },
+    {
+     "func": "analyse_heading_window",
+     "file": "../../tools/heading_duration.py",
+     "line": 59,
+     "source": "for coordinate in range(3):",
+     "changes": {
+      "coordinate": 2
+     }
+    },
+    {
+     "func": "analyse_heading_window",
+     "file": "../../tools/heading_duration.py",
+     "line": 63,
+     "source": "theta = heading_angles(filtered[:, :3, :2])",
+     "changes": {
+      "theta": {
+       "type": "ndarray",
+       "shape": [
+        1000
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 0.0,
+       "max": 0.9990000477498734
+      }
+     }
+    },
+    {
+     "func": "analyse_heading_window",
+     "file": "../../tools/heading_duration.py",
+     "line": 64,
+     "source": "relative = (filtered[:, 1] - filtered[:, 3]) * length_to_mm",
+     "changes": {
+      "relative": {
+       "type": "ndarray",
+       "shape": [
+        1000,
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": -5.00000256555849,
+       "max": 12.020365545669296
+      }
+     }
+    },
+    {
+     "func": "analyse_heading_window",
+     "file": "../../tools/heading_duration.py",
+     "line": 65,
+     "source": "xy = to_heading_frame(relative[:, :2], theta)",
+     "changes": {
+      "xy": {
+       "type": "ndarray",
+       "shape": [
+        1000,
+        2
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": -5.00000256555849,
+       "max": 10.999998744068254
+      }
+     }
+    },
+    {
+     "func": "analyse_heading_window",
+     "file": "../../tools/heading_duration.py",
+     "line": 66,
+     "source": "area = ellipse_metrics(xy, 5.99, 2.45, 'axes')['area']",
+     "changes": {
+      "area": 9.477832847603782
+     }
+    },
+    {
+     "func": "analyse_heading_window",
+     "file": "../../tools/heading_duration.py",
+     "line": 67,
+     "source": "return",
+     "changes": {
+      "<return>": {
+       "raw": {
+        "type": "ndarray",
+        "shape": [
+         1000,
+         4,
+         3
+        ],
+        "dtype": "float64",
+        "nan": 0,
+        "min": -12.613953927849321,
+        "max": 20.0
+       },
+       "filtered": {
+        "type": "ndarray",
+        "shape": [
+         1000,
+         4,
+         3
+        ],
+        "dtype": "float64",
+        "nan": 0,
+        "min": -12.613953824514569,
+        "max": 20.000000011784692
+       },
+       "filter_sos": {
+        "type": "ndarray",
+        "shape": [
+         1,
+         6
+        ],
+        "dtype": "float64",
+        "nan": 0,
+        "min": -0.004589285563554765,
+        "max": 1.0,
+        "values": [
+         [
+          0.29174682822062376,
+          0.5834936564412475,
+          0.29174682822062376,
+          1.0,
+          -0.004589285563554765,
+          0.17157659844605017
+         ]
+        ]
+       },
+       "heading_theta": {
+        "type": "ndarray",
+        "shape": [
+         1000
+        ],
+        "dtype": "float64",
+        "nan": 0,
+        "min": 0.0,
+        "max": 0.9990000477498734
+       },
+       "heading_xy": {
+        "type": "ndarray",
+        "shape": [
+         1000,
+         2
+        ],
+        "dtype": "float64",
+        "nan": 0,
+        "min": -5.00000256555849,
+        "max": 10.999998744068254
+       },
+       "relative_xyz": {
+        "type": "ndarray",
+        "shape": [
+         1000,
+         3
+        ],
+        "dtype": "float64",
+        "nan": 0,
+        "min": -5.00000256555849,
+        "max": 12.020365545669296
+       },
+       "heading_area": 9.477832847603782,
+       "raw_indices": [
+        0,
+        1000
+       ],
+       "length_to_mm": 1.0,
+       "area_factor": 5.99,
+       "radius_factor": 2.45,
+       "unit": "mm^2"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "name": "metre_coordinates",
+   "steps": [
+    {
+     "func": "analyse_heading_window",
+     "file": "../../tools/heading_duration.py",
+     "line": 46,
+     "source": "def analyse_heading_window(window, length_to_mm=1.):",
+     "changes": {
+      "window": {
+       "raw": {
+        "type": "ndarray",
+        "shape": [
+         1000,
+         4,
+         3
+        ],
+        "dtype": "float64",
+        "nan": 0,
+        "min": -0.01261395392784932,
+        "max": 0.02
+       },
+       "residuals": {
+        "type": "ndarray",
+        "shape": [
+         1000,
+         4
+        ],
+        "dtype": "float64",
+        "nan": 0,
+        "min": 0.0,
+        "max": 0.0
+       },
+       "raw_indices": [
+        0,
+        1000
+       ],
+       "times": {
+        "type": "ndarray",
+        "shape": [
+         1000
+        ],
+        "dtype": "float64",
+        "nan": 0,
+        "min": 0.0,
+        "max": 19.98
+       },
+       "fs": 50.0,
+       "seconds": 20
+      },
+      "length_to_mm": 1000
+     }
+    },
+    {
+     "func": "analyse_heading_window",
+     "file": "../../tools/heading_duration.py",
+     "line": 52,
+     "source": "raw = np.asarray(window['raw'], float)",
+     "changes": {
+      "raw": {
+       "type": "ndarray",
+       "shape": [
+        1000,
+        4,
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": -0.01261395392784932,
+       "max": 0.02
+      }
+     }
+    },
+    {
+     "func": "analyse_heading_window",
+     "file": "../../tools/heading_duration.py",
+     "line": 56,
+     "source": "sos = butter_sos(window['fs'], FILTER['order'], FILTER['cutoff_hz'], 'lowpass')",
+     "changes": {
+      "sos": {
+       "type": "ndarray",
+       "shape": [
+        1,
+        6
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": -0.004589285563554765,
+       "max": 1.0,
+       "values": [
+        [
+         0.29174682822062376,
+         0.5834936564412475,
+         0.29174682822062376,
+         1.0,
+         -0.004589285563554765,
+         0.17157659844605017
+        ]
+       ]
+      }
+     }
+    },
+    {
+     "func": "analyse_heading_window",
+     "file": "../../tools/heading_duration.py",
+     "line": 57,
+     "source": "filtered = np.empty_like(raw)",
+     "changes": {
+      "filtered": {
+       "type": "ndarray",
+       "shape": [
+        1000,
+        4,
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": -0.01261395392784932,
+       "max": 0.02
+      }
+     }
+    },
+    {
+     "func": "analyse_heading_window",
+     "file": "../../tools/heading_duration.py",
+     "line": 58,
+     "source": "for marker in range(4):",
+     "changes": {
+      "marker": 0
+     }
+    },
+    {
+     "func": "analyse_heading_window",
+     "file": "../../tools/heading_duration.py",
+     "line": 59,
+     "source": "for coordinate in range(3):",
+     "changes": {
+      "coordinate": 0
+     }
+    },
+    {
+     "func": "analyse_heading_window",
+     "file": "../../tools/heading_duration.py",
+     "line": 59,
+     "source": "for coordinate in range(3):",
+     "changes": {
+      "coordinate": 1
+     }
+    },
+    {
+     "func": "analyse_heading_window",
+     "file": "../../tools/heading_duration.py",
+     "line": 59,
+     "source": "for coordinate in range(3):",
+     "changes": {
+      "coordinate": 2
+     }
+    },
+    {
+     "func": "analyse_heading_window",
+     "file": "../../tools/heading_duration.py",
+     "line": 58,
+     "source": "for marker in range(4):",
+     "changes": {
+      "marker": 1
+     }
+    },
+    {
+     "func": "analyse_heading_window",
+     "file": "../../tools/heading_duration.py",
+     "line": 59,
+     "source": "for coordinate in range(3):",
+     "changes": {
+      "coordinate": 0
+     }
+    },
+    {
+     "func": "analyse_heading_window",
+     "file": "../../tools/heading_duration.py",
+     "line": 60,
+     "source": "filtered[:, marker, coordinate] = zero_phase(",
+     "changes": {
+      "filtered": {
+       "type": "ndarray",
+       "shape": [
+        1000,
+        4,
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": -0.01261395392784932,
+       "max": 0.020000000011784695
+      }
+     }
+    },
+    {
+     "func": "analyse_heading_window",
+     "file": "../../tools/heading_duration.py",
+     "line": 59,
+     "source": "for coordinate in range(3):",
+     "changes": {
+      "coordinate": 1
+     }
+    },
+    {
+     "func": "analyse_heading_window",
+     "file": "../../tools/heading_duration.py",
+     "line": 59,
+     "source": "for coordinate in range(3):",
+     "changes": {
+      "coordinate": 2
+     }
+    },
+    {
+     "func": "analyse_heading_window",
+     "file": "../../tools/heading_duration.py",
+     "line": 58,
+     "source": "for marker in range(4):",
+     "changes": {
+      "marker": 2
+     }
+    },
+    {
+     "func": "analyse_heading_window",
+     "file": "../../tools/heading_duration.py",
+     "line": 59,
+     "source": "for coordinate in range(3):",
+     "changes": {
+      "coordinate": 0
+     }
+    },
+    {
+     "func": "analyse_heading_window",
+     "file": "../../tools/heading_duration.py",
+     "line": 60,
+     "source": "filtered[:, marker, coordinate] = zero_phase(",
+     "changes": {
+      "filtered": {
+       "type": "ndarray",
+       "shape": [
+        1000,
+        4,
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": -0.012613953824514568,
+       "max": 0.020000000011784695
+      }
+     }
+    },
+    {
+     "func": "analyse_heading_window",
+     "file": "../../tools/heading_duration.py",
+     "line": 59,
+     "source": "for coordinate in range(3):",
+     "changes": {
+      "coordinate": 1
+     }
+    },
+    {
+     "func": "analyse_heading_window",
+     "file": "../../tools/heading_duration.py",
+     "line": 59,
+     "source": "for coordinate in range(3):",
+     "changes": {
+      "coordinate": 2
+     }
+    },
+    {
+     "func": "analyse_heading_window",
+     "file": "../../tools/heading_duration.py",
+     "line": 58,
+     "source": "for marker in range(4):",
+     "changes": {
+      "marker": 3
+     }
+    },
+    {
+     "func": "analyse_heading_window",
+     "file": "../../tools/heading_duration.py",
+     "line": 59,
+     "source": "for coordinate in range(3):",
+     "changes": {
+      "coordinate": 0
+     }
+    },
+    {
+     "func": "analyse_heading_window",
+     "file": "../../tools/heading_duration.py",
+     "line": 59,
+     "source": "for coordinate in range(3):",
+     "changes": {
+      "coordinate": 1
+     }
+    },
+    {
+     "func": "analyse_heading_window",
+     "file": "../../tools/heading_duration.py",
+     "line": 59,
+     "source": "for coordinate in range(3):",
+     "changes": {
+      "coordinate": 2
+     }
+    },
+    {
+     "func": "analyse_heading_window",
+     "file": "../../tools/heading_duration.py",
+     "line": 63,
+     "source": "theta = heading_angles(filtered[:, :3, :2])",
+     "changes": {
+      "theta": {
+       "type": "ndarray",
+       "shape": [
+        1000
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 0.0,
+       "max": 0.9990000477498733
+      }
+     }
+    },
+    {
+     "func": "analyse_heading_window",
+     "file": "../../tools/heading_duration.py",
+     "line": 64,
+     "source": "relative = (filtered[:, 1] - filtered[:, 3]) * length_to_mm",
+     "changes": {
+      "relative": {
+       "type": "ndarray",
+       "shape": [
+        1000,
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": -5.000002565558489,
+       "max": 12.020365545669291
+      }
+     }
+    },
+    {
+     "func": "analyse_heading_window",
+     "file": "../../tools/heading_duration.py",
+     "line": 65,
+     "source": "xy = to_heading_frame(relative[:, :2], theta)",
+     "changes": {
+      "xy": {
+       "type": "ndarray",
+       "shape": [
+        1000,
+        2
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": -5.000002565558489,
+       "max": 10.999998744068252
+      }
+     }
+    },
+    {
+     "func": "analyse_heading_window",
+     "file": "../../tools/heading_duration.py",
+     "line": 66,
+     "source": "area = ellipse_metrics(xy, 5.99, 2.45, 'axes')['area']",
+     "changes": {
+      "area": 9.47783284760378
+     }
+    },
+    {
+     "func": "analyse_heading_window",
+     "file": "../../tools/heading_duration.py",
+     "line": 67,
+     "source": "return",
+     "changes": {
+      "<return>": {
+       "raw": {
+        "type": "ndarray",
+        "shape": [
+         1000,
+         4,
+         3
+        ],
+        "dtype": "float64",
+        "nan": 0,
+        "min": -0.01261395392784932,
+        "max": 0.02
+       },
+       "filtered": {
+        "type": "ndarray",
+        "shape": [
+         1000,
+         4,
+         3
+        ],
+        "dtype": "float64",
+        "nan": 0,
+        "min": -0.012613953824514568,
+        "max": 0.020000000011784695
+       },
+       "filter_sos": {
+        "type": "ndarray",
+        "shape": [
+         1,
+         6
+        ],
+        "dtype": "float64",
+        "nan": 0,
+        "min": -0.004589285563554765,
+        "max": 1.0,
+        "values": [
+         [
+          0.29174682822062376,
+          0.5834936564412475,
+          0.29174682822062376,
+          1.0,
+          -0.004589285563554765,
+          0.17157659844605017
+         ]
+        ]
+       },
+       "heading_theta": {
+        "type": "ndarray",
+        "shape": [
+         1000
+        ],
+        "dtype": "float64",
+        "nan": 0,
+        "min": 0.0,
+        "max": 0.9990000477498733
+       },
+       "heading_xy": {
+        "type": "ndarray",
+        "shape": [
+         1000,
+         2
+        ],
+        "dtype": "float64",
+        "nan": 0,
+        "min": -5.000002565558489,
+        "max": 10.999998744068252
+       },
+       "relative_xyz": {
+        "type": "ndarray",
+        "shape": [
+         1000,
+         3
+        ],
+        "dtype": "float64",
+        "nan": 0,
+        "min": -5.000002565558489,
+        "max": 12.020365545669291
+       },
+       "heading_area": 9.47783284760378,
+       "raw_indices": [
+        0,
+        1000
+       ],
+       "length_to_mm": 1000.0,
+       "area_factor": 5.99,
+       "radius_factor": 2.45,
+       "unit": "mm^2"
+      }
+     }
+    }
+   ]
+  }
+ ]
+}

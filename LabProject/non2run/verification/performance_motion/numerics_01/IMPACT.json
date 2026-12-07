@@ -1,0 +1,17 @@
+[
+  {
+    "synthetic_score_scale": 1.0,
+    "max_covariance_difference": 1.3516327213931712e-13,
+    "slope_difference": -1.3988810110276972e-13
+  },
+  {
+    "synthetic_score_scale": 1000.0,
+    "max_covariance_difference": 1.3876132397060395e-07,
+    "slope_difference": -1.800799509510398e-10
+  },
+  {
+    "synthetic_score_scale": 100000.0,
+    "max_covariance_difference": 0.0010025038925190405,
+    "slope_difference": -2.0314473658800125e-08
+  }
+]

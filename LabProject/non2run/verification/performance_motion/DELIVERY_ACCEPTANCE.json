@@ -1,0 +1,10 @@
+{
+  "source_preflight_sealed": true,
+  "analysis_sealed": true,
+  "independent_validation_sealed": true,
+  "report_reference_and_seal_match": true,
+  "all_independent_checks_passed": true,
+  "prior_incomplete_bytes_preserved": true,
+  "method_judge": "PROVISIONAL",
+  "real_values_exported": false
+}

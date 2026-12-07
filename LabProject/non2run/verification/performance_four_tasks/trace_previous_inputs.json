@@ -1,0 +1,657 @@
+{
+ "targets": [
+  "performance_motion:condition_cells",
+  "performance_motion:paired_contrast",
+  "performance_repeatability:repeatability",
+  "heading_duration:heading_window"
+ ],
+ "inputs": "LabProject/non2run/verification/performance_motion/inputs.py",
+ "cases": [
+  {
+   "name": "trial_summary",
+   "steps": [
+    {
+     "func": "repeatability",
+     "file": "../../tools/performance_repeatability.py",
+     "line": 8,
+     "source": "def repeatability(frame, endpoint, expected_trials):",
+     "changes": {
+      "frame": {
+       "type": "DataFrame",
+       "repr": "     subject        task condition  capture_trial  Score\n0  synthetic  LargeFlick         B              1   10.0\n1  synthetic  LargeFlick         B              2   20.0\n2  synthetic  LargeFlick  ..."
+      },
+      "endpoint": "Score",
+      "expected_trials": {
+       "LargeFlick": 3
+      }
+     }
+    },
+    {
+     "func": "repeatability",
+     "file": "../../tools/performance_repeatability.py",
+     "line": 9,
+     "source": "required = ['subject', 'task', 'condition', 'capture_trial']",
+     "changes": {
+      "required": [
+       "subject",
+       "task",
+       "condition",
+       "capture_trial"
+      ]
+     }
+    },
+    {
+     "func": "repeatability",
+     "file": "../../tools/performance_repeatability.py",
+     "line": 12,
+     "source": "rows = []",
+     "changes": {
+      "rows": []
+     }
+    },
+    {
+     "func": "repeatability",
+     "file": "../../tools/performance_repeatability.py",
+     "line": 13,
+     "source": "for (subject, task, condition), group in frame.groupby(required[:3], sort=True):",
+     "changes": {
+      "subject": "synthetic",
+      "task": "LargeFlick",
+      "condition": "B",
+      "group": {
+       "type": "DataFrame",
+       "repr": "     subject        task condition  capture_trial  Score\n0  synthetic  LargeFlick         B              1   10.0\n1  synthetic  LargeFlick         B              2   20.0\n2  synthetic  LargeFlick  ..."
+      }
+     }
+    },
+    {
+     "func": "repeatability",
+     "file": "../../tools/performance_repeatability.py",
+     "line": 14,
+     "source": "available = endpoint in group and not (endpoint == 'hittcount' and task not in ('LargeFlick', 'SmallFlick'))",
+     "changes": {
+      "available": true
+     }
+    },
+    {
+     "func": "repeatability",
+     "file": "../../tools/performance_repeatability.py",
+     "line": 15,
+     "source": "valid = finite_rows(group, endpoint) if available else group.iloc[:0]",
+     "changes": {
+      "valid": {
+       "type": "DataFrame",
+       "repr": "     subject        task condition  capture_trial  Score\n0  synthetic  LargeFlick         B              1   10.0\n1  synthetic  LargeFlick         B              2   20.0\n2  synthetic  LargeFlick  ..."
+      }
+     }
+    },
+    {
+     "func": "repeatability",
+     "file": "../../tools/performance_repeatability.py",
+     "line": 17,
+     "source": "values = valid[endpoint].tolist() if available else []",
+     "changes": {
+      "values": [
+       10.0,
+       20.0,
+       30.0
+      ]
+     }
+    },
+    {
+     "func": "repeatability",
+     "file": "../../tools/performance_repeatability.py",
+     "line": 18,
+     "source": "n = len(values)",
+     "changes": {
+      "n": 3
+     }
+    },
+    {
+     "func": "repeatability",
+     "file": "../../tools/performance_repeatability.py",
+     "line": 19,
+     "source": "expected = expected_trials[task]",
+     "changes": {
+      "expected": 3
+     }
+    },
+    {
+     "func": "repeatability",
+     "file": "../../tools/performance_repeatability.py",
+     "line": 20,
+     "source": "status = ('NOT_ESTIMABLE_NO_REPEATS' if task == 'GridShot' else",
+     "changes": {
+      "status": "DESCRIPTIVE_ONLY"
+     }
+    },
+    {
+     "func": "repeatability",
+     "file": "../../tools/performance_repeatability.py",
+     "line": 24,
+     "source": "rows.append(dict(subject=subject, task=task, condition=condition, endpoint=endpoint,",
+     "changes": {
+      "rows": [
+       {
+        "subject": "synthetic",
+        "task": "LargeFlick",
+        "condition": "B",
+        "endpoint": "Score",
+        "n_trials": 3,
+        "expected_trials": 3,
+        "complete": true,
+        "values": [
+         10.0,
+         20.0,
+         30.0
+        ],
+        "capture_trials": [
+         1,
+         2,
+         3
+        ],
+        "mean": 20.0,
+        "sd": 10.0,
+        "status": "DESCRIPTIVE_ONLY",
+        "column_status": "AVAILABLE",
+        "order_status": "CAPTURE_LABEL_IS_NOT_CONFIRMED_CHRONOLOGICAL_ORDER"
+       }
+      ]
+     }
+    },
+    {
+     "func": "repeatability",
+     "file": "../../tools/performance_repeatability.py",
+     "line": 13,
+     "source": "for (subject, task, condition), group in frame.groupby(required[:3], sort=True):",
+     "changes": {
+      "condition": "I",
+      "group": {
+       "type": "DataFrame",
+       "repr": "     subject        task condition  capture_trial  Score\n3  synthetic  LargeFlick         I              1   20.0"
+      }
+     }
+    },
+    {
+     "func": "repeatability",
+     "file": "../../tools/performance_repeatability.py",
+     "line": 15,
+     "source": "valid = finite_rows(group, endpoint) if available else group.iloc[:0]",
+     "changes": {
+      "valid": {
+       "type": "DataFrame",
+       "repr": "     subject        task condition  capture_trial  Score\n3  synthetic  LargeFlick         I              1   20.0"
+      }
+     }
+    },
+    {
+     "func": "repeatability",
+     "file": "../../tools/performance_repeatability.py",
+     "line": 17,
+     "source": "values = valid[endpoint].tolist() if available else []",
+     "changes": {
+      "values": [
+       20.0
+      ]
+     }
+    },
+    {
+     "func": "repeatability",
+     "file": "../../tools/performance_repeatability.py",
+     "line": 18,
+     "source": "n = len(values)",
+     "changes": {
+      "n": 1
+     }
+    },
+    {
+     "func": "repeatability",
+     "file": "../../tools/performance_repeatability.py",
+     "line": 20,
+     "source": "status = ('NOT_ESTIMABLE_NO_REPEATS' if task == 'GridShot' else",
+     "changes": {
+      "status": "NOT_ESTIMABLE_SINGLE_TRIAL"
+     }
+    },
+    {
+     "func": "repeatability",
+     "file": "../../tools/performance_repeatability.py",
+     "line": 24,
+     "source": "rows.append(dict(subject=subject, task=task, condition=condition, endpoint=endpoint,",
+     "changes": {
+      "rows": [
+       {
+        "subject": "synthetic",
+        "task": "LargeFlick",
+        "condition": "B",
+        "endpoint": "Score",
+        "n_trials": 3,
+        "expected_trials": 3,
+        "complete": true,
+        "values": [
+         10.0,
+         20.0,
+         30.0
+        ],
+        "capture_trials": [
+         1,
+         2,
+         3
+        ],
+        "mean": 20.0,
+        "sd": 10.0,
+        "status": "DESCRIPTIVE_ONLY",
+        "column_status": "AVAILABLE",
+        "order_status": "CAPTURE_LABEL_IS_NOT_CONFIRMED_CHRONOLOGICAL_ORDER"
+       },
+       {
+        "subject": "synthetic",
+        "task": "LargeFlick",
+        "condition": "I",
+        "endpoint": "Score",
+        "n_trials": 1,
+        "expected_trials": 3,
+        "complete": false,
+        "values": [
+         20.0
+        ],
+        "capture_trials": [
+         1
+        ],
+        "mean": 20.0,
+        "sd": null,
+        "status": "NOT_ESTIMABLE_SINGLE_TRIAL",
+        "column_status": "AVAILABLE",
+        "order_status": "CAPTURE_LABEL_IS_NOT_CONFIRMED_CHRONOLOGICAL_ORDER"
+       }
+      ]
+     }
+    },
+    {
+     "func": "repeatability",
+     "file": "../../tools/performance_repeatability.py",
+     "line": 32,
+     "source": "columns = ['subject', 'task', 'condition', 'endpoint', 'n_trials', 'expected_trials',",
+     "changes": {
+      "columns": [
+       "subject",
+       "task",
+       "condition",
+       "endpoint",
+       "n_trials",
+       "expected_trials",
+       "complete",
+       "values",
+       "capture_trials",
+       "mean",
+       "sd",
+       "status",
+       "column_status",
+       "order_status"
+      ]
+     }
+    },
+    {
+     "func": "repeatability",
+     "file": "../../tools/performance_repeatability.py",
+     "line": 34,
+     "source": "return",
+     "changes": {
+      "<return>": {
+       "type": "DataFrame",
+       "repr": "     subject  ...                                       order_status\n0  synthetic  ...  CAPTURE_LABEL_IS_NOT_CONFIRMED_CHRONOLOGICAL_O...\n1  synthetic  ...  CAPTURE_LABEL_IS_NOT_CONFIRMED_CHRONOLOG..."
+      }
+     }
+    }
+   ]
+  },
+  {
+   "name": "paired_difference",
+   "steps": [
+    {
+     "func": "condition_cells",
+     "file": "../../tools/performance_motion.py",
+     "line": 51,
+     "source": "def condition_cells(frame, metric):",
+     "changes": {
+      "frame": {
+       "type": "DataFrame",
+       "repr": "     subject        task condition  capture_trial  Score\n0  synthetic  LargeFlick         B              1   10.0\n1  synthetic  LargeFlick         B              2   20.0\n2  synthetic  LargeFlick  ..."
+      },
+      "metric": "Score"
+     }
+    },
+    {
+     "func": "condition_cells",
+     "file": "../../tools/performance_motion.py",
+     "line": 56,
+     "source": "f = finite_rows(frame, metric)",
+     "changes": {
+      "f": {
+       "type": "DataFrame",
+       "repr": "     subject        task condition  capture_trial  Score\n0  synthetic  LargeFlick         B              1   10.0\n1  synthetic  LargeFlick         B              2   20.0\n2  synthetic  LargeFlick  ..."
+      }
+     }
+    },
+    {
+     "func": "condition_cells",
+     "file": "../../tools/performance_motion.py",
+     "line": 59,
+     "source": "return",
+     "changes": {
+      "<return>": {
+       "type": "DataFrame",
+       "repr": "     subject condition  value  n_trials trials\n0  synthetic         B   20.0         3  1|2|3\n1  synthetic         I   20.0         1      1"
+      }
+     }
+    },
+    {
+     "func": "paired_contrast",
+     "file": "../../tools/performance_motion.py",
+     "line": 64,
+     "source": "def paired_contrast(cells, comparator, family, min_people=6):",
+     "changes": {
+      "cells": {
+       "type": "DataFrame",
+       "repr": "     subject condition  value  n_trials trials\n0  synthetic         B   20.0         3  1|2|3\n1  synthetic         I   20.0         1      1"
+      },
+      "comparator": "I",
+      "family": 9,
+      "min_people": 6
+     }
+    },
+    {
+     "func": "paired_contrast",
+     "file": "../../tools/performance_motion.py",
+     "line": 70,
+     "source": "b = cells[cells.condition == 'B'].drop(columns='condition')",
+     "changes": {
+      "b": {
+       "type": "DataFrame",
+       "repr": "     subject  value  n_trials trials\n0  synthetic   20.0         3  1|2|3"
+      }
+     }
+    },
+    {
+     "func": "paired_contrast",
+     "file": "../../tools/performance_motion.py",
+     "line": 71,
+     "source": "c = cells[cells.condition == comparator].drop(columns='condition')",
+     "changes": {
+      "c": {
+       "type": "DataFrame",
+       "repr": "     subject  value  n_trials trials\n1  synthetic   20.0         1      1"
+      }
+     }
+    },
+    {
+     "func": "paired_contrast",
+     "file": "../../tools/performance_motion.py",
+     "line": 72,
+     "source": "pairs = b.merge(c, on='subject', suffixes=('_B', '_C'), validate='one_to_one')",
+     "changes": {
+      "pairs": {
+       "type": "DataFrame",
+       "repr": "     subject  value_B  n_trials_B trials_B  value_C  n_trials_C trials_C\n0  synthetic     20.0           3    1|2|3     20.0           1        1"
+      }
+     }
+    },
+    {
+     "func": "paired_contrast",
+     "file": "../../tools/performance_motion.py",
+     "line": 73,
+     "source": "pairs['difference'] = pairs.value_B - pairs.value_C",
+     "changes": {
+      "pairs": {
+       "type": "DataFrame",
+       "repr": "     subject  value_B  n_trials_B  ... n_trials_C  trials_C  difference\n0  synthetic     20.0           3  ...          1         1         0.0\n\n[1 rows x 8 columns]"
+      }
+     }
+    },
+    {
+     "func": "paired_contrast",
+     "file": "../../tools/performance_motion.py",
+     "line": 74,
+     "source": "n = len(pairs)",
+     "changes": {
+      "n": 1
+     }
+    },
+    {
+     "func": "paired_contrast",
+     "file": "../../tools/performance_motion.py",
+     "line": 75,
+     "source": "result = dict(status='DESCRIPTIVE_ONLY', comparator=comparator, direction='B-C',",
+     "changes": {
+      "result": {
+       "status": "DESCRIPTIVE_ONLY",
+       "comparator": "I",
+       "direction": "B-C",
+       "n_pairs": 1,
+       "family": 9,
+       "df": 0,
+       "noninferiority_status": "NOT_ASSESSED_NO_MARGIN",
+       "mean_difference": 0.0,
+       "median_difference": 0.0
+      }
+     }
+    },
+    {
+     "func": "paired_contrast",
+     "file": "../../tools/performance_motion.py",
+     "line": 81,
+     "source": "result['reason'] = 'FEWER_THAN_SIX_PAIRS' if n else 'NO_VALID_PAIRS'",
+     "changes": {
+      "result": {
+       "status": "DESCRIPTIVE_ONLY",
+       "comparator": "I",
+       "direction": "B-C",
+       "n_pairs": 1,
+       "family": 9,
+       "df": 0,
+       "noninferiority_status": "NOT_ASSESSED_NO_MARGIN",
+       "mean_difference": 0.0,
+       "median_difference": 0.0,
+       "reason": "FEWER_THAN_SIX_PAIRS"
+      }
+     }
+    },
+    {
+     "func": "paired_contrast",
+     "file": "../../tools/performance_motion.py",
+     "line": 82,
+     "source": "return",
+     "changes": {
+      "<return>": [
+       {
+        "status": "DESCRIPTIVE_ONLY",
+        "comparator": "I",
+        "direction": "B-C",
+        "n_pairs": 1,
+        "family": 9,
+        "df": 0,
+        "noninferiority_status": "NOT_ASSESSED_NO_MARGIN",
+        "mean_difference": 0.0,
+        "median_difference": 0.0,
+        "reason": "FEWER_THAN_SIX_PAIRS"
+       },
+       {
+        "type": "DataFrame",
+        "repr": "     subject  value_B  n_trials_B  ... n_trials_C  trials_C  difference\n0  synthetic     20.0           3  ...          1         1         0.0\n\n[1 rows x 8 columns]"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "name": "full_20_second_indices",
+   "steps": [
+    {
+     "func": "heading_window",
+     "file": "../../tools/heading_duration.py",
+     "line": 28,
+     "source": "def heading_window(points, residuals, fs, start_1based, seconds):",
+     "changes": {
+      "points": {
+       "type": "ndarray",
+       "shape": [
+        1000,
+        4,
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 1.0,
+       "max": 1.0
+      },
+      "residuals": {
+       "type": "ndarray",
+       "shape": [
+        1000,
+        4
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 0.0,
+       "max": 0.0
+      },
+      "fs": 50,
+      "start_1based": 1,
+      "seconds": 20
+     }
+    },
+    {
+     "func": "heading_window",
+     "file": "../../tools/heading_duration.py",
+     "line": 29,
+     "source": "p, r = np.asarray(points, float), np.asarray(residuals, float)",
+     "changes": {
+      "p": {
+       "type": "ndarray",
+       "shape": [
+        1000,
+        4,
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 1.0,
+       "max": 1.0
+      },
+      "r": {
+       "type": "ndarray",
+       "shape": [
+        1000,
+        4
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 0.0,
+       "max": 0.0
+      }
+     }
+    },
+    {
+     "func": "heading_window",
+     "file": "../../tools/heading_duration.py",
+     "line": 35,
+     "source": "start = integer(start_1based) - 1",
+     "changes": {
+      "start": 0
+     }
+    },
+    {
+     "func": "heading_window",
+     "file": "../../tools/heading_duration.py",
+     "line": 36,
+     "source": "lo, hi = interval(SampleAxis(fs, len(p)), start/fs, start/fs + seconds)",
+     "changes": {
+      "lo": 0,
+      "hi": 1000
+     }
+    },
+    {
+     "func": "heading_window",
+     "file": "../../tools/heading_duration.py",
+     "line": 39,
+     "source": "raw, residual = p[lo:hi].copy(), r[lo:hi].copy()",
+     "changes": {
+      "raw": {
+       "type": "ndarray",
+       "shape": [
+        1000,
+        4,
+        3
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 1.0,
+       "max": 1.0
+      },
+      "residual": {
+       "type": "ndarray",
+       "shape": [
+        1000,
+        4
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 0.0,
+       "max": 0.0
+      }
+     }
+    },
+    {
+     "func": "heading_window",
+     "file": "../../tools/heading_duration.py",
+     "line": 42,
+     "source": "return",
+     "changes": {
+      "<return>": {
+       "raw": {
+        "type": "ndarray",
+        "shape": [
+         1000,
+         4,
+         3
+        ],
+        "dtype": "float64",
+        "nan": 0,
+        "min": 1.0,
+        "max": 1.0
+       },
+       "residuals": {
+        "type": "ndarray",
+        "shape": [
+         1000,
+         4
+        ],
+        "dtype": "float64",
+        "nan": 0,
+        "min": 0.0,
+        "max": 0.0
+       },
+       "raw_indices": [
+        0,
+        1000
+       ],
+       "times": {
+        "type": "ndarray",
+        "shape": [
+         1000
+        ],
+        "dtype": "float64",
+        "nan": 0,
+        "min": 0.0,
+        "max": 19.98
+       },
+       "fs": 50.0,
+       "seconds": 20
+      }
+     }
+    }
+   ]
+  }
+ ]
+}

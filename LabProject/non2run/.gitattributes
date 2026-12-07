@@ -1,0 +1,16 @@
+# Preserve exact bytes used by the sealed performance/motion source hashes.
+tools/heading_duration.py -text
+tools/performance*.py -text
+tests/test_heading_duration.py -text
+tests/test_performance*.py -text
+verification/heading_duration/** -text whitespace=cr-at-eol
+verification/performance_contrasts/** -text whitespace=cr-at-eol
+verification/performance_motion/** -text whitespace=cr-at-eol
+verification/performance_repeatability/** -text whitespace=cr-at-eol
+verification/performance_four_tasks/** -text whitespace=cr-at-eol
+
+# These generated traces retain their verbatim renderer output, including EOF blanks.
+verification/heading_duration/TRACE.md whitespace=cr-at-eol,-blank-at-eof
+verification/performance_motion/TRACE.md whitespace=cr-at-eol,-blank-at-eof
+verification/performance_motion/numerics_01/TRACE.md whitespace=cr-at-eol,-blank-at-eof
+verification/performance_four_tasks/TRACE.md whitespace=cr-at-eol,-blank-at-eof

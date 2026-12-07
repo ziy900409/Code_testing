@@ -1,0 +1,13 @@
+{
+  "real_inputs": false,
+  "traces": {
+    "performance_motion": "658243d7039767fba991d09071fd15d169c8cd1a6b2dc249446d8dd83b22eeb0",
+    "heading_duration": "b51387fec85b85f67c1bf5dc125d9b74dcfd9ba398fbaf226c6babc5a2a56151"
+  },
+  "numeric_sources": {
+    "heading_duration": "9285dc33a50a6345817575d9acb43b3303b95084b177f142c13a1099a456f7d1",
+    "performance_motion": "5c26ae5ea7c1e5640b9647340044a3c2f0e4291fe17de8d81c1f6092e7884f56",
+    "performance_repeatability": "f9d828cfc452d31736b4a4fc4101dfa0de4b2f0cff5bf3ac579b8c18d7a0316c",
+    "angle_emg_score": "e794ae5b7aa5c34b2c1d2cf019af7d3b10454f2f2855d2912ce187a401107d15"
+  }
+}

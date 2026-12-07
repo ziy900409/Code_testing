@@ -1,0 +1,12 @@
+{
+  "assumption": "Synthetic yaw t/20 radians; unit-amplitude sinusoids; not lab magnitudes",
+  "heading_area": 9.477832847603782,
+  "global_xy_area": 49.45102017460069,
+  "yaw_removal_area_difference": -39.97318732699691,
+  "area_factor_5_99": 9.477832847603782,
+  "area_factor_6": 9.493655606948696,
+  "score_repeat_sd_ddof1": 10.0,
+  "mistaken_ddof0": 8.16496580927726,
+  "subject_equal_mean_difference": 15.0,
+  "mistaken_recording_weighted_difference": 12.5
+}

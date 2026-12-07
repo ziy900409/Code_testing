@@ -1,0 +1,502 @@
+{
+  "tests": [
+    "test_accuracy_hittcount.py",
+    "test_heading_duration.py",
+    "test_performance_motion.py",
+    "test_performance_repeatability.py"
+  ],
+  "cases": [
+    {
+      "case": "M0",
+      "repo": {
+        "tests": 26,
+        "failures": 0,
+        "errors": 0,
+        "output": "..........................\n----------------------------------------------------------------------\nRan 26 tests in 1.976s\n\nOK\n",
+        "exit_code": 0
+      },
+      "checks": [
+        {
+          "unit": "performance_motion",
+          "exit_code": 0,
+          "output": "PASS independent_CR1 max_covariance_error=6.380669041117508e-14\nPASS centered_FE slope_error=2.020605904817785e-14\n",
+          "stderr": "",
+          "failures": 0,
+          "errors": 0
+        },
+        {
+          "unit": "heading_duration",
+          "exit_code": 0,
+          "output": "PASS full_window samples=7500\nPASS yaw_complex_oracle max_error=1.199040866595169e-14\nPASS scale_squared ratio=100.00000000000004\n",
+          "stderr": "",
+          "failures": 0,
+          "errors": 0
+        },
+        {
+          "unit": "performance_contrasts",
+          "exit_code": 0,
+          "output": "PASS equal_person_weight difference=13.5\nPASS paired_t p=1.0808628373538561e-06\n",
+          "stderr": "",
+          "failures": 0,
+          "errors": 0
+        },
+        {
+          "unit": "performance_repeatability",
+          "exit_code": 0,
+          "output": "PASS sample_sd sd=10.0\nPASS single_trial sd=null\nPASS no_repeats sd=null\n",
+          "stderr": "",
+          "failures": 0,
+          "errors": 0
+        }
+      ],
+      "new_repo_failures": 0,
+      "new_repo_errors": 0,
+      "independent_failures": 0,
+      "independent_errors": 0,
+      "killed_by_assertion": false
+    },
+    {
+      "case": "yaw_sign",
+      "repo": {
+        "tests": 26,
+        "failures": 2,
+        "errors": 0,
+        "output": ".........F..F.............\n======================================================================\nFAIL: test_full_150_second_independent_oracle (test_heading_duration.HeadingDurationTests.test_full_150_second_independent_oracle)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\HSINYH~1.YAN\\AppData\\Local\\Temp\\performance-synthetic-fkhzw0t1\\unit\\tests\\test_heading_duration.py\", line 61, in test_full_150_second_independent_oracle\n    np.testing.assert_allclose(new['heading_xy'], xy, rtol=1e-9, atol=1e-9)\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.venv-analysis\\Lib\\site-packages\\numpy\\testing\\_private\\utils.py\", line 1504, in assert_allclose\n    assert_array_compare(compare, actual, desired, err_msg=str(err_msg),\n  File \"C:\\Users\\Hsin.YH.Yang\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\contextlib.py\", line 81, in inner\n    return func(*args, **kwds)\n           ^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.venv-analysis\\Lib\\site-packages\\numpy\\testing\\_private\\utils.py\", line 797, in assert_array_compare\n    raise AssertionError(msg)\nAssertionError: \nNot equal to tolerance rtol=1e-09, atol=1e-09\n\nMismatched elements: 14998 / 15000 (100%)\nMax absolute difference: 13.25775925\nMax relative difference: 6.52705114\n x: array([[ 4.790747, -4.759583],\n       [ 4.770616, -4.688212],\n       [ 4.750332, -4.612028],...\n y: array([[ 4.790747, -4.759583],\n       [ 4.751824, -4.707257],\n       [ 4.713283, -4.649884],...\n\n======================================================================\nFAIL: test_twenty_seconds_legacy_arrays (test_heading_duration.HeadingDurationTests.test_twenty_seconds_legacy_arrays)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\HSINYH~1.YAN\\AppData\\Local\\Temp\\performance-synthetic-fkhzw0t1\\unit\\tests\\test_heading_duration.py\", line 41, in test_twenty_seconds_legacy_arrays\n    np.testing.assert_allclose(new[key], old[key], rtol=1e-9, atol=1e-9)\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.venv-analysis\\Lib\\site-packages\\numpy\\testing\\_private\\utils.py\", line 1504, in assert_allclose\n    assert_array_compare(compare, actual, desired, err_msg=str(err_msg),\n  File \"C:\\Users\\Hsin.YH.Yang\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\contextlib.py\", line 81, in inner\n    return func(*args, **kwds)\n           ^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.venv-analysis\\Lib\\site-packages\\numpy\\testing\\_private\\utils.py\", line 797, in assert_array_compare\n    raise AssertionError(msg)\nAssertionError: \nNot equal to tolerance rtol=1e-09, atol=1e-09\n\nMismatched elements: 1998 / 2000 (99.9%)\nMax absolute difference: 12.57619416\nMax relative difference: 6.30569827\n x: array([[ 4.88007 , -4.903799],\n       [ 4.859918, -4.85199 ],\n       [ 4.839634, -4.79497 ],...\n y: array([[ 4.88007 , -4.903799],\n       [ 4.840471, -4.871391],\n       [ 4.801118, -4.833534],...\n\n----------------------------------------------------------------------\nRan 26 tests in 1.908s\n\nFAILED (failures=2)\n",
+        "exit_code": 1
+      },
+      "checks": [
+        {
+          "unit": "performance_motion",
+          "exit_code": 0,
+          "output": "PASS independent_CR1 max_covariance_error=6.380669041117508e-14\nPASS centered_FE slope_error=2.020605904817785e-14\n",
+          "stderr": "",
+          "failures": 0,
+          "errors": 0
+        },
+        {
+          "unit": "heading_duration",
+          "exit_code": 1,
+          "output": "PASS full_window samples=7500\nFAIL assertion \nNot equal to tolerance rtol=1e-09, atol=1e-09\n\nMismatched elements: 14998 / 15000 (100%)\nMax absolute difference: 22.79925007\nMax relative difference: 5786.82440412\n x: array([[10.000002, -5.000003],\n       [ 9.960011, -4.997833],\n       [ 9.920085, -4.992806],...\n y: array([[10.000002, -5.000003],\n       [ 9.969987, -4.977902],\n       [ 9.939977, -4.953085],...\n",
+          "stderr": "",
+          "failures": 1,
+          "errors": 0
+        },
+        {
+          "unit": "performance_contrasts",
+          "exit_code": 0,
+          "output": "PASS equal_person_weight difference=13.5\nPASS paired_t p=1.0808628373538561e-06\n",
+          "stderr": "",
+          "failures": 0,
+          "errors": 0
+        },
+        {
+          "unit": "performance_repeatability",
+          "exit_code": 0,
+          "output": "PASS sample_sd sd=10.0\nPASS single_trial sd=null\nPASS no_repeats sd=null\n",
+          "stderr": "",
+          "failures": 0,
+          "errors": 0
+        }
+      ],
+      "new_repo_failures": 2,
+      "new_repo_errors": 0,
+      "independent_failures": 1,
+      "independent_errors": 0,
+      "killed_by_assertion": true
+    },
+    {
+      "case": "short_150_window",
+      "repo": {
+        "tests": 26,
+        "failures": 2,
+        "errors": 0,
+        "output": ".........F...F............\n======================================================================\nFAIL: test_full_150_second_independent_oracle (test_heading_duration.HeadingDurationTests.test_full_150_second_independent_oracle)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\HSINYH~1.YAN\\AppData\\Local\\Temp\\performance-synthetic-c_dktrb_\\unit\\tests\\test_heading_duration.py\", line 48, in test_full_150_second_independent_oracle\n    self.assertEqual(w['raw_indices'], [7, 7507])\nAssertionError: Lists differ: [7, 1007] != [7, 7507]\n\nFirst differing element 1:\n1007\n7507\n\n- [7, 1007]\n?     ^^\n\n+ [7, 7507]\n?     ^^\n\n\n======================================================================\nFAIL: test_window_rejects_occlusion_not_outside (test_heading_duration.HeadingDurationTests.test_window_rejects_occlusion_not_outside)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\HSINYH~1.YAN\\AppData\\Local\\Temp\\performance-synthetic-c_dktrb_\\unit\\tests\\test_heading_duration.py\", line 83, in test_window_rejects_occlusion_not_outside\n    with self.assertRaises(ValueError):\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: ValueError not raised\n\n----------------------------------------------------------------------\nRan 26 tests in 2.692s\n\nFAILED (failures=2)\n",
+        "exit_code": 1
+      },
+      "checks": [
+        {
+          "unit": "performance_motion",
+          "exit_code": 0,
+          "output": "PASS independent_CR1 max_covariance_error=6.380669041117508e-14\nPASS centered_FE slope_error=2.020605904817785e-14\n",
+          "stderr": "",
+          "failures": 0,
+          "errors": 0
+        },
+        {
+          "unit": "heading_duration",
+          "exit_code": 1,
+          "output": "FAIL assertion \n",
+          "stderr": "",
+          "failures": 1,
+          "errors": 0
+        },
+        {
+          "unit": "performance_contrasts",
+          "exit_code": 0,
+          "output": "PASS equal_person_weight difference=13.5\nPASS paired_t p=1.0808628373538561e-06\n",
+          "stderr": "",
+          "failures": 0,
+          "errors": 0
+        },
+        {
+          "unit": "performance_repeatability",
+          "exit_code": 0,
+          "output": "PASS sample_sd sd=10.0\nPASS single_trial sd=null\nPASS no_repeats sd=null\n",
+          "stderr": "",
+          "failures": 0,
+          "errors": 0
+        }
+      ],
+      "new_repo_failures": 2,
+      "new_repo_errors": 0,
+      "independent_failures": 1,
+      "independent_errors": 0,
+      "killed_by_assertion": true
+    },
+    {
+      "case": "length_not_squared",
+      "repo": {
+        "tests": 26,
+        "failures": 1,
+        "errors": 0,
+        "output": "...........F..............\n======================================================================\nFAIL: test_translation_rotation_and_unit_square (test_heading_duration.HeadingDurationTests.test_translation_rotation_and_unit_square)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\HSINYH~1.YAN\\AppData\\Local\\Temp\\performance-synthetic-35qzphqu\\unit\\tests\\test_heading_duration.py\", line 74, in test_translation_rotation_and_unit_square\n    self.assertAlmostEqual(result(p/1000, 1000)['heading_area']/a['heading_area'], 1, places=8)\nAssertionError: 0.0009999999999999996 != 1 within 8 places (0.999 difference)\n\n----------------------------------------------------------------------\nRan 26 tests in 2.769s\n\nFAILED (failures=1)\n",
+        "exit_code": 1
+      },
+      "checks": [
+        {
+          "unit": "performance_motion",
+          "exit_code": 0,
+          "output": "PASS independent_CR1 max_covariance_error=6.380669041117508e-14\nPASS centered_FE slope_error=2.020605904817785e-14\n",
+          "stderr": "",
+          "failures": 0,
+          "errors": 0
+        },
+        {
+          "unit": "heading_duration",
+          "exit_code": 1,
+          "output": "PASS full_window samples=7500\nPASS yaw_complex_oracle max_error=1.199040866595169e-14\nFAIL assertion \nNot equal to tolerance rtol=1e-09, atol=0\n\nMismatched elements: 1 / 1 (100%)\nMax absolute difference: 90.\nMax relative difference: 0.9\n x: array(10.)\n y: array(100)\n",
+          "stderr": "",
+          "failures": 1,
+          "errors": 0
+        },
+        {
+          "unit": "performance_contrasts",
+          "exit_code": 0,
+          "output": "PASS equal_person_weight difference=13.5\nPASS paired_t p=1.0808628373538561e-06\n",
+          "stderr": "",
+          "failures": 0,
+          "errors": 0
+        },
+        {
+          "unit": "performance_repeatability",
+          "exit_code": 0,
+          "output": "PASS sample_sd sd=10.0\nPASS single_trial sd=null\nPASS no_repeats sd=null\n",
+          "stderr": "",
+          "failures": 0,
+          "errors": 0
+        }
+      ],
+      "new_repo_failures": 1,
+      "new_repo_errors": 0,
+      "independent_failures": 1,
+      "independent_errors": 0,
+      "killed_by_assertion": true
+    },
+    {
+      "case": "reverse_contrast",
+      "repo": {
+        "tests": 26,
+        "failures": 2,
+        "errors": 0,
+        "output": "...............F..F.......\n======================================================================\nFAIL: test_contrast_oracle_and_fixed_family (test_performance_motion.PerformanceMotionTests.test_contrast_oracle_and_fixed_family)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\HSINYH~1.YAN\\AppData\\Local\\Temp\\performance-synthetic-nko12wbz\\unit\\tests\\test_performance_motion.py\", line 38, in test_contrast_oracle_and_fixed_family\n    self.assertAlmostEqual(result['t'], oracle.statistic)\nAssertionError: 17.337324991766458 != -17.337324991766458 within 7 places (34.674649983532916 difference)\n\n======================================================================\nFAIL: test_equal_person_weight_and_positive_direction (test_performance_motion.PerformanceMotionTests.test_equal_person_weight_and_positive_direction)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\HSINYH~1.YAN\\AppData\\Local\\Temp\\performance-synthetic-nko12wbz\\unit\\tests\\test_performance_motion.py\", line 52, in test_equal_person_weight_and_positive_direction\n    self.assertEqual(r['mean_difference'], 10.)\nAssertionError: -10.0 != 10.0\n\n----------------------------------------------------------------------\nRan 26 tests in 2.714s\n\nFAILED (failures=2)\n",
+        "exit_code": 1
+      },
+      "checks": [
+        {
+          "unit": "performance_motion",
+          "exit_code": 0,
+          "output": "PASS independent_CR1 max_covariance_error=6.380669041117508e-14\nPASS centered_FE slope_error=2.020605904817785e-14\n",
+          "stderr": "",
+          "failures": 0,
+          "errors": 0
+        },
+        {
+          "unit": "heading_duration",
+          "exit_code": 0,
+          "output": "PASS full_window samples=7500\nPASS yaw_complex_oracle max_error=1.199040866595169e-14\nPASS scale_squared ratio=100.00000000000004\n",
+          "stderr": "",
+          "failures": 0,
+          "errors": 0
+        },
+        {
+          "unit": "performance_contrasts",
+          "exit_code": 1,
+          "output": "FAIL assertion \n",
+          "stderr": "",
+          "failures": 1,
+          "errors": 0
+        },
+        {
+          "unit": "performance_repeatability",
+          "exit_code": 0,
+          "output": "PASS sample_sd sd=10.0\nPASS single_trial sd=null\nPASS no_repeats sd=null\n",
+          "stderr": "",
+          "failures": 0,
+          "errors": 0
+        }
+      ],
+      "new_repo_failures": 2,
+      "new_repo_errors": 0,
+      "independent_failures": 1,
+      "independent_errors": 0,
+      "killed_by_assertion": true
+    },
+    {
+      "case": "condition_sum",
+      "repo": {
+        "tests": 26,
+        "failures": 1,
+        "errors": 0,
+        "output": "..................F.......\n======================================================================\nFAIL: test_equal_person_weight_and_positive_direction (test_performance_motion.PerformanceMotionTests.test_equal_person_weight_and_positive_direction)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\HSINYH~1.YAN\\AppData\\Local\\Temp\\performance-synthetic-9h5b9pzs\\unit\\tests\\test_performance_motion.py\", line 52, in test_equal_person_weight_and_positive_direction\n    self.assertEqual(r['mean_difference'], 10.)\nAssertionError: 41.25 != 10.0\n\n----------------------------------------------------------------------\nRan 26 tests in 2.380s\n\nFAILED (failures=1)\n",
+        "exit_code": 1
+      },
+      "checks": [
+        {
+          "unit": "performance_motion",
+          "exit_code": 0,
+          "output": "PASS independent_CR1 max_covariance_error=6.380669041117508e-14\nPASS centered_FE slope_error=2.020605904817785e-14\n",
+          "stderr": "",
+          "failures": 0,
+          "errors": 0
+        },
+        {
+          "unit": "heading_duration",
+          "exit_code": 0,
+          "output": "PASS full_window samples=7500\nPASS yaw_complex_oracle max_error=1.199040866595169e-14\nPASS scale_squared ratio=100.00000000000004\n",
+          "stderr": "",
+          "failures": 0,
+          "errors": 0
+        },
+        {
+          "unit": "performance_contrasts",
+          "exit_code": 1,
+          "output": "FAIL assertion \n",
+          "stderr": "",
+          "failures": 1,
+          "errors": 0
+        },
+        {
+          "unit": "performance_repeatability",
+          "exit_code": 0,
+          "output": "PASS sample_sd sd=10.0\nPASS single_trial sd=null\nPASS no_repeats sd=null\n",
+          "stderr": "",
+          "failures": 0,
+          "errors": 0
+        }
+      ],
+      "new_repo_failures": 1,
+      "new_repo_errors": 0,
+      "independent_failures": 1,
+      "independent_errors": 0,
+      "killed_by_assertion": true
+    },
+    {
+      "case": "wrong_repeat_ddof",
+      "repo": {
+        "tests": 26,
+        "failures": 2,
+        "errors": 0,
+        "output": "......................F..F\n======================================================================\nFAIL: test_complete_primary_and_unequal_sensitivity (test_performance_repeatability.RepeatabilityTests.test_complete_primary_and_unequal_sensitivity)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\HSINYH~1.YAN\\AppData\\Local\\Temp\\performance-synthetic-rxps6muc\\unit\\tests\\test_performance_repeatability.py\", line 35, in test_complete_primary_and_unequal_sensitivity\n    self.assertEqual(sd_contrast(s, 'HS')[0]['mean_sd_difference'], 10.)\nAssertionError: 8.16496580927726 != 10.0\n\n======================================================================\nFAIL: test_known_sd_and_single_trial (test_performance_repeatability.RepeatabilityTests.test_known_sd_and_single_trial)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\HSINYH~1.YAN\\AppData\\Local\\Temp\\performance-synthetic-rxps6muc\\unit\\tests\\test_performance_repeatability.py\", line 24, in test_known_sd_and_single_trial\n    self.assertEqual(summary.loc['B', 'sd'], statistics.stdev([10, 20, 30]))\nAssertionError: 8.16496580927726 != 10.0\n\n----------------------------------------------------------------------\nRan 26 tests in 2.278s\n\nFAILED (failures=2)\n",
+        "exit_code": 1
+      },
+      "checks": [
+        {
+          "unit": "performance_motion",
+          "exit_code": 0,
+          "output": "PASS independent_CR1 max_covariance_error=6.380669041117508e-14\nPASS centered_FE slope_error=2.020605904817785e-14\n",
+          "stderr": "",
+          "failures": 0,
+          "errors": 0
+        },
+        {
+          "unit": "heading_duration",
+          "exit_code": 0,
+          "output": "PASS full_window samples=7500\nPASS yaw_complex_oracle max_error=1.199040866595169e-14\nPASS scale_squared ratio=100.00000000000004\n",
+          "stderr": "",
+          "failures": 0,
+          "errors": 0
+        },
+        {
+          "unit": "performance_contrasts",
+          "exit_code": 0,
+          "output": "PASS equal_person_weight difference=13.5\nPASS paired_t p=1.0808628373538561e-06\n",
+          "stderr": "",
+          "failures": 0,
+          "errors": 0
+        },
+        {
+          "unit": "performance_repeatability",
+          "exit_code": 1,
+          "output": "FAIL assertion \n",
+          "stderr": "",
+          "failures": 1,
+          "errors": 0
+        }
+      ],
+      "new_repo_failures": 2,
+      "new_repo_errors": 0,
+      "independent_failures": 1,
+      "independent_errors": 0,
+      "killed_by_assertion": true
+    },
+    {
+      "case": "single_trial_zero",
+      "repo": {
+        "tests": 26,
+        "failures": 0,
+        "errors": 0,
+        "output": "..........................\n----------------------------------------------------------------------\nRan 26 tests in 2.087s\n\nOK\n",
+        "exit_code": 0
+      },
+      "checks": [
+        {
+          "unit": "performance_motion",
+          "exit_code": 0,
+          "output": "PASS independent_CR1 max_covariance_error=6.380669041117508e-14\nPASS centered_FE slope_error=2.020605904817785e-14\n",
+          "stderr": "",
+          "failures": 0,
+          "errors": 0
+        },
+        {
+          "unit": "heading_duration",
+          "exit_code": 0,
+          "output": "PASS full_window samples=7500\nPASS yaw_complex_oracle max_error=1.199040866595169e-14\nPASS scale_squared ratio=100.00000000000004\n",
+          "stderr": "",
+          "failures": 0,
+          "errors": 0
+        },
+        {
+          "unit": "performance_contrasts",
+          "exit_code": 0,
+          "output": "PASS equal_person_weight difference=13.5\nPASS paired_t p=1.0808628373538561e-06\n",
+          "stderr": "",
+          "failures": 0,
+          "errors": 0
+        },
+        {
+          "unit": "performance_repeatability",
+          "exit_code": 0,
+          "output": "PASS sample_sd sd=10.0\nPASS single_trial sd=null\nPASS no_repeats sd=null\n",
+          "stderr": "C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.venv-analysis\\Lib\\site-packages\\numpy\\core\\_methods.py:206: RuntimeWarning: Degrees of freedom <= 0 for slice\n  ret = _var(a, axis=axis, dtype=dtype, out=out, ddof=ddof,\nC:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.venv-analysis\\Lib\\site-packages\\numpy\\core\\_methods.py:198: RuntimeWarning: invalid value encountered in scalar divide\n  ret = ret.dtype.type(ret / rcount)\n",
+          "failures": 0,
+          "errors": 0
+        }
+      ],
+      "new_repo_failures": 0,
+      "new_repo_errors": 0,
+      "independent_failures": 0,
+      "independent_errors": 0,
+      "killed_by_assertion": false
+    },
+    {
+      "case": "omit_centering",
+      "repo": {
+        "tests": 26,
+        "failures": 2,
+        "errors": 2,
+        "output": "..F..F.............EE.....\n======================================================================\nERROR: test_fe_cr1_independent_statsmodels (test_performance_motion.PerformanceMotionTests.test_fe_cr1_independent_statsmodels)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\HSINYH~1.YAN\\AppData\\Local\\Temp\\performance-synthetic-c92d8d_o\\unit\\tests\\test_performance_motion.py\", line 77, in test_fe_cr1_independent_statsmodels\n    coefficient = model['coefficients']['heading_area_W']\n                  ~~~~~^^^^^^^^^^^^^^^^\nKeyError: 'coefficients'\n\n======================================================================\nERROR: test_known_slope_and_pure_between_counterexample (test_performance_motion.PerformanceMotionTests.test_known_slope_and_pure_between_counterexample)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\HSINYH~1.YAN\\AppData\\Local\\Temp\\performance-synthetic-c92d8d_o\\unit\\tests\\test_performance_motion.py\", line 92, in test_known_slope_and_pure_between_counterexample\n    self.assertAlmostEqual(m['coefficients']['heading_area_W']['estimate'], 3, places=9)\n                           ~^^^^^^^^^^^^^^^^\nKeyError: 'coefficients'\n\n======================================================================\nFAIL: test_known_slope_percent_projection_and_oracle (test_accuracy_hittcount.EndpointAcceptance.test_known_slope_percent_projection_and_oracle)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\HSINYH~1.YAN\\AppData\\Local\\Temp\\performance-synthetic-c92d8d_o\\unit\\tests\\test_accuracy_hittcount.py\", line 38, in test_known_slope_percent_projection_and_oracle\n    self.assertEqual(model['status'],'EXPLORATORY_CR1_T')\nAssertionError: 'NOT_ESTIMABLE' != 'EXPLORATORY_CR1_T'\n- NOT_ESTIMABLE\n+ EXPLORATORY_CR1_T\n\n\n======================================================================\nFAIL: test_poisson_known_mean_and_independent_score_equations (test_accuracy_hittcount.EndpointAcceptance.test_poisson_known_mean_and_independent_score_equations)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\HSINYH~1.YAN\\AppData\\Local\\Temp\\performance-synthetic-c92d8d_o\\unit\\tests\\test_accuracy_hittcount.py\", line 92, in test_poisson_known_mean_and_independent_score_equations\n    self.assertEqual(result['status'],'EXPLORATORY_PPML_CR1_T')\nAssertionError: 'NOT_ESTIMABLE' != 'EXPLORATORY_PPML_CR1_T'\n- NOT_ESTIMABLE\n+ EXPLORATORY_PPML_CR1_T\n\n\n----------------------------------------------------------------------\nRan 26 tests in 1.869s\n\nFAILED (failures=2, errors=2)\n",
+        "exit_code": 1
+      },
+      "checks": [
+        {
+          "unit": "performance_motion",
+          "exit_code": 1,
+          "output": "",
+          "stderr": "Traceback (most recent call last):\n  File \"C:\\Users\\HSINYH~1.YAN\\AppData\\Local\\Temp\\performance-synthetic-c92d8d_o\\unit\\verification\\performance_motion\\checks.py\", line 34, in <module>\n    try: main()\n         ^^^^^^\n  File \"C:\\Users\\HSINYH~1.YAN\\AppData\\Local\\Temp\\performance-synthetic-c92d8d_o\\unit\\verification\\performance_motion\\checks.py\", line 26, in main\n    np.testing.assert_allclose(m['covariance'], oracle.cov_params(), rtol=1e-9, atol=1e-8)\n                               ~^^^^^^^^^^^^^^\nKeyError: 'covariance'\n",
+          "failures": 0,
+          "errors": 1
+        },
+        {
+          "unit": "heading_duration",
+          "exit_code": 0,
+          "output": "PASS full_window samples=7500\nPASS yaw_complex_oracle max_error=1.199040866595169e-14\nPASS scale_squared ratio=100.00000000000004\n",
+          "stderr": "",
+          "failures": 0,
+          "errors": 0
+        },
+        {
+          "unit": "performance_contrasts",
+          "exit_code": 0,
+          "output": "PASS equal_person_weight difference=13.5\nPASS paired_t p=1.0808628373538561e-06\n",
+          "stderr": "",
+          "failures": 0,
+          "errors": 0
+        },
+        {
+          "unit": "performance_repeatability",
+          "exit_code": 0,
+          "output": "PASS sample_sd sd=10.0\nPASS single_trial sd=null\nPASS no_repeats sd=null\n",
+          "stderr": "",
+          "failures": 0,
+          "errors": 0
+        }
+      ],
+      "new_repo_failures": 2,
+      "new_repo_errors": 2,
+      "independent_failures": 0,
+      "independent_errors": 1,
+      "killed_by_assertion": false
+    },
+    {
+      "case": "omit_CR1_correction",
+      "repo": {
+        "tests": 26,
+        "failures": 2,
+        "errors": 0,
+        "output": "..F................F......\n======================================================================\nFAIL: test_known_slope_percent_projection_and_oracle (test_accuracy_hittcount.EndpointAcceptance.test_known_slope_percent_projection_and_oracle)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\HSINYH~1.YAN\\AppData\\Local\\Temp\\performance-synthetic-m66omsfm\\unit\\tests\\test_accuracy_hittcount.py\", line 48, in test_known_slope_percent_projection_and_oracle\n    np.testing.assert_allclose(model['covariance'],oracle.cov_params(),atol=1e-9)\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.venv-analysis\\Lib\\site-packages\\numpy\\testing\\_private\\utils.py\", line 1504, in assert_allclose\n    assert_array_compare(compare, actual, desired, err_msg=str(err_msg),\n  File \"C:\\Users\\Hsin.YH.Yang\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\contextlib.py\", line 81, in inner\n    return func(*args, **kwds)\n           ^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.venv-analysis\\Lib\\site-packages\\numpy\\testing\\_private\\utils.py\", line 797, in assert_array_compare\n    raise AssertionError(msg)\nAssertionError: \nNot equal to tolerance rtol=1e-07, atol=1e-09\n\nMismatched elements: 36 / 169 (21.3%)\nMax absolute difference: 0.0661357\nMax relative difference: 13.76574177\n x: array([[ 5.184611e-02,  6.073153e-14,  4.438722e-14,  2.228989e-14,\n         9.236631e-14,  2.692151e-14, -4.047637e-15,  6.134376e-14,\n        -3.524090e-02, -7.085975e-02, -1.012838e-01,  2.680030e-04,...\n y: array([[ 6.781935e-02,  8.518414e-14,  2.845451e-14,  1.741941e-14,\n         6.597328e-14,  4.342148e-14,  3.085712e-15,  6.846690e-14,\n        -4.609825e-02, -9.269090e-02, -1.324883e-01,  3.505719e-04,...\n\n======================================================================\nFAIL: test_fe_cr1_independent_statsmodels (test_performance_motion.PerformanceMotionTests.test_fe_cr1_independent_statsmodels)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\HSINYH~1.YAN\\AppData\\Local\\Temp\\performance-synthetic-m66omsfm\\unit\\tests\\test_performance_motion.py\", line 80, in test_fe_cr1_independent_statsmodels\n    self.assertAlmostEqual(coefficient['se']**2, oracle.cov_params()[-1, -1], places=8)\nAssertionError: 0.008698104608028528 != 0.011242448132828504 within 8 places (0.0025443435247999753 difference)\n\n----------------------------------------------------------------------\nRan 26 tests in 1.988s\n\nFAILED (failures=2)\n",
+        "exit_code": 1
+      },
+      "checks": [
+        {
+          "unit": "performance_motion",
+          "exit_code": 1,
+          "output": "FAIL assertion \nNot equal to tolerance rtol=1e-09, atol=1e-08\n\nMismatched elements: 9 / 100 (9%)\nMax absolute difference: 0.03370814\nMax relative difference: 16.96943607\n x: array([[ 2.037810e-02,  3.150271e-15,  4.641096e-15, -5.658661e-15,\n         2.161249e-14, -4.893934e-15, -3.350256e-15, -6.150895e-15,\n        -4.075621e-02, -5.184368e-03],...\n y: array([[ 2.880514e-02, -5.197116e-16, -4.698886e-15, -1.396297e-14,\n        -1.353366e-15, -1.336620e-14, -1.275828e-14, -1.221102e-14,\n        -5.761028e-02, -7.328280e-03],...\n",
+          "stderr": "",
+          "failures": 1,
+          "errors": 0
+        },
+        {
+          "unit": "heading_duration",
+          "exit_code": 0,
+          "output": "PASS full_window samples=7500\nPASS yaw_complex_oracle max_error=1.199040866595169e-14\nPASS scale_squared ratio=100.00000000000004\n",
+          "stderr": "",
+          "failures": 0,
+          "errors": 0
+        },
+        {
+          "unit": "performance_contrasts",
+          "exit_code": 0,
+          "output": "PASS equal_person_weight difference=13.5\nPASS paired_t p=1.0808628373538561e-06\n",
+          "stderr": "",
+          "failures": 0,
+          "errors": 0
+        },
+        {
+          "unit": "performance_repeatability",
+          "exit_code": 0,
+          "output": "PASS sample_sd sd=10.0\nPASS single_trial sd=null\nPASS no_repeats sd=null\n",
+          "stderr": "",
+          "failures": 0,
+          "errors": 0
+        }
+      ],
+      "new_repo_failures": 2,
+      "new_repo_errors": 0,
+      "independent_failures": 1,
+      "independent_errors": 0,
+      "killed_by_assertion": true
+    }
+  ],
+  "m0_reds_subtracted": true,
+  "passed": false
+}

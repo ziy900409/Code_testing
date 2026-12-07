@@ -1,5 +1,9 @@
 # Asymmetry 分析重現
 
+最新四任務增量已完成來源預檢、實作驗收、真實分析、繁中報告、封存後獨立驗證與最終交付稽核。入口：[SmallFlick納入規格](verification/performance_four_tasks/SPEC.md)、[固定設定](verification/performance_four_tasks/analysis_config.json)、[執行與交付狀態／交接](verification/performance_four_tasks/HANDOFF.md)。此增量加入SmallFlick、擴大家族，主分析不補值，M2重建只作敏感度；原三任務計畫與封存保留。請以各階段PASS及固定seal判定交付，不能把計畫、工程驗收或INCOMPLETE當真實分析完成。
+
+先前三任務成績與動作特徵已完成來源預檢、實作驗收、分析、繁中報告及封存後獨立驗證（2026-12-07）。入口見 [續作交接](verification/performance_motion/HANDOFF.md)、[操作說明](verification/performance_motion/README.md) 與 [原執行計畫](PERFORMANCE_MOTION_EXECUTION_PLAN.md)：LargeFlick、SmallTrack、GridShot；Vicon／Cortex；成績—動作關聯、B 對照與重複試次一致性。不劣性門檻未定，GridShot 無跨試次重複資料；方法層維持暫定。
+
 這裡保存重現工具、操作說明與不含受試者資料的進度。十二人已完成同規格原始 EMG 探索性重算、四任務 B 對照條件活動，以及 M–R 夾角—EMG—Score 的來源整合、探索模型、圖表、繁中報告與獨立核對。正式 MVC 正規化仍未建立；工程驗收不代表方法核可。
 
 ## 目前接續入口（2026-12-03）
