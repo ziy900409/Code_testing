@@ -1,0 +1,173 @@
+{
+  "passed": true,
+  "scope": "New module importers only; no prior test imports this new module",
+  "results": [
+    {
+      "tests": 14,
+      "failures": 0,
+      "errors": 0,
+      "failed": [],
+      "error_tests": [],
+      "name": "M0",
+      "exit": 0,
+      "killed": false
+    },
+    {
+      "tests": 14,
+      "failures": 3,
+      "errors": 0,
+      "failed": [
+        "test_personal_condition_response.ResponseContract.test_direction_and_unmatched_captures",
+        "test_personal_condition_response.ResponseContract.test_independent_statistics_oracle",
+        "test_personal_condition_response.ResponseContract.test_joint_recording_set"
+      ],
+      "error_tests": [],
+      "name": "reverse_motion",
+      "exit": 1,
+      "killed": true
+    },
+    {
+      "tests": 14,
+      "failures": 4,
+      "errors": 0,
+      "failed": [
+        "test_personal_condition_response.ResponseContract.test_direction_and_unmatched_captures",
+        "test_personal_condition_response.ResponseContract.test_independent_statistics_oracle",
+        "test_personal_condition_response.ResponseContract.test_joint_recording_set",
+        "test_personal_condition_response.ResponseContract.test_subject_equal_weight"
+      ],
+      "error_tests": [],
+      "name": "reverse_score",
+      "exit": 1,
+      "killed": true
+    },
+    {
+      "tests": 14,
+      "failures": 2,
+      "errors": 0,
+      "failed": [
+        "test_personal_condition_response.ResponseContract.test_independent_statistics_oracle",
+        "test_personal_condition_response.ResponseContract.test_subject_equal_weight"
+      ],
+      "error_tests": [],
+      "name": "trial_weighted_people",
+      "exit": 1,
+      "killed": true
+    },
+    {
+      "tests": 14,
+      "failures": 2,
+      "errors": 0,
+      "failed": [
+        "test_personal_condition_response.ResponseContract.test_independent_statistics_oracle",
+        "test_personal_condition_response.ResponseContract.test_joint_recording_set"
+      ],
+      "error_tests": [],
+      "name": "separate_score_set",
+      "exit": 1,
+      "killed": true
+    },
+    {
+      "tests": 14,
+      "failures": 2,
+      "errors": 0,
+      "failed": [
+        "test_personal_condition_response.ResponseContract.test_independent_metric_and_comparator_missingness",
+        "test_personal_condition_response.ResponseContract.test_independent_statistics_oracle"
+      ],
+      "error_tests": [],
+      "name": "global_heading_gate",
+      "exit": 1,
+      "killed": true
+    },
+    {
+      "tests": 14,
+      "failures": 3,
+      "errors": 0,
+      "failed": [
+        "test_personal_condition_response.ResponseContract.test_direction_and_unmatched_captures",
+        "test_personal_condition_response.ResponseContract.test_joint_recording_set",
+        "test_personal_condition_response.ResponseContract.test_sample_sd_singleton_and_no_ci"
+      ],
+      "error_tests": [],
+      "name": "cross_condition_capture_pair",
+      "exit": 1,
+      "killed": true
+    },
+    {
+      "tests": 14,
+      "failures": 2,
+      "errors": 0,
+      "failed": [
+        "test_personal_condition_response.ResponseContract.test_duplicate_keys_isolate_all_members",
+        "test_personal_condition_response.ResponseContract.test_reused_physical_or_score_source_isolated"
+      ],
+      "error_tests": [],
+      "name": "drop_duplicate_gate",
+      "exit": 1,
+      "killed": true
+    },
+    {
+      "tests": 14,
+      "failures": 1,
+      "errors": 0,
+      "failed": [
+        "test_personal_condition_response.ResponseContract.test_source_and_window_conflicts"
+      ],
+      "error_tests": [],
+      "name": "drop_source_window_gate",
+      "exit": 1,
+      "killed": true
+    },
+    {
+      "tests": 14,
+      "failures": 3,
+      "errors": 0,
+      "failed": [
+        "test_personal_condition_response.ResponseContract.test_complete_expected_trial_sensitivity",
+        "test_personal_condition_response.ResponseContract.test_four_tasks_and_gridshot_complete_singleton",
+        "test_personal_condition_response.ResponseContract.test_independent_statistics_oracle"
+      ],
+      "error_tests": [],
+      "name": "complete_means_one",
+      "exit": 1,
+      "killed": true
+    },
+    {
+      "tests": 14,
+      "failures": 2,
+      "errors": 0,
+      "failed": [
+        "test_personal_condition_response.ResponseContract.test_independent_statistics_oracle",
+        "test_personal_condition_response.ResponseContract.test_sample_sd_singleton_and_no_ci"
+      ],
+      "error_tests": [],
+      "name": "population_sd",
+      "exit": 1,
+      "killed": true
+    },
+    {
+      "tests": 14,
+      "failures": 3,
+      "errors": 0,
+      "failed": [
+        "test_personal_condition_response.ResponseContract.test_four_tasks_and_gridshot_complete_singleton",
+        "test_personal_condition_response.ResponseContract.test_independent_statistics_oracle",
+        "test_personal_condition_response.ResponseContract.test_sample_sd_singleton_and_no_ci"
+      ],
+      "error_tests": [],
+      "name": "singleton_sd_zero",
+      "exit": 1,
+      "killed": true
+    }
+  ],
+  "source_hashes": {
+    "tools/personal_condition_audit.py": "492ebb4edd7b289b621f2ece3265ddb6572ff3c88c0555d74ff12f24704e75ad",
+    "tools/personal_condition_oracle.py": "bf9f5a36e8f3476fc52930a02dd63fb181b1065747c0e6808a203317693a6408",
+    "tools/personal_condition_report.py": "854f31e98046fd3c791ac965611ae762175c35faedd446b7bb8394268b9eb605",
+    "tools/personal_condition_response.py": "bc9b7388dfebe58ad484fd5e834188d627f3cb1450808edc6d0eb73c0b5438ea",
+    "tools/personal_condition_run.py": "fbe10de688f4e1fbfeec2229aedf7ba56aabbcbb9720dabb90937a99c6d52ce1",
+    "tools/personal_condition_validate.py": "0d4964c935f20823a10137e20bb0c908b7475ef84760a9fcaae4ff40f57e30cf",
+    "tests/test_personal_condition_response.py": "c2ca30d2cde6078a30e2443543e7fa648f44841bf4bbd48b94f49e89caa65563"
+  }
+}

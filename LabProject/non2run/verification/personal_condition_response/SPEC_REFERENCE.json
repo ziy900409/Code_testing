@@ -1,0 +1,28 @@
+{
+  "passed": true,
+  "known_answers": 7,
+  "M0_failures": [],
+  "mutants": {
+    "reverse": [
+      "B-C and unmatched captures",
+      "same recording set"
+    ],
+    "weight": [
+      "subject equal weight"
+    ],
+    "separate": [
+      "same recording set"
+    ],
+    "global": [
+      "independent missingness"
+    ],
+    "duplicate": [
+      "all duplicates isolated"
+    ],
+    "complete": [
+      "complete expected counts"
+    ]
+  },
+  "scope": "Throwaway reference core aggregation; source fingerprint acceptance separately tested against production",
+  "ordering": "Specification fixed before production; reference discrimination executed after first implementation; no claim of reference-first execution"
+}

@@ -1,0 +1,224 @@
+{
+  "passed": true,
+  "font": "Microsoft JhengHei",
+  "figures": [
+    {
+      "figure": "LargeFlick_heading_area_responses",
+      "png_size": [
+        5434,
+        3034
+      ],
+      "nonempty": true,
+      "no_missing_glyphs": true
+    },
+    {
+      "figure": "LargeFlick_heading_area_trials_available",
+      "png_size": [
+        5734,
+        3034
+      ],
+      "nonempty": true,
+      "no_missing_glyphs": true
+    },
+    {
+      "figure": "LargeFlick_heading_area_trials_complete",
+      "png_size": [
+        5734,
+        3034
+      ],
+      "nonempty": true,
+      "no_missing_glyphs": true
+    },
+    {
+      "figure": "LargeFlick_mr_angle_sd_responses",
+      "png_size": [
+        5434,
+        3034
+      ],
+      "nonempty": true,
+      "no_missing_glyphs": true
+    },
+    {
+      "figure": "LargeFlick_mr_angle_sd_trials_available",
+      "png_size": [
+        5734,
+        3034
+      ],
+      "nonempty": true,
+      "no_missing_glyphs": true
+    },
+    {
+      "figure": "LargeFlick_mr_angle_sd_trials_complete",
+      "png_size": [
+        5734,
+        3034
+      ],
+      "nonempty": true,
+      "no_missing_glyphs": true
+    },
+    {
+      "figure": "SmallFlick_heading_area_responses",
+      "png_size": [
+        5434,
+        3034
+      ],
+      "nonempty": true,
+      "no_missing_glyphs": true
+    },
+    {
+      "figure": "SmallFlick_heading_area_trials_available",
+      "png_size": [
+        5734,
+        3034
+      ],
+      "nonempty": true,
+      "no_missing_glyphs": true
+    },
+    {
+      "figure": "SmallFlick_heading_area_trials_complete",
+      "png_size": [
+        5734,
+        3034
+      ],
+      "nonempty": true,
+      "no_missing_glyphs": true
+    },
+    {
+      "figure": "SmallFlick_mr_angle_sd_responses",
+      "png_size": [
+        5434,
+        3034
+      ],
+      "nonempty": true,
+      "no_missing_glyphs": true
+    },
+    {
+      "figure": "SmallFlick_mr_angle_sd_trials_available",
+      "png_size": [
+        5734,
+        3034
+      ],
+      "nonempty": true,
+      "no_missing_glyphs": true
+    },
+    {
+      "figure": "SmallFlick_mr_angle_sd_trials_complete",
+      "png_size": [
+        5734,
+        3034
+      ],
+      "nonempty": true,
+      "no_missing_glyphs": true
+    },
+    {
+      "figure": "SmallTrack_heading_area_responses",
+      "png_size": [
+        5434,
+        3034
+      ],
+      "nonempty": true,
+      "no_missing_glyphs": true
+    },
+    {
+      "figure": "SmallTrack_heading_area_trials_available",
+      "png_size": [
+        5734,
+        3034
+      ],
+      "nonempty": true,
+      "no_missing_glyphs": true
+    },
+    {
+      "figure": "SmallTrack_heading_area_trials_complete",
+      "png_size": [
+        5734,
+        3034
+      ],
+      "nonempty": true,
+      "no_missing_glyphs": true
+    },
+    {
+      "figure": "SmallTrack_mr_angle_sd_responses",
+      "png_size": [
+        5434,
+        3034
+      ],
+      "nonempty": true,
+      "no_missing_glyphs": true
+    },
+    {
+      "figure": "SmallTrack_mr_angle_sd_trials_available",
+      "png_size": [
+        5734,
+        3034
+      ],
+      "nonempty": true,
+      "no_missing_glyphs": true
+    },
+    {
+      "figure": "SmallTrack_mr_angle_sd_trials_complete",
+      "png_size": [
+        5734,
+        3034
+      ],
+      "nonempty": true,
+      "no_missing_glyphs": true
+    },
+    {
+      "figure": "GridShot_heading_area_responses",
+      "png_size": [
+        5434,
+        3034
+      ],
+      "nonempty": true,
+      "no_missing_glyphs": true
+    },
+    {
+      "figure": "GridShot_heading_area_trials_available",
+      "png_size": [
+        5734,
+        3034
+      ],
+      "nonempty": true,
+      "no_missing_glyphs": true
+    },
+    {
+      "figure": "GridShot_heading_area_trials_complete",
+      "png_size": [
+        5734,
+        3034
+      ],
+      "nonempty": true,
+      "no_missing_glyphs": true
+    },
+    {
+      "figure": "GridShot_mr_angle_sd_responses",
+      "png_size": [
+        5434,
+        3034
+      ],
+      "nonempty": true,
+      "no_missing_glyphs": true
+    },
+    {
+      "figure": "GridShot_mr_angle_sd_trials_available",
+      "png_size": [
+        5734,
+        3034
+      ],
+      "nonempty": true,
+      "no_missing_glyphs": true
+    },
+    {
+      "figure": "GridShot_mr_angle_sd_trials_complete",
+      "png_size": [
+        5734,
+        3034
+      ],
+      "nonempty": true,
+      "no_missing_glyphs": true
+    }
+  ],
+  "links_checked": 109,
+  "figure_pairs": 24
+}

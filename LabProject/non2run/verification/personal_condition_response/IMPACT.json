@@ -1,0 +1,9 @@
+{
+  "synthetic_only": true,
+  "joint_delta_Score": 50.0,
+  "prohibited_separate_mean_delta_Score": 500.0,
+  "available_people": 1,
+  "complete_people": 0,
+  "subject_equal_mean": 25.0,
+  "prohibited_trial_weighted_mean": 17.5
+}
