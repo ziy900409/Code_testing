@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "tasks": {"LargeFlick": 20, "SmallFlick": 20, "SmallTrack": 20, "GridShot": 150},
+  "markers": ["M1", "M2", "M3"],
+  "filter": {"order": 2, "cutoff_hz": 12.468827930174562, "padtype": "odd", "padlen": 9},
+  "thresholds_mm_s": [1, 2, 5, 10, 20, 50],
+  "minimum_move_s": 0.10,
+  "merge_low_gap_s": 0.05,
+  "boundary_trim_s": 0.25,
+  "noise_sigma_mm": [0.01, 0.05, 0.10],
+  "noise_seed": 731,
+  "fs_synthetic": [50, 100, 180, 250],
+  "candidate_metrics": ["low_speed_fraction", "moving_speed_median"],
+  "threshold_identifiability": {"fraction_span_max": 0.10, "speed_relative_span_max": 0.20},
+  "noise_identifiability": {"fraction_difference_max": 0.05, "speed_relative_difference_max": 0.10},
+  "similar_heading_area_max_ratio": 1.10,
+  "score_family_size": 8,
+  "score_gate": "CLOSED_NO_INDEPENDENT_THRESHOLD_VALIDATION",
+  "independent_threshold_validation": null,
+  "method_judge": "PROVISIONAL"
+}

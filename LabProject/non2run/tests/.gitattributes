@@ -1,0 +1,2 @@
+# Preserve the motion time structure acceptance suite's tested bytes.
+test_motion_time_structure.py -text

@@ -1,0 +1,7 @@
+{
+  "cpu_logical": 28,
+  "memory_available_bytes": 12777525248,
+  "disk_free_bytes": 550620823552,
+  "strategy": "Sequential recording-wise CPU; no dependency changes",
+  "detector_fallback": "Skill detector psutil unavailable; stdlib Windows memory API"
+}

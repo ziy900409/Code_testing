@@ -1,0 +1,4 @@
+# Preserve the original bytes of specifications and synthetic evidence.
+* -text whitespace=cr-at-eol
+# Keep the trace renderer's verbatim trailing blank line.
+TRACE.md whitespace=cr-at-eol,-blank-at-eof

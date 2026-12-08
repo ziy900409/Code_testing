@@ -1,0 +1,42 @@
+[
+  {
+    "mutant": "M0",
+    "tests": 5,
+    "failures": 0,
+    "errors": 0,
+    "exit": 0,
+    "log": ".....\n----------------------------------------------------------------------\nRan 5 tests in 0.006s\n\nOK\n"
+  },
+  {
+    "mutant": "wrong_fraction",
+    "tests": 5,
+    "failures": 2,
+    "errors": 0,
+    "exit": 1,
+    "log": ".F.F.\n======================================================================\nFAIL: test_short_excursion (checks.KnownAnswers.test_short_excursion)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\verification\\motion_time_structure\\checks.py\", line 78, in test_short_excursion\n    self.assertEqual(z['low_speed_fraction'], 1)\nAssertionError: 0.0 != 1\n\n======================================================================\nFAIL: test_censored_edges (checks.KnownAnswers.test_censored_edges)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\verification\\motion_time_structure\\checks.py\", line 92, in test_censored_edges\n    self.assertAlmostEqual(z['low_speed_fraction'], 4/24)\nAssertionError: 0.8333333333333334 != 0.16666666666666666 within 7 places (0.6666666666666667 difference)\n\n----------------------------------------------------------------------\nRan 5 tests in 0.004s\n\nFAILED (failures=2)\n"
+  },
+  {
+    "mutant": "offset",
+    "tests": 5,
+    "failures": 2,
+    "errors": 0,
+    "exit": 1,
+    "log": "F...F\n======================================================================\nFAIL: test_half_and_offset (checks.KnownAnswers.test_half_and_offset)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\verification\\motion_time_structure\\checks.py\", line 73, in test_half_and_offset\n    self.assertEqual(z['segments'][0]['raw_interval'], [13, 33])\nAssertionError: Lists differ: [0, 20] != [13, 33]\n\nFirst differing element 0:\n0\n13\n\n- [0, 20]\n+ [13, 33]\n\n======================================================================\nFAIL: test_interval_partition (checks.KnownAnswers.test_interval_partition)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\verification\\motion_time_structure\\checks.py\", line 103, in test_interval_partition\n    self.assertEqual(z['segments'][0]['raw_interval'][0], 17)\nAssertionError: 0 != 17\n\n----------------------------------------------------------------------\nRan 5 tests in 0.001s\n\nFAILED (failures=2)\n"
+  },
+  {
+    "mutant": "short_move",
+    "tests": 5,
+    "failures": 4,
+    "errors": 0,
+    "exit": 1,
+    "log": "FFFF.\n======================================================================\nFAIL: test_half_and_offset (checks.KnownAnswers.test_half_and_offset)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\verification\\motion_time_structure\\checks.py\", line 70, in test_half_and_offset\n    self.assertEqual(z['low_speed_fraction'], .5)\nAssertionError: 1.0 != 0.5\n\n======================================================================\nFAIL: test_short_excursion (checks.KnownAnswers.test_short_excursion)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\verification\\motion_time_structure\\checks.py\", line 78, in test_short_excursion\n    self.assertEqual(z['low_speed_fraction'], 1)\nAssertionError: 0.8695652173913043 != 1\n\n======================================================================\nFAIL: test_merge_and_equal (checks.KnownAnswers.test_merge_and_equal)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\verification\\motion_time_structure\\checks.py\", line 84, in test_merge_and_equal\n    np.testing.assert_array_equal(mask, oracle_mask(speed, 100, 5))\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.venv-analysis\\Lib\\site-packages\\numpy\\testing\\_private\\utils.py\", line 920, in assert_array_equal\n    assert_array_compare(operator.__eq__, x, y, err_msg=err_msg,\n  File \"C:\\Users\\Hsin.YH.Yang\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\contextlib.py\", line 81, in inner\n    return func(*args, **kwds)\n           ^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.venv-analysis\\Lib\\site-packages\\numpy\\testing\\_private\\utils.py\", line 797, in assert_array_compare\n    raise AssertionError(msg)\nAssertionError: \nArrays are not equal\n\nMismatched elements: 44 / 44 (100%)\n x: array([False, False, False, False, False, False, False, False, False,\n       False, False, False, False, False, False, False, False, False,\n       False, False, False, False, False, False, False, False, False,...\n y: array([ True,  True,  True,  True,  True,  True,  True,  True,  True,\n        True,  True,  True,  True,  True,  True,  True,  True,  True,\n        True,  True,  True,  True,  True,  True,  True,  True,  True,...\n\n======================================================================\nFAIL: test_censored_edges (checks.KnownAnswers.test_censored_edges)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\verification\\motion_time_structure\\checks.py\", line 92, in test_censored_edges\n    self.assertAlmostEqual(z['low_speed_fraction'], 4/24)\nAssertionError: 1.0 != 0.16666666666666666 within 7 places (0.8333333333333334 difference)\n\n----------------------------------------------------------------------\nRan 5 tests in 0.006s\n\nFAILED (failures=4)\n"
+  },
+  {
+    "mutant": "merge",
+    "tests": 5,
+    "failures": 1,
+    "errors": 0,
+    "exit": 1,
+    "log": "..F..\n======================================================================\nFAIL: test_merge_and_equal (checks.KnownAnswers.test_merge_and_equal)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\verification\\motion_time_structure\\checks.py\", line 84, in test_merge_and_equal\n    np.testing.assert_array_equal(mask, oracle_mask(speed, 100, 5))\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.venv-analysis\\Lib\\site-packages\\numpy\\testing\\_private\\utils.py\", line 920, in assert_array_equal\n    assert_array_compare(operator.__eq__, x, y, err_msg=err_msg,\n  File \"C:\\Users\\Hsin.YH.Yang\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\contextlib.py\", line 81, in inner\n    return func(*args, **kwds)\n           ^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\.venv-analysis\\Lib\\site-packages\\numpy\\testing\\_private\\utils.py\", line 797, in assert_array_compare\n    raise AssertionError(msg)\nAssertionError: \nArrays are not equal\n\nMismatched elements: 4 / 44 (9.09%)\n x: array([ True,  True,  True,  True,  True,  True,  True,  True,  True,\n        True,  True,  True,  True,  True,  True,  True,  True,  True,\n        True,  True, False, False, False, False,  True,  True,  True,...\n y: array([ True,  True,  True,  True,  True,  True,  True,  True,  True,\n        True,  True,  True,  True,  True,  True,  True,  True,  True,\n        True,  True,  True,  True,  True,  True,  True,  True,  True,...\n\n----------------------------------------------------------------------\nRan 5 tests in 0.004s\n\nFAILED (failures=1)\n"
+  }
+]

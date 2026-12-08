@@ -1,0 +1,2 @@
+# Preserve exact bytes used by the sealed motion time structure analysis.
+motion_time_structure*.py -text

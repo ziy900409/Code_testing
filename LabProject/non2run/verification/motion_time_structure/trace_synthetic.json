@@ -1,0 +1,1230 @@
+{
+ "targets": [
+  "motion_time_structure:summarize",
+  "motion_time_structure:segment_speed"
+ ],
+ "inputs": "LabProject/non2run/verification/motion_time_structure/inputs.py",
+ "cases": [
+  {
+   "name": "switch_nonzero_origin",
+   "steps": [
+    {
+     "func": "summarize",
+     "file": "../../tools/motion_time_structure.py",
+     "line": 75,
+     "source": "def summarize(speed, fs, threshold, config, offset=0):",
+     "changes": {
+      "speed": {
+       "type": "ndarray",
+       "shape": [
+        40
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 0.0,
+       "max": 10.0,
+       "values": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0
+       ]
+      },
+      "fs": 100,
+      "threshold": 5,
+      "config": {
+       "minimum_move_s": 0.1,
+       "merge_low_gap_s": 0.05
+      },
+      "offset": 13
+     }
+    },
+    {
+     "func": "summarize",
+     "file": "../../tools/motion_time_structure.py",
+     "line": 76,
+     "source": "s = np.asarray(speed, float)",
+     "changes": {
+      "s": {
+       "type": "ndarray",
+       "shape": [
+        40
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 0.0,
+       "max": 10.0,
+       "values": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0
+       ]
+      }
+     }
+    },
+    {
+     "func": "segment_speed",
+     "file": "../../tools/motion_time_structure.py",
+     "line": 59,
+     "source": "def segment_speed(speed, fs, threshold, minimum, gap):",
+     "changes": {
+      "speed": {
+       "type": "ndarray",
+       "shape": [
+        40
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 0.0,
+       "max": 10.0,
+       "values": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0
+       ]
+      },
+      "fs": 100,
+      "threshold": 5,
+      "minimum": 0.1,
+      "gap": 0.05
+     }
+    },
+    {
+     "func": "segment_speed",
+     "file": "../../tools/motion_time_structure.py",
+     "line": 60,
+     "source": "s = np.asarray(speed, float)",
+     "changes": {
+      "s": {
+       "type": "ndarray",
+       "shape": [
+        40
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 0.0,
+       "max": 10.0,
+       "values": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0
+       ]
+      }
+     }
+    },
+    {
+     "func": "segment_speed",
+     "file": "../../tools/motion_time_structure.py",
+     "line": 65,
+     "source": "moving = s > threshold",
+     "changes": {
+      "moving": {
+       "type": "ndarray",
+       "shape": [
+        40
+       ],
+       "dtype": "bool",
+       "nan": 0,
+       "min": 0.0,
+       "max": 1.0,
+       "values": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+       ]
+      }
+     }
+    },
+    {
+     "func": "segment_speed",
+     "file": "../../tools/motion_time_structure.py",
+     "line": 66,
+     "source": "for a, b, state in runs(moving):",
+     "changes": {
+      "a": 0,
+      "b": 20,
+      "state": false
+     }
+    },
+    {
+     "func": "segment_speed",
+     "file": "../../tools/motion_time_structure.py",
+     "line": 66,
+     "source": "for a, b, state in runs(moving):",
+     "changes": {
+      "a": 20,
+      "b": 40,
+      "state": true
+     }
+    },
+    {
+     "func": "segment_speed",
+     "file": "../../tools/motion_time_structure.py",
+     "line": 69,
+     "source": "for a, b, state in runs(moving):",
+     "changes": {
+      "a": 0,
+      "b": 20,
+      "state": false
+     }
+    },
+    {
+     "func": "segment_speed",
+     "file": "../../tools/motion_time_structure.py",
+     "line": 69,
+     "source": "for a, b, state in runs(moving):",
+     "changes": {
+      "a": 20,
+      "b": 40,
+      "state": true
+     }
+    },
+    {
+     "func": "segment_speed",
+     "file": "../../tools/motion_time_structure.py",
+     "line": 72,
+     "source": "return",
+     "changes": {
+      "<return>": {
+       "type": "ndarray",
+       "shape": [
+        40
+       ],
+       "dtype": "bool",
+       "nan": 0,
+       "min": 0.0,
+       "max": 1.0,
+       "values": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+       ]
+      }
+     }
+    },
+    {
+     "func": "summarize",
+     "file": "../../tools/motion_time_structure.py",
+     "line": 77,
+     "source": "moving = segment_speed(s, fs, threshold, config['minimum_move_s'], config['merge_low_gap_s'])",
+     "changes": {
+      "moving": {
+       "type": "ndarray",
+       "shape": [
+        40
+       ],
+       "dtype": "bool",
+       "nan": 0,
+       "min": 0.0,
+       "max": 1.0,
+       "values": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+       ]
+      }
+     }
+    },
+    {
+     "func": "summarize",
+     "file": "../../tools/motion_time_structure.py",
+     "line": 80,
+     "source": "duration_s=(b-a)/fs, censored=a == 0 or b == len(s)) for a, b, state in runs(moving)]",
+     "changes": {
+      "a": 0,
+      "b": 20,
+      "state": false
+     }
+    },
+    {
+     "func": "summarize",
+     "file": "../../tools/motion_time_structure.py",
+     "line": 80,
+     "source": "duration_s=(b-a)/fs, censored=a == 0 or b == len(s)) for a, b, state in runs(moving)]",
+     "changes": {
+      "a": 20,
+      "b": 40,
+      "state": true
+     }
+    },
+    {
+     "func": "summarize",
+     "file": "../../tools/motion_time_structure.py",
+     "line": 78,
+     "source": "segments = [dict(state='moving' if state else 'low_speed',",
+     "changes": {
+      "segments": [
+       {
+        "state": "low_speed",
+        "raw_interval": [
+         13,
+         33
+        ],
+        "time_interval_s": [
+         0.13,
+         0.33
+        ],
+        "duration_s": 0.2,
+        "censored": true
+       },
+       {
+        "state": "moving",
+        "raw_interval": [
+         33,
+         53
+        ],
+        "time_interval_s": [
+         0.33,
+         0.53
+        ],
+        "duration_s": 0.2,
+        "censored": true
+       }
+      ]
+     }
+    },
+    {
+     "func": "summarize",
+     "file": "../../tools/motion_time_structure.py",
+     "line": 81,
+     "source": "return",
+     "changes": {
+      "<return>": {
+       "low_speed_fraction": 0.5,
+       "moving_speed_median": 10.0,
+       "low_speed_fraction_status": "COMPUTED_PROVISIONAL",
+       "moving_speed_median_status": "COMPUTED_PROVISIONAL",
+       "threshold_mm_s": 5.0,
+       "exposure_s": 0.4,
+       "moving_intervals": 20,
+       "low_speed_intervals": 20,
+       "segments": [
+        {
+         "state": "low_speed",
+         "raw_interval": {
+          "type": "list",
+          "repr": "[13, 33]"
+         },
+         "time_interval_s": {
+          "type": "list",
+          "repr": "[0.13, 0.33]"
+         },
+         "duration_s": 0.2,
+         "censored": true
+        },
+        {
+         "state": "moving",
+         "raw_interval": {
+          "type": "list",
+          "repr": "[33, 53]"
+         },
+         "time_interval_s": {
+          "type": "list",
+          "repr": "[0.33, 0.53]"
+         },
+         "duration_s": 0.2,
+         "censored": true
+        }
+       ]
+      }
+     }
+    }
+   ]
+  },
+  {
+   "name": "short_gap",
+   "steps": [
+    {
+     "func": "summarize",
+     "file": "../../tools/motion_time_structure.py",
+     "line": 75,
+     "source": "def summarize(speed, fs, threshold, config, offset=0):",
+     "changes": {
+      "speed": {
+       "type": "ndarray",
+       "shape": [
+        44
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 0.0,
+       "max": 10.0,
+       "values": [
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0
+       ]
+      },
+      "fs": 100,
+      "threshold": 5,
+      "config": {
+       "minimum_move_s": 0.1,
+       "merge_low_gap_s": 0.05
+      },
+      "offset": 7
+     }
+    },
+    {
+     "func": "summarize",
+     "file": "../../tools/motion_time_structure.py",
+     "line": 76,
+     "source": "s = np.asarray(speed, float)",
+     "changes": {
+      "s": {
+       "type": "ndarray",
+       "shape": [
+        44
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 0.0,
+       "max": 10.0,
+       "values": [
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0
+       ]
+      }
+     }
+    },
+    {
+     "func": "segment_speed",
+     "file": "../../tools/motion_time_structure.py",
+     "line": 59,
+     "source": "def segment_speed(speed, fs, threshold, minimum, gap):",
+     "changes": {
+      "speed": {
+       "type": "ndarray",
+       "shape": [
+        44
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 0.0,
+       "max": 10.0,
+       "values": [
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0
+       ]
+      },
+      "fs": 100,
+      "threshold": 5,
+      "minimum": 0.1,
+      "gap": 0.05
+     }
+    },
+    {
+     "func": "segment_speed",
+     "file": "../../tools/motion_time_structure.py",
+     "line": 60,
+     "source": "s = np.asarray(speed, float)",
+     "changes": {
+      "s": {
+       "type": "ndarray",
+       "shape": [
+        44
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 0.0,
+       "max": 10.0,
+       "values": [
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0
+       ]
+      }
+     }
+    },
+    {
+     "func": "segment_speed",
+     "file": "../../tools/motion_time_structure.py",
+     "line": 65,
+     "source": "moving = s > threshold",
+     "changes": {
+      "moving": {
+       "type": "ndarray",
+       "shape": [
+        44
+       ],
+       "dtype": "bool",
+       "nan": 0,
+       "min": 0.0,
+       "max": 1.0,
+       "values": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        false,
+        false,
+        false,
+        false,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+       ]
+      }
+     }
+    },
+    {
+     "func": "segment_speed",
+     "file": "../../tools/motion_time_structure.py",
+     "line": 66,
+     "source": "for a, b, state in runs(moving):",
+     "changes": {
+      "a": 0,
+      "b": 20,
+      "state": true
+     }
+    },
+    {
+     "func": "segment_speed",
+     "file": "../../tools/motion_time_structure.py",
+     "line": 66,
+     "source": "for a, b, state in runs(moving):",
+     "changes": {
+      "a": 20,
+      "b": 24,
+      "state": false
+     }
+    },
+    {
+     "func": "segment_speed",
+     "file": "../../tools/motion_time_structure.py",
+     "line": 68,
+     "source": "moving[a:b] = True",
+     "changes": {
+      "moving": {
+       "type": "ndarray",
+       "shape": [
+        44
+       ],
+       "dtype": "bool",
+       "nan": 0,
+       "min": 1.0,
+       "max": 1.0,
+       "values": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+       ]
+      }
+     }
+    },
+    {
+     "func": "segment_speed",
+     "file": "../../tools/motion_time_structure.py",
+     "line": 66,
+     "source": "for a, b, state in runs(moving):",
+     "changes": {
+      "a": 24,
+      "b": 44,
+      "state": true
+     }
+    },
+    {
+     "func": "segment_speed",
+     "file": "../../tools/motion_time_structure.py",
+     "line": 69,
+     "source": "for a, b, state in runs(moving):",
+     "changes": {
+      "a": 0
+     }
+    },
+    {
+     "func": "segment_speed",
+     "file": "../../tools/motion_time_structure.py",
+     "line": 72,
+     "source": "return",
+     "changes": {
+      "<return>": {
+       "type": "ndarray",
+       "shape": [
+        44
+       ],
+       "dtype": "bool",
+       "nan": 0,
+       "min": 1.0,
+       "max": 1.0,
+       "values": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+       ]
+      }
+     }
+    },
+    {
+     "func": "summarize",
+     "file": "../../tools/motion_time_structure.py",
+     "line": 77,
+     "source": "moving = segment_speed(s, fs, threshold, config['minimum_move_s'], config['merge_low_gap_s'])",
+     "changes": {
+      "moving": {
+       "type": "ndarray",
+       "shape": [
+        44
+       ],
+       "dtype": "bool",
+       "nan": 0,
+       "min": 1.0,
+       "max": 1.0,
+       "values": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+       ]
+      }
+     }
+    },
+    {
+     "func": "summarize",
+     "file": "../../tools/motion_time_structure.py",
+     "line": 80,
+     "source": "duration_s=(b-a)/fs, censored=a == 0 or b == len(s)) for a, b, state in runs(moving)]",
+     "changes": {
+      "a": 0,
+      "b": 44,
+      "state": true
+     }
+    },
+    {
+     "func": "summarize",
+     "file": "../../tools/motion_time_structure.py",
+     "line": 78,
+     "source": "segments = [dict(state='moving' if state else 'low_speed',",
+     "changes": {
+      "segments": [
+       {
+        "state": "moving",
+        "raw_interval": [
+         7,
+         51
+        ],
+        "time_interval_s": [
+         0.07,
+         0.51
+        ],
+        "duration_s": 0.44,
+        "censored": true
+       }
+      ]
+     }
+    },
+    {
+     "func": "summarize",
+     "file": "../../tools/motion_time_structure.py",
+     "line": 81,
+     "source": "return",
+     "changes": {
+      "<return>": {
+       "low_speed_fraction": 0.0,
+       "moving_speed_median": 10.0,
+       "low_speed_fraction_status": "COMPUTED_PROVISIONAL",
+       "moving_speed_median_status": "COMPUTED_PROVISIONAL",
+       "threshold_mm_s": 5.0,
+       "exposure_s": 0.44,
+       "moving_intervals": 44,
+       "low_speed_intervals": 0,
+       "segments": [
+        {
+         "state": "moving",
+         "raw_interval": {
+          "type": "list",
+          "repr": "[7, 51]"
+         },
+         "time_interval_s": {
+          "type": "list",
+          "repr": "[0.07, 0.51]"
+         },
+         "duration_s": 0.44,
+         "censored": true
+        }
+       ]
+      }
+     }
+    }
+   ]
+  }
+ ]
+}
