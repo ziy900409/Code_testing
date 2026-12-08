@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "data_kind": "TEMPLATE_NOT_VALIDATED_REFERENCE",
+  "policy": {"path": "6.Reproducibility/NEW_COLLECTION/policy.json", "sha256": null},
+  "references": [
+    {
+      "recording_id": "REFERENCE_RECORDING_ID",
+      "c3d_path": "6.Reproducibility/NEW_COLLECTION/raw_reference.c3d",
+      "c3d_sha256": null,
+      "system": "Vicon",
+      "configuration_id": "CONFIGURATION_ID",
+      "compatibility": "different_configuration",
+      "processing_state": "raw",
+      "raw_indices": [0, 1000],
+      "split": "setting",
+      "independent": false,
+      "position_resolution_mm": null,
+      "time_resolution_s": null,
+      "speed_uncertainty_mm_s": null,
+      "sync_uncertainty_s": null,
+      "scenarios": ["stationary"],
+      "evidence": [
+        {"role": "identity", "path": "6.Reproducibility/NEW_COLLECTION/identity.json", "sha256": null, "confirmed_by": null, "review_status": "unconfirmed"},
+        {"role": "motion_reference", "path": "6.Reproducibility/NEW_COLLECTION/motion_log.json", "sha256": null, "confirmed_by": null, "review_status": "unconfirmed"},
+        {"role": "precision", "path": "6.Reproducibility/NEW_COLLECTION/precision.json", "sha256": null, "confirmed_by": null, "review_status": "unconfirmed"},
+        {"role": "synchronization", "path": "6.Reproducibility/NEW_COLLECTION/sync.json", "sha256": null, "confirmed_by": null, "review_status": "unconfirmed"},
+        {"role": "configuration", "path": "6.Reproducibility/NEW_COLLECTION/configuration.json", "sha256": null, "confirmed_by": null, "review_status": "unconfirmed"},
+        {"role": "processing", "path": "6.Reproducibility/NEW_COLLECTION/processing.json", "sha256": null, "confirmed_by": null, "review_status": "unconfirmed"}
+      ],
+      "sync": {"scale": 1.0, "offset_s": 0.0, "anchors": [
+        {"reference_s": null, "c3d_s": null, "role": "fit"},
+        {"reference_s": null, "c3d_s": null, "role": "fit"},
+        {"reference_s": null, "c3d_s": null, "role": "check"}
+      ]},
+      "segments": [
+        {"start_s": null, "end_s": null, "speed_mm_s": 0.0, "stationary_confirmed": false, "displacement_confirmed": false}
+      ]
+    }
+  ]
+}

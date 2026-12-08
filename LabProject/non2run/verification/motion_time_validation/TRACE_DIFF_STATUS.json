@@ -1,0 +1,4 @@
+{
+  "exit_code": 1,
+  "configuration_delta_only": "fs_synthetic adds 200; target does not use this list"
+}

@@ -1,0 +1,102 @@
+[
+  {
+    "file": "short_100_ideal.png",
+    "png_nonblank": true,
+    "svg_contains_synthetic": true
+  },
+  {
+    "file": "short_180_ideal.png",
+    "png_nonblank": true,
+    "svg_contains_synthetic": true
+  },
+  {
+    "file": "short_200_ideal.png",
+    "png_nonblank": true,
+    "svg_contains_synthetic": true
+  },
+  {
+    "file": "short_250_ideal.png",
+    "png_nonblank": true,
+    "svg_contains_synthetic": true
+  },
+  {
+    "file": "short_50_ideal.png",
+    "png_nonblank": true,
+    "svg_contains_synthetic": true
+  },
+  {
+    "file": "stationary_100_common.png",
+    "png_nonblank": true,
+    "svg_contains_synthetic": true
+  },
+  {
+    "file": "stationary_100_ideal.png",
+    "png_nonblank": true,
+    "svg_contains_synthetic": true
+  },
+  {
+    "file": "stationary_180_common.png",
+    "png_nonblank": true,
+    "svg_contains_synthetic": true
+  },
+  {
+    "file": "stationary_180_ideal.png",
+    "png_nonblank": true,
+    "svg_contains_synthetic": true
+  },
+  {
+    "file": "stationary_200_common.png",
+    "png_nonblank": true,
+    "svg_contains_synthetic": true
+  },
+  {
+    "file": "stationary_200_ideal.png",
+    "png_nonblank": true,
+    "svg_contains_synthetic": true
+  },
+  {
+    "file": "stationary_250_common.png",
+    "png_nonblank": true,
+    "svg_contains_synthetic": true
+  },
+  {
+    "file": "stationary_250_ideal.png",
+    "png_nonblank": true,
+    "svg_contains_synthetic": true
+  },
+  {
+    "file": "stationary_50_common.png",
+    "png_nonblank": true,
+    "svg_contains_synthetic": true
+  },
+  {
+    "file": "stationary_50_ideal.png",
+    "png_nonblank": true,
+    "svg_contains_synthetic": true
+  },
+  {
+    "file": "switch_100_ideal.png",
+    "png_nonblank": true,
+    "svg_contains_synthetic": true
+  },
+  {
+    "file": "switch_180_ideal.png",
+    "png_nonblank": true,
+    "svg_contains_synthetic": true
+  },
+  {
+    "file": "switch_200_ideal.png",
+    "png_nonblank": true,
+    "svg_contains_synthetic": true
+  },
+  {
+    "file": "switch_250_ideal.png",
+    "png_nonblank": true,
+    "svg_contains_synthetic": true
+  },
+  {
+    "file": "switch_50_ideal.png",
+    "png_nonblank": true,
+    "svg_contains_synthetic": true
+  }
+]

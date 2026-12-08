@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "upstream_delivery": "6.Reproducibility/motion_time_structure_delivery_20261207_01",
+  "upstream_delivery_seal": "bfe80a95f77e74b675782c8876adf972d0976bfd63afc286421678d924915b27",
+  "thresholds_mm_s": [
+    1,
+    2,
+    5,
+    10,
+    20,
+    50
+  ],
+  "filter": {
+    "order": 2,
+    "cutoff_hz": 12.468827930174562,
+    "padtype": "odd",
+    "padlen": 9
+  },
+  "minimum_move_s": 0.1,
+  "merge_low_gap_s": 0.05,
+  "boundary_trim_s": 0.25,
+  "fs_synthetic": [
+    50,
+    100,
+    180,
+    200,
+    250
+  ],
+  "method_acceptance": {
+    "speed_error_mm_s": null,
+    "fraction_error": null,
+    "boundary_error_s": null,
+    "duration_error_s": null
+  },
+  "reference_requirements": {
+    "position_resolution_mm": null,
+    "time_resolution_s": null,
+    "speed_uncertainty_mm_s": null,
+    "sync_uncertainty_s": null
+  },
+  "score_gate": "CLOSED_THIS_UNIT_NEVER_FITS_SCORE",
+  "method_judge": "PROVISIONAL",
+  "primary_threshold_mm_s": null,
+  "evidence_type": "METHOD_FEASIBILITY_ONLY"
+}

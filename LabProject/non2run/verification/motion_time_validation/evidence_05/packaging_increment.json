@@ -1,0 +1,23 @@
+{
+  "prior_run_sha256": "b8910ac2d414efe220b2bde68bef045c16d816c03b2da5ee6e318e69774880cf",
+  "changed_sources": [
+    "tools/motion_time_validation_run.py",
+    "verification/motion_time_validation/pipeline_smoke.py"
+  ],
+  "changed_production_functions": [
+    "freeze"
+  ],
+  "numeric_kernels_unchanged": true,
+  "numeric_evidence_files_reused_byte_exact": {
+    "checks.json": "0bfbac127e76cdde364c1aed7f16e7c9b65167472cb0689fbe9c3129a32eadd1",
+    "examples.json": "622879833d91f186c8b4562de61c88ae108e9a08a319fccf6b4da1f3306089cf",
+    "figure_acceptance.json": "649a541ffad2fda1492b74cc13a5282b13546e3734d8e1f1e0b7469ebd52627a",
+    "impact.json": "48531fd6b003f59a12292fece5aeadcf720b37c715086a715d886914d6497560",
+    "independent_checks.json": "06edee677841157c35549baefb240710ffac0ec517c50a6752cb0673725c69a2",
+    "mutations.json": "8d53a52861b32abf1c59ffabfb69c64bcc248b8f99c43d05b866d5fced6c80e3",
+    "synthetic_results.json": "3ce491cc0c7fd3d9365a7f3e66990540092c31143a37336a29cc59ac75bb0de7"
+  },
+  "mutation_results_reused_on_identical_kernel_bytes": true,
+  "frozen_cli_smoke_sha256": "2f1b2e9b0783d8deb663cea89421f9691a5844fa14fc6d2714b19e655de69684",
+  "current_full_regression_passed": true
+}

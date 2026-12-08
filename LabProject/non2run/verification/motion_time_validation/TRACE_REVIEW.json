@@ -1,0 +1,19 @@
+{
+  "rows": [
+    {
+      "case": "synthetic_known_clock",
+      "target_return_identical": true
+    },
+    {
+      "case": "different_c3d",
+      "target_return_identical": true
+    },
+    {
+      "case": "sync_error",
+      "target_return_identical": true
+    }
+  ],
+  "config_delta": "fs_synthetic adds 200; no method parameter changes",
+  "diff_tool_nonfinite_sentinel": "-inf vs -inf reported nan by trace diff; Python equality confirms unchanged internal sentinel, not a computed output",
+  "method_judge_changed": false
+}

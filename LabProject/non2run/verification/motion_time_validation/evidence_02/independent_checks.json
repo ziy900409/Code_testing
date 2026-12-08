@@ -1,0 +1,1730 @@
+[
+  {
+    "recording_id": "stationary_50_ideal",
+    "threshold_mm_s": 1,
+    "ba_speed_max_difference": 0.0,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": false
+  },
+  {
+    "recording_id": "stationary_50_ideal",
+    "threshold_mm_s": 2,
+    "ba_speed_max_difference": 0.0,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": false
+  },
+  {
+    "recording_id": "stationary_50_ideal",
+    "threshold_mm_s": 5,
+    "ba_speed_max_difference": 0.0,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": false
+  },
+  {
+    "recording_id": "stationary_50_ideal",
+    "threshold_mm_s": 10,
+    "ba_speed_max_difference": 0.0,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": false
+  },
+  {
+    "recording_id": "stationary_50_ideal",
+    "threshold_mm_s": 20,
+    "ba_speed_max_difference": 0.0,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": false
+  },
+  {
+    "recording_id": "stationary_50_ideal",
+    "threshold_mm_s": 50,
+    "ba_speed_max_difference": 0.0,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": false
+  },
+  {
+    "recording_id": "slow_50_ideal",
+    "threshold_mm_s": 1,
+    "ba_speed_max_difference": 3.552713678800501e-13,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": false
+  },
+  {
+    "recording_id": "slow_50_ideal",
+    "threshold_mm_s": 2,
+    "ba_speed_max_difference": 3.552713678800501e-13,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": false
+  },
+  {
+    "recording_id": "slow_50_ideal",
+    "threshold_mm_s": 5,
+    "ba_speed_max_difference": 3.552713678800501e-13,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": false
+  },
+  {
+    "recording_id": "slow_50_ideal",
+    "threshold_mm_s": 10,
+    "ba_speed_max_difference": 3.552713678800501e-13,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": false
+  },
+  {
+    "recording_id": "slow_50_ideal",
+    "threshold_mm_s": 20,
+    "ba_speed_max_difference": 3.552713678800501e-13,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": false
+  },
+  {
+    "recording_id": "slow_50_ideal",
+    "threshold_mm_s": 50,
+    "ba_speed_max_difference": 3.552713678800501e-13,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": false
+  },
+  {
+    "recording_id": "fast_50_ideal",
+    "threshold_mm_s": 1,
+    "ba_speed_max_difference": 5.6843418860808015e-12,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": false
+  },
+  {
+    "recording_id": "fast_50_ideal",
+    "threshold_mm_s": 2,
+    "ba_speed_max_difference": 5.6843418860808015e-12,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": false
+  },
+  {
+    "recording_id": "fast_50_ideal",
+    "threshold_mm_s": 5,
+    "ba_speed_max_difference": 5.6843418860808015e-12,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": false
+  },
+  {
+    "recording_id": "fast_50_ideal",
+    "threshold_mm_s": 10,
+    "ba_speed_max_difference": 5.6843418860808015e-12,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": false
+  },
+  {
+    "recording_id": "fast_50_ideal",
+    "threshold_mm_s": 20,
+    "ba_speed_max_difference": 5.6843418860808015e-12,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": false
+  },
+  {
+    "recording_id": "fast_50_ideal",
+    "threshold_mm_s": 50,
+    "ba_speed_max_difference": 5.6843418860808015e-12,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": false
+  },
+  {
+    "recording_id": "switch_50_ideal",
+    "threshold_mm_s": 1,
+    "ba_speed_max_difference": 1.0658141036401503e-12,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": false
+  },
+  {
+    "recording_id": "switch_50_ideal",
+    "threshold_mm_s": 2,
+    "ba_speed_max_difference": 1.0658141036401503e-12,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": false
+  },
+  {
+    "recording_id": "switch_50_ideal",
+    "threshold_mm_s": 5,
+    "ba_speed_max_difference": 1.0658141036401503e-12,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": false
+  },
+  {
+    "recording_id": "switch_50_ideal",
+    "threshold_mm_s": 10,
+    "ba_speed_max_difference": 1.0658141036401503e-12,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": false
+  },
+  {
+    "recording_id": "switch_50_ideal",
+    "threshold_mm_s": 20,
+    "ba_speed_max_difference": 1.0658141036401503e-12,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": false
+  },
+  {
+    "recording_id": "switch_50_ideal",
+    "threshold_mm_s": 50,
+    "ba_speed_max_difference": 1.0658141036401503e-12,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": false
+  },
+  {
+    "recording_id": "short_50_ideal",
+    "threshold_mm_s": 1,
+    "ba_speed_max_difference": 5.329070518200751e-13,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": false
+  },
+  {
+    "recording_id": "short_50_ideal",
+    "threshold_mm_s": 2,
+    "ba_speed_max_difference": 5.329070518200751e-13,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": false
+  },
+  {
+    "recording_id": "short_50_ideal",
+    "threshold_mm_s": 5,
+    "ba_speed_max_difference": 5.329070518200751e-13,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": false
+  },
+  {
+    "recording_id": "short_50_ideal",
+    "threshold_mm_s": 10,
+    "ba_speed_max_difference": 5.329070518200751e-13,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": false
+  },
+  {
+    "recording_id": "short_50_ideal",
+    "threshold_mm_s": 20,
+    "ba_speed_max_difference": 5.329070518200751e-13,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": false
+  },
+  {
+    "recording_id": "short_50_ideal",
+    "threshold_mm_s": 50,
+    "ba_speed_max_difference": 5.329070518200751e-13,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": false
+  },
+  {
+    "recording_id": "equal_50_ideal",
+    "threshold_mm_s": 1,
+    "ba_speed_max_difference": 8.881784197001252e-13,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": true
+  },
+  {
+    "recording_id": "equal_50_ideal",
+    "threshold_mm_s": 2,
+    "ba_speed_max_difference": 8.881784197001252e-13,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": true
+  },
+  {
+    "recording_id": "equal_50_ideal",
+    "threshold_mm_s": 5,
+    "ba_speed_max_difference": 8.881784197001252e-13,
+    "ba_mask_disagreement_intervals": 23,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": true
+  },
+  {
+    "recording_id": "equal_50_ideal",
+    "threshold_mm_s": 10,
+    "ba_speed_max_difference": 8.881784197001252e-13,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": true
+  },
+  {
+    "recording_id": "equal_50_ideal",
+    "threshold_mm_s": 20,
+    "ba_speed_max_difference": 8.881784197001252e-13,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": true
+  },
+  {
+    "recording_id": "equal_50_ideal",
+    "threshold_mm_s": 50,
+    "ba_speed_max_difference": 8.881784197001252e-13,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": true
+  },
+  {
+    "recording_id": "stationary_50_independent",
+    "threshold_mm_s": 1,
+    "ba_speed_max_difference": 2.660094367001875e-13,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": false
+  },
+  {
+    "recording_id": "stationary_50_independent",
+    "threshold_mm_s": 2,
+    "ba_speed_max_difference": 2.660094367001875e-13,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": false
+  },
+  {
+    "recording_id": "stationary_50_independent",
+    "threshold_mm_s": 5,
+    "ba_speed_max_difference": 2.660094367001875e-13,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": false
+  },
+  {
+    "recording_id": "stationary_50_independent",
+    "threshold_mm_s": 10,
+    "ba_speed_max_difference": 2.660094367001875e-13,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": false
+  },
+  {
+    "recording_id": "stationary_50_independent",
+    "threshold_mm_s": 20,
+    "ba_speed_max_difference": 2.660094367001875e-13,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": false
+  },
+  {
+    "recording_id": "stationary_50_independent",
+    "threshold_mm_s": 50,
+    "ba_speed_max_difference": 2.660094367001875e-13,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": false
+  },
+  {
+    "recording_id": "stationary_50_common",
+    "threshold_mm_s": 1,
+    "ba_speed_max_difference": 2.6911806116913795e-13,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": false
+  },
+  {
+    "recording_id": "stationary_50_common",
+    "threshold_mm_s": 2,
+    "ba_speed_max_difference": 2.6911806116913795e-13,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": false
+  },
+  {
+    "recording_id": "stationary_50_common",
+    "threshold_mm_s": 5,
+    "ba_speed_max_difference": 2.6911806116913795e-13,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": false
+  },
+  {
+    "recording_id": "stationary_50_common",
+    "threshold_mm_s": 10,
+    "ba_speed_max_difference": 2.6911806116913795e-13,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": false
+  },
+  {
+    "recording_id": "stationary_50_common",
+    "threshold_mm_s": 20,
+    "ba_speed_max_difference": 2.6911806116913795e-13,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": false
+  },
+  {
+    "recording_id": "stationary_50_common",
+    "threshold_mm_s": 50,
+    "ba_speed_max_difference": 2.6911806116913795e-13,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": false
+  },
+  {
+    "recording_id": "stationary_100_ideal",
+    "threshold_mm_s": 1,
+    "ba_speed_max_difference": 0.0,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": false
+  },
+  {
+    "recording_id": "stationary_100_ideal",
+    "threshold_mm_s": 2,
+    "ba_speed_max_difference": 0.0,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": false
+  },
+  {
+    "recording_id": "stationary_100_ideal",
+    "threshold_mm_s": 5,
+    "ba_speed_max_difference": 0.0,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": false
+  },
+  {
+    "recording_id": "stationary_100_ideal",
+    "threshold_mm_s": 10,
+    "ba_speed_max_difference": 0.0,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": false
+  },
+  {
+    "recording_id": "stationary_100_ideal",
+    "threshold_mm_s": 20,
+    "ba_speed_max_difference": 0.0,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": false
+  },
+  {
+    "recording_id": "stationary_100_ideal",
+    "threshold_mm_s": 50,
+    "ba_speed_max_difference": 0.0,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": false
+  },
+  {
+    "recording_id": "slow_100_ideal",
+    "threshold_mm_s": 1,
+    "ba_speed_max_difference": 7.105427357601002e-13,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": false
+  },
+  {
+    "recording_id": "slow_100_ideal",
+    "threshold_mm_s": 2,
+    "ba_speed_max_difference": 7.105427357601002e-13,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": false
+  },
+  {
+    "recording_id": "slow_100_ideal",
+    "threshold_mm_s": 5,
+    "ba_speed_max_difference": 7.105427357601002e-13,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": false
+  },
+  {
+    "recording_id": "slow_100_ideal",
+    "threshold_mm_s": 10,
+    "ba_speed_max_difference": 7.105427357601002e-13,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": false
+  },
+  {
+    "recording_id": "slow_100_ideal",
+    "threshold_mm_s": 20,
+    "ba_speed_max_difference": 7.105427357601002e-13,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": false
+  },
+  {
+    "recording_id": "slow_100_ideal",
+    "threshold_mm_s": 50,
+    "ba_speed_max_difference": 7.105427357601002e-13,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": false
+  },
+  {
+    "recording_id": "fast_100_ideal",
+    "threshold_mm_s": 1,
+    "ba_speed_max_difference": 1.1368683772161603e-11,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": false
+  },
+  {
+    "recording_id": "fast_100_ideal",
+    "threshold_mm_s": 2,
+    "ba_speed_max_difference": 1.1368683772161603e-11,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": false
+  },
+  {
+    "recording_id": "fast_100_ideal",
+    "threshold_mm_s": 5,
+    "ba_speed_max_difference": 1.1368683772161603e-11,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": false
+  },
+  {
+    "recording_id": "fast_100_ideal",
+    "threshold_mm_s": 10,
+    "ba_speed_max_difference": 1.1368683772161603e-11,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": false
+  },
+  {
+    "recording_id": "fast_100_ideal",
+    "threshold_mm_s": 20,
+    "ba_speed_max_difference": 1.1368683772161603e-11,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": false
+  },
+  {
+    "recording_id": "fast_100_ideal",
+    "threshold_mm_s": 50,
+    "ba_speed_max_difference": 1.1368683772161603e-11,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": false
+  },
+  {
+    "recording_id": "switch_100_ideal",
+    "threshold_mm_s": 1,
+    "ba_speed_max_difference": 2.1316282072803006e-12,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": false
+  },
+  {
+    "recording_id": "switch_100_ideal",
+    "threshold_mm_s": 2,
+    "ba_speed_max_difference": 2.1316282072803006e-12,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": false
+  },
+  {
+    "recording_id": "switch_100_ideal",
+    "threshold_mm_s": 5,
+    "ba_speed_max_difference": 2.1316282072803006e-12,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": false
+  },
+  {
+    "recording_id": "switch_100_ideal",
+    "threshold_mm_s": 10,
+    "ba_speed_max_difference": 2.1316282072803006e-12,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": false
+  },
+  {
+    "recording_id": "switch_100_ideal",
+    "threshold_mm_s": 20,
+    "ba_speed_max_difference": 2.1316282072803006e-12,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": false
+  },
+  {
+    "recording_id": "switch_100_ideal",
+    "threshold_mm_s": 50,
+    "ba_speed_max_difference": 2.1316282072803006e-12,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": false
+  },
+  {
+    "recording_id": "short_100_ideal",
+    "threshold_mm_s": 1,
+    "ba_speed_max_difference": 1.4210854715202004e-12,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": false
+  },
+  {
+    "recording_id": "short_100_ideal",
+    "threshold_mm_s": 2,
+    "ba_speed_max_difference": 1.4210854715202004e-12,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": false
+  },
+  {
+    "recording_id": "short_100_ideal",
+    "threshold_mm_s": 5,
+    "ba_speed_max_difference": 1.4210854715202004e-12,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": false
+  },
+  {
+    "recording_id": "short_100_ideal",
+    "threshold_mm_s": 10,
+    "ba_speed_max_difference": 1.4210854715202004e-12,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": false
+  },
+  {
+    "recording_id": "short_100_ideal",
+    "threshold_mm_s": 20,
+    "ba_speed_max_difference": 1.4210854715202004e-12,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": false
+  },
+  {
+    "recording_id": "short_100_ideal",
+    "threshold_mm_s": 50,
+    "ba_speed_max_difference": 1.4210854715202004e-12,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": false
+  },
+  {
+    "recording_id": "equal_100_ideal",
+    "threshold_mm_s": 1,
+    "ba_speed_max_difference": 1.4210854715202004e-12,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": true
+  },
+  {
+    "recording_id": "equal_100_ideal",
+    "threshold_mm_s": 2,
+    "ba_speed_max_difference": 1.4210854715202004e-12,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": true
+  },
+  {
+    "recording_id": "equal_100_ideal",
+    "threshold_mm_s": 5,
+    "ba_speed_max_difference": 1.4210854715202004e-12,
+    "ba_mask_disagreement_intervals": 5,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": true
+  },
+  {
+    "recording_id": "equal_100_ideal",
+    "threshold_mm_s": 10,
+    "ba_speed_max_difference": 1.4210854715202004e-12,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": true
+  },
+  {
+    "recording_id": "equal_100_ideal",
+    "threshold_mm_s": 20,
+    "ba_speed_max_difference": 1.4210854715202004e-12,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": true
+  },
+  {
+    "recording_id": "equal_100_ideal",
+    "threshold_mm_s": 50,
+    "ba_speed_max_difference": 1.4210854715202004e-12,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": true
+  },
+  {
+    "recording_id": "stationary_100_independent",
+    "threshold_mm_s": 1,
+    "ba_speed_max_difference": 5.373479439185758e-13,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": false
+  },
+  {
+    "recording_id": "stationary_100_independent",
+    "threshold_mm_s": 2,
+    "ba_speed_max_difference": 5.373479439185758e-13,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": false
+  },
+  {
+    "recording_id": "stationary_100_independent",
+    "threshold_mm_s": 5,
+    "ba_speed_max_difference": 5.373479439185758e-13,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": false
+  },
+  {
+    "recording_id": "stationary_100_independent",
+    "threshold_mm_s": 10,
+    "ba_speed_max_difference": 5.373479439185758e-13,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": false
+  },
+  {
+    "recording_id": "stationary_100_independent",
+    "threshold_mm_s": 20,
+    "ba_speed_max_difference": 5.373479439185758e-13,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": false
+  },
+  {
+    "recording_id": "stationary_100_independent",
+    "threshold_mm_s": 50,
+    "ba_speed_max_difference": 5.373479439185758e-13,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": false
+  },
+  {
+    "recording_id": "stationary_100_common",
+    "threshold_mm_s": 1,
+    "ba_speed_max_difference": 5.329070518200751e-13,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": false
+  },
+  {
+    "recording_id": "stationary_100_common",
+    "threshold_mm_s": 2,
+    "ba_speed_max_difference": 5.329070518200751e-13,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": false
+  },
+  {
+    "recording_id": "stationary_100_common",
+    "threshold_mm_s": 5,
+    "ba_speed_max_difference": 5.329070518200751e-13,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": false
+  },
+  {
+    "recording_id": "stationary_100_common",
+    "threshold_mm_s": 10,
+    "ba_speed_max_difference": 5.329070518200751e-13,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": false
+  },
+  {
+    "recording_id": "stationary_100_common",
+    "threshold_mm_s": 20,
+    "ba_speed_max_difference": 5.329070518200751e-13,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": false
+  },
+  {
+    "recording_id": "stationary_100_common",
+    "threshold_mm_s": 50,
+    "ba_speed_max_difference": 5.329070518200751e-13,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": false
+  },
+  {
+    "recording_id": "stationary_180_ideal",
+    "threshold_mm_s": 1,
+    "ba_speed_max_difference": 1.5987211554602254e-13,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": false
+  },
+  {
+    "recording_id": "stationary_180_ideal",
+    "threshold_mm_s": 2,
+    "ba_speed_max_difference": 1.5987211554602254e-13,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": false
+  },
+  {
+    "recording_id": "stationary_180_ideal",
+    "threshold_mm_s": 5,
+    "ba_speed_max_difference": 1.5987211554602254e-13,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": false
+  },
+  {
+    "recording_id": "stationary_180_ideal",
+    "threshold_mm_s": 10,
+    "ba_speed_max_difference": 1.5987211554602254e-13,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": false
+  },
+  {
+    "recording_id": "stationary_180_ideal",
+    "threshold_mm_s": 20,
+    "ba_speed_max_difference": 1.5987211554602254e-13,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": false
+  },
+  {
+    "recording_id": "stationary_180_ideal",
+    "threshold_mm_s": 50,
+    "ba_speed_max_difference": 1.5987211554602254e-13,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": false
+  },
+  {
+    "recording_id": "slow_180_ideal",
+    "threshold_mm_s": 1,
+    "ba_speed_max_difference": 1.2789769243681803e-12,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": false
+  },
+  {
+    "recording_id": "slow_180_ideal",
+    "threshold_mm_s": 2,
+    "ba_speed_max_difference": 1.2789769243681803e-12,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": false
+  },
+  {
+    "recording_id": "slow_180_ideal",
+    "threshold_mm_s": 5,
+    "ba_speed_max_difference": 1.2789769243681803e-12,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": false
+  },
+  {
+    "recording_id": "slow_180_ideal",
+    "threshold_mm_s": 10,
+    "ba_speed_max_difference": 1.2789769243681803e-12,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": false
+  },
+  {
+    "recording_id": "slow_180_ideal",
+    "threshold_mm_s": 20,
+    "ba_speed_max_difference": 1.2789769243681803e-12,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": false
+  },
+  {
+    "recording_id": "slow_180_ideal",
+    "threshold_mm_s": 50,
+    "ba_speed_max_difference": 1.2789769243681803e-12,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": false
+  },
+  {
+    "recording_id": "fast_180_ideal",
+    "threshold_mm_s": 1,
+    "ba_speed_max_difference": 3.069544618483633e-11,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": false
+  },
+  {
+    "recording_id": "fast_180_ideal",
+    "threshold_mm_s": 2,
+    "ba_speed_max_difference": 3.069544618483633e-11,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": false
+  },
+  {
+    "recording_id": "fast_180_ideal",
+    "threshold_mm_s": 5,
+    "ba_speed_max_difference": 3.069544618483633e-11,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": false
+  },
+  {
+    "recording_id": "fast_180_ideal",
+    "threshold_mm_s": 10,
+    "ba_speed_max_difference": 3.069544618483633e-11,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": false
+  },
+  {
+    "recording_id": "fast_180_ideal",
+    "threshold_mm_s": 20,
+    "ba_speed_max_difference": 3.069544618483633e-11,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": false
+  },
+  {
+    "recording_id": "fast_180_ideal",
+    "threshold_mm_s": 50,
+    "ba_speed_max_difference": 3.069544618483633e-11,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": false
+  },
+  {
+    "recording_id": "switch_180_ideal",
+    "threshold_mm_s": 1,
+    "ba_speed_max_difference": 3.836930773104541e-12,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": false
+  },
+  {
+    "recording_id": "switch_180_ideal",
+    "threshold_mm_s": 2,
+    "ba_speed_max_difference": 3.836930773104541e-12,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": false
+  },
+  {
+    "recording_id": "switch_180_ideal",
+    "threshold_mm_s": 5,
+    "ba_speed_max_difference": 3.836930773104541e-12,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": false
+  },
+  {
+    "recording_id": "switch_180_ideal",
+    "threshold_mm_s": 10,
+    "ba_speed_max_difference": 3.836930773104541e-12,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": false
+  },
+  {
+    "recording_id": "switch_180_ideal",
+    "threshold_mm_s": 20,
+    "ba_speed_max_difference": 3.836930773104541e-12,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": false
+  },
+  {
+    "recording_id": "switch_180_ideal",
+    "threshold_mm_s": 50,
+    "ba_speed_max_difference": 3.836930773104541e-12,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": false
+  },
+  {
+    "recording_id": "short_180_ideal",
+    "threshold_mm_s": 1,
+    "ba_speed_max_difference": 2.5579538487363607e-12,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": false
+  },
+  {
+    "recording_id": "short_180_ideal",
+    "threshold_mm_s": 2,
+    "ba_speed_max_difference": 2.5579538487363607e-12,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": false
+  },
+  {
+    "recording_id": "short_180_ideal",
+    "threshold_mm_s": 5,
+    "ba_speed_max_difference": 2.5579538487363607e-12,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": false
+  },
+  {
+    "recording_id": "short_180_ideal",
+    "threshold_mm_s": 10,
+    "ba_speed_max_difference": 2.5579538487363607e-12,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": false
+  },
+  {
+    "recording_id": "short_180_ideal",
+    "threshold_mm_s": 20,
+    "ba_speed_max_difference": 2.5579538487363607e-12,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": false
+  },
+  {
+    "recording_id": "short_180_ideal",
+    "threshold_mm_s": 50,
+    "ba_speed_max_difference": 2.5579538487363607e-12,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": false
+  },
+  {
+    "recording_id": "equal_180_ideal",
+    "threshold_mm_s": 1,
+    "ba_speed_max_difference": 3.197442310920451e-12,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": true
+  },
+  {
+    "recording_id": "equal_180_ideal",
+    "threshold_mm_s": 2,
+    "ba_speed_max_difference": 3.197442310920451e-12,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": true
+  },
+  {
+    "recording_id": "equal_180_ideal",
+    "threshold_mm_s": 5,
+    "ba_speed_max_difference": 3.197442310920451e-12,
+    "ba_mask_disagreement_intervals": 1,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": true
+  },
+  {
+    "recording_id": "equal_180_ideal",
+    "threshold_mm_s": 10,
+    "ba_speed_max_difference": 3.197442310920451e-12,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": true
+  },
+  {
+    "recording_id": "equal_180_ideal",
+    "threshold_mm_s": 20,
+    "ba_speed_max_difference": 3.197442310920451e-12,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": true
+  },
+  {
+    "recording_id": "equal_180_ideal",
+    "threshold_mm_s": 50,
+    "ba_speed_max_difference": 3.197442310920451e-12,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": true
+  },
+  {
+    "recording_id": "stationary_180_independent",
+    "threshold_mm_s": 1,
+    "ba_speed_max_difference": 1.247668635073751e-12,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": false
+  },
+  {
+    "recording_id": "stationary_180_independent",
+    "threshold_mm_s": 2,
+    "ba_speed_max_difference": 1.247668635073751e-12,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": false
+  },
+  {
+    "recording_id": "stationary_180_independent",
+    "threshold_mm_s": 5,
+    "ba_speed_max_difference": 1.247668635073751e-12,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": false
+  },
+  {
+    "recording_id": "stationary_180_independent",
+    "threshold_mm_s": 10,
+    "ba_speed_max_difference": 1.247668635073751e-12,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": false
+  },
+  {
+    "recording_id": "stationary_180_independent",
+    "threshold_mm_s": 20,
+    "ba_speed_max_difference": 1.247668635073751e-12,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": false
+  },
+  {
+    "recording_id": "stationary_180_independent",
+    "threshold_mm_s": 50,
+    "ba_speed_max_difference": 1.247668635073751e-12,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": false
+  },
+  {
+    "recording_id": "stationary_180_common",
+    "threshold_mm_s": 1,
+    "ba_speed_max_difference": 1.1532996779806126e-12,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": false
+  },
+  {
+    "recording_id": "stationary_180_common",
+    "threshold_mm_s": 2,
+    "ba_speed_max_difference": 1.1532996779806126e-12,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": false
+  },
+  {
+    "recording_id": "stationary_180_common",
+    "threshold_mm_s": 5,
+    "ba_speed_max_difference": 1.1532996779806126e-12,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": false
+  },
+  {
+    "recording_id": "stationary_180_common",
+    "threshold_mm_s": 10,
+    "ba_speed_max_difference": 1.1532996779806126e-12,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": false
+  },
+  {
+    "recording_id": "stationary_180_common",
+    "threshold_mm_s": 20,
+    "ba_speed_max_difference": 1.1532996779806126e-12,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": false
+  },
+  {
+    "recording_id": "stationary_180_common",
+    "threshold_mm_s": 50,
+    "ba_speed_max_difference": 1.1532996779806126e-12,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": false
+  },
+  {
+    "recording_id": "stationary_250_ideal",
+    "threshold_mm_s": 1,
+    "ba_speed_max_difference": 2.220446049250313e-13,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": false
+  },
+  {
+    "recording_id": "stationary_250_ideal",
+    "threshold_mm_s": 2,
+    "ba_speed_max_difference": 2.220446049250313e-13,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": false
+  },
+  {
+    "recording_id": "stationary_250_ideal",
+    "threshold_mm_s": 5,
+    "ba_speed_max_difference": 2.220446049250313e-13,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": false
+  },
+  {
+    "recording_id": "stationary_250_ideal",
+    "threshold_mm_s": 10,
+    "ba_speed_max_difference": 2.220446049250313e-13,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": false
+  },
+  {
+    "recording_id": "stationary_250_ideal",
+    "threshold_mm_s": 20,
+    "ba_speed_max_difference": 2.220446049250313e-13,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": false
+  },
+  {
+    "recording_id": "stationary_250_ideal",
+    "threshold_mm_s": 50,
+    "ba_speed_max_difference": 2.220446049250313e-13,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": false
+  },
+  {
+    "recording_id": "slow_250_ideal",
+    "threshold_mm_s": 1,
+    "ba_speed_max_difference": 2.6645352591003757e-12,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": false
+  },
+  {
+    "recording_id": "slow_250_ideal",
+    "threshold_mm_s": 2,
+    "ba_speed_max_difference": 2.6645352591003757e-12,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": false
+  },
+  {
+    "recording_id": "slow_250_ideal",
+    "threshold_mm_s": 5,
+    "ba_speed_max_difference": 2.6645352591003757e-12,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": false
+  },
+  {
+    "recording_id": "slow_250_ideal",
+    "threshold_mm_s": 10,
+    "ba_speed_max_difference": 2.6645352591003757e-12,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": false
+  },
+  {
+    "recording_id": "slow_250_ideal",
+    "threshold_mm_s": 20,
+    "ba_speed_max_difference": 2.6645352591003757e-12,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": false
+  },
+  {
+    "recording_id": "slow_250_ideal",
+    "threshold_mm_s": 50,
+    "ba_speed_max_difference": 2.6645352591003757e-12,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": false
+  },
+  {
+    "recording_id": "fast_250_ideal",
+    "threshold_mm_s": 1,
+    "ba_speed_max_difference": 4.973799150320701e-11,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": false
+  },
+  {
+    "recording_id": "fast_250_ideal",
+    "threshold_mm_s": 2,
+    "ba_speed_max_difference": 4.973799150320701e-11,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": false
+  },
+  {
+    "recording_id": "fast_250_ideal",
+    "threshold_mm_s": 5,
+    "ba_speed_max_difference": 4.973799150320701e-11,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": false
+  },
+  {
+    "recording_id": "fast_250_ideal",
+    "threshold_mm_s": 10,
+    "ba_speed_max_difference": 4.973799150320701e-11,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": false
+  },
+  {
+    "recording_id": "fast_250_ideal",
+    "threshold_mm_s": 20,
+    "ba_speed_max_difference": 4.973799150320701e-11,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": false
+  },
+  {
+    "recording_id": "fast_250_ideal",
+    "threshold_mm_s": 50,
+    "ba_speed_max_difference": 4.973799150320701e-11,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": false
+  },
+  {
+    "recording_id": "switch_250_ideal",
+    "threshold_mm_s": 1,
+    "ba_speed_max_difference": 5.329070518200751e-12,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": false
+  },
+  {
+    "recording_id": "switch_250_ideal",
+    "threshold_mm_s": 2,
+    "ba_speed_max_difference": 5.329070518200751e-12,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": false
+  },
+  {
+    "recording_id": "switch_250_ideal",
+    "threshold_mm_s": 5,
+    "ba_speed_max_difference": 5.329070518200751e-12,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": false
+  },
+  {
+    "recording_id": "switch_250_ideal",
+    "threshold_mm_s": 10,
+    "ba_speed_max_difference": 5.329070518200751e-12,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": false
+  },
+  {
+    "recording_id": "switch_250_ideal",
+    "threshold_mm_s": 20,
+    "ba_speed_max_difference": 5.329070518200751e-12,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": false
+  },
+  {
+    "recording_id": "switch_250_ideal",
+    "threshold_mm_s": 50,
+    "ba_speed_max_difference": 5.329070518200751e-12,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": false
+  },
+  {
+    "recording_id": "short_250_ideal",
+    "threshold_mm_s": 1,
+    "ba_speed_max_difference": 6.217248937900877e-12,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": false
+  },
+  {
+    "recording_id": "short_250_ideal",
+    "threshold_mm_s": 2,
+    "ba_speed_max_difference": 6.217248937900877e-12,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": false
+  },
+  {
+    "recording_id": "short_250_ideal",
+    "threshold_mm_s": 5,
+    "ba_speed_max_difference": 6.217248937900877e-12,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": false
+  },
+  {
+    "recording_id": "short_250_ideal",
+    "threshold_mm_s": 10,
+    "ba_speed_max_difference": 6.217248937900877e-12,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": false
+  },
+  {
+    "recording_id": "short_250_ideal",
+    "threshold_mm_s": 20,
+    "ba_speed_max_difference": 6.217248937900877e-12,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": false
+  },
+  {
+    "recording_id": "short_250_ideal",
+    "threshold_mm_s": 50,
+    "ba_speed_max_difference": 6.217248937900877e-12,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": false
+  },
+  {
+    "recording_id": "equal_250_ideal",
+    "threshold_mm_s": 1,
+    "ba_speed_max_difference": 5.329070518200751e-12,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": true
+  },
+  {
+    "recording_id": "equal_250_ideal",
+    "threshold_mm_s": 2,
+    "ba_speed_max_difference": 5.329070518200751e-12,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": true
+  },
+  {
+    "recording_id": "equal_250_ideal",
+    "threshold_mm_s": 5,
+    "ba_speed_max_difference": 5.329070518200751e-12,
+    "ba_mask_disagreement_intervals": 157,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": true
+  },
+  {
+    "recording_id": "equal_250_ideal",
+    "threshold_mm_s": 10,
+    "ba_speed_max_difference": 5.329070518200751e-12,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": true
+  },
+  {
+    "recording_id": "equal_250_ideal",
+    "threshold_mm_s": 20,
+    "ba_speed_max_difference": 5.329070518200751e-12,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": true
+  },
+  {
+    "recording_id": "equal_250_ideal",
+    "threshold_mm_s": 50,
+    "ba_speed_max_difference": 5.329070518200751e-12,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": true
+  },
+  {
+    "recording_id": "stationary_250_independent",
+    "threshold_mm_s": 1,
+    "ba_speed_max_difference": 1.8849366512085908e-12,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": false
+  },
+  {
+    "recording_id": "stationary_250_independent",
+    "threshold_mm_s": 2,
+    "ba_speed_max_difference": 1.8849366512085908e-12,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": false
+  },
+  {
+    "recording_id": "stationary_250_independent",
+    "threshold_mm_s": 5,
+    "ba_speed_max_difference": 1.8849366512085908e-12,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": false
+  },
+  {
+    "recording_id": "stationary_250_independent",
+    "threshold_mm_s": 10,
+    "ba_speed_max_difference": 1.8849366512085908e-12,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": false
+  },
+  {
+    "recording_id": "stationary_250_independent",
+    "threshold_mm_s": 20,
+    "ba_speed_max_difference": 1.8849366512085908e-12,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": false
+  },
+  {
+    "recording_id": "stationary_250_independent",
+    "threshold_mm_s": 50,
+    "ba_speed_max_difference": 1.8849366512085908e-12,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": false
+  },
+  {
+    "recording_id": "stationary_250_common",
+    "threshold_mm_s": 1,
+    "ba_speed_max_difference": 2.0869972416903693e-12,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": false
+  },
+  {
+    "recording_id": "stationary_250_common",
+    "threshold_mm_s": 2,
+    "ba_speed_max_difference": 2.0869972416903693e-12,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": false
+  },
+  {
+    "recording_id": "stationary_250_common",
+    "threshold_mm_s": 5,
+    "ba_speed_max_difference": 2.0869972416903693e-12,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": false
+  },
+  {
+    "recording_id": "stationary_250_common",
+    "threshold_mm_s": 10,
+    "ba_speed_max_difference": 2.0869972416903693e-12,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": false
+  },
+  {
+    "recording_id": "stationary_250_common",
+    "threshold_mm_s": 20,
+    "ba_speed_max_difference": 2.0869972416903693e-12,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": false
+  },
+  {
+    "recording_id": "stationary_250_common",
+    "threshold_mm_s": 50,
+    "ba_speed_max_difference": 2.0869972416903693e-12,
+    "ba_mask_disagreement_intervals": 0,
+    "scalar_summary_partition_passed": true,
+    "same_values_mask_oracle_passed": true,
+    "exact_threshold_roundoff_caution": false
+  }
+]

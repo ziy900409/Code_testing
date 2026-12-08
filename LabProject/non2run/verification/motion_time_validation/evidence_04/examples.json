@@ -1,0 +1,1371 @@
+[
+  {
+    "recording_id": "stationary_50_ideal",
+    "raw_indices": [
+      13,
+      213
+    ],
+    "fs": 50,
+    "summary_T5": {
+      "low_speed_fraction": 1.0,
+      "moving_speed_median": null,
+      "low_speed_fraction_status": "COMPUTED_PROVISIONAL",
+      "moving_speed_median_status": "NOT_ESTIMABLE_NO_MOVING_INTERVALS",
+      "threshold_mm_s": 5.0,
+      "exposure_s": 3.98,
+      "moving_intervals": 0,
+      "low_speed_intervals": 199,
+      "segments": [
+        {
+          "state": "low_speed",
+          "raw_interval": [
+            13,
+            212
+          ],
+          "time_interval_s": [
+            0.26,
+            4.24
+          ],
+          "duration_s": 3.98,
+          "censored": true
+        }
+      ]
+    },
+    "figure": "figures/stationary_50_ideal.png"
+  },
+  {
+    "recording_id": "switch_50_ideal",
+    "raw_indices": [
+      13,
+      213
+    ],
+    "fs": 50,
+    "summary_T5": {
+      "low_speed_fraction": 0.49748743718592964,
+      "moving_speed_median": 10.431867850889498,
+      "low_speed_fraction_status": "COMPUTED_PROVISIONAL",
+      "moving_speed_median_status": "COMPUTED_PROVISIONAL",
+      "threshold_mm_s": 5.0,
+      "exposure_s": 3.98,
+      "moving_intervals": 100,
+      "low_speed_intervals": 99,
+      "segments": [
+        {
+          "state": "low_speed",
+          "raw_interval": [
+            13,
+            63
+          ],
+          "time_interval_s": [
+            0.26,
+            1.26
+          ],
+          "duration_s": 1.0,
+          "censored": true
+        },
+        {
+          "state": "moving",
+          "raw_interval": [
+            63,
+            113
+          ],
+          "time_interval_s": [
+            1.26,
+            2.26
+          ],
+          "duration_s": 1.0,
+          "censored": false
+        },
+        {
+          "state": "low_speed",
+          "raw_interval": [
+            113,
+            162
+          ],
+          "time_interval_s": [
+            2.26,
+            3.24
+          ],
+          "duration_s": 0.98,
+          "censored": false
+        },
+        {
+          "state": "moving",
+          "raw_interval": [
+            162,
+            212
+          ],
+          "time_interval_s": [
+            3.24,
+            4.24
+          ],
+          "duration_s": 1.0,
+          "censored": true
+        }
+      ]
+    },
+    "figure": "figures/switch_50_ideal.png"
+  },
+  {
+    "recording_id": "short_50_ideal",
+    "raw_indices": [
+      13,
+      213
+    ],
+    "fs": 50,
+    "summary_T5": {
+      "low_speed_fraction": 0.6130653266331658,
+      "moving_speed_median": 10.000099866420165,
+      "low_speed_fraction_status": "COMPUTED_PROVISIONAL",
+      "moving_speed_median_status": "COMPUTED_PROVISIONAL",
+      "threshold_mm_s": 5.0,
+      "exposure_s": 3.98,
+      "moving_intervals": 77,
+      "low_speed_intervals": 122,
+      "segments": [
+        {
+          "state": "low_speed",
+          "raw_interval": [
+            13,
+            63
+          ],
+          "time_interval_s": [
+            0.26,
+            1.26
+          ],
+          "duration_s": 1.0,
+          "censored": true
+        },
+        {
+          "state": "moving",
+          "raw_interval": [
+            63,
+            68
+          ],
+          "time_interval_s": [
+            1.26,
+            1.36
+          ],
+          "duration_s": 0.1,
+          "censored": false
+        },
+        {
+          "state": "low_speed",
+          "raw_interval": [
+            68,
+            88
+          ],
+          "time_interval_s": [
+            1.36,
+            1.76
+          ],
+          "duration_s": 0.4,
+          "censored": false
+        },
+        {
+          "state": "moving",
+          "raw_interval": [
+            88,
+            138
+          ],
+          "time_interval_s": [
+            1.76,
+            2.76
+          ],
+          "duration_s": 1.0,
+          "censored": false
+        },
+        {
+          "state": "low_speed",
+          "raw_interval": [
+            138,
+            141
+          ],
+          "time_interval_s": [
+            2.76,
+            2.82
+          ],
+          "duration_s": 0.06,
+          "censored": false
+        },
+        {
+          "state": "moving",
+          "raw_interval": [
+            141,
+            163
+          ],
+          "time_interval_s": [
+            2.82,
+            3.26
+          ],
+          "duration_s": 0.44,
+          "censored": false
+        },
+        {
+          "state": "low_speed",
+          "raw_interval": [
+            163,
+            212
+          ],
+          "time_interval_s": [
+            3.26,
+            4.24
+          ],
+          "duration_s": 0.98,
+          "censored": true
+        }
+      ]
+    },
+    "figure": "figures/short_50_ideal.png"
+  },
+  {
+    "recording_id": "stationary_50_common",
+    "raw_indices": [
+      13,
+      213
+    ],
+    "fs": 50,
+    "summary_T5": {
+      "low_speed_fraction": 0.8291457286432161,
+      "moving_speed_median": 5.146663972988458,
+      "low_speed_fraction_status": "COMPUTED_PROVISIONAL",
+      "moving_speed_median_status": "COMPUTED_PROVISIONAL",
+      "threshold_mm_s": 5.0,
+      "exposure_s": 3.98,
+      "moving_intervals": 34,
+      "low_speed_intervals": 165,
+      "segments": [
+        {
+          "state": "low_speed",
+          "raw_interval": [
+            13,
+            49
+          ],
+          "time_interval_s": [
+            0.26,
+            0.98
+          ],
+          "duration_s": 0.72,
+          "censored": true
+        },
+        {
+          "state": "moving",
+          "raw_interval": [
+            49,
+            56
+          ],
+          "time_interval_s": [
+            0.98,
+            1.12
+          ],
+          "duration_s": 0.14,
+          "censored": false
+        },
+        {
+          "state": "low_speed",
+          "raw_interval": [
+            56,
+            104
+          ],
+          "time_interval_s": [
+            1.12,
+            2.08
+          ],
+          "duration_s": 0.96,
+          "censored": false
+        },
+        {
+          "state": "moving",
+          "raw_interval": [
+            104,
+            119
+          ],
+          "time_interval_s": [
+            2.08,
+            2.38
+          ],
+          "duration_s": 0.3,
+          "censored": false
+        },
+        {
+          "state": "low_speed",
+          "raw_interval": [
+            119,
+            150
+          ],
+          "time_interval_s": [
+            2.38,
+            3.0
+          ],
+          "duration_s": 0.62,
+          "censored": false
+        },
+        {
+          "state": "moving",
+          "raw_interval": [
+            150,
+            156
+          ],
+          "time_interval_s": [
+            3.0,
+            3.12
+          ],
+          "duration_s": 0.12,
+          "censored": false
+        },
+        {
+          "state": "low_speed",
+          "raw_interval": [
+            156,
+            170
+          ],
+          "time_interval_s": [
+            3.12,
+            3.4
+          ],
+          "duration_s": 0.28,
+          "censored": false
+        },
+        {
+          "state": "moving",
+          "raw_interval": [
+            170,
+            176
+          ],
+          "time_interval_s": [
+            3.4,
+            3.52
+          ],
+          "duration_s": 0.12,
+          "censored": false
+        },
+        {
+          "state": "low_speed",
+          "raw_interval": [
+            176,
+            212
+          ],
+          "time_interval_s": [
+            3.52,
+            4.24
+          ],
+          "duration_s": 0.72,
+          "censored": true
+        }
+      ]
+    },
+    "figure": "figures/stationary_50_common.png"
+  },
+  {
+    "recording_id": "stationary_100_ideal",
+    "raw_indices": [
+      13,
+      413
+    ],
+    "fs": 100,
+    "summary_T5": {
+      "low_speed_fraction": 1.0,
+      "moving_speed_median": null,
+      "low_speed_fraction_status": "COMPUTED_PROVISIONAL",
+      "moving_speed_median_status": "NOT_ESTIMABLE_NO_MOVING_INTERVALS",
+      "threshold_mm_s": 5.0,
+      "exposure_s": 3.99,
+      "moving_intervals": 0,
+      "low_speed_intervals": 399,
+      "segments": [
+        {
+          "state": "low_speed",
+          "raw_interval": [
+            13,
+            412
+          ],
+          "time_interval_s": [
+            0.13,
+            4.12
+          ],
+          "duration_s": 3.99,
+          "censored": true
+        }
+      ]
+    },
+    "figure": "figures/stationary_100_ideal.png"
+  },
+  {
+    "recording_id": "switch_100_ideal",
+    "raw_indices": [
+      13,
+      413
+    ],
+    "fs": 100,
+    "summary_T5": {
+      "low_speed_fraction": 0.49874686716791977,
+      "moving_speed_median": 10.710819501948166,
+      "low_speed_fraction_status": "COMPUTED_PROVISIONAL",
+      "moving_speed_median_status": "COMPUTED_PROVISIONAL",
+      "threshold_mm_s": 5.0,
+      "exposure_s": 3.99,
+      "moving_intervals": 200,
+      "low_speed_intervals": 199,
+      "segments": [
+        {
+          "state": "low_speed",
+          "raw_interval": [
+            13,
+            113
+          ],
+          "time_interval_s": [
+            0.13,
+            1.13
+          ],
+          "duration_s": 1.0,
+          "censored": true
+        },
+        {
+          "state": "moving",
+          "raw_interval": [
+            113,
+            213
+          ],
+          "time_interval_s": [
+            1.13,
+            2.13
+          ],
+          "duration_s": 1.0,
+          "censored": false
+        },
+        {
+          "state": "low_speed",
+          "raw_interval": [
+            213,
+            312
+          ],
+          "time_interval_s": [
+            2.13,
+            3.12
+          ],
+          "duration_s": 0.99,
+          "censored": false
+        },
+        {
+          "state": "moving",
+          "raw_interval": [
+            312,
+            412
+          ],
+          "time_interval_s": [
+            3.12,
+            4.12
+          ],
+          "duration_s": 1.0,
+          "censored": true
+        }
+      ]
+    },
+    "figure": "figures/switch_100_ideal.png"
+  },
+  {
+    "recording_id": "short_100_ideal",
+    "raw_indices": [
+      13,
+      413
+    ],
+    "fs": 100,
+    "summary_T5": {
+      "low_speed_fraction": 0.6115288220551378,
+      "moving_speed_median": 9.999967456784553,
+      "low_speed_fraction_status": "COMPUTED_PROVISIONAL",
+      "moving_speed_median_status": "COMPUTED_PROVISIONAL",
+      "threshold_mm_s": 5.0,
+      "exposure_s": 3.99,
+      "moving_intervals": 155,
+      "low_speed_intervals": 244,
+      "segments": [
+        {
+          "state": "low_speed",
+          "raw_interval": [
+            13,
+            113
+          ],
+          "time_interval_s": [
+            0.13,
+            1.13
+          ],
+          "duration_s": 1.0,
+          "censored": true
+        },
+        {
+          "state": "moving",
+          "raw_interval": [
+            113,
+            123
+          ],
+          "time_interval_s": [
+            1.13,
+            1.23
+          ],
+          "duration_s": 0.1,
+          "censored": false
+        },
+        {
+          "state": "low_speed",
+          "raw_interval": [
+            123,
+            163
+          ],
+          "time_interval_s": [
+            1.23,
+            1.63
+          ],
+          "duration_s": 0.4,
+          "censored": false
+        },
+        {
+          "state": "moving",
+          "raw_interval": [
+            163,
+            263
+          ],
+          "time_interval_s": [
+            1.63,
+            2.63
+          ],
+          "duration_s": 1.0,
+          "censored": false
+        },
+        {
+          "state": "low_speed",
+          "raw_interval": [
+            263,
+            268
+          ],
+          "time_interval_s": [
+            2.63,
+            2.68
+          ],
+          "duration_s": 0.05,
+          "censored": false
+        },
+        {
+          "state": "moving",
+          "raw_interval": [
+            268,
+            313
+          ],
+          "time_interval_s": [
+            2.68,
+            3.13
+          ],
+          "duration_s": 0.45,
+          "censored": false
+        },
+        {
+          "state": "low_speed",
+          "raw_interval": [
+            313,
+            412
+          ],
+          "time_interval_s": [
+            3.13,
+            4.12
+          ],
+          "duration_s": 0.99,
+          "censored": true
+        }
+      ]
+    },
+    "figure": "figures/short_100_ideal.png"
+  },
+  {
+    "recording_id": "stationary_100_common",
+    "raw_indices": [
+      13,
+      413
+    ],
+    "fs": 100,
+    "summary_T5": {
+      "low_speed_fraction": 1.0,
+      "moving_speed_median": null,
+      "low_speed_fraction_status": "COMPUTED_PROVISIONAL",
+      "moving_speed_median_status": "NOT_ESTIMABLE_NO_MOVING_INTERVALS",
+      "threshold_mm_s": 5.0,
+      "exposure_s": 3.99,
+      "moving_intervals": 0,
+      "low_speed_intervals": 399,
+      "segments": [
+        {
+          "state": "low_speed",
+          "raw_interval": [
+            13,
+            412
+          ],
+          "time_interval_s": [
+            0.13,
+            4.12
+          ],
+          "duration_s": 3.99,
+          "censored": true
+        }
+      ]
+    },
+    "figure": "figures/stationary_100_common.png"
+  },
+  {
+    "recording_id": "stationary_180_ideal",
+    "raw_indices": [
+      13,
+      733
+    ],
+    "fs": 180,
+    "summary_T5": {
+      "low_speed_fraction": 1.0,
+      "moving_speed_median": null,
+      "low_speed_fraction_status": "COMPUTED_PROVISIONAL",
+      "moving_speed_median_status": "NOT_ESTIMABLE_NO_MOVING_INTERVALS",
+      "threshold_mm_s": 5.0,
+      "exposure_s": 3.9944444444444445,
+      "moving_intervals": 0,
+      "low_speed_intervals": 719,
+      "segments": [
+        {
+          "state": "low_speed",
+          "raw_interval": [
+            13,
+            732
+          ],
+          "time_interval_s": [
+            0.07222222222222222,
+            4.066666666666666
+          ],
+          "duration_s": 3.9944444444444445,
+          "censored": true
+        }
+      ]
+    },
+    "figure": "figures/stationary_180_ideal.png"
+  },
+  {
+    "recording_id": "switch_180_ideal",
+    "raw_indices": [
+      13,
+      733
+    ],
+    "fs": 180,
+    "summary_T5": {
+      "low_speed_fraction": 0.49791376912378305,
+      "moving_speed_median": 10.352753942826922,
+      "low_speed_fraction_status": "COMPUTED_PROVISIONAL",
+      "moving_speed_median_status": "COMPUTED_PROVISIONAL",
+      "threshold_mm_s": 5.0,
+      "exposure_s": 3.9944444444444445,
+      "moving_intervals": 361,
+      "low_speed_intervals": 358,
+      "segments": [
+        {
+          "state": "low_speed",
+          "raw_interval": [
+            13,
+            193
+          ],
+          "time_interval_s": [
+            0.07222222222222222,
+            1.0722222222222222
+          ],
+          "duration_s": 1.0,
+          "censored": true
+        },
+        {
+          "state": "moving",
+          "raw_interval": [
+            193,
+            373
+          ],
+          "time_interval_s": [
+            1.0722222222222222,
+            2.0722222222222224
+          ],
+          "duration_s": 1.0,
+          "censored": false
+        },
+        {
+          "state": "low_speed",
+          "raw_interval": [
+            373,
+            551
+          ],
+          "time_interval_s": [
+            2.0722222222222224,
+            3.061111111111111
+          ],
+          "duration_s": 0.9888888888888889,
+          "censored": false
+        },
+        {
+          "state": "moving",
+          "raw_interval": [
+            551,
+            732
+          ],
+          "time_interval_s": [
+            3.061111111111111,
+            4.066666666666666
+          ],
+          "duration_s": 1.0055555555555555,
+          "censored": true
+        }
+      ]
+    },
+    "figure": "figures/switch_180_ideal.png"
+  },
+  {
+    "recording_id": "short_180_ideal",
+    "raw_indices": [
+      13,
+      733
+    ],
+    "fs": 180,
+    "summary_T5": {
+      "low_speed_fraction": 0.6119610570236439,
+      "moving_speed_median": 9.999978878260407,
+      "low_speed_fraction_status": "COMPUTED_PROVISIONAL",
+      "moving_speed_median_status": "COMPUTED_PROVISIONAL",
+      "threshold_mm_s": 5.0,
+      "exposure_s": 3.9944444444444445,
+      "moving_intervals": 279,
+      "low_speed_intervals": 440,
+      "segments": [
+        {
+          "state": "low_speed",
+          "raw_interval": [
+            13,
+            193
+          ],
+          "time_interval_s": [
+            0.07222222222222222,
+            1.0722222222222222
+          ],
+          "duration_s": 1.0,
+          "censored": true
+        },
+        {
+          "state": "moving",
+          "raw_interval": [
+            193,
+            211
+          ],
+          "time_interval_s": [
+            1.0722222222222222,
+            1.1722222222222223
+          ],
+          "duration_s": 0.1,
+          "censored": false
+        },
+        {
+          "state": "low_speed",
+          "raw_interval": [
+            211,
+            283
+          ],
+          "time_interval_s": [
+            1.1722222222222223,
+            1.5722222222222222
+          ],
+          "duration_s": 0.4,
+          "censored": false
+        },
+        {
+          "state": "moving",
+          "raw_interval": [
+            283,
+            463
+          ],
+          "time_interval_s": [
+            1.5722222222222222,
+            2.5722222222222224
+          ],
+          "duration_s": 1.0,
+          "censored": false
+        },
+        {
+          "state": "low_speed",
+          "raw_interval": [
+            463,
+            472
+          ],
+          "time_interval_s": [
+            2.5722222222222224,
+            2.6222222222222222
+          ],
+          "duration_s": 0.05,
+          "censored": false
+        },
+        {
+          "state": "moving",
+          "raw_interval": [
+            472,
+            553
+          ],
+          "time_interval_s": [
+            2.6222222222222222,
+            3.0722222222222224
+          ],
+          "duration_s": 0.45,
+          "censored": false
+        },
+        {
+          "state": "low_speed",
+          "raw_interval": [
+            553,
+            732
+          ],
+          "time_interval_s": [
+            3.0722222222222224,
+            4.066666666666666
+          ],
+          "duration_s": 0.9944444444444445,
+          "censored": true
+        }
+      ]
+    },
+    "figure": "figures/short_180_ideal.png"
+  },
+  {
+    "recording_id": "stationary_180_common",
+    "raw_indices": [
+      13,
+      733
+    ],
+    "fs": 180,
+    "summary_T5": {
+      "low_speed_fraction": 1.0,
+      "moving_speed_median": null,
+      "low_speed_fraction_status": "COMPUTED_PROVISIONAL",
+      "moving_speed_median_status": "NOT_ESTIMABLE_NO_MOVING_INTERVALS",
+      "threshold_mm_s": 5.0,
+      "exposure_s": 3.9944444444444445,
+      "moving_intervals": 0,
+      "low_speed_intervals": 719,
+      "segments": [
+        {
+          "state": "low_speed",
+          "raw_interval": [
+            13,
+            732
+          ],
+          "time_interval_s": [
+            0.07222222222222222,
+            4.066666666666666
+          ],
+          "duration_s": 3.9944444444444445,
+          "censored": true
+        }
+      ]
+    },
+    "figure": "figures/stationary_180_common.png"
+  },
+  {
+    "recording_id": "stationary_200_ideal",
+    "raw_indices": [
+      13,
+      813
+    ],
+    "fs": 200,
+    "summary_T5": {
+      "low_speed_fraction": 1.0,
+      "moving_speed_median": null,
+      "low_speed_fraction_status": "COMPUTED_PROVISIONAL",
+      "moving_speed_median_status": "NOT_ESTIMABLE_NO_MOVING_INTERVALS",
+      "threshold_mm_s": 5.0,
+      "exposure_s": 3.995,
+      "moving_intervals": 0,
+      "low_speed_intervals": 799,
+      "segments": [
+        {
+          "state": "low_speed",
+          "raw_interval": [
+            13,
+            812
+          ],
+          "time_interval_s": [
+            0.065,
+            4.06
+          ],
+          "duration_s": 3.995,
+          "censored": true
+        }
+      ]
+    },
+    "figure": "figures/stationary_200_ideal.png"
+  },
+  {
+    "recording_id": "switch_200_ideal",
+    "raw_indices": [
+      13,
+      813
+    ],
+    "fs": 200,
+    "summary_T5": {
+      "low_speed_fraction": 0.49687108886107634,
+      "moving_speed_median": 10.349107969826754,
+      "low_speed_fraction_status": "COMPUTED_PROVISIONAL",
+      "moving_speed_median_status": "COMPUTED_PROVISIONAL",
+      "threshold_mm_s": 5.0,
+      "exposure_s": 3.995,
+      "moving_intervals": 402,
+      "low_speed_intervals": 397,
+      "segments": [
+        {
+          "state": "low_speed",
+          "raw_interval": [
+            13,
+            213
+          ],
+          "time_interval_s": [
+            0.065,
+            1.065
+          ],
+          "duration_s": 1.0,
+          "censored": true
+        },
+        {
+          "state": "moving",
+          "raw_interval": [
+            213,
+            413
+          ],
+          "time_interval_s": [
+            1.065,
+            2.065
+          ],
+          "duration_s": 1.0,
+          "censored": false
+        },
+        {
+          "state": "low_speed",
+          "raw_interval": [
+            413,
+            610
+          ],
+          "time_interval_s": [
+            2.065,
+            3.05
+          ],
+          "duration_s": 0.985,
+          "censored": false
+        },
+        {
+          "state": "moving",
+          "raw_interval": [
+            610,
+            812
+          ],
+          "time_interval_s": [
+            3.05,
+            4.06
+          ],
+          "duration_s": 1.01,
+          "censored": true
+        }
+      ]
+    },
+    "figure": "figures/switch_200_ideal.png"
+  },
+  {
+    "recording_id": "short_200_ideal",
+    "raw_indices": [
+      13,
+      813
+    ],
+    "fs": 200,
+    "summary_T5": {
+      "low_speed_fraction": 0.6120150187734669,
+      "moving_speed_median": 9.999983180309968,
+      "low_speed_fraction_status": "COMPUTED_PROVISIONAL",
+      "moving_speed_median_status": "COMPUTED_PROVISIONAL",
+      "threshold_mm_s": 5.0,
+      "exposure_s": 3.995,
+      "moving_intervals": 310,
+      "low_speed_intervals": 489,
+      "segments": [
+        {
+          "state": "low_speed",
+          "raw_interval": [
+            13,
+            213
+          ],
+          "time_interval_s": [
+            0.065,
+            1.065
+          ],
+          "duration_s": 1.0,
+          "censored": true
+        },
+        {
+          "state": "moving",
+          "raw_interval": [
+            213,
+            233
+          ],
+          "time_interval_s": [
+            1.065,
+            1.165
+          ],
+          "duration_s": 0.1,
+          "censored": false
+        },
+        {
+          "state": "low_speed",
+          "raw_interval": [
+            233,
+            313
+          ],
+          "time_interval_s": [
+            1.165,
+            1.565
+          ],
+          "duration_s": 0.4,
+          "censored": false
+        },
+        {
+          "state": "moving",
+          "raw_interval": [
+            313,
+            513
+          ],
+          "time_interval_s": [
+            1.565,
+            2.565
+          ],
+          "duration_s": 1.0,
+          "censored": false
+        },
+        {
+          "state": "low_speed",
+          "raw_interval": [
+            513,
+            523
+          ],
+          "time_interval_s": [
+            2.565,
+            2.615
+          ],
+          "duration_s": 0.05,
+          "censored": false
+        },
+        {
+          "state": "moving",
+          "raw_interval": [
+            523,
+            613
+          ],
+          "time_interval_s": [
+            2.615,
+            3.065
+          ],
+          "duration_s": 0.45,
+          "censored": false
+        },
+        {
+          "state": "low_speed",
+          "raw_interval": [
+            613,
+            812
+          ],
+          "time_interval_s": [
+            3.065,
+            4.06
+          ],
+          "duration_s": 0.995,
+          "censored": true
+        }
+      ]
+    },
+    "figure": "figures/short_200_ideal.png"
+  },
+  {
+    "recording_id": "stationary_200_common",
+    "raw_indices": [
+      13,
+      813
+    ],
+    "fs": 200,
+    "summary_T5": {
+      "low_speed_fraction": 1.0,
+      "moving_speed_median": null,
+      "low_speed_fraction_status": "COMPUTED_PROVISIONAL",
+      "moving_speed_median_status": "NOT_ESTIMABLE_NO_MOVING_INTERVALS",
+      "threshold_mm_s": 5.0,
+      "exposure_s": 3.995,
+      "moving_intervals": 0,
+      "low_speed_intervals": 799,
+      "segments": [
+        {
+          "state": "low_speed",
+          "raw_interval": [
+            13,
+            812
+          ],
+          "time_interval_s": [
+            0.065,
+            4.06
+          ],
+          "duration_s": 3.995,
+          "censored": true
+        }
+      ]
+    },
+    "figure": "figures/stationary_200_common.png"
+  },
+  {
+    "recording_id": "stationary_250_ideal",
+    "raw_indices": [
+      13,
+      1013
+    ],
+    "fs": 250,
+    "summary_T5": {
+      "low_speed_fraction": 1.0,
+      "moving_speed_median": null,
+      "low_speed_fraction_status": "COMPUTED_PROVISIONAL",
+      "moving_speed_median_status": "NOT_ESTIMABLE_NO_MOVING_INTERVALS",
+      "threshold_mm_s": 5.0,
+      "exposure_s": 3.996,
+      "moving_intervals": 0,
+      "low_speed_intervals": 999,
+      "segments": [
+        {
+          "state": "low_speed",
+          "raw_interval": [
+            13,
+            1012
+          ],
+          "time_interval_s": [
+            0.052,
+            4.048
+          ],
+          "duration_s": 3.996,
+          "censored": true
+        }
+      ]
+    },
+    "figure": "figures/stationary_250_ideal.png"
+  },
+  {
+    "recording_id": "switch_250_ideal",
+    "raw_indices": [
+      13,
+      1013
+    ],
+    "fs": 250,
+    "summary_T5": {
+      "low_speed_fraction": 0.4974974974974975,
+      "moving_speed_median": 10.34405580862341,
+      "low_speed_fraction_status": "COMPUTED_PROVISIONAL",
+      "moving_speed_median_status": "COMPUTED_PROVISIONAL",
+      "threshold_mm_s": 5.0,
+      "exposure_s": 3.996,
+      "moving_intervals": 502,
+      "low_speed_intervals": 497,
+      "segments": [
+        {
+          "state": "low_speed",
+          "raw_interval": [
+            13,
+            263
+          ],
+          "time_interval_s": [
+            0.052,
+            1.052
+          ],
+          "duration_s": 1.0,
+          "censored": true
+        },
+        {
+          "state": "moving",
+          "raw_interval": [
+            263,
+            513
+          ],
+          "time_interval_s": [
+            1.052,
+            2.052
+          ],
+          "duration_s": 1.0,
+          "censored": false
+        },
+        {
+          "state": "low_speed",
+          "raw_interval": [
+            513,
+            760
+          ],
+          "time_interval_s": [
+            2.052,
+            3.04
+          ],
+          "duration_s": 0.988,
+          "censored": false
+        },
+        {
+          "state": "moving",
+          "raw_interval": [
+            760,
+            1012
+          ],
+          "time_interval_s": [
+            3.04,
+            4.048
+          ],
+          "duration_s": 1.008,
+          "censored": true
+        }
+      ]
+    },
+    "figure": "figures/switch_250_ideal.png"
+  },
+  {
+    "recording_id": "short_250_ideal",
+    "raw_indices": [
+      13,
+      1013
+    ],
+    "fs": 250,
+    "summary_T5": {
+      "low_speed_fraction": 0.6126126126126126,
+      "moving_speed_median": 9.999987752151718,
+      "low_speed_fraction_status": "COMPUTED_PROVISIONAL",
+      "moving_speed_median_status": "COMPUTED_PROVISIONAL",
+      "threshold_mm_s": 5.0,
+      "exposure_s": 3.996,
+      "moving_intervals": 387,
+      "low_speed_intervals": 612,
+      "segments": [
+        {
+          "state": "low_speed",
+          "raw_interval": [
+            13,
+            263
+          ],
+          "time_interval_s": [
+            0.052,
+            1.052
+          ],
+          "duration_s": 1.0,
+          "censored": true
+        },
+        {
+          "state": "moving",
+          "raw_interval": [
+            263,
+            288
+          ],
+          "time_interval_s": [
+            1.052,
+            1.152
+          ],
+          "duration_s": 0.1,
+          "censored": false
+        },
+        {
+          "state": "low_speed",
+          "raw_interval": [
+            288,
+            388
+          ],
+          "time_interval_s": [
+            1.152,
+            1.552
+          ],
+          "duration_s": 0.4,
+          "censored": false
+        },
+        {
+          "state": "moving",
+          "raw_interval": [
+            388,
+            638
+          ],
+          "time_interval_s": [
+            1.552,
+            2.552
+          ],
+          "duration_s": 1.0,
+          "censored": false
+        },
+        {
+          "state": "low_speed",
+          "raw_interval": [
+            638,
+            651
+          ],
+          "time_interval_s": [
+            2.552,
+            2.604
+          ],
+          "duration_s": 0.052,
+          "censored": false
+        },
+        {
+          "state": "moving",
+          "raw_interval": [
+            651,
+            763
+          ],
+          "time_interval_s": [
+            2.604,
+            3.052
+          ],
+          "duration_s": 0.448,
+          "censored": false
+        },
+        {
+          "state": "low_speed",
+          "raw_interval": [
+            763,
+            1012
+          ],
+          "time_interval_s": [
+            3.052,
+            4.048
+          ],
+          "duration_s": 0.996,
+          "censored": true
+        }
+      ]
+    },
+    "figure": "figures/short_250_ideal.png"
+  },
+  {
+    "recording_id": "stationary_250_common",
+    "raw_indices": [
+      13,
+      1013
+    ],
+    "fs": 250,
+    "summary_T5": {
+      "low_speed_fraction": 1.0,
+      "moving_speed_median": null,
+      "low_speed_fraction_status": "COMPUTED_PROVISIONAL",
+      "moving_speed_median_status": "NOT_ESTIMABLE_NO_MOVING_INTERVALS",
+      "threshold_mm_s": 5.0,
+      "exposure_s": 3.996,
+      "moving_intervals": 0,
+      "low_speed_intervals": 999,
+      "segments": [
+        {
+          "state": "low_speed",
+          "raw_interval": [
+            13,
+            1012
+          ],
+          "time_interval_s": [
+            0.052,
+            4.048
+          ],
+          "duration_s": 3.996,
+          "censored": true
+        }
+      ]
+    },
+    "figure": "figures/stationary_250_common.png"
+  }
+]

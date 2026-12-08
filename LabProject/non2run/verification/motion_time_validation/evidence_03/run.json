@@ -1,0 +1,28 @@
+{
+  "status": "PASS_SYNTHETIC_ENGINEERING",
+  "recordings": 32,
+  "comparisons": 192,
+  "figures": 16,
+  "independent_checks": 192,
+  "checks": 23,
+  "mutants": 22,
+  "regression_tests": 326,
+  "method_status": "PROVISIONAL",
+  "sources": {
+    "tools/motion_time_validation.py": "fbd56d90adac7a6c20fc56dd8fd750c865cd9e1c5c1e11ad332347875cfd692a",
+    "tools/motion_time_structure.py": "0d25d8daf0a2a5c3709391058ac3e2c0e95b6119217c916107129c8c64bde6c8",
+    "tools/motion_time_validation_run.py": "302bcc5eb5134d6820701497dbcd77c1833f4a9f745fac58e4c0a44777b05482",
+    "tools/motion_reference_inventory.py": "009ef3b4448d397aab92ed47cf70e6f83d2ff030d948d6865ca28b3b0a0c613f",
+    "tests/test_motion_time_validation.py": "a0fa12f14db2b89766be31447d2119205b024387706d3ed26f165341b9b55b81",
+    "verification/motion_time_validation/checks.py": "d4e98e061b3414f6b37f3b37a6bc7b5dbc9fecf517332724480ebb9cc56c1e61",
+    "verification/motion_time_validation/engineering.py": "3cc36be88d09dc0367f56d98def83cdc8a2b4b3e947f0b9193f7176eabb2ffce",
+    "verification/motion_time_validation/inputs.py": "51239e72341fcc4b8bb947a4ea57afb9f2ee72b455d44769c38836d520bc7314",
+    "verification/motion_time_validation/pipeline_smoke.py": "a60455a13d22482891d5bbaf16006314713c1a6a300a9885370d537e89c359c9",
+    "verification/motion_time_validation/trace_inputs.py": "ec1a452041c5fedb92c94fc1ec90242319f78d30c7863f1e868146ebac5525f3",
+    "verification/motion_time_validation/SPEC.md": "cbc552274f10337b3f5e5b75a9c39f2d9a92821f7cb918ea8dc168adac0e61b4",
+    "verification/motion_time_validation/analysis_config.json": "4e431d0e5129be9125bf73d5437a20c86708a670868d605e2dae8d9eb6acbfbf",
+    "verification/motion_time_validation/template.json": "73f896caaf4bffbeac89e1ecfafa54f3c2b151170343aa51b660bcc31fb4724a",
+    "verification/motion_time_validation/FORMAT.md": "4e48c21fc1c6f578c74ecd1faa7acddf3fc578ba5f7c598e0b128b5f01f6eca5",
+    "verification/motion_time_validation/README.md": "a00998dc30e4afa5b977b06506f3ac55a29b26bc8bbea812ff5167bdc54cbaab"
+  }
+}

@@ -1,0 +1,2092 @@
+{
+ "targets": [
+  "motion_time_validation:reference_quality"
+ ],
+ "inputs": "C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\verification\\motion_time_validation\\trace_inputs.py",
+ "cases": [
+  {
+   "name": "synthetic_known_clock",
+   "steps": [
+    {
+     "func": "reference_quality",
+     "file": "../../tools/motion_time_validation.py",
+     "line": 34,
+     "source": "def reference_quality(ref, meta, config):",
+     "changes": {
+      "ref": {
+       "recording_id": "synthetic",
+       "c3d_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+       "independent": true,
+       "evidence_verified": true,
+       "processing_state": "raw",
+       "system": "Vicon",
+       "split": "acceptance",
+       "configuration_id": "synthetic",
+       "compatibility": "same_verified",
+       "position_resolution_mm": 0.001,
+       "time_resolution_s": 0.0001,
+       "speed_uncertainty_mm_s": 0.001,
+       "sync_uncertainty_s": 0.0001,
+       "sync": {
+        "scale": 1.0,
+        "offset_s": 0.0,
+        "anchors": [
+         {
+          "type": "dict",
+          "repr": "{'reference_s': 0.13, 'c3d_s': 0.13, 'role': 'fit'}"
+         },
+         {
+          "type": "dict",
+          "repr": "{'reference_s': 4.12, 'c3d_s': 4.12, 'role': 'fit'}"
+         },
+         {
+          "type": "dict",
+          "repr": "{'reference_s': 2.125, 'c3d_s': 2.125, 'role': 'check'}"
+         }
+        ]
+       },
+       "segments": [
+        {
+         "start_s": 0.12000000000000001,
+         "end_s": 4.13,
+         "speed_mm_s": 10,
+         "stationary_confirmed": false,
+         "displacement_confirmed": true
+        }
+       ],
+       "scenarios": [
+        "fast"
+       ]
+      },
+      "meta": {
+       "c3d_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+       "fs": 100,
+       "raw_indices": [
+        13,
+        413
+       ],
+       "system": "Vicon",
+       "configuration_id": "synthetic"
+      },
+      "config": {
+       "schema_version": 1,
+       "upstream_delivery": "6.Reproducibility/motion_time_structure_delivery_20261207_01",
+       "upstream_delivery_seal": "bfe80a95f77e74b675782c8876adf972d0976bfd63afc286421678d924915b27",
+       "thresholds_mm_s": [
+        1,
+        2,
+        5,
+        10,
+        20,
+        50
+       ],
+       "filter": {
+        "order": 2,
+        "cutoff_hz": 12.468827930174562,
+        "padtype": "odd",
+        "padlen": 9
+       },
+       "minimum_move_s": 0.1,
+       "merge_low_gap_s": 0.05,
+       "boundary_trim_s": 0.25,
+       "fs_synthetic": [
+        50,
+        100,
+        180,
+        200,
+        250
+       ],
+       "method_acceptance": {
+        "speed_error_mm_s": null,
+        "fraction_error": null,
+        "boundary_error_s": null,
+        "duration_error_s": null
+       },
+       "reference_requirements": {
+        "position_resolution_mm": null,
+        "time_resolution_s": null,
+        "speed_uncertainty_mm_s": null,
+        "sync_uncertainty_s": null
+       },
+       "score_gate": "CLOSED_THIS_UNIT_NEVER_FITS_SCORE",
+       "method_judge": "PROVISIONAL",
+       "primary_threshold_mm_s": null,
+       "evidence_type": "METHOD_FEASIBILITY_ONLY"
+      }
+     }
+    },
+    {
+     "func": "reference_quality",
+     "file": "../../tools/motion_time_validation.py",
+     "line": 36,
+     "source": "blockers = []",
+     "changes": {
+      "blockers": []
+     }
+    },
+    {
+     "func": "reference_quality",
+     "file": "../../tools/motion_time_validation.py",
+     "line": 47,
+     "source": "transfer = 'COMPATIBILITY_RECORDED_NOT_METHOD_VALIDATED' if ref.get('compatibility') == 'same_verified' else 'NOT_ESTABLISHED'",
+     "changes": {
+      "transfer": "COMPATIBILITY_RECORDED_NOT_METHOD_VALIDATED"
+     }
+    },
+    {
+     "func": "reference_quality",
+     "file": "../../tools/motion_time_validation.py",
+     "line": 50,
+     "source": "fields = ('position_resolution_mm', 'time_resolution_s', 'speed_uncertainty_mm_s', 'sync_uncertainty_s')",
+     "changes": {
+      "fields": [
+       "position_resolution_mm",
+       "time_resolution_s",
+       "speed_uncertainty_mm_s",
+       "sync_uncertainty_s"
+      ]
+     }
+    },
+    {
+     "func": "reference_quality",
+     "file": "../../tools/motion_time_validation.py",
+     "line": 51,
+     "source": "precision_ok = all(isinstance(ref.get(k), (int, float)) and not isinstance(ref[k], bool)",
+     "changes": {
+      "precision_ok": true
+     }
+    },
+    {
+     "func": "reference_quality",
+     "file": "../../tools/motion_time_validation.py",
+     "line": 56,
+     "source": "for key, limit in config['reference_requirements'].items():",
+     "changes": {
+      "key": "position_resolution_mm",
+      "limit": null
+     }
+    },
+    {
+     "func": "reference_quality",
+     "file": "../../tools/motion_time_validation.py",
+     "line": 56,
+     "source": "for key, limit in config['reference_requirements'].items():",
+     "changes": {
+      "key": "time_resolution_s"
+     }
+    },
+    {
+     "func": "reference_quality",
+     "file": "../../tools/motion_time_validation.py",
+     "line": 56,
+     "source": "for key, limit in config['reference_requirements'].items():",
+     "changes": {
+      "key": "speed_uncertainty_mm_s"
+     }
+    },
+    {
+     "func": "reference_quality",
+     "file": "../../tools/motion_time_validation.py",
+     "line": 56,
+     "source": "for key, limit in config['reference_requirements'].items():",
+     "changes": {
+      "key": "sync_uncertainty_s"
+     }
+    },
+    {
+     "func": "reference_quality",
+     "file": "../../tools/motion_time_validation.py",
+     "line": 59,
+     "source": "sync = ref.get('sync', {})",
+     "changes": {
+      "sync": {
+       "scale": 1.0,
+       "offset_s": 0.0,
+       "anchors": [
+        {
+         "reference_s": 0.13,
+         "c3d_s": 0.13,
+         "role": "fit"
+        },
+        {
+         "reference_s": 4.12,
+         "c3d_s": 4.12,
+         "role": "fit"
+        },
+        {
+         "reference_s": 2.125,
+         "c3d_s": 2.125,
+         "role": "check"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "func": "reference_quality",
+     "file": "../../tools/motion_time_validation.py",
+     "line": 60,
+     "source": "anchors = sync.get('anchors', [])",
+     "changes": {
+      "anchors": [
+       {
+        "reference_s": 0.13,
+        "c3d_s": 0.13,
+        "role": "fit"
+       },
+       {
+        "reference_s": 4.12,
+        "c3d_s": 4.12,
+        "role": "fit"
+       },
+       {
+        "reference_s": 2.125,
+        "c3d_s": 2.125,
+        "role": "check"
+       }
+      ]
+     }
+    },
+    {
+     "func": "reference_quality",
+     "file": "../../tools/motion_time_validation.py",
+     "line": 61,
+     "source": "residuals = []",
+     "changes": {
+      "residuals": []
+     }
+    },
+    {
+     "func": "reference_quality",
+     "file": "../../tools/motion_time_validation.py",
+     "line": 63,
+     "source": "a, b = float(sync['scale']), float(sync['offset_s'])",
+     "changes": {
+      "a": 1.0,
+      "b": 0.0
+     }
+    },
+    {
+     "func": "reference_quality",
+     "file": "../../tools/motion_time_validation.py",
+     "line": 66,
+     "source": "pairs = np.array([[x['reference_s'], x['c3d_s']] for x in anchors], float)",
+     "changes": {
+      "x": {
+       "reference_s": 0.13,
+       "c3d_s": 0.13,
+       "role": "fit"
+      }
+     }
+    },
+    {
+     "func": "reference_quality",
+     "file": "../../tools/motion_time_validation.py",
+     "line": 66,
+     "source": "pairs = np.array([[x['reference_s'], x['c3d_s']] for x in anchors], float)",
+     "changes": {
+      "x": {
+       "reference_s": 4.12,
+       "c3d_s": 4.12,
+       "role": "fit"
+      }
+     }
+    },
+    {
+     "func": "reference_quality",
+     "file": "../../tools/motion_time_validation.py",
+     "line": 66,
+     "source": "pairs = np.array([[x['reference_s'], x['c3d_s']] for x in anchors], float)",
+     "changes": {
+      "x": {
+       "reference_s": 2.125,
+       "c3d_s": 2.125,
+       "role": "check"
+      }
+     }
+    },
+    {
+     "func": "reference_quality",
+     "file": "../../tools/motion_time_validation.py",
+     "line": 66,
+     "source": "pairs = np.array([[x['reference_s'], x['c3d_s']] for x in anchors], float)",
+     "changes": {
+      "pairs": {
+       "type": "ndarray",
+       "shape": [
+        3,
+        2
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 0.13,
+       "max": 4.12,
+       "values": [
+        [
+         0.13,
+         0.13
+        ],
+        [
+         4.12,
+         4.12
+        ],
+        [
+         2.125,
+         2.125
+        ]
+       ]
+      }
+     }
+    },
+    {
+     "func": "reference_quality",
+     "file": "../../tools/motion_time_validation.py",
+     "line": 69,
+     "source": "fit = [x for x in anchors if x.get('role') == 'fit']",
+     "changes": {
+      "x": {
+       "reference_s": 0.13,
+       "c3d_s": 0.13,
+       "role": "fit"
+      }
+     }
+    },
+    {
+     "func": "reference_quality",
+     "file": "../../tools/motion_time_validation.py",
+     "line": 69,
+     "source": "fit = [x for x in anchors if x.get('role') == 'fit']",
+     "changes": {
+      "x": {
+       "reference_s": 4.12,
+       "c3d_s": 4.12,
+       "role": "fit"
+      }
+     }
+    },
+    {
+     "func": "reference_quality",
+     "file": "../../tools/motion_time_validation.py",
+     "line": 69,
+     "source": "fit = [x for x in anchors if x.get('role') == 'fit']",
+     "changes": {
+      "x": {
+       "reference_s": 2.125,
+       "c3d_s": 2.125,
+       "role": "check"
+      }
+     }
+    },
+    {
+     "func": "reference_quality",
+     "file": "../../tools/motion_time_validation.py",
+     "line": 69,
+     "source": "fit = [x for x in anchors if x.get('role') == 'fit']",
+     "changes": {
+      "fit": [
+       {
+        "reference_s": 0.13,
+        "c3d_s": 0.13,
+        "role": "fit"
+       },
+       {
+        "reference_s": 4.12,
+        "c3d_s": 4.12,
+        "role": "fit"
+       }
+      ]
+     }
+    },
+    {
+     "func": "reference_quality",
+     "file": "../../tools/motion_time_validation.py",
+     "line": 70,
+     "source": "check = [x for x in anchors if x.get('role') == 'check']",
+     "changes": {
+      "x": {
+       "reference_s": 0.13,
+       "c3d_s": 0.13,
+       "role": "fit"
+      }
+     }
+    },
+    {
+     "func": "reference_quality",
+     "file": "../../tools/motion_time_validation.py",
+     "line": 70,
+     "source": "check = [x for x in anchors if x.get('role') == 'check']",
+     "changes": {
+      "x": {
+       "reference_s": 4.12,
+       "c3d_s": 4.12,
+       "role": "fit"
+      }
+     }
+    },
+    {
+     "func": "reference_quality",
+     "file": "../../tools/motion_time_validation.py",
+     "line": 70,
+     "source": "check = [x for x in anchors if x.get('role') == 'check']",
+     "changes": {
+      "x": {
+       "reference_s": 2.125,
+       "c3d_s": 2.125,
+       "role": "check"
+      }
+     }
+    },
+    {
+     "func": "reference_quality",
+     "file": "../../tools/motion_time_validation.py",
+     "line": 70,
+     "source": "check = [x for x in anchors if x.get('role') == 'check']",
+     "changes": {
+      "check": [
+       {
+        "reference_s": 2.125,
+        "c3d_s": 2.125,
+        "role": "check"
+       }
+      ]
+     }
+    },
+    {
+     "func": "reference_quality",
+     "file": "../../tools/motion_time_validation.py",
+     "line": 71,
+     "source": "if len(fit) < 2 or len(check) < 1 or len({x['reference_s'] for x in fit}) < 2:",
+     "changes": {
+      "x": {
+       "reference_s": 0.13,
+       "c3d_s": 0.13,
+       "role": "fit"
+      }
+     }
+    },
+    {
+     "func": "reference_quality",
+     "file": "../../tools/motion_time_validation.py",
+     "line": 71,
+     "source": "if len(fit) < 2 or len(check) < 1 or len({x['reference_s'] for x in fit}) < 2:",
+     "changes": {
+      "x": {
+       "reference_s": 4.12,
+       "c3d_s": 4.12,
+       "role": "fit"
+      }
+     }
+    },
+    {
+     "func": "reference_quality",
+     "file": "../../tools/motion_time_validation.py",
+     "line": 75,
+     "source": "residuals = (pairs[:, 0]*a+b-pairs[:, 1]).tolist()",
+     "changes": {
+      "residuals": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     }
+    },
+    {
+     "func": "reference_quality",
+     "file": "../../tools/motion_time_validation.py",
+     "line": 78,
+     "source": "lo, hi = meta['raw_indices']; fs = meta['fs']",
+     "changes": {
+      "lo": 13,
+      "hi": 413,
+      "fs": 100
+     }
+    },
+    {
+     "func": "reference_quality",
+     "file": "../../tools/motion_time_validation.py",
+     "line": 83,
+     "source": "segments = ref.get('segments', [])",
+     "changes": {
+      "segments": [
+       {
+        "start_s": 0.12000000000000001,
+        "end_s": 4.13,
+        "speed_mm_s": 10,
+        "stationary_confirmed": false,
+        "displacement_confirmed": true
+       }
+      ]
+     }
+    },
+    {
+     "func": "reference_quality",
+     "file": "../../tools/motion_time_validation.py",
+     "line": 87,
+     "source": "previous = -np.inf",
+     "changes": {
+      "previous": -Infinity
+     }
+    },
+    {
+     "func": "reference_quality",
+     "file": "../../tools/motion_time_validation.py",
+     "line": 88,
+     "source": "for s in segments:",
+     "changes": {
+      "s": {
+       "start_s": 0.12000000000000001,
+       "end_s": 4.13,
+       "speed_mm_s": 10,
+       "stationary_confirmed": false,
+       "displacement_confirmed": true
+      }
+     }
+    },
+    {
+     "func": "reference_quality",
+     "file": "../../tools/motion_time_validation.py",
+     "line": 89,
+     "source": "vals = [s['start_s'], s['end_s'], s['speed_mm_s']]",
+     "changes": {
+      "vals": [
+       0.12000000000000001,
+       4.13,
+       10
+      ]
+     }
+    },
+    {
+     "func": "reference_quality",
+     "file": "../../tools/motion_time_validation.py",
+     "line": 96,
+     "source": "previous = s['end_s']",
+     "changes": {
+      "previous": 4.13
+     }
+    },
+    {
+     "func": "reference_quality",
+     "file": "../../tools/motion_time_validation.py",
+     "line": 99,
+     "source": "diagnostics = None",
+     "changes": {
+      "diagnostics": null
+     }
+    },
+    {
+     "func": "reference_quality",
+     "file": "../../tools/motion_time_validation.py",
+     "line": 101,
+     "source": "uncertainty = ref['sync_uncertainty_s']+ref['time_resolution_s']/2",
+     "changes": {
+      "uncertainty": 0.00015000000000000001
+     }
+    },
+    {
+     "func": "reference_quality",
+     "file": "../../tools/motion_time_validation.py",
+     "line": 105,
+     "source": "for t in config['thresholds_mm_s']},",
+     "changes": {
+      "t": 1
+     }
+    },
+    {
+     "func": "reference_quality",
+     "file": "../../tools/motion_time_validation.py",
+     "line": 105,
+     "source": "for t in config['thresholds_mm_s']},",
+     "changes": {
+      "t": 2
+     }
+    },
+    {
+     "func": "reference_quality",
+     "file": "../../tools/motion_time_validation.py",
+     "line": 105,
+     "source": "for t in config['thresholds_mm_s']},",
+     "changes": {
+      "t": 5
+     }
+    },
+    {
+     "func": "reference_quality",
+     "file": "../../tools/motion_time_validation.py",
+     "line": 105,
+     "source": "for t in config['thresholds_mm_s']},",
+     "changes": {
+      "t": 10
+     }
+    },
+    {
+     "func": "reference_quality",
+     "file": "../../tools/motion_time_validation.py",
+     "line": 105,
+     "source": "for t in config['thresholds_mm_s']},",
+     "changes": {
+      "t": 20
+     }
+    },
+    {
+     "func": "reference_quality",
+     "file": "../../tools/motion_time_validation.py",
+     "line": 105,
+     "source": "for t in config['thresholds_mm_s']},",
+     "changes": {
+      "t": 50
+     }
+    },
+    {
+     "func": "reference_quality",
+     "file": "../../tools/motion_time_validation.py",
+     "line": 102,
+     "source": "diagnostics = dict(time_uncertainty_to_minimum_move=uncertainty/config['minimum_move_s'],",
+     "changes": {
+      "diagnostics": {
+       "time_uncertainty_to_minimum_move": 0.0015,
+       "time_uncertainty_to_merge_gap": 0.003,
+       "spatial_resolution_to_T_times_minimum_move": {
+        "1": 0.01,
+        "2": 0.005,
+        "5": 0.002,
+        "10": 0.001,
+        "20": 0.0005,
+        "50": 0.0002
+       },
+       "interpretation": "DIAGNOSTICS_ONLY_NOT_ACCEPTANCE_LIMITS"
+      }
+     }
+    },
+    {
+     "func": "reference_quality",
+     "file": "../../tools/motion_time_validation.py",
+     "line": 107,
+     "source": "return",
+     "changes": {
+      "<return>": {
+       "blockers": [],
+       "sync_residuals_s": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "resolution_diagnostics": {
+        "time_uncertainty_to_minimum_move": 0.0015,
+        "time_uncertainty_to_merge_gap": 0.003,
+        "spatial_resolution_to_T_times_minimum_move": {
+         "1": 0.01,
+         "2": 0.005,
+         "5": 0.002,
+         "10": 0.001,
+         "20": 0.0005,
+         "50": 0.0002
+        },
+        "interpretation": "DIAGNOSTICS_ONLY_NOT_ACCEPTANCE_LIMITS"
+       },
+       "transfer_to_historical": "COMPATIBILITY_RECORDED_NOT_METHOD_VALIDATED",
+       "precision_acceptance": "UNSET"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "name": "different_c3d",
+   "steps": [
+    {
+     "func": "reference_quality",
+     "file": "../../tools/motion_time_validation.py",
+     "line": 34,
+     "source": "def reference_quality(ref, meta, config):",
+     "changes": {
+      "ref": {
+       "recording_id": "synthetic",
+       "c3d_sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+       "independent": true,
+       "evidence_verified": true,
+       "processing_state": "raw",
+       "system": "Vicon",
+       "split": "acceptance",
+       "configuration_id": "synthetic",
+       "compatibility": "same_verified",
+       "position_resolution_mm": 0.001,
+       "time_resolution_s": 0.0001,
+       "speed_uncertainty_mm_s": 0.001,
+       "sync_uncertainty_s": 0.0001,
+       "sync": {
+        "scale": 1.0,
+        "offset_s": 0.0,
+        "anchors": [
+         {
+          "type": "dict",
+          "repr": "{'reference_s': 0.13, 'c3d_s': 0.13, 'role': 'fit'}"
+         },
+         {
+          "type": "dict",
+          "repr": "{'reference_s': 4.12, 'c3d_s': 4.12, 'role': 'fit'}"
+         },
+         {
+          "type": "dict",
+          "repr": "{'reference_s': 2.125, 'c3d_s': 2.125, 'role': 'check'}"
+         }
+        ]
+       },
+       "segments": [
+        {
+         "start_s": 0.12000000000000001,
+         "end_s": 4.13,
+         "speed_mm_s": 10,
+         "stationary_confirmed": false,
+         "displacement_confirmed": true
+        }
+       ],
+       "scenarios": [
+        "fast"
+       ]
+      },
+      "meta": {
+       "c3d_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+       "fs": 100,
+       "raw_indices": [
+        13,
+        413
+       ],
+       "system": "Vicon",
+       "configuration_id": "synthetic"
+      },
+      "config": {
+       "schema_version": 1,
+       "upstream_delivery": "6.Reproducibility/motion_time_structure_delivery_20261207_01",
+       "upstream_delivery_seal": "bfe80a95f77e74b675782c8876adf972d0976bfd63afc286421678d924915b27",
+       "thresholds_mm_s": [
+        1,
+        2,
+        5,
+        10,
+        20,
+        50
+       ],
+       "filter": {
+        "order": 2,
+        "cutoff_hz": 12.468827930174562,
+        "padtype": "odd",
+        "padlen": 9
+       },
+       "minimum_move_s": 0.1,
+       "merge_low_gap_s": 0.05,
+       "boundary_trim_s": 0.25,
+       "fs_synthetic": [
+        50,
+        100,
+        180,
+        200,
+        250
+       ],
+       "method_acceptance": {
+        "speed_error_mm_s": null,
+        "fraction_error": null,
+        "boundary_error_s": null,
+        "duration_error_s": null
+       },
+       "reference_requirements": {
+        "position_resolution_mm": null,
+        "time_resolution_s": null,
+        "speed_uncertainty_mm_s": null,
+        "sync_uncertainty_s": null
+       },
+       "score_gate": "CLOSED_THIS_UNIT_NEVER_FITS_SCORE",
+       "method_judge": "PROVISIONAL",
+       "primary_threshold_mm_s": null,
+       "evidence_type": "METHOD_FEASIBILITY_ONLY"
+      }
+     }
+    },
+    {
+     "func": "reference_quality",
+     "file": "../../tools/motion_time_validation.py",
+     "line": 36,
+     "source": "blockers = []",
+     "changes": {
+      "blockers": []
+     }
+    },
+    {
+     "func": "reference_quality",
+     "file": "../../tools/motion_time_validation.py",
+     "line": 42,
+     "source": "blockers.append('C3D_IDENTITY_UNVERIFIED')",
+     "changes": {
+      "blockers": [
+       "C3D_IDENTITY_UNVERIFIED"
+      ]
+     }
+    },
+    {
+     "func": "reference_quality",
+     "file": "../../tools/motion_time_validation.py",
+     "line": 47,
+     "source": "transfer = 'COMPATIBILITY_RECORDED_NOT_METHOD_VALIDATED' if ref.get('compatibility') == 'same_verified' else 'NOT_ESTABLISHED'",
+     "changes": {
+      "transfer": "COMPATIBILITY_RECORDED_NOT_METHOD_VALIDATED"
+     }
+    },
+    {
+     "func": "reference_quality",
+     "file": "../../tools/motion_time_validation.py",
+     "line": 50,
+     "source": "fields = ('position_resolution_mm', 'time_resolution_s', 'speed_uncertainty_mm_s', 'sync_uncertainty_s')",
+     "changes": {
+      "fields": [
+       "position_resolution_mm",
+       "time_resolution_s",
+       "speed_uncertainty_mm_s",
+       "sync_uncertainty_s"
+      ]
+     }
+    },
+    {
+     "func": "reference_quality",
+     "file": "../../tools/motion_time_validation.py",
+     "line": 51,
+     "source": "precision_ok = all(isinstance(ref.get(k), (int, float)) and not isinstance(ref[k], bool)",
+     "changes": {
+      "precision_ok": true
+     }
+    },
+    {
+     "func": "reference_quality",
+     "file": "../../tools/motion_time_validation.py",
+     "line": 56,
+     "source": "for key, limit in config['reference_requirements'].items():",
+     "changes": {
+      "key": "position_resolution_mm",
+      "limit": null
+     }
+    },
+    {
+     "func": "reference_quality",
+     "file": "../../tools/motion_time_validation.py",
+     "line": 56,
+     "source": "for key, limit in config['reference_requirements'].items():",
+     "changes": {
+      "key": "time_resolution_s"
+     }
+    },
+    {
+     "func": "reference_quality",
+     "file": "../../tools/motion_time_validation.py",
+     "line": 56,
+     "source": "for key, limit in config['reference_requirements'].items():",
+     "changes": {
+      "key": "speed_uncertainty_mm_s"
+     }
+    },
+    {
+     "func": "reference_quality",
+     "file": "../../tools/motion_time_validation.py",
+     "line": 56,
+     "source": "for key, limit in config['reference_requirements'].items():",
+     "changes": {
+      "key": "sync_uncertainty_s"
+     }
+    },
+    {
+     "func": "reference_quality",
+     "file": "../../tools/motion_time_validation.py",
+     "line": 59,
+     "source": "sync = ref.get('sync', {})",
+     "changes": {
+      "sync": {
+       "scale": 1.0,
+       "offset_s": 0.0,
+       "anchors": [
+        {
+         "reference_s": 0.13,
+         "c3d_s": 0.13,
+         "role": "fit"
+        },
+        {
+         "reference_s": 4.12,
+         "c3d_s": 4.12,
+         "role": "fit"
+        },
+        {
+         "reference_s": 2.125,
+         "c3d_s": 2.125,
+         "role": "check"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "func": "reference_quality",
+     "file": "../../tools/motion_time_validation.py",
+     "line": 60,
+     "source": "anchors = sync.get('anchors', [])",
+     "changes": {
+      "anchors": [
+       {
+        "reference_s": 0.13,
+        "c3d_s": 0.13,
+        "role": "fit"
+       },
+       {
+        "reference_s": 4.12,
+        "c3d_s": 4.12,
+        "role": "fit"
+       },
+       {
+        "reference_s": 2.125,
+        "c3d_s": 2.125,
+        "role": "check"
+       }
+      ]
+     }
+    },
+    {
+     "func": "reference_quality",
+     "file": "../../tools/motion_time_validation.py",
+     "line": 61,
+     "source": "residuals = []",
+     "changes": {
+      "residuals": []
+     }
+    },
+    {
+     "func": "reference_quality",
+     "file": "../../tools/motion_time_validation.py",
+     "line": 63,
+     "source": "a, b = float(sync['scale']), float(sync['offset_s'])",
+     "changes": {
+      "a": 1.0,
+      "b": 0.0
+     }
+    },
+    {
+     "func": "reference_quality",
+     "file": "../../tools/motion_time_validation.py",
+     "line": 66,
+     "source": "pairs = np.array([[x['reference_s'], x['c3d_s']] for x in anchors], float)",
+     "changes": {
+      "x": {
+       "reference_s": 0.13,
+       "c3d_s": 0.13,
+       "role": "fit"
+      }
+     }
+    },
+    {
+     "func": "reference_quality",
+     "file": "../../tools/motion_time_validation.py",
+     "line": 66,
+     "source": "pairs = np.array([[x['reference_s'], x['c3d_s']] for x in anchors], float)",
+     "changes": {
+      "x": {
+       "reference_s": 4.12,
+       "c3d_s": 4.12,
+       "role": "fit"
+      }
+     }
+    },
+    {
+     "func": "reference_quality",
+     "file": "../../tools/motion_time_validation.py",
+     "line": 66,
+     "source": "pairs = np.array([[x['reference_s'], x['c3d_s']] for x in anchors], float)",
+     "changes": {
+      "x": {
+       "reference_s": 2.125,
+       "c3d_s": 2.125,
+       "role": "check"
+      }
+     }
+    },
+    {
+     "func": "reference_quality",
+     "file": "../../tools/motion_time_validation.py",
+     "line": 66,
+     "source": "pairs = np.array([[x['reference_s'], x['c3d_s']] for x in anchors], float)",
+     "changes": {
+      "pairs": {
+       "type": "ndarray",
+       "shape": [
+        3,
+        2
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 0.13,
+       "max": 4.12,
+       "values": [
+        [
+         0.13,
+         0.13
+        ],
+        [
+         4.12,
+         4.12
+        ],
+        [
+         2.125,
+         2.125
+        ]
+       ]
+      }
+     }
+    },
+    {
+     "func": "reference_quality",
+     "file": "../../tools/motion_time_validation.py",
+     "line": 69,
+     "source": "fit = [x for x in anchors if x.get('role') == 'fit']",
+     "changes": {
+      "x": {
+       "reference_s": 0.13,
+       "c3d_s": 0.13,
+       "role": "fit"
+      }
+     }
+    },
+    {
+     "func": "reference_quality",
+     "file": "../../tools/motion_time_validation.py",
+     "line": 69,
+     "source": "fit = [x for x in anchors if x.get('role') == 'fit']",
+     "changes": {
+      "x": {
+       "reference_s": 4.12,
+       "c3d_s": 4.12,
+       "role": "fit"
+      }
+     }
+    },
+    {
+     "func": "reference_quality",
+     "file": "../../tools/motion_time_validation.py",
+     "line": 69,
+     "source": "fit = [x for x in anchors if x.get('role') == 'fit']",
+     "changes": {
+      "x": {
+       "reference_s": 2.125,
+       "c3d_s": 2.125,
+       "role": "check"
+      }
+     }
+    },
+    {
+     "func": "reference_quality",
+     "file": "../../tools/motion_time_validation.py",
+     "line": 69,
+     "source": "fit = [x for x in anchors if x.get('role') == 'fit']",
+     "changes": {
+      "fit": [
+       {
+        "reference_s": 0.13,
+        "c3d_s": 0.13,
+        "role": "fit"
+       },
+       {
+        "reference_s": 4.12,
+        "c3d_s": 4.12,
+        "role": "fit"
+       }
+      ]
+     }
+    },
+    {
+     "func": "reference_quality",
+     "file": "../../tools/motion_time_validation.py",
+     "line": 70,
+     "source": "check = [x for x in anchors if x.get('role') == 'check']",
+     "changes": {
+      "x": {
+       "reference_s": 0.13,
+       "c3d_s": 0.13,
+       "role": "fit"
+      }
+     }
+    },
+    {
+     "func": "reference_quality",
+     "file": "../../tools/motion_time_validation.py",
+     "line": 70,
+     "source": "check = [x for x in anchors if x.get('role') == 'check']",
+     "changes": {
+      "x": {
+       "reference_s": 4.12,
+       "c3d_s": 4.12,
+       "role": "fit"
+      }
+     }
+    },
+    {
+     "func": "reference_quality",
+     "file": "../../tools/motion_time_validation.py",
+     "line": 70,
+     "source": "check = [x for x in anchors if x.get('role') == 'check']",
+     "changes": {
+      "x": {
+       "reference_s": 2.125,
+       "c3d_s": 2.125,
+       "role": "check"
+      }
+     }
+    },
+    {
+     "func": "reference_quality",
+     "file": "../../tools/motion_time_validation.py",
+     "line": 70,
+     "source": "check = [x for x in anchors if x.get('role') == 'check']",
+     "changes": {
+      "check": [
+       {
+        "reference_s": 2.125,
+        "c3d_s": 2.125,
+        "role": "check"
+       }
+      ]
+     }
+    },
+    {
+     "func": "reference_quality",
+     "file": "../../tools/motion_time_validation.py",
+     "line": 71,
+     "source": "if len(fit) < 2 or len(check) < 1 or len({x['reference_s'] for x in fit}) < 2:",
+     "changes": {
+      "x": {
+       "reference_s": 0.13,
+       "c3d_s": 0.13,
+       "role": "fit"
+      }
+     }
+    },
+    {
+     "func": "reference_quality",
+     "file": "../../tools/motion_time_validation.py",
+     "line": 71,
+     "source": "if len(fit) < 2 or len(check) < 1 or len({x['reference_s'] for x in fit}) < 2:",
+     "changes": {
+      "x": {
+       "reference_s": 4.12,
+       "c3d_s": 4.12,
+       "role": "fit"
+      }
+     }
+    },
+    {
+     "func": "reference_quality",
+     "file": "../../tools/motion_time_validation.py",
+     "line": 75,
+     "source": "residuals = (pairs[:, 0]*a+b-pairs[:, 1]).tolist()",
+     "changes": {
+      "residuals": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     }
+    },
+    {
+     "func": "reference_quality",
+     "file": "../../tools/motion_time_validation.py",
+     "line": 78,
+     "source": "lo, hi = meta['raw_indices']; fs = meta['fs']",
+     "changes": {
+      "lo": 13,
+      "hi": 413,
+      "fs": 100
+     }
+    },
+    {
+     "func": "reference_quality",
+     "file": "../../tools/motion_time_validation.py",
+     "line": 83,
+     "source": "segments = ref.get('segments', [])",
+     "changes": {
+      "segments": [
+       {
+        "start_s": 0.12000000000000001,
+        "end_s": 4.13,
+        "speed_mm_s": 10,
+        "stationary_confirmed": false,
+        "displacement_confirmed": true
+       }
+      ]
+     }
+    },
+    {
+     "func": "reference_quality",
+     "file": "../../tools/motion_time_validation.py",
+     "line": 87,
+     "source": "previous = -np.inf",
+     "changes": {
+      "previous": -Infinity
+     }
+    },
+    {
+     "func": "reference_quality",
+     "file": "../../tools/motion_time_validation.py",
+     "line": 88,
+     "source": "for s in segments:",
+     "changes": {
+      "s": {
+       "start_s": 0.12000000000000001,
+       "end_s": 4.13,
+       "speed_mm_s": 10,
+       "stationary_confirmed": false,
+       "displacement_confirmed": true
+      }
+     }
+    },
+    {
+     "func": "reference_quality",
+     "file": "../../tools/motion_time_validation.py",
+     "line": 89,
+     "source": "vals = [s['start_s'], s['end_s'], s['speed_mm_s']]",
+     "changes": {
+      "vals": [
+       0.12000000000000001,
+       4.13,
+       10
+      ]
+     }
+    },
+    {
+     "func": "reference_quality",
+     "file": "../../tools/motion_time_validation.py",
+     "line": 96,
+     "source": "previous = s['end_s']",
+     "changes": {
+      "previous": 4.13
+     }
+    },
+    {
+     "func": "reference_quality",
+     "file": "../../tools/motion_time_validation.py",
+     "line": 99,
+     "source": "diagnostics = None",
+     "changes": {
+      "diagnostics": null
+     }
+    },
+    {
+     "func": "reference_quality",
+     "file": "../../tools/motion_time_validation.py",
+     "line": 101,
+     "source": "uncertainty = ref['sync_uncertainty_s']+ref['time_resolution_s']/2",
+     "changes": {
+      "uncertainty": 0.00015000000000000001
+     }
+    },
+    {
+     "func": "reference_quality",
+     "file": "../../tools/motion_time_validation.py",
+     "line": 105,
+     "source": "for t in config['thresholds_mm_s']},",
+     "changes": {
+      "t": 1
+     }
+    },
+    {
+     "func": "reference_quality",
+     "file": "../../tools/motion_time_validation.py",
+     "line": 105,
+     "source": "for t in config['thresholds_mm_s']},",
+     "changes": {
+      "t": 2
+     }
+    },
+    {
+     "func": "reference_quality",
+     "file": "../../tools/motion_time_validation.py",
+     "line": 105,
+     "source": "for t in config['thresholds_mm_s']},",
+     "changes": {
+      "t": 5
+     }
+    },
+    {
+     "func": "reference_quality",
+     "file": "../../tools/motion_time_validation.py",
+     "line": 105,
+     "source": "for t in config['thresholds_mm_s']},",
+     "changes": {
+      "t": 10
+     }
+    },
+    {
+     "func": "reference_quality",
+     "file": "../../tools/motion_time_validation.py",
+     "line": 105,
+     "source": "for t in config['thresholds_mm_s']},",
+     "changes": {
+      "t": 20
+     }
+    },
+    {
+     "func": "reference_quality",
+     "file": "../../tools/motion_time_validation.py",
+     "line": 105,
+     "source": "for t in config['thresholds_mm_s']},",
+     "changes": {
+      "t": 50
+     }
+    },
+    {
+     "func": "reference_quality",
+     "file": "../../tools/motion_time_validation.py",
+     "line": 102,
+     "source": "diagnostics = dict(time_uncertainty_to_minimum_move=uncertainty/config['minimum_move_s'],",
+     "changes": {
+      "diagnostics": {
+       "time_uncertainty_to_minimum_move": 0.0015,
+       "time_uncertainty_to_merge_gap": 0.003,
+       "spatial_resolution_to_T_times_minimum_move": {
+        "1": 0.01,
+        "2": 0.005,
+        "5": 0.002,
+        "10": 0.001,
+        "20": 0.0005,
+        "50": 0.0002
+       },
+       "interpretation": "DIAGNOSTICS_ONLY_NOT_ACCEPTANCE_LIMITS"
+      }
+     }
+    },
+    {
+     "func": "reference_quality",
+     "file": "../../tools/motion_time_validation.py",
+     "line": 107,
+     "source": "return",
+     "changes": {
+      "<return>": {
+       "blockers": [
+        "C3D_IDENTITY_UNVERIFIED"
+       ],
+       "sync_residuals_s": [
+        0.0,
+        0.0,
+        0.0
+       ],
+       "resolution_diagnostics": {
+        "time_uncertainty_to_minimum_move": 0.0015,
+        "time_uncertainty_to_merge_gap": 0.003,
+        "spatial_resolution_to_T_times_minimum_move": {
+         "1": 0.01,
+         "2": 0.005,
+         "5": 0.002,
+         "10": 0.001,
+         "20": 0.0005,
+         "50": 0.0002
+        },
+        "interpretation": "DIAGNOSTICS_ONLY_NOT_ACCEPTANCE_LIMITS"
+       },
+       "transfer_to_historical": "COMPATIBILITY_RECORDED_NOT_METHOD_VALIDATED",
+       "precision_acceptance": "UNSET"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "name": "sync_error",
+   "steps": [
+    {
+     "func": "reference_quality",
+     "file": "../../tools/motion_time_validation.py",
+     "line": 34,
+     "source": "def reference_quality(ref, meta, config):",
+     "changes": {
+      "ref": {
+       "recording_id": "synthetic",
+       "c3d_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+       "independent": true,
+       "evidence_verified": true,
+       "processing_state": "raw",
+       "system": "Vicon",
+       "split": "acceptance",
+       "configuration_id": "synthetic",
+       "compatibility": "same_verified",
+       "position_resolution_mm": 0.001,
+       "time_resolution_s": 0.0001,
+       "speed_uncertainty_mm_s": 0.001,
+       "sync_uncertainty_s": 0.0001,
+       "sync": {
+        "scale": 1.0,
+        "offset_s": 0.0,
+        "anchors": [
+         {
+          "type": "dict",
+          "repr": "{'reference_s': 0.13, 'c3d_s': 0.13, 'role': 'fit'}"
+         },
+         {
+          "type": "dict",
+          "repr": "{'reference_s': 4.12, 'c3d_s': 4.12, 'role': 'fit'}"
+         },
+         {
+          "type": "dict",
+          "repr": "{'reference_s': 2.125, 'c3d_s': 2.225, 'role': 'check'}"
+         }
+        ]
+       },
+       "segments": [
+        {
+         "start_s": 0.12000000000000001,
+         "end_s": 4.13,
+         "speed_mm_s": 10,
+         "stationary_confirmed": false,
+         "displacement_confirmed": true
+        }
+       ],
+       "scenarios": [
+        "fast"
+       ]
+      },
+      "meta": {
+       "c3d_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+       "fs": 100,
+       "raw_indices": [
+        13,
+        413
+       ],
+       "system": "Vicon",
+       "configuration_id": "synthetic"
+      },
+      "config": {
+       "schema_version": 1,
+       "upstream_delivery": "6.Reproducibility/motion_time_structure_delivery_20261207_01",
+       "upstream_delivery_seal": "bfe80a95f77e74b675782c8876adf972d0976bfd63afc286421678d924915b27",
+       "thresholds_mm_s": [
+        1,
+        2,
+        5,
+        10,
+        20,
+        50
+       ],
+       "filter": {
+        "order": 2,
+        "cutoff_hz": 12.468827930174562,
+        "padtype": "odd",
+        "padlen": 9
+       },
+       "minimum_move_s": 0.1,
+       "merge_low_gap_s": 0.05,
+       "boundary_trim_s": 0.25,
+       "fs_synthetic": [
+        50,
+        100,
+        180,
+        200,
+        250
+       ],
+       "method_acceptance": {
+        "speed_error_mm_s": null,
+        "fraction_error": null,
+        "boundary_error_s": null,
+        "duration_error_s": null
+       },
+       "reference_requirements": {
+        "position_resolution_mm": null,
+        "time_resolution_s": null,
+        "speed_uncertainty_mm_s": null,
+        "sync_uncertainty_s": null
+       },
+       "score_gate": "CLOSED_THIS_UNIT_NEVER_FITS_SCORE",
+       "method_judge": "PROVISIONAL",
+       "primary_threshold_mm_s": null,
+       "evidence_type": "METHOD_FEASIBILITY_ONLY"
+      }
+     }
+    },
+    {
+     "func": "reference_quality",
+     "file": "../../tools/motion_time_validation.py",
+     "line": 36,
+     "source": "blockers = []",
+     "changes": {
+      "blockers": []
+     }
+    },
+    {
+     "func": "reference_quality",
+     "file": "../../tools/motion_time_validation.py",
+     "line": 47,
+     "source": "transfer = 'COMPATIBILITY_RECORDED_NOT_METHOD_VALIDATED' if ref.get('compatibility') == 'same_verified' else 'NOT_ESTABLISHED'",
+     "changes": {
+      "transfer": "COMPATIBILITY_RECORDED_NOT_METHOD_VALIDATED"
+     }
+    },
+    {
+     "func": "reference_quality",
+     "file": "../../tools/motion_time_validation.py",
+     "line": 50,
+     "source": "fields = ('position_resolution_mm', 'time_resolution_s', 'speed_uncertainty_mm_s', 'sync_uncertainty_s')",
+     "changes": {
+      "fields": [
+       "position_resolution_mm",
+       "time_resolution_s",
+       "speed_uncertainty_mm_s",
+       "sync_uncertainty_s"
+      ]
+     }
+    },
+    {
+     "func": "reference_quality",
+     "file": "../../tools/motion_time_validation.py",
+     "line": 51,
+     "source": "precision_ok = all(isinstance(ref.get(k), (int, float)) and not isinstance(ref[k], bool)",
+     "changes": {
+      "precision_ok": true
+     }
+    },
+    {
+     "func": "reference_quality",
+     "file": "../../tools/motion_time_validation.py",
+     "line": 56,
+     "source": "for key, limit in config['reference_requirements'].items():",
+     "changes": {
+      "key": "position_resolution_mm",
+      "limit": null
+     }
+    },
+    {
+     "func": "reference_quality",
+     "file": "../../tools/motion_time_validation.py",
+     "line": 56,
+     "source": "for key, limit in config['reference_requirements'].items():",
+     "changes": {
+      "key": "time_resolution_s"
+     }
+    },
+    {
+     "func": "reference_quality",
+     "file": "../../tools/motion_time_validation.py",
+     "line": 56,
+     "source": "for key, limit in config['reference_requirements'].items():",
+     "changes": {
+      "key": "speed_uncertainty_mm_s"
+     }
+    },
+    {
+     "func": "reference_quality",
+     "file": "../../tools/motion_time_validation.py",
+     "line": 56,
+     "source": "for key, limit in config['reference_requirements'].items():",
+     "changes": {
+      "key": "sync_uncertainty_s"
+     }
+    },
+    {
+     "func": "reference_quality",
+     "file": "../../tools/motion_time_validation.py",
+     "line": 59,
+     "source": "sync = ref.get('sync', {})",
+     "changes": {
+      "sync": {
+       "scale": 1.0,
+       "offset_s": 0.0,
+       "anchors": [
+        {
+         "reference_s": 0.13,
+         "c3d_s": 0.13,
+         "role": "fit"
+        },
+        {
+         "reference_s": 4.12,
+         "c3d_s": 4.12,
+         "role": "fit"
+        },
+        {
+         "reference_s": 2.125,
+         "c3d_s": 2.225,
+         "role": "check"
+        }
+       ]
+      }
+     }
+    },
+    {
+     "func": "reference_quality",
+     "file": "../../tools/motion_time_validation.py",
+     "line": 60,
+     "source": "anchors = sync.get('anchors', [])",
+     "changes": {
+      "anchors": [
+       {
+        "reference_s": 0.13,
+        "c3d_s": 0.13,
+        "role": "fit"
+       },
+       {
+        "reference_s": 4.12,
+        "c3d_s": 4.12,
+        "role": "fit"
+       },
+       {
+        "reference_s": 2.125,
+        "c3d_s": 2.225,
+        "role": "check"
+       }
+      ]
+     }
+    },
+    {
+     "func": "reference_quality",
+     "file": "../../tools/motion_time_validation.py",
+     "line": 61,
+     "source": "residuals = []",
+     "changes": {
+      "residuals": []
+     }
+    },
+    {
+     "func": "reference_quality",
+     "file": "../../tools/motion_time_validation.py",
+     "line": 63,
+     "source": "a, b = float(sync['scale']), float(sync['offset_s'])",
+     "changes": {
+      "a": 1.0,
+      "b": 0.0
+     }
+    },
+    {
+     "func": "reference_quality",
+     "file": "../../tools/motion_time_validation.py",
+     "line": 66,
+     "source": "pairs = np.array([[x['reference_s'], x['c3d_s']] for x in anchors], float)",
+     "changes": {
+      "x": {
+       "reference_s": 0.13,
+       "c3d_s": 0.13,
+       "role": "fit"
+      }
+     }
+    },
+    {
+     "func": "reference_quality",
+     "file": "../../tools/motion_time_validation.py",
+     "line": 66,
+     "source": "pairs = np.array([[x['reference_s'], x['c3d_s']] for x in anchors], float)",
+     "changes": {
+      "x": {
+       "reference_s": 4.12,
+       "c3d_s": 4.12,
+       "role": "fit"
+      }
+     }
+    },
+    {
+     "func": "reference_quality",
+     "file": "../../tools/motion_time_validation.py",
+     "line": 66,
+     "source": "pairs = np.array([[x['reference_s'], x['c3d_s']] for x in anchors], float)",
+     "changes": {
+      "x": {
+       "reference_s": 2.125,
+       "c3d_s": 2.225,
+       "role": "check"
+      }
+     }
+    },
+    {
+     "func": "reference_quality",
+     "file": "../../tools/motion_time_validation.py",
+     "line": 66,
+     "source": "pairs = np.array([[x['reference_s'], x['c3d_s']] for x in anchors], float)",
+     "changes": {
+      "pairs": {
+       "type": "ndarray",
+       "shape": [
+        3,
+        2
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 0.13,
+       "max": 4.12,
+       "values": [
+        [
+         0.13,
+         0.13
+        ],
+        [
+         4.12,
+         4.12
+        ],
+        [
+         2.125,
+         2.225
+        ]
+       ]
+      }
+     }
+    },
+    {
+     "func": "reference_quality",
+     "file": "../../tools/motion_time_validation.py",
+     "line": 69,
+     "source": "fit = [x for x in anchors if x.get('role') == 'fit']",
+     "changes": {
+      "x": {
+       "reference_s": 0.13,
+       "c3d_s": 0.13,
+       "role": "fit"
+      }
+     }
+    },
+    {
+     "func": "reference_quality",
+     "file": "../../tools/motion_time_validation.py",
+     "line": 69,
+     "source": "fit = [x for x in anchors if x.get('role') == 'fit']",
+     "changes": {
+      "x": {
+       "reference_s": 4.12,
+       "c3d_s": 4.12,
+       "role": "fit"
+      }
+     }
+    },
+    {
+     "func": "reference_quality",
+     "file": "../../tools/motion_time_validation.py",
+     "line": 69,
+     "source": "fit = [x for x in anchors if x.get('role') == 'fit']",
+     "changes": {
+      "x": {
+       "reference_s": 2.125,
+       "c3d_s": 2.225,
+       "role": "check"
+      }
+     }
+    },
+    {
+     "func": "reference_quality",
+     "file": "../../tools/motion_time_validation.py",
+     "line": 69,
+     "source": "fit = [x for x in anchors if x.get('role') == 'fit']",
+     "changes": {
+      "fit": [
+       {
+        "reference_s": 0.13,
+        "c3d_s": 0.13,
+        "role": "fit"
+       },
+       {
+        "reference_s": 4.12,
+        "c3d_s": 4.12,
+        "role": "fit"
+       }
+      ]
+     }
+    },
+    {
+     "func": "reference_quality",
+     "file": "../../tools/motion_time_validation.py",
+     "line": 70,
+     "source": "check = [x for x in anchors if x.get('role') == 'check']",
+     "changes": {
+      "x": {
+       "reference_s": 0.13,
+       "c3d_s": 0.13,
+       "role": "fit"
+      }
+     }
+    },
+    {
+     "func": "reference_quality",
+     "file": "../../tools/motion_time_validation.py",
+     "line": 70,
+     "source": "check = [x for x in anchors if x.get('role') == 'check']",
+     "changes": {
+      "x": {
+       "reference_s": 4.12,
+       "c3d_s": 4.12,
+       "role": "fit"
+      }
+     }
+    },
+    {
+     "func": "reference_quality",
+     "file": "../../tools/motion_time_validation.py",
+     "line": 70,
+     "source": "check = [x for x in anchors if x.get('role') == 'check']",
+     "changes": {
+      "x": {
+       "reference_s": 2.125,
+       "c3d_s": 2.225,
+       "role": "check"
+      }
+     }
+    },
+    {
+     "func": "reference_quality",
+     "file": "../../tools/motion_time_validation.py",
+     "line": 70,
+     "source": "check = [x for x in anchors if x.get('role') == 'check']",
+     "changes": {
+      "check": [
+       {
+        "reference_s": 2.125,
+        "c3d_s": 2.225,
+        "role": "check"
+       }
+      ]
+     }
+    },
+    {
+     "func": "reference_quality",
+     "file": "../../tools/motion_time_validation.py",
+     "line": 71,
+     "source": "if len(fit) < 2 or len(check) < 1 or len({x['reference_s'] for x in fit}) < 2:",
+     "changes": {
+      "x": {
+       "reference_s": 0.13,
+       "c3d_s": 0.13,
+       "role": "fit"
+      }
+     }
+    },
+    {
+     "func": "reference_quality",
+     "file": "../../tools/motion_time_validation.py",
+     "line": 71,
+     "source": "if len(fit) < 2 or len(check) < 1 or len({x['reference_s'] for x in fit}) < 2:",
+     "changes": {
+      "x": {
+       "reference_s": 4.12,
+       "c3d_s": 4.12,
+       "role": "fit"
+      }
+     }
+    },
+    {
+     "func": "reference_quality",
+     "file": "../../tools/motion_time_validation.py",
+     "line": 75,
+     "source": "residuals = (pairs[:, 0]*a+b-pairs[:, 1]).tolist()",
+     "changes": {
+      "residuals": [
+       0.0,
+       0.0,
+       -0.10000000000000009
+      ]
+     }
+    },
+    {
+     "func": "reference_quality",
+     "file": "../../tools/motion_time_validation.py",
+     "line": 77,
+     "source": "blockers.append('SYNC_RESIDUAL_EXCEEDS_BOUND')",
+     "changes": {
+      "blockers": [
+       "SYNC_RESIDUAL_EXCEEDS_BOUND"
+      ]
+     }
+    },
+    {
+     "func": "reference_quality",
+     "file": "../../tools/motion_time_validation.py",
+     "line": 78,
+     "source": "lo, hi = meta['raw_indices']; fs = meta['fs']",
+     "changes": {
+      "lo": 13,
+      "hi": 413,
+      "fs": 100
+     }
+    },
+    {
+     "func": "reference_quality",
+     "file": "../../tools/motion_time_validation.py",
+     "line": 83,
+     "source": "segments = ref.get('segments', [])",
+     "changes": {
+      "segments": [
+       {
+        "start_s": 0.12000000000000001,
+        "end_s": 4.13,
+        "speed_mm_s": 10,
+        "stationary_confirmed": false,
+        "displacement_confirmed": true
+       }
+      ]
+     }
+    },
+    {
+     "func": "reference_quality",
+     "file": "../../tools/motion_time_validation.py",
+     "line": 87,
+     "source": "previous = -np.inf",
+     "changes": {
+      "previous": -Infinity
+     }
+    },
+    {
+     "func": "reference_quality",
+     "file": "../../tools/motion_time_validation.py",
+     "line": 88,
+     "source": "for s in segments:",
+     "changes": {
+      "s": {
+       "start_s": 0.12000000000000001,
+       "end_s": 4.13,
+       "speed_mm_s": 10,
+       "stationary_confirmed": false,
+       "displacement_confirmed": true
+      }
+     }
+    },
+    {
+     "func": "reference_quality",
+     "file": "../../tools/motion_time_validation.py",
+     "line": 89,
+     "source": "vals = [s['start_s'], s['end_s'], s['speed_mm_s']]",
+     "changes": {
+      "vals": [
+       0.12000000000000001,
+       4.13,
+       10
+      ]
+     }
+    },
+    {
+     "func": "reference_quality",
+     "file": "../../tools/motion_time_validation.py",
+     "line": 96,
+     "source": "previous = s['end_s']",
+     "changes": {
+      "previous": 4.13
+     }
+    },
+    {
+     "func": "reference_quality",
+     "file": "../../tools/motion_time_validation.py",
+     "line": 99,
+     "source": "diagnostics = None",
+     "changes": {
+      "diagnostics": null
+     }
+    },
+    {
+     "func": "reference_quality",
+     "file": "../../tools/motion_time_validation.py",
+     "line": 101,
+     "source": "uncertainty = ref['sync_uncertainty_s']+ref['time_resolution_s']/2",
+     "changes": {
+      "uncertainty": 0.00015000000000000001
+     }
+    },
+    {
+     "func": "reference_quality",
+     "file": "../../tools/motion_time_validation.py",
+     "line": 105,
+     "source": "for t in config['thresholds_mm_s']},",
+     "changes": {
+      "t": 1
+     }
+    },
+    {
+     "func": "reference_quality",
+     "file": "../../tools/motion_time_validation.py",
+     "line": 105,
+     "source": "for t in config['thresholds_mm_s']},",
+     "changes": {
+      "t": 2
+     }
+    },
+    {
+     "func": "reference_quality",
+     "file": "../../tools/motion_time_validation.py",
+     "line": 105,
+     "source": "for t in config['thresholds_mm_s']},",
+     "changes": {
+      "t": 5
+     }
+    },
+    {
+     "func": "reference_quality",
+     "file": "../../tools/motion_time_validation.py",
+     "line": 105,
+     "source": "for t in config['thresholds_mm_s']},",
+     "changes": {
+      "t": 10
+     }
+    },
+    {
+     "func": "reference_quality",
+     "file": "../../tools/motion_time_validation.py",
+     "line": 105,
+     "source": "for t in config['thresholds_mm_s']},",
+     "changes": {
+      "t": 20
+     }
+    },
+    {
+     "func": "reference_quality",
+     "file": "../../tools/motion_time_validation.py",
+     "line": 105,
+     "source": "for t in config['thresholds_mm_s']},",
+     "changes": {
+      "t": 50
+     }
+    },
+    {
+     "func": "reference_quality",
+     "file": "../../tools/motion_time_validation.py",
+     "line": 102,
+     "source": "diagnostics = dict(time_uncertainty_to_minimum_move=uncertainty/config['minimum_move_s'],",
+     "changes": {
+      "diagnostics": {
+       "time_uncertainty_to_minimum_move": 0.0015,
+       "time_uncertainty_to_merge_gap": 0.003,
+       "spatial_resolution_to_T_times_minimum_move": {
+        "1": 0.01,
+        "2": 0.005,
+        "5": 0.002,
+        "10": 0.001,
+        "20": 0.0005,
+        "50": 0.0002
+       },
+       "interpretation": "DIAGNOSTICS_ONLY_NOT_ACCEPTANCE_LIMITS"
+      }
+     }
+    },
+    {
+     "func": "reference_quality",
+     "file": "../../tools/motion_time_validation.py",
+     "line": 107,
+     "source": "return",
+     "changes": {
+      "<return>": {
+       "blockers": [
+        "SYNC_RESIDUAL_EXCEEDS_BOUND"
+       ],
+       "sync_residuals_s": [
+        0.0,
+        0.0,
+        -0.10000000000000009
+       ],
+       "resolution_diagnostics": {
+        "time_uncertainty_to_minimum_move": 0.0015,
+        "time_uncertainty_to_merge_gap": 0.003,
+        "spatial_resolution_to_T_times_minimum_move": {
+         "1": 0.01,
+         "2": 0.005,
+         "5": 0.002,
+         "10": 0.001,
+         "20": 0.0005,
+         "50": 0.0002
+        },
+        "interpretation": "DIAGNOSTICS_ONLY_NOT_ACCEPTANCE_LIMITS"
+       },
+       "transfer_to_historical": "COMPATIBILITY_RECORDED_NOT_METHOD_VALIDATED",
+       "precision_acceptance": "UNSET"
+      }
+     }
+    }
+   ]
+  }
+ ]
+}

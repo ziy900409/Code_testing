@@ -1,0 +1,3962 @@
+[
+  {
+    "recording_id": "stationary_50_ideal",
+    "threshold_mm_s": 1,
+    "signal_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "final_low_fraction": 1.0
+    },
+    "nominal_reference_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "rule_low_fraction": 1.0
+    },
+    "nominal_fraction_error": 0.0,
+    "low_fraction_error": 0.0,
+    "speed_error_mm_s": {
+      "bias": 0.0,
+      "mae": 0.0,
+      "maximum_absolute": 0.0
+    }
+  },
+  {
+    "recording_id": "stationary_50_ideal",
+    "threshold_mm_s": 2,
+    "signal_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "final_low_fraction": 1.0
+    },
+    "nominal_reference_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "rule_low_fraction": 1.0
+    },
+    "nominal_fraction_error": 0.0,
+    "low_fraction_error": 0.0,
+    "speed_error_mm_s": {
+      "bias": 0.0,
+      "mae": 0.0,
+      "maximum_absolute": 0.0
+    }
+  },
+  {
+    "recording_id": "stationary_50_ideal",
+    "threshold_mm_s": 5,
+    "signal_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "final_low_fraction": 1.0
+    },
+    "nominal_reference_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "rule_low_fraction": 1.0
+    },
+    "nominal_fraction_error": 0.0,
+    "low_fraction_error": 0.0,
+    "speed_error_mm_s": {
+      "bias": 0.0,
+      "mae": 0.0,
+      "maximum_absolute": 0.0
+    }
+  },
+  {
+    "recording_id": "stationary_50_ideal",
+    "threshold_mm_s": 10,
+    "signal_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "final_low_fraction": 1.0
+    },
+    "nominal_reference_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "rule_low_fraction": 1.0
+    },
+    "nominal_fraction_error": 0.0,
+    "low_fraction_error": 0.0,
+    "speed_error_mm_s": {
+      "bias": 0.0,
+      "mae": 0.0,
+      "maximum_absolute": 0.0
+    }
+  },
+  {
+    "recording_id": "stationary_50_ideal",
+    "threshold_mm_s": 20,
+    "signal_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "final_low_fraction": 1.0
+    },
+    "nominal_reference_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "rule_low_fraction": 1.0
+    },
+    "nominal_fraction_error": 0.0,
+    "low_fraction_error": 0.0,
+    "speed_error_mm_s": {
+      "bias": 0.0,
+      "mae": 0.0,
+      "maximum_absolute": 0.0
+    }
+  },
+  {
+    "recording_id": "stationary_50_ideal",
+    "threshold_mm_s": 50,
+    "signal_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "final_low_fraction": 1.0
+    },
+    "nominal_reference_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "rule_low_fraction": 1.0
+    },
+    "nominal_fraction_error": 0.0,
+    "low_fraction_error": 0.0,
+    "speed_error_mm_s": {
+      "bias": 0.0,
+      "mae": 0.0,
+      "maximum_absolute": 0.0
+    }
+  },
+  {
+    "recording_id": "slow_50_ideal",
+    "threshold_mm_s": 1,
+    "signal_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "final_low_fraction": 1.0
+    },
+    "nominal_reference_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "rule_low_fraction": 1.0
+    },
+    "nominal_fraction_error": 0.0,
+    "low_fraction_error": 0.0,
+    "speed_error_mm_s": {
+      "bias": 1.1998261284339724e-07,
+      "mae": 8.849884527629586e-07,
+      "maximum_absolute": 5.904617711394167e-05
+    }
+  },
+  {
+    "recording_id": "slow_50_ideal",
+    "threshold_mm_s": 2,
+    "signal_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "final_low_fraction": 1.0
+    },
+    "nominal_reference_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "rule_low_fraction": 1.0
+    },
+    "nominal_fraction_error": 0.0,
+    "low_fraction_error": 0.0,
+    "speed_error_mm_s": {
+      "bias": 1.1998261284339724e-07,
+      "mae": 8.849884527629586e-07,
+      "maximum_absolute": 5.904617711394167e-05
+    }
+  },
+  {
+    "recording_id": "slow_50_ideal",
+    "threshold_mm_s": 5,
+    "signal_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "final_low_fraction": 1.0
+    },
+    "nominal_reference_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "rule_low_fraction": 1.0
+    },
+    "nominal_fraction_error": 0.0,
+    "low_fraction_error": 0.0,
+    "speed_error_mm_s": {
+      "bias": 1.1998261284339724e-07,
+      "mae": 8.849884527629586e-07,
+      "maximum_absolute": 5.904617711394167e-05
+    }
+  },
+  {
+    "recording_id": "slow_50_ideal",
+    "threshold_mm_s": 10,
+    "signal_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "final_low_fraction": 1.0
+    },
+    "nominal_reference_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "rule_low_fraction": 1.0
+    },
+    "nominal_fraction_error": 0.0,
+    "low_fraction_error": 0.0,
+    "speed_error_mm_s": {
+      "bias": 1.1998261284339724e-07,
+      "mae": 8.849884527629586e-07,
+      "maximum_absolute": 5.904617711394167e-05
+    }
+  },
+  {
+    "recording_id": "slow_50_ideal",
+    "threshold_mm_s": 20,
+    "signal_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "final_low_fraction": 1.0
+    },
+    "nominal_reference_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "rule_low_fraction": 1.0
+    },
+    "nominal_fraction_error": 0.0,
+    "low_fraction_error": 0.0,
+    "speed_error_mm_s": {
+      "bias": 1.1998261284339724e-07,
+      "mae": 8.849884527629586e-07,
+      "maximum_absolute": 5.904617711394167e-05
+    }
+  },
+  {
+    "recording_id": "slow_50_ideal",
+    "threshold_mm_s": 50,
+    "signal_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "final_low_fraction": 1.0
+    },
+    "nominal_reference_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "rule_low_fraction": 1.0
+    },
+    "nominal_fraction_error": 0.0,
+    "low_fraction_error": 0.0,
+    "speed_error_mm_s": {
+      "bias": 1.1998261284339724e-07,
+      "mae": 8.849884527629586e-07,
+      "maximum_absolute": 5.904617711394167e-05
+    }
+  },
+  {
+    "recording_id": "fast_50_ideal",
+    "threshold_mm_s": 1,
+    "signal_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 0.0,
+      "final_low_fraction": 0.0
+    },
+    "nominal_reference_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 0.0,
+      "rule_low_fraction": 0.0
+    },
+    "nominal_fraction_error": 0.0,
+    "low_fraction_error": 0.0,
+    "speed_error_mm_s": {
+      "bias": 1.4397913610405248e-05,
+      "mae": 0.0001061986078464065,
+      "maximum_absolute": 0.007085541247988658
+    }
+  },
+  {
+    "recording_id": "fast_50_ideal",
+    "threshold_mm_s": 2,
+    "signal_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 0.0,
+      "final_low_fraction": 0.0
+    },
+    "nominal_reference_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 0.0,
+      "rule_low_fraction": 0.0
+    },
+    "nominal_fraction_error": 0.0,
+    "low_fraction_error": 0.0,
+    "speed_error_mm_s": {
+      "bias": 1.4397913610405248e-05,
+      "mae": 0.0001061986078464065,
+      "maximum_absolute": 0.007085541247988658
+    }
+  },
+  {
+    "recording_id": "fast_50_ideal",
+    "threshold_mm_s": 5,
+    "signal_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 0.0,
+      "final_low_fraction": 0.0
+    },
+    "nominal_reference_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 0.0,
+      "rule_low_fraction": 0.0
+    },
+    "nominal_fraction_error": 0.0,
+    "low_fraction_error": 0.0,
+    "speed_error_mm_s": {
+      "bias": 1.4397913610405248e-05,
+      "mae": 0.0001061986078464065,
+      "maximum_absolute": 0.007085541247988658
+    }
+  },
+  {
+    "recording_id": "fast_50_ideal",
+    "threshold_mm_s": 10,
+    "signal_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 0.0,
+      "final_low_fraction": 0.0
+    },
+    "nominal_reference_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 0.0,
+      "rule_low_fraction": 0.0
+    },
+    "nominal_fraction_error": 0.0,
+    "low_fraction_error": 0.0,
+    "speed_error_mm_s": {
+      "bias": 1.4397913610405248e-05,
+      "mae": 0.0001061986078464065,
+      "maximum_absolute": 0.007085541247988658
+    }
+  },
+  {
+    "recording_id": "fast_50_ideal",
+    "threshold_mm_s": 20,
+    "signal_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 0.0,
+      "final_low_fraction": 0.0
+    },
+    "nominal_reference_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 0.0,
+      "rule_low_fraction": 0.0
+    },
+    "nominal_fraction_error": 0.0,
+    "low_fraction_error": 0.0,
+    "speed_error_mm_s": {
+      "bias": 1.4397913610405248e-05,
+      "mae": 0.0001061986078464065,
+      "maximum_absolute": 0.007085541247988658
+    }
+  },
+  {
+    "recording_id": "fast_50_ideal",
+    "threshold_mm_s": 50,
+    "signal_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 0.0,
+      "final_low_fraction": 0.0
+    },
+    "nominal_reference_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 0.0,
+      "rule_low_fraction": 0.0
+    },
+    "nominal_fraction_error": 0.0,
+    "low_fraction_error": 0.0,
+    "speed_error_mm_s": {
+      "bias": 1.4397913610405248e-05,
+      "mae": 0.0001061986078464065,
+      "maximum_absolute": 0.007085541247988658
+    }
+  },
+  {
+    "recording_id": "switch_50_ideal",
+    "threshold_mm_s": 1,
+    "signal_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 0.47738693467336685,
+      "final_low_fraction": 0.47738693467336685
+    },
+    "nominal_reference_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 0.5025125628140703,
+      "rule_low_fraction": 0.5025125628140703
+    },
+    "nominal_fraction_error": -0.02512562814070346,
+    "low_fraction_error": -0.02512562814070346,
+    "speed_error_mm_s": {
+      "bias": 0.044237967018148354,
+      "mae": 0.17770119813135662,
+      "maximum_absolute": 7.517209820863542
+    }
+  },
+  {
+    "recording_id": "switch_50_ideal",
+    "threshold_mm_s": 2,
+    "signal_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 0.48743718592964824,
+      "final_low_fraction": 0.48743718592964824
+    },
+    "nominal_reference_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 0.5025125628140703,
+      "rule_low_fraction": 0.5025125628140703
+    },
+    "nominal_fraction_error": -0.015075376884422065,
+    "low_fraction_error": -0.015075376884422065,
+    "speed_error_mm_s": {
+      "bias": 0.044237967018148354,
+      "mae": 0.17770119813135662,
+      "maximum_absolute": 7.517209820863542
+    }
+  },
+  {
+    "recording_id": "switch_50_ideal",
+    "threshold_mm_s": 5,
+    "signal_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 0.49748743718592964,
+      "final_low_fraction": 0.49748743718592964
+    },
+    "nominal_reference_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 0.5025125628140703,
+      "rule_low_fraction": 0.5025125628140703
+    },
+    "nominal_fraction_error": -0.00502512562814067,
+    "low_fraction_error": -0.00502512562814067,
+    "speed_error_mm_s": {
+      "bias": 0.044237967018148354,
+      "mae": 0.17770119813135662,
+      "maximum_absolute": 7.517209820863542
+    }
+  },
+  {
+    "recording_id": "switch_50_ideal",
+    "threshold_mm_s": 10,
+    "signal_rule_impact": {
+      "changed_intervals": 20,
+      "raw_low_fraction": 0.6331658291457286,
+      "final_low_fraction": 0.5326633165829145
+    },
+    "nominal_reference_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 0.7537688442211056,
+      "rule_low_fraction": 0.7537688442211056
+    },
+    "nominal_fraction_error": -0.22110552763819102,
+    "low_fraction_error": -0.22110552763819102,
+    "speed_error_mm_s": {
+      "bias": 0.044237967018148354,
+      "mae": 0.17770119813135662,
+      "maximum_absolute": 7.517209820863542
+    }
+  },
+  {
+    "recording_id": "switch_50_ideal",
+    "threshold_mm_s": 20,
+    "signal_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 0.7537688442211056,
+      "final_low_fraction": 0.7537688442211056
+    },
+    "nominal_reference_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 0.7537688442211056,
+      "rule_low_fraction": 0.7537688442211056
+    },
+    "nominal_fraction_error": 0.0,
+    "low_fraction_error": 0.0,
+    "speed_error_mm_s": {
+      "bias": 0.044237967018148354,
+      "mae": 0.17770119813135662,
+      "maximum_absolute": 7.517209820863542
+    }
+  },
+  {
+    "recording_id": "switch_50_ideal",
+    "threshold_mm_s": 50,
+    "signal_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "final_low_fraction": 1.0
+    },
+    "nominal_reference_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "rule_low_fraction": 1.0
+    },
+    "nominal_fraction_error": 0.0,
+    "low_fraction_error": 0.0,
+    "speed_error_mm_s": {
+      "bias": 0.044237967018148354,
+      "mae": 0.17770119813135662,
+      "maximum_absolute": 7.517209820863542
+    }
+  },
+  {
+    "recording_id": "short_50_ideal",
+    "threshold_mm_s": 1,
+    "signal_rule_impact": {
+      "changed_intervals": 1,
+      "raw_low_fraction": 0.5477386934673367,
+      "final_low_fraction": 0.542713567839196
+    },
+    "nominal_reference_rule_impact": null,
+    "nominal_fraction_error": null,
+    "low_fraction_error": null,
+    "speed_error_mm_s": {
+      "bias": 0.05309201932613206,
+      "mae": 0.30007175799522867,
+      "maximum_absolute": 2.937604459326373
+    }
+  },
+  {
+    "recording_id": "short_50_ideal",
+    "threshold_mm_s": 2,
+    "signal_rule_impact": {
+      "changed_intervals": 1,
+      "raw_low_fraction": 0.5527638190954773,
+      "final_low_fraction": 0.5477386934673367
+    },
+    "nominal_reference_rule_impact": null,
+    "nominal_fraction_error": null,
+    "low_fraction_error": null,
+    "speed_error_mm_s": {
+      "bias": 0.05309201932613206,
+      "mae": 0.30007175799522867,
+      "maximum_absolute": 2.937604459326373
+    }
+  },
+  {
+    "recording_id": "short_50_ideal",
+    "threshold_mm_s": 5,
+    "signal_rule_impact": {
+      "changed_intervals": 6,
+      "raw_low_fraction": 0.6030150753768844,
+      "final_low_fraction": 0.6130653266331658
+    },
+    "nominal_reference_rule_impact": null,
+    "nominal_fraction_error": null,
+    "low_fraction_error": null,
+    "speed_error_mm_s": {
+      "bias": 0.05309201932613206,
+      "mae": 0.30007175799522867,
+      "maximum_absolute": 2.937604459326373
+    }
+  },
+  {
+    "recording_id": "short_50_ideal",
+    "threshold_mm_s": 10,
+    "signal_rule_impact": {
+      "changed_intervals": 30,
+      "raw_low_fraction": 0.7939698492462312,
+      "final_low_fraction": 0.6934673366834171
+    },
+    "nominal_reference_rule_impact": null,
+    "nominal_fraction_error": null,
+    "low_fraction_error": null,
+    "speed_error_mm_s": {
+      "bias": 0.05309201932613206,
+      "mae": 0.30007175799522867,
+      "maximum_absolute": 2.937604459326373
+    }
+  },
+  {
+    "recording_id": "short_50_ideal",
+    "threshold_mm_s": 20,
+    "signal_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "final_low_fraction": 1.0
+    },
+    "nominal_reference_rule_impact": null,
+    "nominal_fraction_error": null,
+    "low_fraction_error": null,
+    "speed_error_mm_s": {
+      "bias": 0.05309201932613206,
+      "mae": 0.30007175799522867,
+      "maximum_absolute": 2.937604459326373
+    }
+  },
+  {
+    "recording_id": "short_50_ideal",
+    "threshold_mm_s": 50,
+    "signal_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "final_low_fraction": 1.0
+    },
+    "nominal_reference_rule_impact": null,
+    "nominal_fraction_error": null,
+    "low_fraction_error": null,
+    "speed_error_mm_s": {
+      "bias": 0.05309201932613206,
+      "mae": 0.30007175799522867,
+      "maximum_absolute": 2.937604459326373
+    }
+  },
+  {
+    "recording_id": "equal_50_ideal",
+    "threshold_mm_s": 1,
+    "signal_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 0.0,
+      "final_low_fraction": 0.0
+    },
+    "nominal_reference_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 0.0,
+      "rule_low_fraction": 0.0
+    },
+    "nominal_fraction_error": 0.0,
+    "low_fraction_error": 0.0,
+    "speed_error_mm_s": {
+      "bias": 1.1998261333435015e-06,
+      "mae": 8.849884023911916e-06,
+      "maximum_absolute": 0.0005904617707841453
+    }
+  },
+  {
+    "recording_id": "equal_50_ideal",
+    "threshold_mm_s": 2,
+    "signal_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 0.0,
+      "final_low_fraction": 0.0
+    },
+    "nominal_reference_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 0.0,
+      "rule_low_fraction": 0.0
+    },
+    "nominal_fraction_error": 0.0,
+    "low_fraction_error": 0.0,
+    "speed_error_mm_s": {
+      "bias": 1.1998261333435015e-06,
+      "mae": 8.849884023911916e-06,
+      "maximum_absolute": 0.0005904617707841453
+    }
+  },
+  {
+    "recording_id": "equal_50_ideal",
+    "threshold_mm_s": 5,
+    "signal_rule_impact": {
+      "changed_intervals": 85,
+      "raw_low_fraction": 0.45226130653266333,
+      "final_low_fraction": 0.02512562814070352
+    },
+    "nominal_reference_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "rule_low_fraction": 1.0
+    },
+    "nominal_fraction_error": -0.9748743718592965,
+    "low_fraction_error": -0.9748743718592965,
+    "speed_error_mm_s": {
+      "bias": 1.1998261333435015e-06,
+      "mae": 8.849884023911916e-06,
+      "maximum_absolute": 0.0005904617707841453
+    }
+  },
+  {
+    "recording_id": "equal_50_ideal",
+    "threshold_mm_s": 10,
+    "signal_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "final_low_fraction": 1.0
+    },
+    "nominal_reference_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "rule_low_fraction": 1.0
+    },
+    "nominal_fraction_error": 0.0,
+    "low_fraction_error": 0.0,
+    "speed_error_mm_s": {
+      "bias": 1.1998261333435015e-06,
+      "mae": 8.849884023911916e-06,
+      "maximum_absolute": 0.0005904617707841453
+    }
+  },
+  {
+    "recording_id": "equal_50_ideal",
+    "threshold_mm_s": 20,
+    "signal_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "final_low_fraction": 1.0
+    },
+    "nominal_reference_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "rule_low_fraction": 1.0
+    },
+    "nominal_fraction_error": 0.0,
+    "low_fraction_error": 0.0,
+    "speed_error_mm_s": {
+      "bias": 1.1998261333435015e-06,
+      "mae": 8.849884023911916e-06,
+      "maximum_absolute": 0.0005904617707841453
+    }
+  },
+  {
+    "recording_id": "equal_50_ideal",
+    "threshold_mm_s": 50,
+    "signal_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "final_low_fraction": 1.0
+    },
+    "nominal_reference_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "rule_low_fraction": 1.0
+    },
+    "nominal_fraction_error": 0.0,
+    "low_fraction_error": 0.0,
+    "speed_error_mm_s": {
+      "bias": 1.1998261333435015e-06,
+      "mae": 8.849884023911916e-06,
+      "maximum_absolute": 0.0005904617707841453
+    }
+  },
+  {
+    "recording_id": "stationary_50_independent",
+    "threshold_mm_s": 1,
+    "signal_rule_impact": {
+      "changed_intervals": 31,
+      "raw_low_fraction": 0.19597989949748743,
+      "final_low_fraction": 0.06030150753768844
+    },
+    "nominal_reference_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "rule_low_fraction": 1.0
+    },
+    "nominal_fraction_error": -0.9396984924623115,
+    "low_fraction_error": -0.9396984924623115,
+    "speed_error_mm_s": {
+      "bias": 1.9386038631675473,
+      "mae": 1.9386038631675473,
+      "maximum_absolute": 5.325669789576679
+    }
+  },
+  {
+    "recording_id": "stationary_50_independent",
+    "threshold_mm_s": 2,
+    "signal_rule_impact": {
+      "changed_intervals": 47,
+      "raw_low_fraction": 0.5829145728643216,
+      "final_low_fraction": 0.46733668341708545
+    },
+    "nominal_reference_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "rule_low_fraction": 1.0
+    },
+    "nominal_fraction_error": -0.5326633165829145,
+    "low_fraction_error": -0.5326633165829145,
+    "speed_error_mm_s": {
+      "bias": 1.9386038631675473,
+      "mae": 1.9386038631675473,
+      "maximum_absolute": 5.325669789576679
+    }
+  },
+  {
+    "recording_id": "stationary_50_independent",
+    "threshold_mm_s": 5,
+    "signal_rule_impact": {
+      "changed_intervals": 2,
+      "raw_low_fraction": 0.9899497487437185,
+      "final_low_fraction": 1.0
+    },
+    "nominal_reference_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "rule_low_fraction": 1.0
+    },
+    "nominal_fraction_error": 0.0,
+    "low_fraction_error": 0.0,
+    "speed_error_mm_s": {
+      "bias": 1.9386038631675473,
+      "mae": 1.9386038631675473,
+      "maximum_absolute": 5.325669789576679
+    }
+  },
+  {
+    "recording_id": "stationary_50_independent",
+    "threshold_mm_s": 10,
+    "signal_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "final_low_fraction": 1.0
+    },
+    "nominal_reference_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "rule_low_fraction": 1.0
+    },
+    "nominal_fraction_error": 0.0,
+    "low_fraction_error": 0.0,
+    "speed_error_mm_s": {
+      "bias": 1.9386038631675473,
+      "mae": 1.9386038631675473,
+      "maximum_absolute": 5.325669789576679
+    }
+  },
+  {
+    "recording_id": "stationary_50_independent",
+    "threshold_mm_s": 20,
+    "signal_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "final_low_fraction": 1.0
+    },
+    "nominal_reference_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "rule_low_fraction": 1.0
+    },
+    "nominal_fraction_error": 0.0,
+    "low_fraction_error": 0.0,
+    "speed_error_mm_s": {
+      "bias": 1.9386038631675473,
+      "mae": 1.9386038631675473,
+      "maximum_absolute": 5.325669789576679
+    }
+  },
+  {
+    "recording_id": "stationary_50_independent",
+    "threshold_mm_s": 50,
+    "signal_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "final_low_fraction": 1.0
+    },
+    "nominal_reference_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "rule_low_fraction": 1.0
+    },
+    "nominal_fraction_error": 0.0,
+    "low_fraction_error": 0.0,
+    "speed_error_mm_s": {
+      "bias": 1.9386038631675473,
+      "mae": 1.9386038631675473,
+      "maximum_absolute": 5.325669789576679
+    }
+  },
+  {
+    "recording_id": "stationary_50_common",
+    "threshold_mm_s": 1,
+    "signal_rule_impact": {
+      "changed_intervals": 11,
+      "raw_low_fraction": 0.05527638190954774,
+      "final_low_fraction": 0.0
+    },
+    "nominal_reference_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "rule_low_fraction": 1.0
+    },
+    "nominal_fraction_error": -1.0,
+    "low_fraction_error": -1.0,
+    "speed_error_mm_s": {
+      "bias": 3.2960955583755833,
+      "mae": 3.2960955583755833,
+      "maximum_absolute": 14.31627626377854
+    }
+  },
+  {
+    "recording_id": "stationary_50_common",
+    "threshold_mm_s": 2,
+    "signal_rule_impact": {
+      "changed_intervals": 41,
+      "raw_low_fraction": 0.2562814070351759,
+      "final_low_fraction": 0.05025125628140704
+    },
+    "nominal_reference_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "rule_low_fraction": 1.0
+    },
+    "nominal_fraction_error": -0.949748743718593,
+    "low_fraction_error": -0.949748743718593,
+    "speed_error_mm_s": {
+      "bias": 3.2960955583755833,
+      "mae": 3.2960955583755833,
+      "maximum_absolute": 14.31627626377854
+    }
+  },
+  {
+    "recording_id": "stationary_50_common",
+    "threshold_mm_s": 5,
+    "signal_rule_impact": {
+      "changed_intervals": 29,
+      "raw_low_fraction": 0.8341708542713567,
+      "final_low_fraction": 0.8291457286432161
+    },
+    "nominal_reference_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "rule_low_fraction": 1.0
+    },
+    "nominal_fraction_error": -0.17085427135678388,
+    "low_fraction_error": -0.17085427135678388,
+    "speed_error_mm_s": {
+      "bias": 3.2960955583755833,
+      "mae": 3.2960955583755833,
+      "maximum_absolute": 14.31627626377854
+    }
+  },
+  {
+    "recording_id": "stationary_50_common",
+    "threshold_mm_s": 10,
+    "signal_rule_impact": {
+      "changed_intervals": 1,
+      "raw_low_fraction": 0.9949748743718593,
+      "final_low_fraction": 1.0
+    },
+    "nominal_reference_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "rule_low_fraction": 1.0
+    },
+    "nominal_fraction_error": 0.0,
+    "low_fraction_error": 0.0,
+    "speed_error_mm_s": {
+      "bias": 3.2960955583755833,
+      "mae": 3.2960955583755833,
+      "maximum_absolute": 14.31627626377854
+    }
+  },
+  {
+    "recording_id": "stationary_50_common",
+    "threshold_mm_s": 20,
+    "signal_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "final_low_fraction": 1.0
+    },
+    "nominal_reference_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "rule_low_fraction": 1.0
+    },
+    "nominal_fraction_error": 0.0,
+    "low_fraction_error": 0.0,
+    "speed_error_mm_s": {
+      "bias": 3.2960955583755833,
+      "mae": 3.2960955583755833,
+      "maximum_absolute": 14.31627626377854
+    }
+  },
+  {
+    "recording_id": "stationary_50_common",
+    "threshold_mm_s": 50,
+    "signal_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "final_low_fraction": 1.0
+    },
+    "nominal_reference_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "rule_low_fraction": 1.0
+    },
+    "nominal_fraction_error": 0.0,
+    "low_fraction_error": 0.0,
+    "speed_error_mm_s": {
+      "bias": 3.2960955583755833,
+      "mae": 3.2960955583755833,
+      "maximum_absolute": 14.31627626377854
+    }
+  },
+  {
+    "recording_id": "stationary_100_ideal",
+    "threshold_mm_s": 1,
+    "signal_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "final_low_fraction": 1.0
+    },
+    "nominal_reference_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "rule_low_fraction": 1.0
+    },
+    "nominal_fraction_error": 0.0,
+    "low_fraction_error": 0.0,
+    "speed_error_mm_s": {
+      "bias": 0.0,
+      "mae": 0.0,
+      "maximum_absolute": 0.0
+    }
+  },
+  {
+    "recording_id": "stationary_100_ideal",
+    "threshold_mm_s": 2,
+    "signal_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "final_low_fraction": 1.0
+    },
+    "nominal_reference_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "rule_low_fraction": 1.0
+    },
+    "nominal_fraction_error": 0.0,
+    "low_fraction_error": 0.0,
+    "speed_error_mm_s": {
+      "bias": 0.0,
+      "mae": 0.0,
+      "maximum_absolute": 0.0
+    }
+  },
+  {
+    "recording_id": "stationary_100_ideal",
+    "threshold_mm_s": 5,
+    "signal_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "final_low_fraction": 1.0
+    },
+    "nominal_reference_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "rule_low_fraction": 1.0
+    },
+    "nominal_fraction_error": 0.0,
+    "low_fraction_error": 0.0,
+    "speed_error_mm_s": {
+      "bias": 0.0,
+      "mae": 0.0,
+      "maximum_absolute": 0.0
+    }
+  },
+  {
+    "recording_id": "stationary_100_ideal",
+    "threshold_mm_s": 10,
+    "signal_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "final_low_fraction": 1.0
+    },
+    "nominal_reference_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "rule_low_fraction": 1.0
+    },
+    "nominal_fraction_error": 0.0,
+    "low_fraction_error": 0.0,
+    "speed_error_mm_s": {
+      "bias": 0.0,
+      "mae": 0.0,
+      "maximum_absolute": 0.0
+    }
+  },
+  {
+    "recording_id": "stationary_100_ideal",
+    "threshold_mm_s": 20,
+    "signal_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "final_low_fraction": 1.0
+    },
+    "nominal_reference_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "rule_low_fraction": 1.0
+    },
+    "nominal_fraction_error": 0.0,
+    "low_fraction_error": 0.0,
+    "speed_error_mm_s": {
+      "bias": 0.0,
+      "mae": 0.0,
+      "maximum_absolute": 0.0
+    }
+  },
+  {
+    "recording_id": "stationary_100_ideal",
+    "threshold_mm_s": 50,
+    "signal_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "final_low_fraction": 1.0
+    },
+    "nominal_reference_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "rule_low_fraction": 1.0
+    },
+    "nominal_fraction_error": 0.0,
+    "low_fraction_error": 0.0,
+    "speed_error_mm_s": {
+      "bias": 0.0,
+      "mae": 0.0,
+      "maximum_absolute": 0.0
+    }
+  },
+  {
+    "recording_id": "slow_100_ideal",
+    "threshold_mm_s": 1,
+    "signal_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "final_low_fraction": 1.0
+    },
+    "nominal_reference_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "rule_low_fraction": 1.0
+    },
+    "nominal_fraction_error": 0.0,
+    "low_fraction_error": 0.0,
+    "speed_error_mm_s": {
+      "bias": -1.6677108381960914e-05,
+      "mae": 1.9130029952550915e-05,
+      "maximum_absolute": 0.0016878923246750333
+    }
+  },
+  {
+    "recording_id": "slow_100_ideal",
+    "threshold_mm_s": 2,
+    "signal_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "final_low_fraction": 1.0
+    },
+    "nominal_reference_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "rule_low_fraction": 1.0
+    },
+    "nominal_fraction_error": 0.0,
+    "low_fraction_error": 0.0,
+    "speed_error_mm_s": {
+      "bias": -1.6677108381960914e-05,
+      "mae": 1.9130029952550915e-05,
+      "maximum_absolute": 0.0016878923246750333
+    }
+  },
+  {
+    "recording_id": "slow_100_ideal",
+    "threshold_mm_s": 5,
+    "signal_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "final_low_fraction": 1.0
+    },
+    "nominal_reference_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "rule_low_fraction": 1.0
+    },
+    "nominal_fraction_error": 0.0,
+    "low_fraction_error": 0.0,
+    "speed_error_mm_s": {
+      "bias": -1.6677108381960914e-05,
+      "mae": 1.9130029952550915e-05,
+      "maximum_absolute": 0.0016878923246750333
+    }
+  },
+  {
+    "recording_id": "slow_100_ideal",
+    "threshold_mm_s": 10,
+    "signal_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "final_low_fraction": 1.0
+    },
+    "nominal_reference_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "rule_low_fraction": 1.0
+    },
+    "nominal_fraction_error": 0.0,
+    "low_fraction_error": 0.0,
+    "speed_error_mm_s": {
+      "bias": -1.6677108381960914e-05,
+      "mae": 1.9130029952550915e-05,
+      "maximum_absolute": 0.0016878923246750333
+    }
+  },
+  {
+    "recording_id": "slow_100_ideal",
+    "threshold_mm_s": 20,
+    "signal_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "final_low_fraction": 1.0
+    },
+    "nominal_reference_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "rule_low_fraction": 1.0
+    },
+    "nominal_fraction_error": 0.0,
+    "low_fraction_error": 0.0,
+    "speed_error_mm_s": {
+      "bias": -1.6677108381960914e-05,
+      "mae": 1.9130029952550915e-05,
+      "maximum_absolute": 0.0016878923246750333
+    }
+  },
+  {
+    "recording_id": "slow_100_ideal",
+    "threshold_mm_s": 50,
+    "signal_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "final_low_fraction": 1.0
+    },
+    "nominal_reference_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "rule_low_fraction": 1.0
+    },
+    "nominal_fraction_error": 0.0,
+    "low_fraction_error": 0.0,
+    "speed_error_mm_s": {
+      "bias": -1.6677108381960914e-05,
+      "mae": 1.9130029952550915e-05,
+      "maximum_absolute": 0.0016878923246750333
+    }
+  },
+  {
+    "recording_id": "fast_100_ideal",
+    "threshold_mm_s": 1,
+    "signal_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 0.0,
+      "final_low_fraction": 0.0
+    },
+    "nominal_reference_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 0.0,
+      "rule_low_fraction": 0.0
+    },
+    "nominal_fraction_error": 0.0,
+    "low_fraction_error": 0.0,
+    "speed_error_mm_s": {
+      "bias": -0.0020012530059452744,
+      "mae": 0.0022956035799046198,
+      "maximum_absolute": 0.20254707896810942
+    }
+  },
+  {
+    "recording_id": "fast_100_ideal",
+    "threshold_mm_s": 2,
+    "signal_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 0.0,
+      "final_low_fraction": 0.0
+    },
+    "nominal_reference_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 0.0,
+      "rule_low_fraction": 0.0
+    },
+    "nominal_fraction_error": 0.0,
+    "low_fraction_error": 0.0,
+    "speed_error_mm_s": {
+      "bias": -0.0020012530059452744,
+      "mae": 0.0022956035799046198,
+      "maximum_absolute": 0.20254707896810942
+    }
+  },
+  {
+    "recording_id": "fast_100_ideal",
+    "threshold_mm_s": 5,
+    "signal_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 0.0,
+      "final_low_fraction": 0.0
+    },
+    "nominal_reference_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 0.0,
+      "rule_low_fraction": 0.0
+    },
+    "nominal_fraction_error": 0.0,
+    "low_fraction_error": 0.0,
+    "speed_error_mm_s": {
+      "bias": -0.0020012530059452744,
+      "mae": 0.0022956035799046198,
+      "maximum_absolute": 0.20254707896810942
+    }
+  },
+  {
+    "recording_id": "fast_100_ideal",
+    "threshold_mm_s": 10,
+    "signal_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 0.0,
+      "final_low_fraction": 0.0
+    },
+    "nominal_reference_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 0.0,
+      "rule_low_fraction": 0.0
+    },
+    "nominal_fraction_error": 0.0,
+    "low_fraction_error": 0.0,
+    "speed_error_mm_s": {
+      "bias": -0.0020012530059452744,
+      "mae": 0.0022956035799046198,
+      "maximum_absolute": 0.20254707896810942
+    }
+  },
+  {
+    "recording_id": "fast_100_ideal",
+    "threshold_mm_s": 20,
+    "signal_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 0.0,
+      "final_low_fraction": 0.0
+    },
+    "nominal_reference_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 0.0,
+      "rule_low_fraction": 0.0
+    },
+    "nominal_fraction_error": 0.0,
+    "low_fraction_error": 0.0,
+    "speed_error_mm_s": {
+      "bias": -0.0020012530059452744,
+      "mae": 0.0022956035799046198,
+      "maximum_absolute": 0.20254707896810942
+    }
+  },
+  {
+    "recording_id": "fast_100_ideal",
+    "threshold_mm_s": 50,
+    "signal_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 0.0,
+      "final_low_fraction": 0.0
+    },
+    "nominal_reference_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 0.0,
+      "rule_low_fraction": 0.0
+    },
+    "nominal_fraction_error": 0.0,
+    "low_fraction_error": 0.0,
+    "speed_error_mm_s": {
+      "bias": -0.0020012530059452744,
+      "mae": 0.0022956035799046198,
+      "maximum_absolute": 0.20254707896810942
+    }
+  },
+  {
+    "recording_id": "switch_100_ideal",
+    "threshold_mm_s": 1,
+    "signal_rule_impact": {
+      "changed_intervals": 1,
+      "raw_low_fraction": 0.48120300751879697,
+      "final_low_fraction": 0.47869674185463656
+    },
+    "nominal_reference_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 0.5012531328320802,
+      "rule_low_fraction": 0.5012531328320802
+    },
+    "nominal_fraction_error": -0.022556390977443608,
+    "low_fraction_error": -0.022556390977443608,
+    "speed_error_mm_s": {
+      "bias": 0.026505027659035927,
+      "mae": 0.16237183519699439,
+      "maximum_absolute": 11.044768337693611
+    }
+  },
+  {
+    "recording_id": "switch_100_ideal",
+    "threshold_mm_s": 2,
+    "signal_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 0.49122807017543857,
+      "final_low_fraction": 0.49122807017543857
+    },
+    "nominal_reference_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 0.5012531328320802,
+      "rule_low_fraction": 0.5012531328320802
+    },
+    "nominal_fraction_error": -0.010025062656641603,
+    "low_fraction_error": -0.010025062656641603,
+    "speed_error_mm_s": {
+      "bias": 0.026505027659035927,
+      "mae": 0.16237183519699439,
+      "maximum_absolute": 11.044768337693611
+    }
+  },
+  {
+    "recording_id": "switch_100_ideal",
+    "threshold_mm_s": 5,
+    "signal_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 0.49874686716791977,
+      "final_low_fraction": 0.49874686716791977
+    },
+    "nominal_reference_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 0.5012531328320802,
+      "rule_low_fraction": 0.5012531328320802
+    },
+    "nominal_fraction_error": -0.002506265664160401,
+    "low_fraction_error": -0.002506265664160401,
+    "speed_error_mm_s": {
+      "bias": 0.026505027659035927,
+      "mae": 0.16237183519699439,
+      "maximum_absolute": 11.044768337693611
+    }
+  },
+  {
+    "recording_id": "switch_100_ideal",
+    "threshold_mm_s": 10,
+    "signal_rule_impact": {
+      "changed_intervals": 46,
+      "raw_low_fraction": 0.6240601503759399,
+      "final_low_fraction": 0.7192982456140351
+    },
+    "nominal_reference_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 0.7518796992481203,
+      "rule_low_fraction": 0.7518796992481203
+    },
+    "nominal_fraction_error": -0.032581453634085156,
+    "low_fraction_error": -0.032581453634085156,
+    "speed_error_mm_s": {
+      "bias": 0.026505027659035927,
+      "mae": 0.16237183519699439,
+      "maximum_absolute": 11.044768337693611
+    }
+  },
+  {
+    "recording_id": "switch_100_ideal",
+    "threshold_mm_s": 20,
+    "signal_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 0.7543859649122807,
+      "final_low_fraction": 0.7543859649122807
+    },
+    "nominal_reference_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 0.7518796992481203,
+      "rule_low_fraction": 0.7518796992481203
+    },
+    "nominal_fraction_error": 0.0025062656641604564,
+    "low_fraction_error": 0.0025062656641604564,
+    "speed_error_mm_s": {
+      "bias": 0.026505027659035927,
+      "mae": 0.16237183519699439,
+      "maximum_absolute": 11.044768337693611
+    }
+  },
+  {
+    "recording_id": "switch_100_ideal",
+    "threshold_mm_s": 50,
+    "signal_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "final_low_fraction": 1.0
+    },
+    "nominal_reference_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "rule_low_fraction": 1.0
+    },
+    "nominal_fraction_error": 0.0,
+    "low_fraction_error": 0.0,
+    "speed_error_mm_s": {
+      "bias": 0.026505027659035927,
+      "mae": 0.16237183519699439,
+      "maximum_absolute": 11.044768337693611
+    }
+  },
+  {
+    "recording_id": "short_100_ideal",
+    "threshold_mm_s": 1,
+    "signal_rule_impact": {
+      "changed_intervals": 1,
+      "raw_low_fraction": 0.5488721804511278,
+      "final_low_fraction": 0.5463659147869674
+    },
+    "nominal_reference_rule_impact": {
+      "changed_intervals": 13,
+      "raw_low_fraction": 0.5989974937343359,
+      "rule_low_fraction": 0.6115288220551378
+    },
+    "nominal_fraction_error": -0.06516290726817042,
+    "low_fraction_error": -0.06516290726817042,
+    "speed_error_mm_s": {
+      "bias": 0.03254610810033099,
+      "mae": 0.31023635181972453,
+      "maximum_absolute": 4.058460112108833
+    }
+  },
+  {
+    "recording_id": "short_100_ideal",
+    "threshold_mm_s": 2,
+    "signal_rule_impact": {
+      "changed_intervals": 5,
+      "raw_low_fraction": 0.5739348370927319,
+      "final_low_fraction": 0.5614035087719298
+    },
+    "nominal_reference_rule_impact": {
+      "changed_intervals": 13,
+      "raw_low_fraction": 0.5989974937343359,
+      "rule_low_fraction": 0.6115288220551378
+    },
+    "nominal_fraction_error": -0.05012531328320802,
+    "low_fraction_error": -0.05012531328320802,
+    "speed_error_mm_s": {
+      "bias": 0.03254610810033099,
+      "mae": 0.31023635181972453,
+      "maximum_absolute": 4.058460112108833
+    }
+  },
+  {
+    "recording_id": "short_100_ideal",
+    "threshold_mm_s": 5,
+    "signal_rule_impact": {
+      "changed_intervals": 13,
+      "raw_low_fraction": 0.5989974937343359,
+      "final_low_fraction": 0.6115288220551378
+    },
+    "nominal_reference_rule_impact": {
+      "changed_intervals": 13,
+      "raw_low_fraction": 0.5989974937343359,
+      "rule_low_fraction": 0.6115288220551378
+    },
+    "nominal_fraction_error": 0.0,
+    "low_fraction_error": 0.0,
+    "speed_error_mm_s": {
+      "bias": 0.03254610810033099,
+      "mae": 0.31023635181972453,
+      "maximum_absolute": 4.058460112108833
+    }
+  },
+  {
+    "recording_id": "short_100_ideal",
+    "threshold_mm_s": 10,
+    "signal_rule_impact": {
+      "changed_intervals": 71,
+      "raw_low_fraction": 0.8220551378446115,
+      "final_low_fraction": 1.0
+    },
+    "nominal_reference_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "rule_low_fraction": 1.0
+    },
+    "nominal_fraction_error": 0.0,
+    "low_fraction_error": 0.0,
+    "speed_error_mm_s": {
+      "bias": 0.03254610810033099,
+      "mae": 0.31023635181972453,
+      "maximum_absolute": 4.058460112108833
+    }
+  },
+  {
+    "recording_id": "short_100_ideal",
+    "threshold_mm_s": 20,
+    "signal_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "final_low_fraction": 1.0
+    },
+    "nominal_reference_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "rule_low_fraction": 1.0
+    },
+    "nominal_fraction_error": 0.0,
+    "low_fraction_error": 0.0,
+    "speed_error_mm_s": {
+      "bias": 0.03254610810033099,
+      "mae": 0.31023635181972453,
+      "maximum_absolute": 4.058460112108833
+    }
+  },
+  {
+    "recording_id": "short_100_ideal",
+    "threshold_mm_s": 50,
+    "signal_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "final_low_fraction": 1.0
+    },
+    "nominal_reference_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "rule_low_fraction": 1.0
+    },
+    "nominal_fraction_error": 0.0,
+    "low_fraction_error": 0.0,
+    "speed_error_mm_s": {
+      "bias": 0.03254610810033099,
+      "mae": 0.31023635181972453,
+      "maximum_absolute": 4.058460112108833
+    }
+  },
+  {
+    "recording_id": "equal_100_ideal",
+    "threshold_mm_s": 1,
+    "signal_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 0.0,
+      "final_low_fraction": 0.0
+    },
+    "nominal_reference_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 0.0,
+      "rule_low_fraction": 0.0
+    },
+    "nominal_fraction_error": 0.0,
+    "low_fraction_error": 0.0,
+    "speed_error_mm_s": {
+      "bias": -0.00016677108382895836,
+      "mae": 0.00019130029843894864,
+      "maximum_absolute": 0.016878923247460875
+    }
+  },
+  {
+    "recording_id": "equal_100_ideal",
+    "threshold_mm_s": 2,
+    "signal_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 0.0,
+      "final_low_fraction": 0.0
+    },
+    "nominal_reference_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 0.0,
+      "rule_low_fraction": 0.0
+    },
+    "nominal_fraction_error": 0.0,
+    "low_fraction_error": 0.0,
+    "speed_error_mm_s": {
+      "bias": -0.00016677108382895836,
+      "mae": 0.00019130029843894864,
+      "maximum_absolute": 0.016878923247460875
+    }
+  },
+  {
+    "recording_id": "equal_100_ideal",
+    "threshold_mm_s": 5,
+    "signal_rule_impact": {
+      "changed_intervals": 174,
+      "raw_low_fraction": 0.46616541353383456,
+      "final_low_fraction": 0.24060150375939848
+    },
+    "nominal_reference_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "rule_low_fraction": 1.0
+    },
+    "nominal_fraction_error": -0.7593984962406015,
+    "low_fraction_error": -0.7593984962406015,
+    "speed_error_mm_s": {
+      "bias": -0.00016677108382895836,
+      "mae": 0.00019130029843894864,
+      "maximum_absolute": 0.016878923247460875
+    }
+  },
+  {
+    "recording_id": "equal_100_ideal",
+    "threshold_mm_s": 10,
+    "signal_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "final_low_fraction": 1.0
+    },
+    "nominal_reference_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "rule_low_fraction": 1.0
+    },
+    "nominal_fraction_error": 0.0,
+    "low_fraction_error": 0.0,
+    "speed_error_mm_s": {
+      "bias": -0.00016677108382895836,
+      "mae": 0.00019130029843894864,
+      "maximum_absolute": 0.016878923247460875
+    }
+  },
+  {
+    "recording_id": "equal_100_ideal",
+    "threshold_mm_s": 20,
+    "signal_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "final_low_fraction": 1.0
+    },
+    "nominal_reference_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "rule_low_fraction": 1.0
+    },
+    "nominal_fraction_error": 0.0,
+    "low_fraction_error": 0.0,
+    "speed_error_mm_s": {
+      "bias": -0.00016677108382895836,
+      "mae": 0.00019130029843894864,
+      "maximum_absolute": 0.016878923247460875
+    }
+  },
+  {
+    "recording_id": "equal_100_ideal",
+    "threshold_mm_s": 50,
+    "signal_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "final_low_fraction": 1.0
+    },
+    "nominal_reference_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "rule_low_fraction": 1.0
+    },
+    "nominal_fraction_error": 0.0,
+    "low_fraction_error": 0.0,
+    "speed_error_mm_s": {
+      "bias": -0.00016677108382895836,
+      "mae": 0.00019130029843894864,
+      "maximum_absolute": 0.016878923247460875
+    }
+  },
+  {
+    "recording_id": "stationary_100_independent",
+    "threshold_mm_s": 1,
+    "signal_rule_impact": {
+      "changed_intervals": 88,
+      "raw_low_fraction": 0.3182957393483709,
+      "final_low_fraction": 0.10776942355889724
+    },
+    "nominal_reference_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "rule_low_fraction": 1.0
+    },
+    "nominal_fraction_error": -0.8922305764411027,
+    "low_fraction_error": -0.8922305764411027,
+    "speed_error_mm_s": {
+      "bias": 1.451340822435475,
+      "mae": 1.451340822435475,
+      "maximum_absolute": 6.46742678111184
+    }
+  },
+  {
+    "recording_id": "stationary_100_independent",
+    "threshold_mm_s": 2,
+    "signal_rule_impact": {
+      "changed_intervals": 84,
+      "raw_low_fraction": 0.7744360902255639,
+      "final_low_fraction": 0.7844611528822055
+    },
+    "nominal_reference_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "rule_low_fraction": 1.0
+    },
+    "nominal_fraction_error": -0.21553884711779447,
+    "low_fraction_error": -0.21553884711779447,
+    "speed_error_mm_s": {
+      "bias": 1.451340822435475,
+      "mae": 1.451340822435475,
+      "maximum_absolute": 6.46742678111184
+    }
+  },
+  {
+    "recording_id": "stationary_100_independent",
+    "threshold_mm_s": 5,
+    "signal_rule_impact": {
+      "changed_intervals": 1,
+      "raw_low_fraction": 0.9974937343358395,
+      "final_low_fraction": 1.0
+    },
+    "nominal_reference_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "rule_low_fraction": 1.0
+    },
+    "nominal_fraction_error": 0.0,
+    "low_fraction_error": 0.0,
+    "speed_error_mm_s": {
+      "bias": 1.451340822435475,
+      "mae": 1.451340822435475,
+      "maximum_absolute": 6.46742678111184
+    }
+  },
+  {
+    "recording_id": "stationary_100_independent",
+    "threshold_mm_s": 10,
+    "signal_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "final_low_fraction": 1.0
+    },
+    "nominal_reference_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "rule_low_fraction": 1.0
+    },
+    "nominal_fraction_error": 0.0,
+    "low_fraction_error": 0.0,
+    "speed_error_mm_s": {
+      "bias": 1.451340822435475,
+      "mae": 1.451340822435475,
+      "maximum_absolute": 6.46742678111184
+    }
+  },
+  {
+    "recording_id": "stationary_100_independent",
+    "threshold_mm_s": 20,
+    "signal_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "final_low_fraction": 1.0
+    },
+    "nominal_reference_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "rule_low_fraction": 1.0
+    },
+    "nominal_fraction_error": 0.0,
+    "low_fraction_error": 0.0,
+    "speed_error_mm_s": {
+      "bias": 1.451340822435475,
+      "mae": 1.451340822435475,
+      "maximum_absolute": 6.46742678111184
+    }
+  },
+  {
+    "recording_id": "stationary_100_independent",
+    "threshold_mm_s": 50,
+    "signal_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "final_low_fraction": 1.0
+    },
+    "nominal_reference_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "rule_low_fraction": 1.0
+    },
+    "nominal_fraction_error": 0.0,
+    "low_fraction_error": 0.0,
+    "speed_error_mm_s": {
+      "bias": 1.451340822435475,
+      "mae": 1.451340822435475,
+      "maximum_absolute": 6.46742678111184
+    }
+  },
+  {
+    "recording_id": "stationary_100_common",
+    "threshold_mm_s": 1,
+    "signal_rule_impact": {
+      "changed_intervals": 44,
+      "raw_low_fraction": 0.11027568922305764,
+      "final_low_fraction": 0.0
+    },
+    "nominal_reference_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "rule_low_fraction": 1.0
+    },
+    "nominal_fraction_error": -1.0,
+    "low_fraction_error": -1.0,
+    "speed_error_mm_s": {
+      "bias": 2.5758011042494426,
+      "mae": 2.5758011042494426,
+      "maximum_absolute": 17.314095742380587
+    }
+  },
+  {
+    "recording_id": "stationary_100_common",
+    "threshold_mm_s": 2,
+    "signal_rule_impact": {
+      "changed_intervals": 106,
+      "raw_low_fraction": 0.37844611528822053,
+      "final_low_fraction": 0.12280701754385964
+    },
+    "nominal_reference_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "rule_low_fraction": 1.0
+    },
+    "nominal_fraction_error": -0.8771929824561404,
+    "low_fraction_error": -0.8771929824561404,
+    "speed_error_mm_s": {
+      "bias": 2.5758011042494426,
+      "mae": 2.5758011042494426,
+      "maximum_absolute": 17.314095742380587
+    }
+  },
+  {
+    "recording_id": "stationary_100_common",
+    "threshold_mm_s": 5,
+    "signal_rule_impact": {
+      "changed_intervals": 13,
+      "raw_low_fraction": 0.9674185463659147,
+      "final_low_fraction": 1.0
+    },
+    "nominal_reference_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "rule_low_fraction": 1.0
+    },
+    "nominal_fraction_error": 0.0,
+    "low_fraction_error": 0.0,
+    "speed_error_mm_s": {
+      "bias": 2.5758011042494426,
+      "mae": 2.5758011042494426,
+      "maximum_absolute": 17.314095742380587
+    }
+  },
+  {
+    "recording_id": "stationary_100_common",
+    "threshold_mm_s": 10,
+    "signal_rule_impact": {
+      "changed_intervals": 2,
+      "raw_low_fraction": 0.9949874686716792,
+      "final_low_fraction": 1.0
+    },
+    "nominal_reference_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "rule_low_fraction": 1.0
+    },
+    "nominal_fraction_error": 0.0,
+    "low_fraction_error": 0.0,
+    "speed_error_mm_s": {
+      "bias": 2.5758011042494426,
+      "mae": 2.5758011042494426,
+      "maximum_absolute": 17.314095742380587
+    }
+  },
+  {
+    "recording_id": "stationary_100_common",
+    "threshold_mm_s": 20,
+    "signal_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "final_low_fraction": 1.0
+    },
+    "nominal_reference_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "rule_low_fraction": 1.0
+    },
+    "nominal_fraction_error": 0.0,
+    "low_fraction_error": 0.0,
+    "speed_error_mm_s": {
+      "bias": 2.5758011042494426,
+      "mae": 2.5758011042494426,
+      "maximum_absolute": 17.314095742380587
+    }
+  },
+  {
+    "recording_id": "stationary_100_common",
+    "threshold_mm_s": 50,
+    "signal_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "final_low_fraction": 1.0
+    },
+    "nominal_reference_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "rule_low_fraction": 1.0
+    },
+    "nominal_fraction_error": 0.0,
+    "low_fraction_error": 0.0,
+    "speed_error_mm_s": {
+      "bias": 2.5758011042494426,
+      "mae": 2.5758011042494426,
+      "maximum_absolute": 17.314095742380587
+    }
+  },
+  {
+    "recording_id": "stationary_180_ideal",
+    "threshold_mm_s": 1,
+    "signal_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "final_low_fraction": 1.0
+    },
+    "nominal_reference_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "rule_low_fraction": 1.0
+    },
+    "nominal_fraction_error": 0.0,
+    "low_fraction_error": 0.0,
+    "speed_error_mm_s": {
+      "bias": 0.0,
+      "mae": 0.0,
+      "maximum_absolute": 0.0
+    }
+  },
+  {
+    "recording_id": "stationary_180_ideal",
+    "threshold_mm_s": 2,
+    "signal_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "final_low_fraction": 1.0
+    },
+    "nominal_reference_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "rule_low_fraction": 1.0
+    },
+    "nominal_fraction_error": 0.0,
+    "low_fraction_error": 0.0,
+    "speed_error_mm_s": {
+      "bias": 0.0,
+      "mae": 0.0,
+      "maximum_absolute": 0.0
+    }
+  },
+  {
+    "recording_id": "stationary_180_ideal",
+    "threshold_mm_s": 5,
+    "signal_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "final_low_fraction": 1.0
+    },
+    "nominal_reference_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "rule_low_fraction": 1.0
+    },
+    "nominal_fraction_error": 0.0,
+    "low_fraction_error": 0.0,
+    "speed_error_mm_s": {
+      "bias": 0.0,
+      "mae": 0.0,
+      "maximum_absolute": 0.0
+    }
+  },
+  {
+    "recording_id": "stationary_180_ideal",
+    "threshold_mm_s": 10,
+    "signal_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "final_low_fraction": 1.0
+    },
+    "nominal_reference_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "rule_low_fraction": 1.0
+    },
+    "nominal_fraction_error": 0.0,
+    "low_fraction_error": 0.0,
+    "speed_error_mm_s": {
+      "bias": 0.0,
+      "mae": 0.0,
+      "maximum_absolute": 0.0
+    }
+  },
+  {
+    "recording_id": "stationary_180_ideal",
+    "threshold_mm_s": 20,
+    "signal_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "final_low_fraction": 1.0
+    },
+    "nominal_reference_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "rule_low_fraction": 1.0
+    },
+    "nominal_fraction_error": 0.0,
+    "low_fraction_error": 0.0,
+    "speed_error_mm_s": {
+      "bias": 0.0,
+      "mae": 0.0,
+      "maximum_absolute": 0.0
+    }
+  },
+  {
+    "recording_id": "stationary_180_ideal",
+    "threshold_mm_s": 50,
+    "signal_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "final_low_fraction": 1.0
+    },
+    "nominal_reference_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "rule_low_fraction": 1.0
+    },
+    "nominal_fraction_error": 0.0,
+    "low_fraction_error": 0.0,
+    "speed_error_mm_s": {
+      "bias": 0.0,
+      "mae": 0.0,
+      "maximum_absolute": 0.0
+    }
+  },
+  {
+    "recording_id": "slow_180_ideal",
+    "threshold_mm_s": 1,
+    "signal_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "final_low_fraction": 1.0
+    },
+    "nominal_reference_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "rule_low_fraction": 1.0
+    },
+    "nominal_fraction_error": 0.0,
+    "low_fraction_error": 0.0,
+    "speed_error_mm_s": {
+      "bias": 0.0001774688138890345,
+      "mae": 0.00020558146776139432,
+      "maximum_absolute": 0.02285087873201519
+    }
+  },
+  {
+    "recording_id": "slow_180_ideal",
+    "threshold_mm_s": 2,
+    "signal_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "final_low_fraction": 1.0
+    },
+    "nominal_reference_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "rule_low_fraction": 1.0
+    },
+    "nominal_fraction_error": 0.0,
+    "low_fraction_error": 0.0,
+    "speed_error_mm_s": {
+      "bias": 0.0001774688138890345,
+      "mae": 0.00020558146776139432,
+      "maximum_absolute": 0.02285087873201519
+    }
+  },
+  {
+    "recording_id": "slow_180_ideal",
+    "threshold_mm_s": 5,
+    "signal_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "final_low_fraction": 1.0
+    },
+    "nominal_reference_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "rule_low_fraction": 1.0
+    },
+    "nominal_fraction_error": 0.0,
+    "low_fraction_error": 0.0,
+    "speed_error_mm_s": {
+      "bias": 0.0001774688138890345,
+      "mae": 0.00020558146776139432,
+      "maximum_absolute": 0.02285087873201519
+    }
+  },
+  {
+    "recording_id": "slow_180_ideal",
+    "threshold_mm_s": 10,
+    "signal_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "final_low_fraction": 1.0
+    },
+    "nominal_reference_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "rule_low_fraction": 1.0
+    },
+    "nominal_fraction_error": 0.0,
+    "low_fraction_error": 0.0,
+    "speed_error_mm_s": {
+      "bias": 0.0001774688138890345,
+      "mae": 0.00020558146776139432,
+      "maximum_absolute": 0.02285087873201519
+    }
+  },
+  {
+    "recording_id": "slow_180_ideal",
+    "threshold_mm_s": 20,
+    "signal_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "final_low_fraction": 1.0
+    },
+    "nominal_reference_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "rule_low_fraction": 1.0
+    },
+    "nominal_fraction_error": 0.0,
+    "low_fraction_error": 0.0,
+    "speed_error_mm_s": {
+      "bias": 0.0001774688138890345,
+      "mae": 0.00020558146776139432,
+      "maximum_absolute": 0.02285087873201519
+    }
+  },
+  {
+    "recording_id": "slow_180_ideal",
+    "threshold_mm_s": 50,
+    "signal_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "final_low_fraction": 1.0
+    },
+    "nominal_reference_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "rule_low_fraction": 1.0
+    },
+    "nominal_fraction_error": 0.0,
+    "low_fraction_error": 0.0,
+    "speed_error_mm_s": {
+      "bias": 0.0001774688138890345,
+      "mae": 0.00020558146776139432,
+      "maximum_absolute": 0.02285087873201519
+    }
+  },
+  {
+    "recording_id": "fast_180_ideal",
+    "threshold_mm_s": 1,
+    "signal_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 0.0,
+      "final_low_fraction": 0.0
+    },
+    "nominal_reference_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 0.0,
+      "rule_low_fraction": 0.0
+    },
+    "nominal_fraction_error": 0.0,
+    "low_fraction_error": 0.0,
+    "speed_error_mm_s": {
+      "bias": 0.021296257666761964,
+      "mae": 0.024669776106365456,
+      "maximum_absolute": 2.7421054478418228
+    }
+  },
+  {
+    "recording_id": "fast_180_ideal",
+    "threshold_mm_s": 2,
+    "signal_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 0.0,
+      "final_low_fraction": 0.0
+    },
+    "nominal_reference_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 0.0,
+      "rule_low_fraction": 0.0
+    },
+    "nominal_fraction_error": 0.0,
+    "low_fraction_error": 0.0,
+    "speed_error_mm_s": {
+      "bias": 0.021296257666761964,
+      "mae": 0.024669776106365456,
+      "maximum_absolute": 2.7421054478418228
+    }
+  },
+  {
+    "recording_id": "fast_180_ideal",
+    "threshold_mm_s": 5,
+    "signal_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 0.0,
+      "final_low_fraction": 0.0
+    },
+    "nominal_reference_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 0.0,
+      "rule_low_fraction": 0.0
+    },
+    "nominal_fraction_error": 0.0,
+    "low_fraction_error": 0.0,
+    "speed_error_mm_s": {
+      "bias": 0.021296257666761964,
+      "mae": 0.024669776106365456,
+      "maximum_absolute": 2.7421054478418228
+    }
+  },
+  {
+    "recording_id": "fast_180_ideal",
+    "threshold_mm_s": 10,
+    "signal_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 0.0,
+      "final_low_fraction": 0.0
+    },
+    "nominal_reference_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 0.0,
+      "rule_low_fraction": 0.0
+    },
+    "nominal_fraction_error": 0.0,
+    "low_fraction_error": 0.0,
+    "speed_error_mm_s": {
+      "bias": 0.021296257666761964,
+      "mae": 0.024669776106365456,
+      "maximum_absolute": 2.7421054478418228
+    }
+  },
+  {
+    "recording_id": "fast_180_ideal",
+    "threshold_mm_s": 20,
+    "signal_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 0.0,
+      "final_low_fraction": 0.0
+    },
+    "nominal_reference_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 0.0,
+      "rule_low_fraction": 0.0
+    },
+    "nominal_fraction_error": 0.0,
+    "low_fraction_error": 0.0,
+    "speed_error_mm_s": {
+      "bias": 0.021296257666761964,
+      "mae": 0.024669776106365456,
+      "maximum_absolute": 2.7421054478418228
+    }
+  },
+  {
+    "recording_id": "fast_180_ideal",
+    "threshold_mm_s": 50,
+    "signal_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 0.0,
+      "final_low_fraction": 0.0
+    },
+    "nominal_reference_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 0.0,
+      "rule_low_fraction": 0.0
+    },
+    "nominal_fraction_error": 0.0,
+    "low_fraction_error": 0.0,
+    "speed_error_mm_s": {
+      "bias": 0.021296257666761964,
+      "mae": 0.024669776106365456,
+      "maximum_absolute": 2.7421054478418228
+    }
+  },
+  {
+    "recording_id": "switch_180_ideal",
+    "threshold_mm_s": 1,
+    "signal_rule_impact": {
+      "changed_intervals": 3,
+      "raw_low_fraction": 0.4853963838664812,
+      "final_low_fraction": 0.4812239221140473
+    },
+    "nominal_reference_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 0.5006954102920723,
+      "rule_low_fraction": 0.5006954102920723
+    },
+    "nominal_fraction_error": -0.01947148817802502,
+    "low_fraction_error": -0.01947148817802502,
+    "speed_error_mm_s": {
+      "bias": 0.03358329468043309,
+      "mae": 0.17125995840867697,
+      "maximum_absolute": 12.738849351789483
+    }
+  },
+  {
+    "recording_id": "switch_180_ideal",
+    "threshold_mm_s": 2,
+    "signal_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 0.48956884561891517,
+      "final_low_fraction": 0.48956884561891517
+    },
+    "nominal_reference_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 0.5006954102920723,
+      "rule_low_fraction": 0.5006954102920723
+    },
+    "nominal_fraction_error": -0.011126564673157147,
+    "low_fraction_error": -0.011126564673157147,
+    "speed_error_mm_s": {
+      "bias": 0.03358329468043309,
+      "mae": 0.17125995840867697,
+      "maximum_absolute": 12.738849351789483
+    }
+  },
+  {
+    "recording_id": "switch_180_ideal",
+    "threshold_mm_s": 5,
+    "signal_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 0.49791376912378305,
+      "final_low_fraction": 0.49791376912378305
+    },
+    "nominal_reference_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 0.5006954102920723,
+      "rule_low_fraction": 0.5006954102920723
+    },
+    "nominal_fraction_error": -0.0027816411682892728,
+    "low_fraction_error": -0.0027816411682892728,
+    "speed_error_mm_s": {
+      "bias": 0.03358329468043309,
+      "mae": 0.17125995840867697,
+      "maximum_absolute": 12.738849351789483
+    }
+  },
+  {
+    "recording_id": "switch_180_ideal",
+    "threshold_mm_s": 10,
+    "signal_rule_impact": {
+      "changed_intervals": 90,
+      "raw_low_fraction": 0.6244784422809457,
+      "final_low_fraction": 0.7496522948539638
+    },
+    "nominal_reference_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 0.7510431154381085,
+      "rule_low_fraction": 0.7510431154381085
+    },
+    "nominal_fraction_error": -0.0013908205841447474,
+    "low_fraction_error": -0.0013908205841447474,
+    "speed_error_mm_s": {
+      "bias": 0.03358329468043309,
+      "mae": 0.17125995840867697,
+      "maximum_absolute": 12.738849351789483
+    }
+  },
+  {
+    "recording_id": "switch_180_ideal",
+    "threshold_mm_s": 20,
+    "signal_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 0.7524339360222532,
+      "final_low_fraction": 0.7524339360222532
+    },
+    "nominal_reference_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 0.7510431154381085,
+      "rule_low_fraction": 0.7510431154381085
+    },
+    "nominal_fraction_error": 0.0013908205841446364,
+    "low_fraction_error": 0.0013908205841446364,
+    "speed_error_mm_s": {
+      "bias": 0.03358329468043309,
+      "mae": 0.17125995840867697,
+      "maximum_absolute": 12.738849351789483
+    }
+  },
+  {
+    "recording_id": "switch_180_ideal",
+    "threshold_mm_s": 50,
+    "signal_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "final_low_fraction": 1.0
+    },
+    "nominal_reference_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "rule_low_fraction": 1.0
+    },
+    "nominal_fraction_error": 0.0,
+    "low_fraction_error": 0.0,
+    "speed_error_mm_s": {
+      "bias": 0.03358329468043309,
+      "mae": 0.17125995840867697,
+      "maximum_absolute": 12.738849351789483
+    }
+  },
+  {
+    "recording_id": "short_180_ideal",
+    "threshold_mm_s": 1,
+    "signal_rule_impact": {
+      "changed_intervals": 3,
+      "raw_low_fraction": 0.5563282336578581,
+      "final_low_fraction": 0.5521557719054242
+    },
+    "nominal_reference_rule_impact": null,
+    "nominal_fraction_error": null,
+    "low_fraction_error": null,
+    "speed_error_mm_s": {
+      "bias": 0.031140201703270053,
+      "mae": 0.3009462203373075,
+      "maximum_absolute": 4.593911269808402
+    }
+  },
+  {
+    "recording_id": "short_180_ideal",
+    "threshold_mm_s": 2,
+    "signal_rule_impact": {
+      "changed_intervals": 8,
+      "raw_low_fraction": 0.5716272600834492,
+      "final_low_fraction": 0.5605006954102921
+    },
+    "nominal_reference_rule_impact": null,
+    "nominal_fraction_error": null,
+    "low_fraction_error": null,
+    "speed_error_mm_s": {
+      "bias": 0.031140201703270053,
+      "mae": 0.3009462203373075,
+      "maximum_absolute": 4.593911269808402
+    }
+  },
+  {
+    "recording_id": "short_180_ideal",
+    "threshold_mm_s": 5,
+    "signal_rule_impact": {
+      "changed_intervals": 23,
+      "raw_low_fraction": 0.5994436717663422,
+      "final_low_fraction": 0.6119610570236439
+    },
+    "nominal_reference_rule_impact": null,
+    "nominal_fraction_error": null,
+    "low_fraction_error": null,
+    "speed_error_mm_s": {
+      "bias": 0.031140201703270053,
+      "mae": 0.3009462203373075,
+      "maximum_absolute": 4.593911269808402
+    }
+  },
+  {
+    "recording_id": "short_180_ideal",
+    "threshold_mm_s": 10,
+    "signal_rule_impact": {
+      "changed_intervals": 135,
+      "raw_low_fraction": 0.8122392211404729,
+      "final_low_fraction": 1.0
+    },
+    "nominal_reference_rule_impact": null,
+    "nominal_fraction_error": null,
+    "low_fraction_error": null,
+    "speed_error_mm_s": {
+      "bias": 0.031140201703270053,
+      "mae": 0.3009462203373075,
+      "maximum_absolute": 4.593911269808402
+    }
+  },
+  {
+    "recording_id": "short_180_ideal",
+    "threshold_mm_s": 20,
+    "signal_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "final_low_fraction": 1.0
+    },
+    "nominal_reference_rule_impact": null,
+    "nominal_fraction_error": null,
+    "low_fraction_error": null,
+    "speed_error_mm_s": {
+      "bias": 0.031140201703270053,
+      "mae": 0.3009462203373075,
+      "maximum_absolute": 4.593911269808402
+    }
+  },
+  {
+    "recording_id": "short_180_ideal",
+    "threshold_mm_s": 50,
+    "signal_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "final_low_fraction": 1.0
+    },
+    "nominal_reference_rule_impact": null,
+    "nominal_fraction_error": null,
+    "low_fraction_error": null,
+    "speed_error_mm_s": {
+      "bias": 0.031140201703270053,
+      "mae": 0.3009462203373075,
+      "maximum_absolute": 4.593911269808402
+    }
+  },
+  {
+    "recording_id": "equal_180_ideal",
+    "threshold_mm_s": 1,
+    "signal_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 0.0,
+      "final_low_fraction": 0.0
+    },
+    "nominal_reference_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 0.0,
+      "rule_low_fraction": 0.0
+    },
+    "nominal_fraction_error": 0.0,
+    "low_fraction_error": 0.0,
+    "speed_error_mm_s": {
+      "bias": 0.0017746881388983496,
+      "mae": 0.0020558146756630637,
+      "maximum_absolute": 0.22850878732143087
+    }
+  },
+  {
+    "recording_id": "equal_180_ideal",
+    "threshold_mm_s": 2,
+    "signal_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 0.0,
+      "final_low_fraction": 0.0
+    },
+    "nominal_reference_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 0.0,
+      "rule_low_fraction": 0.0
+    },
+    "nominal_fraction_error": 0.0,
+    "low_fraction_error": 0.0,
+    "speed_error_mm_s": {
+      "bias": 0.0017746881388983496,
+      "mae": 0.0020558146756630637,
+      "maximum_absolute": 0.22850878732143087
+    }
+  },
+  {
+    "recording_id": "equal_180_ideal",
+    "threshold_mm_s": 5,
+    "signal_rule_impact": {
+      "changed_intervals": 289,
+      "raw_low_fraction": 0.4102920723226704,
+      "final_low_fraction": 0.2114047287899861
+    },
+    "nominal_reference_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "rule_low_fraction": 1.0
+    },
+    "nominal_fraction_error": -0.7885952712100139,
+    "low_fraction_error": -0.7885952712100139,
+    "speed_error_mm_s": {
+      "bias": 0.0017746881388983496,
+      "mae": 0.0020558146756630637,
+      "maximum_absolute": 0.22850878732143087
+    }
+  },
+  {
+    "recording_id": "equal_180_ideal",
+    "threshold_mm_s": 10,
+    "signal_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "final_low_fraction": 1.0
+    },
+    "nominal_reference_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "rule_low_fraction": 1.0
+    },
+    "nominal_fraction_error": 0.0,
+    "low_fraction_error": 0.0,
+    "speed_error_mm_s": {
+      "bias": 0.0017746881388983496,
+      "mae": 0.0020558146756630637,
+      "maximum_absolute": 0.22850878732143087
+    }
+  },
+  {
+    "recording_id": "equal_180_ideal",
+    "threshold_mm_s": 20,
+    "signal_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "final_low_fraction": 1.0
+    },
+    "nominal_reference_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "rule_low_fraction": 1.0
+    },
+    "nominal_fraction_error": 0.0,
+    "low_fraction_error": 0.0,
+    "speed_error_mm_s": {
+      "bias": 0.0017746881388983496,
+      "mae": 0.0020558146756630637,
+      "maximum_absolute": 0.22850878732143087
+    }
+  },
+  {
+    "recording_id": "equal_180_ideal",
+    "threshold_mm_s": 50,
+    "signal_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "final_low_fraction": 1.0
+    },
+    "nominal_reference_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "rule_low_fraction": 1.0
+    },
+    "nominal_fraction_error": 0.0,
+    "low_fraction_error": 0.0,
+    "speed_error_mm_s": {
+      "bias": 0.0017746881388983496,
+      "mae": 0.0020558146756630637,
+      "maximum_absolute": 0.22850878732143087
+    }
+  },
+  {
+    "recording_id": "stationary_180_independent",
+    "threshold_mm_s": 1,
+    "signal_rule_impact": {
+      "changed_intervals": 176,
+      "raw_low_fraction": 0.5424200278164116,
+      "final_low_fraction": 0.4089012517385257
+    },
+    "nominal_reference_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "rule_low_fraction": 1.0
+    },
+    "nominal_fraction_error": -0.5910987482614742,
+    "low_fraction_error": -0.5910987482614742,
+    "speed_error_mm_s": {
+      "bias": 1.072602306045416,
+      "mae": 1.072602306045416,
+      "maximum_absolute": 4.627753844333295
+    }
+  },
+  {
+    "recording_id": "stationary_180_independent",
+    "threshold_mm_s": 2,
+    "signal_rule_impact": {
+      "changed_intervals": 63,
+      "raw_low_fraction": 0.9109874826147427,
+      "final_low_fraction": 0.9735744089012517
+    },
+    "nominal_reference_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "rule_low_fraction": 1.0
+    },
+    "nominal_fraction_error": -0.026425591098748313,
+    "low_fraction_error": -0.026425591098748313,
+    "speed_error_mm_s": {
+      "bias": 1.072602306045416,
+      "mae": 1.072602306045416,
+      "maximum_absolute": 4.627753844333295
+    }
+  },
+  {
+    "recording_id": "stationary_180_independent",
+    "threshold_mm_s": 5,
+    "signal_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "final_low_fraction": 1.0
+    },
+    "nominal_reference_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "rule_low_fraction": 1.0
+    },
+    "nominal_fraction_error": 0.0,
+    "low_fraction_error": 0.0,
+    "speed_error_mm_s": {
+      "bias": 1.072602306045416,
+      "mae": 1.072602306045416,
+      "maximum_absolute": 4.627753844333295
+    }
+  },
+  {
+    "recording_id": "stationary_180_independent",
+    "threshold_mm_s": 10,
+    "signal_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "final_low_fraction": 1.0
+    },
+    "nominal_reference_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "rule_low_fraction": 1.0
+    },
+    "nominal_fraction_error": 0.0,
+    "low_fraction_error": 0.0,
+    "speed_error_mm_s": {
+      "bias": 1.072602306045416,
+      "mae": 1.072602306045416,
+      "maximum_absolute": 4.627753844333295
+    }
+  },
+  {
+    "recording_id": "stationary_180_independent",
+    "threshold_mm_s": 20,
+    "signal_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "final_low_fraction": 1.0
+    },
+    "nominal_reference_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "rule_low_fraction": 1.0
+    },
+    "nominal_fraction_error": 0.0,
+    "low_fraction_error": 0.0,
+    "speed_error_mm_s": {
+      "bias": 1.072602306045416,
+      "mae": 1.072602306045416,
+      "maximum_absolute": 4.627753844333295
+    }
+  },
+  {
+    "recording_id": "stationary_180_independent",
+    "threshold_mm_s": 50,
+    "signal_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "final_low_fraction": 1.0
+    },
+    "nominal_reference_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "rule_low_fraction": 1.0
+    },
+    "nominal_fraction_error": 0.0,
+    "low_fraction_error": 0.0,
+    "speed_error_mm_s": {
+      "bias": 1.072602306045416,
+      "mae": 1.072602306045416,
+      "maximum_absolute": 4.627753844333295
+    }
+  },
+  {
+    "recording_id": "stationary_180_common",
+    "threshold_mm_s": 1,
+    "signal_rule_impact": {
+      "changed_intervals": 120,
+      "raw_low_fraction": 0.20166898470097358,
+      "final_low_fraction": 0.03477051460361613
+    },
+    "nominal_reference_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "rule_low_fraction": 1.0
+    },
+    "nominal_fraction_error": -0.9652294853963839,
+    "low_fraction_error": -0.9652294853963839,
+    "speed_error_mm_s": {
+      "bias": 1.9286522871422935,
+      "mae": 1.9286522871422935,
+      "maximum_absolute": 6.612775057756649
+    }
+  },
+  {
+    "recording_id": "stationary_180_common",
+    "threshold_mm_s": 2,
+    "signal_rule_impact": {
+      "changed_intervals": 213,
+      "raw_low_fraction": 0.5632823365785814,
+      "final_low_fraction": 0.40333796940194716
+    },
+    "nominal_reference_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "rule_low_fraction": 1.0
+    },
+    "nominal_fraction_error": -0.5966620305980528,
+    "low_fraction_error": -0.5966620305980528,
+    "speed_error_mm_s": {
+      "bias": 1.9286522871422935,
+      "mae": 1.9286522871422935,
+      "maximum_absolute": 6.612775057756649
+    }
+  },
+  {
+    "recording_id": "stationary_180_common",
+    "threshold_mm_s": 5,
+    "signal_rule_impact": {
+      "changed_intervals": 5,
+      "raw_low_fraction": 0.9930458970792768,
+      "final_low_fraction": 1.0
+    },
+    "nominal_reference_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "rule_low_fraction": 1.0
+    },
+    "nominal_fraction_error": 0.0,
+    "low_fraction_error": 0.0,
+    "speed_error_mm_s": {
+      "bias": 1.9286522871422935,
+      "mae": 1.9286522871422935,
+      "maximum_absolute": 6.612775057756649
+    }
+  },
+  {
+    "recording_id": "stationary_180_common",
+    "threshold_mm_s": 10,
+    "signal_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "final_low_fraction": 1.0
+    },
+    "nominal_reference_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "rule_low_fraction": 1.0
+    },
+    "nominal_fraction_error": 0.0,
+    "low_fraction_error": 0.0,
+    "speed_error_mm_s": {
+      "bias": 1.9286522871422935,
+      "mae": 1.9286522871422935,
+      "maximum_absolute": 6.612775057756649
+    }
+  },
+  {
+    "recording_id": "stationary_180_common",
+    "threshold_mm_s": 20,
+    "signal_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "final_low_fraction": 1.0
+    },
+    "nominal_reference_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "rule_low_fraction": 1.0
+    },
+    "nominal_fraction_error": 0.0,
+    "low_fraction_error": 0.0,
+    "speed_error_mm_s": {
+      "bias": 1.9286522871422935,
+      "mae": 1.9286522871422935,
+      "maximum_absolute": 6.612775057756649
+    }
+  },
+  {
+    "recording_id": "stationary_180_common",
+    "threshold_mm_s": 50,
+    "signal_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "final_low_fraction": 1.0
+    },
+    "nominal_reference_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "rule_low_fraction": 1.0
+    },
+    "nominal_fraction_error": 0.0,
+    "low_fraction_error": 0.0,
+    "speed_error_mm_s": {
+      "bias": 1.9286522871422935,
+      "mae": 1.9286522871422935,
+      "maximum_absolute": 6.612775057756649
+    }
+  },
+  {
+    "recording_id": "stationary_250_ideal",
+    "threshold_mm_s": 1,
+    "signal_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "final_low_fraction": 1.0
+    },
+    "nominal_reference_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "rule_low_fraction": 1.0
+    },
+    "nominal_fraction_error": 0.0,
+    "low_fraction_error": 0.0,
+    "speed_error_mm_s": {
+      "bias": 2.2182233805323448e-13,
+      "mae": 2.2182233805323448e-13,
+      "maximum_absolute": 4.440892098500626e-13
+    }
+  },
+  {
+    "recording_id": "stationary_250_ideal",
+    "threshold_mm_s": 2,
+    "signal_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "final_low_fraction": 1.0
+    },
+    "nominal_reference_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "rule_low_fraction": 1.0
+    },
+    "nominal_fraction_error": 0.0,
+    "low_fraction_error": 0.0,
+    "speed_error_mm_s": {
+      "bias": 2.2182233805323448e-13,
+      "mae": 2.2182233805323448e-13,
+      "maximum_absolute": 4.440892098500626e-13
+    }
+  },
+  {
+    "recording_id": "stationary_250_ideal",
+    "threshold_mm_s": 5,
+    "signal_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "final_low_fraction": 1.0
+    },
+    "nominal_reference_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "rule_low_fraction": 1.0
+    },
+    "nominal_fraction_error": 0.0,
+    "low_fraction_error": 0.0,
+    "speed_error_mm_s": {
+      "bias": 2.2182233805323448e-13,
+      "mae": 2.2182233805323448e-13,
+      "maximum_absolute": 4.440892098500626e-13
+    }
+  },
+  {
+    "recording_id": "stationary_250_ideal",
+    "threshold_mm_s": 10,
+    "signal_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "final_low_fraction": 1.0
+    },
+    "nominal_reference_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "rule_low_fraction": 1.0
+    },
+    "nominal_fraction_error": 0.0,
+    "low_fraction_error": 0.0,
+    "speed_error_mm_s": {
+      "bias": 2.2182233805323448e-13,
+      "mae": 2.2182233805323448e-13,
+      "maximum_absolute": 4.440892098500626e-13
+    }
+  },
+  {
+    "recording_id": "stationary_250_ideal",
+    "threshold_mm_s": 20,
+    "signal_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "final_low_fraction": 1.0
+    },
+    "nominal_reference_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "rule_low_fraction": 1.0
+    },
+    "nominal_fraction_error": 0.0,
+    "low_fraction_error": 0.0,
+    "speed_error_mm_s": {
+      "bias": 2.2182233805323448e-13,
+      "mae": 2.2182233805323448e-13,
+      "maximum_absolute": 4.440892098500626e-13
+    }
+  },
+  {
+    "recording_id": "stationary_250_ideal",
+    "threshold_mm_s": 50,
+    "signal_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "final_low_fraction": 1.0
+    },
+    "nominal_reference_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "rule_low_fraction": 1.0
+    },
+    "nominal_fraction_error": 0.0,
+    "low_fraction_error": 0.0,
+    "speed_error_mm_s": {
+      "bias": 2.2182233805323448e-13,
+      "mae": 2.2182233805323448e-13,
+      "maximum_absolute": 4.440892098500626e-13
+    }
+  },
+  {
+    "recording_id": "slow_250_ideal",
+    "threshold_mm_s": 1,
+    "signal_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "final_low_fraction": 1.0
+    },
+    "nominal_reference_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "rule_low_fraction": 1.0
+    },
+    "nominal_fraction_error": 0.0,
+    "low_fraction_error": 0.0,
+    "speed_error_mm_s": {
+      "bias": 0.00023653262738094355,
+      "mae": 0.0003022734110673199,
+      "maximum_absolute": 0.022254713287040317
+    }
+  },
+  {
+    "recording_id": "slow_250_ideal",
+    "threshold_mm_s": 2,
+    "signal_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "final_low_fraction": 1.0
+    },
+    "nominal_reference_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "rule_low_fraction": 1.0
+    },
+    "nominal_fraction_error": 0.0,
+    "low_fraction_error": 0.0,
+    "speed_error_mm_s": {
+      "bias": 0.00023653262738094355,
+      "mae": 0.0003022734110673199,
+      "maximum_absolute": 0.022254713287040317
+    }
+  },
+  {
+    "recording_id": "slow_250_ideal",
+    "threshold_mm_s": 5,
+    "signal_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "final_low_fraction": 1.0
+    },
+    "nominal_reference_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "rule_low_fraction": 1.0
+    },
+    "nominal_fraction_error": 0.0,
+    "low_fraction_error": 0.0,
+    "speed_error_mm_s": {
+      "bias": 0.00023653262738094355,
+      "mae": 0.0003022734110673199,
+      "maximum_absolute": 0.022254713287040317
+    }
+  },
+  {
+    "recording_id": "slow_250_ideal",
+    "threshold_mm_s": 10,
+    "signal_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "final_low_fraction": 1.0
+    },
+    "nominal_reference_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "rule_low_fraction": 1.0
+    },
+    "nominal_fraction_error": 0.0,
+    "low_fraction_error": 0.0,
+    "speed_error_mm_s": {
+      "bias": 0.00023653262738094355,
+      "mae": 0.0003022734110673199,
+      "maximum_absolute": 0.022254713287040317
+    }
+  },
+  {
+    "recording_id": "slow_250_ideal",
+    "threshold_mm_s": 20,
+    "signal_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "final_low_fraction": 1.0
+    },
+    "nominal_reference_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "rule_low_fraction": 1.0
+    },
+    "nominal_fraction_error": 0.0,
+    "low_fraction_error": 0.0,
+    "speed_error_mm_s": {
+      "bias": 0.00023653262738094355,
+      "mae": 0.0003022734110673199,
+      "maximum_absolute": 0.022254713287040317
+    }
+  },
+  {
+    "recording_id": "slow_250_ideal",
+    "threshold_mm_s": 50,
+    "signal_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "final_low_fraction": 1.0
+    },
+    "nominal_reference_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "rule_low_fraction": 1.0
+    },
+    "nominal_fraction_error": 0.0,
+    "low_fraction_error": 0.0,
+    "speed_error_mm_s": {
+      "bias": 0.00023653262738094355,
+      "mae": 0.0003022734110673199,
+      "maximum_absolute": 0.022254713287040317
+    }
+  },
+  {
+    "recording_id": "fast_250_ideal",
+    "threshold_mm_s": 1,
+    "signal_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 0.0,
+      "final_low_fraction": 0.0
+    },
+    "nominal_reference_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 0.0,
+      "rule_low_fraction": 0.0
+    },
+    "nominal_fraction_error": 0.0,
+    "low_fraction_error": 0.0,
+    "speed_error_mm_s": {
+      "bias": 0.02838391528555232,
+      "mae": 0.03627280929190266,
+      "maximum_absolute": 2.6705655945016815
+    }
+  },
+  {
+    "recording_id": "fast_250_ideal",
+    "threshold_mm_s": 2,
+    "signal_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 0.0,
+      "final_low_fraction": 0.0
+    },
+    "nominal_reference_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 0.0,
+      "rule_low_fraction": 0.0
+    },
+    "nominal_fraction_error": 0.0,
+    "low_fraction_error": 0.0,
+    "speed_error_mm_s": {
+      "bias": 0.02838391528555232,
+      "mae": 0.03627280929190266,
+      "maximum_absolute": 2.6705655945016815
+    }
+  },
+  {
+    "recording_id": "fast_250_ideal",
+    "threshold_mm_s": 5,
+    "signal_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 0.0,
+      "final_low_fraction": 0.0
+    },
+    "nominal_reference_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 0.0,
+      "rule_low_fraction": 0.0
+    },
+    "nominal_fraction_error": 0.0,
+    "low_fraction_error": 0.0,
+    "speed_error_mm_s": {
+      "bias": 0.02838391528555232,
+      "mae": 0.03627280929190266,
+      "maximum_absolute": 2.6705655945016815
+    }
+  },
+  {
+    "recording_id": "fast_250_ideal",
+    "threshold_mm_s": 10,
+    "signal_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 0.0,
+      "final_low_fraction": 0.0
+    },
+    "nominal_reference_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 0.0,
+      "rule_low_fraction": 0.0
+    },
+    "nominal_fraction_error": 0.0,
+    "low_fraction_error": 0.0,
+    "speed_error_mm_s": {
+      "bias": 0.02838391528555232,
+      "mae": 0.03627280929190266,
+      "maximum_absolute": 2.6705655945016815
+    }
+  },
+  {
+    "recording_id": "fast_250_ideal",
+    "threshold_mm_s": 20,
+    "signal_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 0.0,
+      "final_low_fraction": 0.0
+    },
+    "nominal_reference_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 0.0,
+      "rule_low_fraction": 0.0
+    },
+    "nominal_fraction_error": 0.0,
+    "low_fraction_error": 0.0,
+    "speed_error_mm_s": {
+      "bias": 0.02838391528555232,
+      "mae": 0.03627280929190266,
+      "maximum_absolute": 2.6705655945016815
+    }
+  },
+  {
+    "recording_id": "fast_250_ideal",
+    "threshold_mm_s": 50,
+    "signal_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 0.0,
+      "final_low_fraction": 0.0
+    },
+    "nominal_reference_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 0.0,
+      "rule_low_fraction": 0.0
+    },
+    "nominal_fraction_error": 0.0,
+    "low_fraction_error": 0.0,
+    "speed_error_mm_s": {
+      "bias": 0.02838391528555232,
+      "mae": 0.03627280929190266,
+      "maximum_absolute": 2.6705655945016815
+    }
+  },
+  {
+    "recording_id": "switch_250_ideal",
+    "threshold_mm_s": 1,
+    "signal_rule_impact": {
+      "changed_intervals": 4,
+      "raw_low_fraction": 0.4854854854854855,
+      "final_low_fraction": 0.48148148148148145
+    },
+    "nominal_reference_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 0.5005005005005005,
+      "rule_low_fraction": 0.5005005005005005
+    },
+    "nominal_fraction_error": -0.01901901901901909,
+    "low_fraction_error": -0.01901901901901909,
+    "speed_error_mm_s": {
+      "bias": 0.03310415726727225,
+      "mae": 0.1734094923008911,
+      "maximum_absolute": 13.357839257118087
+    }
+  },
+  {
+    "recording_id": "switch_250_ideal",
+    "threshold_mm_s": 2,
+    "signal_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 0.4894894894894895,
+      "final_low_fraction": 0.4894894894894895
+    },
+    "nominal_reference_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 0.5005005005005005,
+      "rule_low_fraction": 0.5005005005005005
+    },
+    "nominal_fraction_error": -0.01101101101101104,
+    "low_fraction_error": -0.01101101101101104,
+    "speed_error_mm_s": {
+      "bias": 0.03310415726727225,
+      "mae": 0.1734094923008911,
+      "maximum_absolute": 13.357839257118087
+    }
+  },
+  {
+    "recording_id": "switch_250_ideal",
+    "threshold_mm_s": 5,
+    "signal_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 0.4974974974974975,
+      "final_low_fraction": 0.4974974974974975
+    },
+    "nominal_reference_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 0.5005005005005005,
+      "rule_low_fraction": 0.5005005005005005
+    },
+    "nominal_fraction_error": -0.0030030030030030463,
+    "low_fraction_error": -0.0030030030030030463,
+    "speed_error_mm_s": {
+      "bias": 0.03310415726727225,
+      "mae": 0.1734094923008911,
+      "maximum_absolute": 13.357839257118087
+    }
+  },
+  {
+    "recording_id": "switch_250_ideal",
+    "threshold_mm_s": 10,
+    "signal_rule_impact": {
+      "changed_intervals": 124,
+      "raw_low_fraction": 0.6246246246246246,
+      "final_low_fraction": 0.7487487487487487
+    },
+    "nominal_reference_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 0.7507507507507507,
+      "rule_low_fraction": 0.7507507507507507
+    },
+    "nominal_fraction_error": -0.002002002002001957,
+    "low_fraction_error": -0.002002002002001957,
+    "speed_error_mm_s": {
+      "bias": 0.03310415726727225,
+      "mae": 0.1734094923008911,
+      "maximum_absolute": 13.357839257118087
+    }
+  },
+  {
+    "recording_id": "switch_250_ideal",
+    "threshold_mm_s": 20,
+    "signal_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 0.7527527527527528,
+      "final_low_fraction": 0.7527527527527528
+    },
+    "nominal_reference_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 0.7507507507507507,
+      "rule_low_fraction": 0.7507507507507507
+    },
+    "nominal_fraction_error": 0.002002002002002068,
+    "low_fraction_error": 0.002002002002002068,
+    "speed_error_mm_s": {
+      "bias": 0.03310415726727225,
+      "mae": 0.1734094923008911,
+      "maximum_absolute": 13.357839257118087
+    }
+  },
+  {
+    "recording_id": "switch_250_ideal",
+    "threshold_mm_s": 50,
+    "signal_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "final_low_fraction": 1.0
+    },
+    "nominal_reference_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "rule_low_fraction": 1.0
+    },
+    "nominal_fraction_error": 0.0,
+    "low_fraction_error": 0.0,
+    "speed_error_mm_s": {
+      "bias": 0.03310415726727225,
+      "mae": 0.1734094923008911,
+      "maximum_absolute": 13.357839257118087
+    }
+  },
+  {
+    "recording_id": "short_250_ideal",
+    "threshold_mm_s": 1,
+    "signal_rule_impact": {
+      "changed_intervals": 4,
+      "raw_low_fraction": 0.5565565565565566,
+      "final_low_fraction": 0.5525525525525525
+    },
+    "nominal_reference_rule_impact": null,
+    "nominal_fraction_error": null,
+    "low_fraction_error": null,
+    "speed_error_mm_s": {
+      "bias": 0.030330702085446422,
+      "mae": 0.3040847093107386,
+      "maximum_absolute": 4.7966688943701286
+    }
+  },
+  {
+    "recording_id": "short_250_ideal",
+    "threshold_mm_s": 2,
+    "signal_rule_impact": {
+      "changed_intervals": 11,
+      "raw_low_fraction": 0.5695695695695696,
+      "final_low_fraction": 0.5585585585585585
+    },
+    "nominal_reference_rule_impact": null,
+    "nominal_fraction_error": null,
+    "low_fraction_error": null,
+    "speed_error_mm_s": {
+      "bias": 0.030330702085446422,
+      "mae": 0.3040847093107386,
+      "maximum_absolute": 4.7966688943701286
+    }
+  },
+  {
+    "recording_id": "short_250_ideal",
+    "threshold_mm_s": 5,
+    "signal_rule_impact": {
+      "changed_intervals": 32,
+      "raw_low_fraction": 0.6006006006006006,
+      "final_low_fraction": 0.6126126126126126
+    },
+    "nominal_reference_rule_impact": null,
+    "nominal_fraction_error": null,
+    "low_fraction_error": null,
+    "speed_error_mm_s": {
+      "bias": 0.030330702085446422,
+      "mae": 0.3040847093107386,
+      "maximum_absolute": 4.7966688943701286
+    }
+  },
+  {
+    "recording_id": "short_250_ideal",
+    "threshold_mm_s": 10,
+    "signal_rule_impact": {
+      "changed_intervals": 188,
+      "raw_low_fraction": 0.8118118118118118,
+      "final_low_fraction": 1.0
+    },
+    "nominal_reference_rule_impact": null,
+    "nominal_fraction_error": null,
+    "low_fraction_error": null,
+    "speed_error_mm_s": {
+      "bias": 0.030330702085446422,
+      "mae": 0.3040847093107386,
+      "maximum_absolute": 4.7966688943701286
+    }
+  },
+  {
+    "recording_id": "short_250_ideal",
+    "threshold_mm_s": 20,
+    "signal_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "final_low_fraction": 1.0
+    },
+    "nominal_reference_rule_impact": null,
+    "nominal_fraction_error": null,
+    "low_fraction_error": null,
+    "speed_error_mm_s": {
+      "bias": 0.030330702085446422,
+      "mae": 0.3040847093107386,
+      "maximum_absolute": 4.7966688943701286
+    }
+  },
+  {
+    "recording_id": "short_250_ideal",
+    "threshold_mm_s": 50,
+    "signal_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "final_low_fraction": 1.0
+    },
+    "nominal_reference_rule_impact": null,
+    "nominal_fraction_error": null,
+    "low_fraction_error": null,
+    "speed_error_mm_s": {
+      "bias": 0.030330702085446422,
+      "mae": 0.3040847093107386,
+      "maximum_absolute": 4.7966688943701286
+    }
+  },
+  {
+    "recording_id": "equal_250_ideal",
+    "threshold_mm_s": 1,
+    "signal_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 0.0,
+      "final_low_fraction": 0.0
+    },
+    "nominal_reference_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 0.0,
+      "rule_low_fraction": 0.0
+    },
+    "nominal_fraction_error": 0.0,
+    "low_fraction_error": 0.0,
+    "speed_error_mm_s": {
+      "bias": 0.0023653262738067686,
+      "mae": 0.0030227341079517283,
+      "maximum_absolute": 0.22254713287573225
+    }
+  },
+  {
+    "recording_id": "equal_250_ideal",
+    "threshold_mm_s": 2,
+    "signal_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 0.0,
+      "final_low_fraction": 0.0
+    },
+    "nominal_reference_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 0.0,
+      "rule_low_fraction": 0.0
+    },
+    "nominal_fraction_error": 0.0,
+    "low_fraction_error": 0.0,
+    "speed_error_mm_s": {
+      "bias": 0.0023653262738067686,
+      "mae": 0.0030227341079517283,
+      "maximum_absolute": 0.22254713287573225
+    }
+  },
+  {
+    "recording_id": "equal_250_ideal",
+    "threshold_mm_s": 5,
+    "signal_rule_impact": {
+      "changed_intervals": 460,
+      "raw_low_fraction": 0.5805805805805806,
+      "final_low_fraction": 0.3383383383383383
+    },
+    "nominal_reference_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "rule_low_fraction": 1.0
+    },
+    "nominal_fraction_error": -0.6616616616616617,
+    "low_fraction_error": -0.6616616616616617,
+    "speed_error_mm_s": {
+      "bias": 0.0023653262738067686,
+      "mae": 0.0030227341079517283,
+      "maximum_absolute": 0.22254713287573225
+    }
+  },
+  {
+    "recording_id": "equal_250_ideal",
+    "threshold_mm_s": 10,
+    "signal_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "final_low_fraction": 1.0
+    },
+    "nominal_reference_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "rule_low_fraction": 1.0
+    },
+    "nominal_fraction_error": 0.0,
+    "low_fraction_error": 0.0,
+    "speed_error_mm_s": {
+      "bias": 0.0023653262738067686,
+      "mae": 0.0030227341079517283,
+      "maximum_absolute": 0.22254713287573225
+    }
+  },
+  {
+    "recording_id": "equal_250_ideal",
+    "threshold_mm_s": 20,
+    "signal_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "final_low_fraction": 1.0
+    },
+    "nominal_reference_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "rule_low_fraction": 1.0
+    },
+    "nominal_fraction_error": 0.0,
+    "low_fraction_error": 0.0,
+    "speed_error_mm_s": {
+      "bias": 0.0023653262738067686,
+      "mae": 0.0030227341079517283,
+      "maximum_absolute": 0.22254713287573225
+    }
+  },
+  {
+    "recording_id": "equal_250_ideal",
+    "threshold_mm_s": 50,
+    "signal_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "final_low_fraction": 1.0
+    },
+    "nominal_reference_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "rule_low_fraction": 1.0
+    },
+    "nominal_fraction_error": 0.0,
+    "low_fraction_error": 0.0,
+    "speed_error_mm_s": {
+      "bias": 0.0023653262738067686,
+      "mae": 0.0030227341079517283,
+      "maximum_absolute": 0.22254713287573225
+    }
+  },
+  {
+    "recording_id": "stationary_250_independent",
+    "threshold_mm_s": 1,
+    "signal_rule_impact": {
+      "changed_intervals": 299,
+      "raw_low_fraction": 0.5905905905905906,
+      "final_low_fraction": 0.32932932932932935
+    },
+    "nominal_reference_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "rule_low_fraction": 1.0
+    },
+    "nominal_fraction_error": -0.6706706706706707,
+    "low_fraction_error": -0.6706706706706707,
+    "speed_error_mm_s": {
+      "bias": 0.9549471955932204,
+      "mae": 0.9549471955932204,
+      "maximum_absolute": 7.911066936529728
+    }
+  },
+  {
+    "recording_id": "stationary_250_independent",
+    "threshold_mm_s": 2,
+    "signal_rule_impact": {
+      "changed_intervals": 59,
+      "raw_low_fraction": 0.9459459459459459,
+      "final_low_fraction": 0.974974974974975
+    },
+    "nominal_reference_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "rule_low_fraction": 1.0
+    },
+    "nominal_fraction_error": -0.025025025025025016,
+    "low_fraction_error": -0.025025025025025016,
+    "speed_error_mm_s": {
+      "bias": 0.9549471955932204,
+      "mae": 0.9549471955932204,
+      "maximum_absolute": 7.911066936529728
+    }
+  },
+  {
+    "recording_id": "stationary_250_independent",
+    "threshold_mm_s": 5,
+    "signal_rule_impact": {
+      "changed_intervals": 4,
+      "raw_low_fraction": 0.995995995995996,
+      "final_low_fraction": 1.0
+    },
+    "nominal_reference_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "rule_low_fraction": 1.0
+    },
+    "nominal_fraction_error": 0.0,
+    "low_fraction_error": 0.0,
+    "speed_error_mm_s": {
+      "bias": 0.9549471955932204,
+      "mae": 0.9549471955932204,
+      "maximum_absolute": 7.911066936529728
+    }
+  },
+  {
+    "recording_id": "stationary_250_independent",
+    "threshold_mm_s": 10,
+    "signal_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "final_low_fraction": 1.0
+    },
+    "nominal_reference_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "rule_low_fraction": 1.0
+    },
+    "nominal_fraction_error": 0.0,
+    "low_fraction_error": 0.0,
+    "speed_error_mm_s": {
+      "bias": 0.9549471955932204,
+      "mae": 0.9549471955932204,
+      "maximum_absolute": 7.911066936529728
+    }
+  },
+  {
+    "recording_id": "stationary_250_independent",
+    "threshold_mm_s": 20,
+    "signal_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "final_low_fraction": 1.0
+    },
+    "nominal_reference_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "rule_low_fraction": 1.0
+    },
+    "nominal_fraction_error": 0.0,
+    "low_fraction_error": 0.0,
+    "speed_error_mm_s": {
+      "bias": 0.9549471955932204,
+      "mae": 0.9549471955932204,
+      "maximum_absolute": 7.911066936529728
+    }
+  },
+  {
+    "recording_id": "stationary_250_independent",
+    "threshold_mm_s": 50,
+    "signal_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "final_low_fraction": 1.0
+    },
+    "nominal_reference_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "rule_low_fraction": 1.0
+    },
+    "nominal_fraction_error": 0.0,
+    "low_fraction_error": 0.0,
+    "speed_error_mm_s": {
+      "bias": 0.9549471955932204,
+      "mae": 0.9549471955932204,
+      "maximum_absolute": 7.911066936529728
+    }
+  },
+  {
+    "recording_id": "stationary_250_common",
+    "threshold_mm_s": 1,
+    "signal_rule_impact": {
+      "changed_intervals": 214,
+      "raw_low_fraction": 0.22722722722722724,
+      "final_low_fraction": 0.013013013013013013
+    },
+    "nominal_reference_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "rule_low_fraction": 1.0
+    },
+    "nominal_fraction_error": -0.986986986986987,
+    "low_fraction_error": -0.986986986986987,
+    "speed_error_mm_s": {
+      "bias": 1.7014654875260804,
+      "mae": 1.7014654875260804,
+      "maximum_absolute": 12.185751877204297
+    }
+  },
+  {
+    "recording_id": "stationary_250_common",
+    "threshold_mm_s": 2,
+    "signal_rule_impact": {
+      "changed_intervals": 297,
+      "raw_low_fraction": 0.6856856856856857,
+      "final_low_fraction": 0.46846846846846846
+    },
+    "nominal_reference_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "rule_low_fraction": 1.0
+    },
+    "nominal_fraction_error": -0.5315315315315315,
+    "low_fraction_error": -0.5315315315315315,
+    "speed_error_mm_s": {
+      "bias": 1.7014654875260804,
+      "mae": 1.7014654875260804,
+      "maximum_absolute": 12.185751877204297
+    }
+  },
+  {
+    "recording_id": "stationary_250_common",
+    "threshold_mm_s": 5,
+    "signal_rule_impact": {
+      "changed_intervals": 10,
+      "raw_low_fraction": 0.98998998998999,
+      "final_low_fraction": 1.0
+    },
+    "nominal_reference_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "rule_low_fraction": 1.0
+    },
+    "nominal_fraction_error": 0.0,
+    "low_fraction_error": 0.0,
+    "speed_error_mm_s": {
+      "bias": 1.7014654875260804,
+      "mae": 1.7014654875260804,
+      "maximum_absolute": 12.185751877204297
+    }
+  },
+  {
+    "recording_id": "stationary_250_common",
+    "threshold_mm_s": 10,
+    "signal_rule_impact": {
+      "changed_intervals": 2,
+      "raw_low_fraction": 0.997997997997998,
+      "final_low_fraction": 1.0
+    },
+    "nominal_reference_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "rule_low_fraction": 1.0
+    },
+    "nominal_fraction_error": 0.0,
+    "low_fraction_error": 0.0,
+    "speed_error_mm_s": {
+      "bias": 1.7014654875260804,
+      "mae": 1.7014654875260804,
+      "maximum_absolute": 12.185751877204297
+    }
+  },
+  {
+    "recording_id": "stationary_250_common",
+    "threshold_mm_s": 20,
+    "signal_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "final_low_fraction": 1.0
+    },
+    "nominal_reference_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "rule_low_fraction": 1.0
+    },
+    "nominal_fraction_error": 0.0,
+    "low_fraction_error": 0.0,
+    "speed_error_mm_s": {
+      "bias": 1.7014654875260804,
+      "mae": 1.7014654875260804,
+      "maximum_absolute": 12.185751877204297
+    }
+  },
+  {
+    "recording_id": "stationary_250_common",
+    "threshold_mm_s": 50,
+    "signal_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "final_low_fraction": 1.0
+    },
+    "nominal_reference_rule_impact": {
+      "changed_intervals": 0,
+      "raw_low_fraction": 1.0,
+      "rule_low_fraction": 1.0
+    },
+    "nominal_fraction_error": 0.0,
+    "low_fraction_error": 0.0,
+    "speed_error_mm_s": {
+      "bias": 1.7014654875260804,
+      "mae": 1.7014654875260804,
+      "maximum_absolute": 12.185751877204297
+    }
+  }
+]
