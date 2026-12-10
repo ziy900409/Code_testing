@@ -1,0 +1,30 @@
+{
+  "checks": {
+    "tests": 5,
+    "assertion_failures": 0,
+    "errors": 0,
+    "exit_code": 0,
+    "log": "test_consumed_role_duplicate_rejected (__main__.RootIOChecks.test_consumed_role_duplicate_rejected) ... ok\ntest_fixed_seal_and_nonzero_offset (__main__.RootIOChecks.test_fixed_seal_and_nonzero_offset) ... ok\ntest_freeze_includes_tests (__main__.RootIOChecks.test_freeze_includes_tests) ... ok\ntest_pack_length_offset_and_padding (__main__.RootIOChecks.test_pack_length_offset_and_padding) ... ok\ntest_score_closed (__main__.RootIOChecks.test_score_closed) ... ok\n\n----------------------------------------------------------------------\nRan 5 tests in 11.970s\n\nOK\n"
+  },
+  "repository": {
+    "tests": 10,
+    "assertion_failures": 0,
+    "errors": 0,
+    "exit_code": 0,
+    "log": "..........\n----------------------------------------------------------------------\nRan 10 tests in 12.279s\n\nOK\n"
+  },
+  "engineering": {
+    "tests": 4,
+    "assertion_failures": 0,
+    "errors": 0,
+    "exit_code": 0,
+    "log": "{\"status\": \"PASS_MOTION_TIME_ROBUSTNESS_ENGINEERING\", \"output\": \"C:\\\\Users\\\\Hsin.YH.Yang\\\\BenQ\\\\03_external\\\\gitgit\\\\Code_testing\\\\LabProject\\\\non2run\\\\verification\\\\motion_time_robustness\\\\io_engineering\\\\synthetic_engineering_replay_24hr5qr5\\\\new\", \"seal_sha256\": \"62908301beddb6b3eca68761673cde64512dcfa6e7b38b620c3d9a229f568519\"}\n....\n----------------------------------------------------------------------\nRan 4 tests in 1.321s\n\nOK\n"
+  },
+  "sources": {
+    "tools/motion_time_robustness_io.py": "1b8ac0f068d21a034342a7076a9d7d472aff9a613b1014a557820fd65f4de736",
+    "tools/motion_time_robustness_engineering.py": "c9a4856a8ce3a0228c93072a419e30dd90620a89ca8e57caa880d4a7f181164b",
+    "tests/test_motion_time_robustness_io.py": "1bc307e055c3d17745fe9eecca9a6275713ff51f0d3f98e4d7c898ea39519a0d",
+    "tests/test_motion_time_robustness_engineering.py": "e1165f83b50c53fc1a1a256a6cb32af36fc1ebfc3374c869b382f80698d7dc49",
+    "verification/motion_time_robustness/io_engineering/checks.py": "c3c0c1cda7b9759ac6bf68c21c5847d49fc898fdd6ba7b2ce118d95b2f186d85"
+  }
+}

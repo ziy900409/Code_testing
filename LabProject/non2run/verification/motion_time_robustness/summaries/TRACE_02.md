@@ -1,0 +1,27 @@
+#### case `closed_band`
+
+| # | 程式行 | 變數 | 值 |
+|---|---|---|---|
+| 1 | [near_threshold:92](../../../tools/motion_time_robustness_summaries.py#L92)<br>`rows = [];n = len(s)` | `n` | 4 |
+| 2 | [near_threshold:95](../../../tools/motion_time_robustness_summaries.py#L95)<br>`lower = threshold*(1-width);upper = threshold*(1+width)` | `lower` | 4 |
+| 3 | [near_threshold:95](../../../tools/motion_time_robustness_summaries.py#L95)<br>`lower = threshold*(1-width);upper = threshold*(1+width)` | `upper` | 6 |
+| 4 | [near_threshold:96](../../../tools/motion_time_robustness_summaries.py#L96)<br>`count = int(np.count_nonzero((s >= lower) & (s <= upper)))` | `count` | <details><summary>先預測，再展開</summary>3</details> |
+| 5 | near_threshold:105<br>`return` | `<return>` | <details><summary>先預測，再展開</summary>[0] `threshold_mm_s`: 5<br>`relative_half_width`: 0.2<br>`lower_mm_s`: 4<br>`upper_mm_s`: 6<br>`intervals`: 4<br>`near_intervals`: 3<br>`equal_threshold_intervals`: 1<br>`near_fraction`: 0.75<br>`near_time_s`: 0.03<br>`equal_threshold_time_s`: 0.01<br>`exposure_s`: 0.04<br>`status`: `COMPUTED_PROVISIONAL`<br>`basis`: `ASSUMED_DIAGNOSTIC_BAND_NOT_MEASUREMENT_UNCERTAINTY`</details> |
+
+#### case `global_mask_three_bins`
+
+| # | 程式行 | 變數 | 值 |
+|---|---|---|---|
+| 1 | [time_bins:208](../../../tools/motion_time_robustness_summaries.py#L208)<br>`n = len(s);result = []` | `n` | 10 |
+| 2 | [time_bins:210](../../../tools/motion_time_robustness_summaries.py#L210)<br>`a = k*n//num_bins;b = (k+1)*n//num_bins` | `a` | <details><summary>先預測，再展開</summary>0</details> |
+| 3 | [time_bins:210](../../../tools/motion_time_robustness_summaries.py#L210)<br>`a = k*n//num_bins;b = (k+1)*n//num_bins` | `b` | <details><summary>先預測，再展開</summary>3</details> |
+| 4 | [time_bins:211](../../../tools/motion_time_robustness_summaries.py#L211)<br>`local = mask[a:b];count = b-a;moving = int(local.sum());low = count-moving` | `count` | <details><summary>先預測，再展開</summary>3</details> |
+| 5 | [time_bins:212](../../../tools/motion_time_robustness_summaries.py#L212)<br>`selected = s[a:b][local]` | `selected` | `(1)`<br>[10] |
+| 6 | [time_bins:210](../../../tools/motion_time_robustness_summaries.py#L210)<br>`a = k*n//num_bins;b = (k+1)*n//num_bins` | `a` | <details><summary>先預測，再展開</summary>3</details> |
+| 7 | [time_bins:210](../../../tools/motion_time_robustness_summaries.py#L210)<br>`a = k*n//num_bins;b = (k+1)*n//num_bins` | `b` | <details><summary>先預測，再展開</summary>6</details> |
+| 8 | [time_bins:210](../../../tools/motion_time_robustness_summaries.py#L210)<br>`a = k*n//num_bins;b = (k+1)*n//num_bins` | `a` | <details><summary>先預測，再展開</summary>6</details> |
+| 9 | [time_bins:210](../../../tools/motion_time_robustness_summaries.py#L210)<br>`a = k*n//num_bins;b = (k+1)*n//num_bins` | `b` | <details><summary>先預測，再展開</summary>10</details> |
+| 10 | [time_bins:211](../../../tools/motion_time_robustness_summaries.py#L211)<br>`local = mask[a:b];count = b-a;moving = int(local.sum());low = count-moving` | `count` | <details><summary>先預測，再展開</summary>4</details> |
+| 11 | [time_bins:212](../../../tools/motion_time_robustness_summaries.py#L212)<br>`selected = s[a:b][local]` | `selected` | `(4)`<br>[10, 10, 10, 10] |
+| 12 | time_bins:229<br>`return` | `<return>` | <details><summary>先預測，再展開</summary>[0] `bin_index`: 0<br>`raw_interval`: [13, 16]<br>`time_interval_s`: [0.13, 0.16]<br>`intervals`: 3<br>`exposure_s`: 0.03<br>`low_time_s`: 0.02<br>`moving_time_s`: 0.01<br>`moving_intervals`: 1<br>`low_speed_intervals`: 2<br>`low_speed_fraction`: 0.6667<br>`moving_speed_median`: 10<br>`low_speed_fraction_status`: `COMPUTED_PROVISIONAL`<br>`moving_speed_median_status`: `COMPUTED_PROVISIONAL`<br>`status`: `COMPUTED_PROVISIONAL`<br>`left_censored`: True<br>`right_censored`: True<br>`continues_from_previous_bin`: False<br>`continues_into_next_bin`: True<br>`start_state`: `low_speed`<br>`end_state`: `moving`<br>`segmentation_policy`: `GLOBAL_MASK_SLICE_NO_RESEGMENTATION`<br>`method_status`: `PROVISIONAL`<br>[1] `bin_index`: 1<br>`raw_interval`: [16, 19]<br>`time_interval_s`: [0.16, 0.19]<br>`intervals`: 3<br>`exposure_s`: 0.03<br>`low_time_s`: 0.02<br>`moving_time_s`: 0.01<br>`moving_intervals`: 1<br>`low_speed_intervals`: 2<br>`low_speed_fraction`: 0.6667<br>`moving_speed_median`: 10<br>`low_speed_fraction_status`: `COMPUTED_PROVISIONAL`<br>`moving_speed_median_status`: `COMPUTED_PROVISIONAL`<br>`status`: `COMPUTED_PROVISIONAL`<br>`left_censored`: True<br>`right_censored`: True<br>`continues_from_previous_bin`: True<br>`continues_into_next_bin`: False<br>`start_state`: `moving`<br>`end_state`: `low_speed`<br>`segmentation_policy`: `GLOBAL_MASK_SLICE_NO_RESEGMENTATION`<br>`method_status`: `PROVISIONAL`<br>[2] `bin_index`: 2<br>`raw_interval`: [19, 23]<br>`time_interval_s`: [0.19, 0.23]<br>`intervals`: 4<br>`exposure_s`: 0.04<br>`low_time_s`: 0<br>`moving_time_s`: 0.04<br>`moving_intervals`: 4<br>`low_speed_intervals`: 0<br>`low_speed_fraction`: 0<br>`moving_speed_median`: 10<br>`low_speed_fraction_status`: `COMPUTED_PROVISIONAL`<br>`moving_speed_median_status`: `COMPUTED_PROVISIONAL`<br>`status`: `COMPUTED_PROVISIONAL`<br>`left_censored`: True<br>`right_censored`: True<br>`continues_from_previous_bin`: False<br>`continues_into_next_bin`: False<br>`start_state`: `moving`<br>`end_state`: `moving`<br>`segmentation_policy`: `GLOBAL_MASK_SLICE_NO_RESEGMENTATION`<br>`method_status`: `PROVISIONAL`</details> |
+

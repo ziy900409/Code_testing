@@ -1,0 +1,374 @@
+{
+  "data_kind": "SYNTHETIC_ONLY_ASSUMPTIONS_NOT_LAB_MEASUREMENTS",
+  "near_band_sweep": [
+    {
+      "threshold_mm_s": 5.0,
+      "relative_half_width": 0.0,
+      "lower_mm_s": 5.0,
+      "upper_mm_s": 5.0,
+      "intervals": 4,
+      "near_intervals": 1,
+      "equal_threshold_intervals": 1,
+      "near_fraction": 0.25,
+      "near_time_s": 0.01,
+      "equal_threshold_time_s": 0.01,
+      "exposure_s": 0.04,
+      "status": "COMPUTED_PROVISIONAL",
+      "basis": "ASSUMED_DIAGNOSTIC_BAND_NOT_MEASUREMENT_UNCERTAINTY"
+    },
+    {
+      "threshold_mm_s": 5.0,
+      "relative_half_width": 0.1,
+      "lower_mm_s": 4.5,
+      "upper_mm_s": 5.5,
+      "intervals": 4,
+      "near_intervals": 1,
+      "equal_threshold_intervals": 1,
+      "near_fraction": 0.25,
+      "near_time_s": 0.01,
+      "equal_threshold_time_s": 0.01,
+      "exposure_s": 0.04,
+      "status": "COMPUTED_PROVISIONAL",
+      "basis": "ASSUMED_DIAGNOSTIC_BAND_NOT_MEASUREMENT_UNCERTAINTY"
+    },
+    {
+      "threshold_mm_s": 5.0,
+      "relative_half_width": 0.2,
+      "lower_mm_s": 4.0,
+      "upper_mm_s": 6.0,
+      "intervals": 4,
+      "near_intervals": 3,
+      "equal_threshold_intervals": 1,
+      "near_fraction": 0.75,
+      "near_time_s": 0.03,
+      "equal_threshold_time_s": 0.01,
+      "exposure_s": 0.04,
+      "status": "COMPUTED_PROVISIONAL",
+      "basis": "ASSUMED_DIAGNOSTIC_BAND_NOT_MEASUREMENT_UNCERTAINTY"
+    }
+  ],
+  "available_vs_common": [
+    {
+      "subject": "synthetic_person",
+      "task": "LargeFlick",
+      "condition": "B",
+      "system": "synthetic_system",
+      "fs": 100.0,
+      "metric": "moving_speed_median",
+      "threshold_mm_s": 1.0,
+      "set_kind": "AVAILABLE",
+      "n_expected": 3,
+      "n_present": 3,
+      "n": 3,
+      "n_unique_recordings": 3,
+      "n_pairs": 3,
+      "recording_ids": [
+        "alpha",
+        "bravo",
+        "charlie"
+      ],
+      "excluded_recording_ids": [],
+      "common_recording_ids": [
+        "alpha",
+        "bravo"
+      ],
+      "mean": 20.0,
+      "sample_sd": 10.0,
+      "minimum": 10.0,
+      "maximum": 30.0,
+      "status": "COMPUTED_PROVISIONAL",
+      "reason": null,
+      "sample_size_unit": "UNIQUE_RECORDINGS",
+      "method_status": "PROVISIONAL"
+    },
+    {
+      "subject": "synthetic_person",
+      "task": "LargeFlick",
+      "condition": "B",
+      "system": "synthetic_system",
+      "fs": 100.0,
+      "metric": "moving_speed_median",
+      "threshold_mm_s": 2.0,
+      "set_kind": "AVAILABLE",
+      "n_expected": 3,
+      "n_present": 3,
+      "n": 2,
+      "n_unique_recordings": 2,
+      "n_pairs": 1,
+      "recording_ids": [
+        "alpha",
+        "bravo"
+      ],
+      "excluded_recording_ids": [
+        "charlie"
+      ],
+      "common_recording_ids": [
+        "alpha",
+        "bravo"
+      ],
+      "mean": 15.0,
+      "sample_sd": 7.0710678118654755,
+      "minimum": 10.0,
+      "maximum": 20.0,
+      "status": "COMPUTED_PROVISIONAL",
+      "reason": null,
+      "sample_size_unit": "UNIQUE_RECORDINGS",
+      "method_status": "PROVISIONAL"
+    },
+    {
+      "subject": "synthetic_person",
+      "task": "LargeFlick",
+      "condition": "B",
+      "system": "synthetic_system",
+      "fs": 100.0,
+      "metric": "moving_speed_median",
+      "threshold_mm_s": 1.0,
+      "set_kind": "COMMON_ALL_THRESHOLDS",
+      "n_expected": 3,
+      "n_present": 3,
+      "n": 2,
+      "n_unique_recordings": 2,
+      "n_pairs": 1,
+      "recording_ids": [
+        "alpha",
+        "bravo"
+      ],
+      "excluded_recording_ids": [
+        "charlie"
+      ],
+      "common_recording_ids": [
+        "alpha",
+        "bravo"
+      ],
+      "mean": 15.0,
+      "sample_sd": 7.0710678118654755,
+      "minimum": 10.0,
+      "maximum": 20.0,
+      "status": "COMPUTED_PROVISIONAL",
+      "reason": null,
+      "sample_size_unit": "UNIQUE_RECORDINGS",
+      "method_status": "PROVISIONAL"
+    },
+    {
+      "subject": "synthetic_person",
+      "task": "LargeFlick",
+      "condition": "B",
+      "system": "synthetic_system",
+      "fs": 100.0,
+      "metric": "moving_speed_median",
+      "threshold_mm_s": 2.0,
+      "set_kind": "COMMON_ALL_THRESHOLDS",
+      "n_expected": 3,
+      "n_present": 3,
+      "n": 2,
+      "n_unique_recordings": 2,
+      "n_pairs": 1,
+      "recording_ids": [
+        "alpha",
+        "bravo"
+      ],
+      "excluded_recording_ids": [
+        "charlie"
+      ],
+      "common_recording_ids": [
+        "alpha",
+        "bravo"
+      ],
+      "mean": 15.0,
+      "sample_sd": 7.0710678118654755,
+      "minimum": 10.0,
+      "maximum": 20.0,
+      "status": "COMPUTED_PROVISIONAL",
+      "reason": null,
+      "sample_size_unit": "UNIQUE_RECORDINGS",
+      "method_status": "PROVISIONAL"
+    }
+  ],
+  "global_mask_bins": [
+    {
+      "bin_index": 0,
+      "raw_interval": [
+        13,
+        21
+      ],
+      "time_interval_s": [
+        0.13,
+        0.21
+      ],
+      "intervals": 8,
+      "exposure_s": 0.08,
+      "low_time_s": 0.0,
+      "moving_time_s": 0.08,
+      "moving_intervals": 8,
+      "low_speed_intervals": 0,
+      "low_speed_fraction": 0.0,
+      "moving_speed_median": 10.0,
+      "low_speed_fraction_status": "COMPUTED_PROVISIONAL",
+      "moving_speed_median_status": "COMPUTED_PROVISIONAL",
+      "status": "COMPUTED_PROVISIONAL",
+      "left_censored": true,
+      "right_censored": true,
+      "continues_from_previous_bin": false,
+      "continues_into_next_bin": true,
+      "start_state": "moving",
+      "end_state": "moving",
+      "segmentation_policy": "GLOBAL_MASK_SLICE_NO_RESEGMENTATION",
+      "method_status": "PROVISIONAL"
+    },
+    {
+      "bin_index": 1,
+      "raw_interval": [
+        21,
+        29
+      ],
+      "time_interval_s": [
+        0.21,
+        0.29
+      ],
+      "intervals": 8,
+      "exposure_s": 0.08,
+      "low_time_s": 0.0,
+      "moving_time_s": 0.08,
+      "moving_intervals": 8,
+      "low_speed_intervals": 0,
+      "low_speed_fraction": 0.0,
+      "moving_speed_median": 5.0,
+      "low_speed_fraction_status": "COMPUTED_PROVISIONAL",
+      "moving_speed_median_status": "COMPUTED_PROVISIONAL",
+      "status": "COMPUTED_PROVISIONAL",
+      "left_censored": true,
+      "right_censored": true,
+      "continues_from_previous_bin": true,
+      "continues_into_next_bin": true,
+      "start_state": "moving",
+      "end_state": "moving",
+      "segmentation_policy": "GLOBAL_MASK_SLICE_NO_RESEGMENTATION",
+      "method_status": "PROVISIONAL"
+    },
+    {
+      "bin_index": 2,
+      "raw_interval": [
+        29,
+        37
+      ],
+      "time_interval_s": [
+        0.29,
+        0.37
+      ],
+      "intervals": 8,
+      "exposure_s": 0.08,
+      "low_time_s": 0.0,
+      "moving_time_s": 0.08,
+      "moving_intervals": 8,
+      "low_speed_intervals": 0,
+      "low_speed_fraction": 0.0,
+      "moving_speed_median": 10.0,
+      "low_speed_fraction_status": "COMPUTED_PROVISIONAL",
+      "moving_speed_median_status": "COMPUTED_PROVISIONAL",
+      "status": "COMPUTED_PROVISIONAL",
+      "left_censored": true,
+      "right_censored": true,
+      "continues_from_previous_bin": true,
+      "continues_into_next_bin": false,
+      "start_state": "moving",
+      "end_state": "moving",
+      "segmentation_policy": "GLOBAL_MASK_SLICE_NO_RESEGMENTATION",
+      "method_status": "PROVISIONAL"
+    }
+  ],
+  "naive_threshold_only_bins": [
+    {
+      "bin_index": 0,
+      "raw_interval": [
+        13,
+        21
+      ],
+      "time_interval_s": [
+        0.13,
+        0.21
+      ],
+      "intervals": 8,
+      "exposure_s": 0.08,
+      "low_time_s": 0.0,
+      "moving_time_s": 0.08,
+      "moving_intervals": 8,
+      "low_speed_intervals": 0,
+      "low_speed_fraction": 0.0,
+      "moving_speed_median": 10.0,
+      "low_speed_fraction_status": "COMPUTED_PROVISIONAL",
+      "moving_speed_median_status": "COMPUTED_PROVISIONAL",
+      "status": "COMPUTED_PROVISIONAL",
+      "left_censored": true,
+      "right_censored": true,
+      "continues_from_previous_bin": false,
+      "continues_into_next_bin": true,
+      "start_state": "moving",
+      "end_state": "moving",
+      "segmentation_policy": "GLOBAL_MASK_SLICE_NO_RESEGMENTATION",
+      "method_status": "PROVISIONAL"
+    },
+    {
+      "bin_index": 1,
+      "raw_interval": [
+        21,
+        29
+      ],
+      "time_interval_s": [
+        0.21,
+        0.29
+      ],
+      "intervals": 8,
+      "exposure_s": 0.08,
+      "low_time_s": 0.04,
+      "moving_time_s": 0.04,
+      "moving_intervals": 4,
+      "low_speed_intervals": 4,
+      "low_speed_fraction": 0.5,
+      "moving_speed_median": 10.0,
+      "low_speed_fraction_status": "COMPUTED_PROVISIONAL",
+      "moving_speed_median_status": "COMPUTED_PROVISIONAL",
+      "status": "COMPUTED_PROVISIONAL",
+      "left_censored": true,
+      "right_censored": true,
+      "continues_from_previous_bin": true,
+      "continues_into_next_bin": true,
+      "start_state": "moving",
+      "end_state": "moving",
+      "segmentation_policy": "GLOBAL_MASK_SLICE_NO_RESEGMENTATION",
+      "method_status": "PROVISIONAL"
+    },
+    {
+      "bin_index": 2,
+      "raw_interval": [
+        29,
+        37
+      ],
+      "time_interval_s": [
+        0.29,
+        0.37
+      ],
+      "intervals": 8,
+      "exposure_s": 0.08,
+      "low_time_s": 0.0,
+      "moving_time_s": 0.08,
+      "moving_intervals": 8,
+      "low_speed_intervals": 0,
+      "low_speed_fraction": 0.0,
+      "moving_speed_median": 10.0,
+      "low_speed_fraction_status": "COMPUTED_PROVISIONAL",
+      "moving_speed_median_status": "COMPUTED_PROVISIONAL",
+      "status": "COMPUTED_PROVISIONAL",
+      "left_censored": true,
+      "right_censored": true,
+      "continues_from_previous_bin": true,
+      "continues_into_next_bin": false,
+      "start_state": "moving",
+      "end_state": "moving",
+      "segmentation_policy": "GLOBAL_MASK_SLICE_NO_RESEGMENTATION",
+      "method_status": "PROVISIONAL"
+    }
+  ],
+  "alternative_label": "THRESHOLD_ONLY_RECLASSIFICATION_IS_NOT_THE_APPROVED_GLOBAL_MASK_SLICE",
+  "method_status": "PROVISIONAL",
+  "researcher_status_judge": null
+}

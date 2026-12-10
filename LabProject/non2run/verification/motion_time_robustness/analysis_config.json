@@ -1,0 +1,280 @@
+{
+  "schema_version": 1,
+  "status": "FROZEN_FOR_EXECUTION",
+  "baseline_commit": "36330992eefce84c0938b69ae6096a13bf23982c",
+  "plan": "IMPLEMENTATION_PLAN.md",
+  "parameter_status": "PROVISIONAL_DIAGNOSTIC_SCENARIOS_NOT_METHOD_ACCEPTANCE_LIMITS",
+  "input_policy": {
+    "existing_data_only": true,
+    "phase_primary_source": "SEALED_SPEED_INTERVALS_NO_REFILTERING",
+    "phase_secondary_signal_source": "ORIGINAL_C3D_STORED_COORDINATES_ONE_FILTER_PER_BRANCH",
+    "npz_allow_pickle": false,
+    "require_pass_and_fixed_seal": true,
+    "preserve_all_recording_rows_and_reasons": true,
+    "score_cells_read_for_analysis": false,
+    "source_roles": [
+      {
+        "role": "delivery",
+        "path": "6.Reproducibility/motion_time_reference_delivery_20261208_01",
+        "seal_sha256": "2a5d37e3dc7e6d4abdda71d98cd447c664d88c2f692d4a10071ff9e0ead56413"
+      },
+      {
+        "role": "audit",
+        "path": "6.Reproducibility/motion_time_reference_audit_20261208_03",
+        "seal_sha256": "e4e7ff7d6cc464eb1dff8bbcf631c346d470e4db704cfcc8210f9847de576bd7"
+      },
+      {
+        "role": "audit_validation",
+        "path": "6.Reproducibility/motion_time_reference_validation_20261208_02",
+        "seal_sha256": "e26d5e4d462e427acc554b510eba1cfe3bda507e1318a54e52f0dfc2a30e9ec7"
+      },
+      {
+        "role": "speed_report",
+        "path": "6.Reproducibility/motion_time_structure_feasibility_20261207_01",
+        "seal_sha256": "98890ca0029270e1e52393abd3c2c58bf9cf27775c8b44e0504ccab77d6fc850"
+      },
+      {
+        "role": "speed_validation",
+        "path": "6.Reproducibility/motion_time_structure_validation_20261207_01",
+        "seal_sha256": "cd02d67a42755a65e9273c0a080703dc694a1b9d4bcac5b9af94782856f99b7a"
+      }
+    ]
+  },
+  "baseline": {
+    "tasks_seconds": {
+      "LargeFlick": 20,
+      "SmallFlick": 20,
+      "SmallTrack": 20,
+      "GridShot": 150
+    },
+    "markers": [
+      "M1",
+      "M2",
+      "M3"
+    ],
+    "candidate_metrics": [
+      "low_speed_fraction",
+      "moving_speed_median"
+    ],
+    "filter": {
+      "order": 2,
+      "cutoff_hz": 12.468827930174562,
+      "padtype": "odd",
+      "padlen": 9
+    },
+    "thresholds_mm_s": [
+      1,
+      2,
+      5,
+      10,
+      20,
+      50
+    ],
+    "primary_threshold_mm_s": null,
+    "moving_comparison": "STRICT_GREATER_THAN",
+    "minimum_move_s": 0.1,
+    "merge_low_gap_s": 0.05,
+    "rule_order": [
+      "MERGE_INTERNAL_LOW_GAPS",
+      "REMOVE_SHORT_MOVING_ISLANDS"
+    ],
+    "duration_comparison_epsilon_s": 1e-12,
+    "exposure_denominator": "N_POSITION_SAMPLES_MINUS_ONE_DIVIDED_BY_NATIVE_FS",
+    "interpolate": false,
+    "resample": false
+  },
+  "phase_primary": {
+    "modules": [
+      "mask_agreement",
+      "rule_attribution",
+      "rule_grid",
+      "near_threshold",
+      "repeatability",
+      "recording_order_comparisons"
+    ],
+    "mask_pairs": "ALL_UNORDERED_THRESHOLD_PAIRS_AT_BASELINE_RULES",
+    "rule_stages": [
+      "RAW_THRESHOLD",
+      "AFTER_GAP_MERGE",
+      "FINAL_AFTER_MINIMUM"
+    ],
+    "rule_grid": {
+      "basis": "ASSUMED_ENGINEERING_STRESS_GRID_NO_EXTERNAL_VALIDATION",
+      "minimum_move_s": [
+        0,
+        0.05,
+        0.1,
+        0.2
+      ],
+      "merge_low_gap_s": [
+        0,
+        0.025,
+        0.05,
+        0.1
+      ],
+      "zero_disables_step": true,
+      "pairs": "EACH_ALTERNATIVE_VERSUS_BASELINE_WITHIN_THRESHOLD",
+      "round_rule_seconds_to_samples_before_comparison": false
+    },
+    "mask_comparison": {
+      "same_recording_same_interval_axis_only": true,
+      "states": [
+        "moving",
+        "low_speed"
+      ],
+      "jaccard_empty_union_value": null,
+      "jaccard_empty_union_status": "ABSENT_IN_BOTH",
+      "segment_graph": "ALL_POSITIVE_OVERLAP_EDGES_WITHIN_STATE",
+      "boundary_deltas_only_for": "ONE_TO_ONE_CONNECTED_COMPONENTS",
+      "delta_direction": "B_MINUS_A",
+      "censored_boundary_delta": null,
+      "duration_delta_kind": "OBSERVED_WITHIN_WINDOW",
+      "cross_recording_event_alignment": false
+    },
+    "near_threshold": {
+      "basis": "ASSUMED_DIAGNOSTIC_BANDS_NOT_MEASUREMENT_UNCERTAINTY",
+      "relative_half_widths": [
+        0.05,
+        0.1,
+        0.2
+      ],
+      "band": "CLOSED_T_TIMES_ONE_MINUS_R_TO_T_TIMES_ONE_PLUS_R",
+      "denominator": "ALL_SPEED_INTERVALS"
+    },
+    "repeatability": {
+      "group_keys": [
+        "subject",
+        "task",
+        "condition",
+        "system"
+      ],
+      "unit": "RECORDING_LEVEL_CANDIDATE_VALUE",
+      "minimum_for_sd": 2,
+      "sd_ddof": 1,
+      "recording_weight": "EQUAL",
+      "report_full_available_and_common_estimable_sets": true,
+      "single_recording_sd": null,
+      "gridshot_without_repeats_status": "NOT_ESTIMABLE_NO_REPEATS",
+      "pair_count_is_independent_sample_size": false,
+      "icc_or_inferential_tests": false
+    },
+    "recording_order_comparisons": {
+      "same_group_pairs_only": true,
+      "threshold_pairs": "ALL_AT_BASELINE_RULES",
+      "rank_correlation_or_p_values": false,
+      "semantic_interpretation": "RELATIVE_VALUE_ORDER_NOT_CAPTURE_CHRONOLOGY"
+    }
+  },
+  "phase_secondary": {
+    "modules": [
+      "time_bins",
+      "marker_subset_diagnostics",
+      "filter_sensitivity"
+    ],
+    "cross_module_full_factorial": false,
+    "time_bins": {
+      "number": 3,
+      "boundaries": "FLOOR_K_TIMES_NUMBER_SPEED_INTERVALS_DIVIDED_BY_THREE",
+      "use_global_segmentation_mask": true,
+      "resegment_each_bin": false,
+      "refilter_each_bin": false,
+      "empty_bin_status": "EMPTY_TIME_BIN",
+      "interpret_as_fatigue_or_learning": false
+    },
+    "marker_subset_diagnostics": {
+      "subsets": [
+        [
+          "M1",
+          "M2"
+        ],
+        [
+          "M1",
+          "M3"
+        ],
+        [
+          "M2",
+          "M3"
+        ]
+      ],
+      "require_all_primary_three_markers_valid": true,
+      "expand_primary_set": false,
+      "replace_primary_marker_definition": false,
+      "treat_all_differences_as_tracking_error": false
+    },
+    "filter_sensitivity": {
+      "basis": "ASSUMED_ONE_FACTOR_AT_A_TIME_ENGINEERING_STRESS_SCENARIOS",
+      "branches": [
+        {
+          "id": "baseline",
+          "order": 2,
+          "cutoff_hz": 12.468827930174562,
+          "padtype": "odd",
+          "padlen": 9
+        },
+        {
+          "id": "cutoff_6",
+          "order": 2,
+          "cutoff_hz": 6,
+          "padtype": "odd",
+          "padlen": 9
+        },
+        {
+          "id": "cutoff_20",
+          "order": 2,
+          "cutoff_hz": 20,
+          "padtype": "odd",
+          "padlen": 9
+        },
+        {
+          "id": "pad_even",
+          "order": 2,
+          "cutoff_hz": 12.468827930174562,
+          "padtype": "even",
+          "padlen": 9
+        },
+        {
+          "id": "pad_constant",
+          "order": 2,
+          "cutoff_hz": 12.468827930174562,
+          "padtype": "constant",
+          "padlen": 9
+        },
+        {
+          "id": "padlen_21",
+          "order": 2,
+          "cutoff_hz": 12.468827930174562,
+          "padtype": "odd",
+          "padlen": 21
+        }
+      ],
+      "unsupported_branch_policy": "RECORD_REASON_NO_PARAMETER_ADAPTATION",
+      "choose_best_branch": false
+    }
+  },
+  "engineering_tolerance": {
+    "fraction_time_summary_atol": 1e-10,
+    "ba_sos_speed_atol": 1e-08,
+    "ba_sos_speed_rtol": 1e-08,
+    "analytic_interior_constant_speed_atol": 0.001,
+    "integer_indices_and_masks": "EXACT_ON_IDENTICAL_PRODUCTION_SPEED_VALUES",
+    "hide_threshold_crossing_roundoff": false
+  },
+  "method_acceptance": {
+    "fraction_difference": null,
+    "speed_difference_mm_s": null,
+    "boundary_difference_s": null,
+    "repeat_recording_variation": null,
+    "minimum_meaningful_difference": null
+  },
+  "judgement": {
+    "method_status": "PROVISIONAL",
+    "researcher_status_judge": null,
+    "retention_decision": "RESEARCHER_DECIDES_FROM_FULL_EVIDENCE",
+    "independent_reference_status": "NOT_ESTABLISHED",
+    "score_gate": "CLOSED_METHOD_ROBUSTNESS_ONLY",
+    "score_family_size": 8,
+    "score_association_status": "NOT_ASSESSED_THRESHOLD_UNVALIDATED",
+    "automatic_threshold_or_subset_selection": false
+  },
+  "proposal_sha256": "7e17a62fbb0f0e85b9d2d3f8c78f522e412ba341c3e0c33afcca5ed2fd732182"
+}

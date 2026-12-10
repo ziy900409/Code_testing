@@ -1,0 +1,14 @@
+PRIMARY_RECORDINGS 0
+MOTION_TIME_ROBUSTNESS_PRIMARY_COMPLETE 95d961cb5d939c2b2dfa3bcf50c6316e4011d45b7a331486d1515f660b419b29
+C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\tools\motion_time_robustness_report.py:17: UserWarning: This figure includes Axes that are not compatible with tight_layout, so results might be incorrect.
+  fig.suptitle(title+' | PROVISIONAL');fig.tight_layout(rect=(0,0,1,.96))
+C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\tools\motion_time_robustness_report.py:17: UserWarning: This figure includes Axes that are not compatible with tight_layout, so results might be incorrect.
+  fig.suptitle(title+' | PROVISIONAL');fig.tight_layout(rect=(0,0,1,.96))
+C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\tools\motion_time_robustness_report.py:17: UserWarning: This figure includes Axes that are not compatible with tight_layout, so results might be incorrect.
+  fig.suptitle(title+' | PROVISIONAL');fig.tight_layout(rect=(0,0,1,.96))
+C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\tools\motion_time_robustness_report.py:17: UserWarning: This figure includes Axes that are not compatible with tight_layout, so results might be incorrect.
+  fig.suptitle(title+' | PROVISIONAL');fig.tight_layout(rect=(0,0,1,.96))
+C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\tools\motion_time_robustness_report.py:17: UserWarning: This figure includes Axes that are not compatible with tight_layout, so results might be incorrect.
+  fig.suptitle(title+' | PROVISIONAL');fig.tight_layout(rect=(0,0,1,.96))
+C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\tools\motion_time_robustness_report.py:17: UserWarning: This figure includes Axes that are not compatible with tight_layout, so results might be incorrect.
+  fig.suptitle(title+' | PROVISIONAL');fig.tight_layout(rect=(0,0,1,.96))

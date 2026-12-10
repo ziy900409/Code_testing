@@ -1,0 +1,11 @@
+# 來源角色檢查補正規格
+
+真實資料首次預檢在來源層拒絕，尚未執行任何新指標重算。原因是封存audit references合法地含兩個未被本輪使用的通用validation角色；全列表角色唯一的工程假設過嚴。
+
+本補正在改碼前固定：本輪實際使用的delivery兩個角色及audit兩個角色必須各恰好一筆，path及固定seal逐項相同。其他角色可重複，原封存bytes與完整references不變。未使用角色重複不得覆蓋或改變任何被使用角色；本輪使用角色缺失或重複仍拒絕。五個固定上游版本不更換，無日期猜選，也不改任何數值或研究判定政策。
+
+合成fixture增加兩個不同的未使用validation references，應通過。另增加重複motion_only_feasibility的完整已封存fixture，必須明確拒絕。錯seal、驗證互指、來源hash及所有原有檢查繼續執行。
+
+舊smoke.json、evidence_02及失敗的真實preflight_01不改。受影響六份程式的舊bytes另存io_engineering/evidence_02_source。新的全流程輸出pipeline_04及明指smoke_02.json；engineering CLI新增明指--engineering-smoke，正式工程另建evidence_03，不依日期選入口。三純計算kernels未變，可明列重用原52突變；rootIO新source須再執行五類突變及M0。
+
+方法PROVISIONAL、研究者judge留白、Score閘門關閉。此修正是工程來源契約補正，沒有利用研究速度、Score、相關係數或p值選擇參數。

@@ -1,0 +1,9 @@
+# 非執行用舊來源快照的打包界線
+
+合成pipeline_04的數值驗證通過，但secondary凍結validator在再次複製舊來源保留目錄時觸發Windows長路徑錯誤。失敗log原樣保留；這是打包環境問題，不是分段算法或真實資料失敗。
+
+改碼前固定以下界線：`evidence_*_source` 是已封存的退役通用程式bytes，不是任何執行、測試或fixture的輸入。保留該來源封存及seal，禁止修改。可重播package完整複製現行tools、tests、verification及lock，但不再逐層複製該類退役來源快照；code_version另列被省略目錄及其seal。不得排除現行測試、fixtures、規格或合成驗收結果。
+
+新純合成驗收：freeze後現行tests及其hash仍存在，舊來源快照不在code tree，omitted_nonruntime_archives含原seal；整個新package可seal／verify。重跑全流程至pipeline_05，成功入口仍明指尚未建立的smoke_02.json。正式工程另建evidence_03；已存在的來源快照、工程封存及pipeline_04皆不改。
+
+此修正不改數值定義、來源版本、研究參數、Score政策或研究者judge。

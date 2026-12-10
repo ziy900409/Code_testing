@@ -1,0 +1,369 @@
+{
+  "source_sha256": "bcbe4232e44ec9d2eccb1e30e7c391f60ab4b5f40392867f406705158c440bd4",
+  "rows": [
+    {
+      "mutant": "M0",
+      "checks": {
+        "exit_code": 0,
+        "tests": 11,
+        "assertion_failures": 0,
+        "errors": 0,
+        "log": "test_closed_band_denominator (__main__.ReferenceContract.test_closed_band_denominator) ... ok\ntest_native_time_and_offset (__main__.ReferenceContract.test_native_time_and_offset) ... ok\ntest_sample_sd (__main__.ReferenceContract.test_sample_sd) ... ok\ntest_available_common_and_reason (__main__.SummaryChecks.test_available_common_and_reason) ... ok\ntest_bandwidth_sweep_and_empty (__main__.SummaryChecks.test_bandwidth_sweep_and_empty) ... ok\ntest_global_mask_median_and_empty_bins (__main__.SummaryChecks.test_global_mask_median_and_empty_bins) ... ok\ntest_grouping_and_pair_unit (__main__.SummaryChecks.test_grouping_and_pair_unit) ... ok\ntest_invalid_inputs_and_ignored_score (__main__.SummaryChecks.test_invalid_inputs_and_ignored_score) ... ok\ntest_invariance_reordering_and_input_not_mutated (__main__.SummaryChecks.test_invariance_reordering_and_input_not_mutated) ... ok\ntest_order_reversal_ties_missing (__main__.SummaryChecks.test_order_reversal_ties_missing) ... ok\ntest_single_zero_and_missing_threshold (__main__.SummaryChecks.test_single_zero_and_missing_threshold) ... ok\n\n----------------------------------------------------------------------\nRan 11 tests in 0.137s\n\nOK\n"
+      },
+      "repository": {
+        "exit_code": 0,
+        "tests": 11,
+        "assertion_failures": 0,
+        "errors": 0,
+        "log": "...........\n----------------------------------------------------------------------\nRan 11 tests in 0.145s\n\nOK\n"
+      },
+      "classification": "baseline"
+    },
+    {
+      "mutant": "open_band",
+      "checks": {
+        "exit_code": 1,
+        "tests": 11,
+        "assertion_failures": 2,
+        "errors": 0,
+        "log": "test_closed_band_denominator (__main__.ReferenceContract.test_closed_band_denominator) ... FAIL\ntest_native_time_and_offset (__main__.ReferenceContract.test_native_time_and_offset) ... ok\ntest_sample_sd (__main__.ReferenceContract.test_sample_sd) ... ok\ntest_available_common_and_reason (__main__.SummaryChecks.test_available_common_and_reason) ... ok\ntest_bandwidth_sweep_and_empty (__main__.SummaryChecks.test_bandwidth_sweep_and_empty) ... FAIL\ntest_global_mask_median_and_empty_bins (__main__.SummaryChecks.test_global_mask_median_and_empty_bins) ... ok\ntest_grouping_and_pair_unit (__main__.SummaryChecks.test_grouping_and_pair_unit) ... ok\ntest_invalid_inputs_and_ignored_score (__main__.SummaryChecks.test_invalid_inputs_and_ignored_score) ... ok\ntest_invariance_reordering_and_input_not_mutated (__main__.SummaryChecks.test_invariance_reordering_and_input_not_mutated) ... ok\ntest_order_reversal_ties_missing (__main__.SummaryChecks.test_order_reversal_ties_missing) ... ok\ntest_single_zero_and_missing_threshold (__main__.SummaryChecks.test_single_zero_and_missing_threshold) ... ok\n\n======================================================================\nFAIL: test_closed_band_denominator (__main__.ReferenceContract.test_closed_band_denominator)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\HSINYH~1.YAN\\AppData\\Local\\Temp\\robustness_summary_mutants_qshgsnth\\unit\\verification\\motion_time_robustness\\summaries\\checks.py\", line 24, in test_closed_band_denominator\n    self.assertEqual(z['near_intervals'], 3)\nAssertionError: 1 != 3\n\n======================================================================\nFAIL: test_bandwidth_sweep_and_empty (__main__.SummaryChecks.test_bandwidth_sweep_and_empty)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\HSINYH~1.YAN\\AppData\\Local\\Temp\\robustness_summary_mutants_qshgsnth\\unit\\verification\\motion_time_robustness\\summaries\\checks.py\", line 56, in test_bandwidth_sweep_and_empty\n    self.assertEqual([x['near_fraction'] for x in z], [.25,.25,.75])\nAssertionError: Lists differ: [0.0, 0.25, 0.25] != [0.25, 0.25, 0.75]\n\nFirst differing element 0:\n0.0\n0.25\n\n- [0.0, 0.25, 0.25]\n+ [0.25, 0.25, 0.75]\n\n----------------------------------------------------------------------\nRan 11 tests in 0.136s\n\nFAILED (failures=2)\n"
+      },
+      "repository": {
+        "exit_code": 1,
+        "tests": 11,
+        "assertion_failures": 2,
+        "errors": 0,
+        "log": "F...F......\n======================================================================\nFAIL: test_closed_band_denominator (robustness_summary_acceptance.ReferenceContract.test_closed_band_denominator)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\Hsin.YH.Yang\\AppData\\Local\\Temp\\robustness_summary_mutants_qshgsnth\\unit\\verification\\motion_time_robustness\\summaries\\checks.py\", line 24, in test_closed_band_denominator\n    self.assertEqual(z['near_intervals'], 3)\nAssertionError: 1 != 3\n\n======================================================================\nFAIL: test_bandwidth_sweep_and_empty (robustness_summary_acceptance.SummaryChecks.test_bandwidth_sweep_and_empty)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\Hsin.YH.Yang\\AppData\\Local\\Temp\\robustness_summary_mutants_qshgsnth\\unit\\verification\\motion_time_robustness\\summaries\\checks.py\", line 56, in test_bandwidth_sweep_and_empty\n    self.assertEqual([x['near_fraction'] for x in z], [.25,.25,.75])\nAssertionError: Lists differ: [0.0, 0.25, 0.25] != [0.25, 0.25, 0.75]\n\nFirst differing element 0:\n0.0\n0.25\n\n- [0.0, 0.25, 0.25]\n+ [0.25, 0.25, 0.75]\n\n----------------------------------------------------------------------\nRan 11 tests in 0.150s\n\nFAILED (failures=2)\n"
+      },
+      "classification": "assertion_killed"
+    },
+    {
+      "mutant": "near_denominator",
+      "checks": {
+        "exit_code": 1,
+        "tests": 11,
+        "assertion_failures": 2,
+        "errors": 0,
+        "log": "test_closed_band_denominator (__main__.ReferenceContract.test_closed_band_denominator) ... FAIL\ntest_native_time_and_offset (__main__.ReferenceContract.test_native_time_and_offset) ... ok\ntest_sample_sd (__main__.ReferenceContract.test_sample_sd) ... ok\ntest_available_common_and_reason (__main__.SummaryChecks.test_available_common_and_reason) ... ok\ntest_bandwidth_sweep_and_empty (__main__.SummaryChecks.test_bandwidth_sweep_and_empty) ... FAIL\ntest_global_mask_median_and_empty_bins (__main__.SummaryChecks.test_global_mask_median_and_empty_bins) ... ok\ntest_grouping_and_pair_unit (__main__.SummaryChecks.test_grouping_and_pair_unit) ... ok\ntest_invalid_inputs_and_ignored_score (__main__.SummaryChecks.test_invalid_inputs_and_ignored_score) ... ok\ntest_invariance_reordering_and_input_not_mutated (__main__.SummaryChecks.test_invariance_reordering_and_input_not_mutated) ... ok\ntest_order_reversal_ties_missing (__main__.SummaryChecks.test_order_reversal_ties_missing) ... ok\ntest_single_zero_and_missing_threshold (__main__.SummaryChecks.test_single_zero_and_missing_threshold) ... ok\n\n======================================================================\nFAIL: test_closed_band_denominator (__main__.ReferenceContract.test_closed_band_denominator)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\HSINYH~1.YAN\\AppData\\Local\\Temp\\robustness_summary_mutants_qshgsnth\\unit\\verification\\motion_time_robustness\\summaries\\checks.py\", line 25, in test_closed_band_denominator\n    self.assertEqual(z['near_fraction'], .75)\nAssertionError: 0.6 != 0.75\n\n======================================================================\nFAIL: test_bandwidth_sweep_and_empty (__main__.SummaryChecks.test_bandwidth_sweep_and_empty)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\HSINYH~1.YAN\\AppData\\Local\\Temp\\robustness_summary_mutants_qshgsnth\\unit\\verification\\motion_time_robustness\\summaries\\checks.py\", line 56, in test_bandwidth_sweep_and_empty\n    self.assertEqual([x['near_fraction'] for x in z], [.25,.25,.75])\nAssertionError: Lists differ: [0.2, 0.2, 0.6] != [0.25, 0.25, 0.75]\n\nFirst differing element 0:\n0.2\n0.25\n\n- [0.2, 0.2, 0.6]\n?              ^\n\n+ [0.25, 0.25, 0.75]\n?     +     +    ^^\n\n\n----------------------------------------------------------------------\nRan 11 tests in 0.147s\n\nFAILED (failures=2)\n"
+      },
+      "repository": {
+        "exit_code": 1,
+        "tests": 11,
+        "assertion_failures": 2,
+        "errors": 0,
+        "log": "F...F......\n======================================================================\nFAIL: test_closed_band_denominator (robustness_summary_acceptance.ReferenceContract.test_closed_band_denominator)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\Hsin.YH.Yang\\AppData\\Local\\Temp\\robustness_summary_mutants_qshgsnth\\unit\\verification\\motion_time_robustness\\summaries\\checks.py\", line 25, in test_closed_band_denominator\n    self.assertEqual(z['near_fraction'], .75)\nAssertionError: 0.6 != 0.75\n\n======================================================================\nFAIL: test_bandwidth_sweep_and_empty (robustness_summary_acceptance.SummaryChecks.test_bandwidth_sweep_and_empty)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\Hsin.YH.Yang\\AppData\\Local\\Temp\\robustness_summary_mutants_qshgsnth\\unit\\verification\\motion_time_robustness\\summaries\\checks.py\", line 56, in test_bandwidth_sweep_and_empty\n    self.assertEqual([x['near_fraction'] for x in z], [.25,.25,.75])\nAssertionError: Lists differ: [0.2, 0.2, 0.6] != [0.25, 0.25, 0.75]\n\nFirst differing element 0:\n0.2\n0.25\n\n- [0.2, 0.2, 0.6]\n?              ^\n\n+ [0.25, 0.25, 0.75]\n?     +     +    ^^\n\n\n----------------------------------------------------------------------\nRan 11 tests in 0.134s\n\nFAILED (failures=2)\n"
+      },
+      "classification": "assertion_killed"
+    },
+    {
+      "mutant": "equal_threshold",
+      "checks": {
+        "exit_code": 1,
+        "tests": 11,
+        "assertion_failures": 1,
+        "errors": 0,
+        "log": "test_closed_band_denominator (__main__.ReferenceContract.test_closed_band_denominator) ... FAIL\ntest_native_time_and_offset (__main__.ReferenceContract.test_native_time_and_offset) ... ok\ntest_sample_sd (__main__.ReferenceContract.test_sample_sd) ... ok\ntest_available_common_and_reason (__main__.SummaryChecks.test_available_common_and_reason) ... ok\ntest_bandwidth_sweep_and_empty (__main__.SummaryChecks.test_bandwidth_sweep_and_empty) ... ok\ntest_global_mask_median_and_empty_bins (__main__.SummaryChecks.test_global_mask_median_and_empty_bins) ... ok\ntest_grouping_and_pair_unit (__main__.SummaryChecks.test_grouping_and_pair_unit) ... ok\ntest_invalid_inputs_and_ignored_score (__main__.SummaryChecks.test_invalid_inputs_and_ignored_score) ... ok\ntest_invariance_reordering_and_input_not_mutated (__main__.SummaryChecks.test_invariance_reordering_and_input_not_mutated) ... ok\ntest_order_reversal_ties_missing (__main__.SummaryChecks.test_order_reversal_ties_missing) ... ok\ntest_single_zero_and_missing_threshold (__main__.SummaryChecks.test_single_zero_and_missing_threshold) ... ok\n\n======================================================================\nFAIL: test_closed_band_denominator (__main__.ReferenceContract.test_closed_band_denominator)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\HSINYH~1.YAN\\AppData\\Local\\Temp\\robustness_summary_mutants_qshgsnth\\unit\\verification\\motion_time_robustness\\summaries\\checks.py\", line 26, in test_closed_band_denominator\n    self.assertEqual(z['equal_threshold_intervals'], 1)\nAssertionError: 3 != 1\n\n----------------------------------------------------------------------\nRan 11 tests in 0.114s\n\nFAILED (failures=1)\n"
+      },
+      "repository": {
+        "exit_code": 1,
+        "tests": 11,
+        "assertion_failures": 1,
+        "errors": 0,
+        "log": "F..........\n======================================================================\nFAIL: test_closed_band_denominator (robustness_summary_acceptance.ReferenceContract.test_closed_band_denominator)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\Hsin.YH.Yang\\AppData\\Local\\Temp\\robustness_summary_mutants_qshgsnth\\unit\\verification\\motion_time_robustness\\summaries\\checks.py\", line 26, in test_closed_band_denominator\n    self.assertEqual(z['equal_threshold_intervals'], 1)\nAssertionError: 3 != 1\n\n----------------------------------------------------------------------\nRan 11 tests in 0.121s\n\nFAILED (failures=1)\n"
+      },
+      "classification": "assertion_killed"
+    },
+    {
+      "mutant": "sd_ddof",
+      "checks": {
+        "exit_code": 1,
+        "tests": 11,
+        "assertion_failures": 2,
+        "errors": 0,
+        "log": "test_closed_band_denominator (__main__.ReferenceContract.test_closed_band_denominator) ... ok\ntest_native_time_and_offset (__main__.ReferenceContract.test_native_time_and_offset) ... ok\ntest_sample_sd (__main__.ReferenceContract.test_sample_sd) ... FAIL\ntest_available_common_and_reason (__main__.SummaryChecks.test_available_common_and_reason) ... FAIL\ntest_bandwidth_sweep_and_empty (__main__.SummaryChecks.test_bandwidth_sweep_and_empty) ... ok\ntest_global_mask_median_and_empty_bins (__main__.SummaryChecks.test_global_mask_median_and_empty_bins) ... ok\ntest_grouping_and_pair_unit (__main__.SummaryChecks.test_grouping_and_pair_unit) ... ok\ntest_invalid_inputs_and_ignored_score (__main__.SummaryChecks.test_invalid_inputs_and_ignored_score) ... ok\ntest_invariance_reordering_and_input_not_mutated (__main__.SummaryChecks.test_invariance_reordering_and_input_not_mutated) ... ok\ntest_order_reversal_ties_missing (__main__.SummaryChecks.test_order_reversal_ties_missing) ... ok\ntest_single_zero_and_missing_threshold (__main__.SummaryChecks.test_single_zero_and_missing_threshold) ... ok\n\n======================================================================\nFAIL: test_sample_sd (__main__.ReferenceContract.test_sample_sd)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\HSINYH~1.YAN\\AppData\\Local\\Temp\\robustness_summary_mutants_qshgsnth\\unit\\verification\\motion_time_robustness\\summaries\\checks.py\", line 45, in test_sample_sd\n    self.assertEqual(selected['sample_sd'], statistics.stdev([10,20,30]))\nAssertionError: 8.16496580927726 != 10.0\n\n======================================================================\nFAIL: test_available_common_and_reason (__main__.SummaryChecks.test_available_common_and_reason)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\HSINYH~1.YAN\\AppData\\Local\\Temp\\robustness_summary_mutants_qshgsnth\\unit\\verification\\motion_time_robustness\\summaries\\checks.py\", line 70, in test_available_common_and_reason\n    self.assertEqual(c['sample_sd'],statistics.stdev([10,20]))\nAssertionError: 5.0 != 7.0710678118654755\n\n----------------------------------------------------------------------\nRan 11 tests in 0.128s\n\nFAILED (failures=2)\n"
+      },
+      "repository": {
+        "exit_code": 1,
+        "tests": 11,
+        "assertion_failures": 2,
+        "errors": 0,
+        "log": "..FF.......\n======================================================================\nFAIL: test_sample_sd (robustness_summary_acceptance.ReferenceContract.test_sample_sd)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\Hsin.YH.Yang\\AppData\\Local\\Temp\\robustness_summary_mutants_qshgsnth\\unit\\verification\\motion_time_robustness\\summaries\\checks.py\", line 45, in test_sample_sd\n    self.assertEqual(selected['sample_sd'], statistics.stdev([10,20,30]))\nAssertionError: 8.16496580927726 != 10.0\n\n======================================================================\nFAIL: test_available_common_and_reason (robustness_summary_acceptance.SummaryChecks.test_available_common_and_reason)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\Hsin.YH.Yang\\AppData\\Local\\Temp\\robustness_summary_mutants_qshgsnth\\unit\\verification\\motion_time_robustness\\summaries\\checks.py\", line 70, in test_available_common_and_reason\n    self.assertEqual(c['sample_sd'],statistics.stdev([10,20]))\nAssertionError: 5.0 != 7.0710678118654755\n\n----------------------------------------------------------------------\nRan 11 tests in 0.132s\n\nFAILED (failures=2)\n"
+      },
+      "classification": "assertion_killed"
+    },
+    {
+      "mutant": "single_sd_zero",
+      "checks": {
+        "exit_code": 1,
+        "tests": 11,
+        "assertion_failures": 1,
+        "errors": 0,
+        "log": "test_closed_band_denominator (__main__.ReferenceContract.test_closed_band_denominator) ... ok\ntest_native_time_and_offset (__main__.ReferenceContract.test_native_time_and_offset) ... ok\ntest_sample_sd (__main__.ReferenceContract.test_sample_sd) ... ok\ntest_available_common_and_reason (__main__.SummaryChecks.test_available_common_and_reason) ... ok\ntest_bandwidth_sweep_and_empty (__main__.SummaryChecks.test_bandwidth_sweep_and_empty) ... ok\ntest_global_mask_median_and_empty_bins (__main__.SummaryChecks.test_global_mask_median_and_empty_bins) ... ok\ntest_grouping_and_pair_unit (__main__.SummaryChecks.test_grouping_and_pair_unit) ... ok\ntest_invalid_inputs_and_ignored_score (__main__.SummaryChecks.test_invalid_inputs_and_ignored_score) ... ok\ntest_invariance_reordering_and_input_not_mutated (__main__.SummaryChecks.test_invariance_reordering_and_input_not_mutated) ... ok\ntest_order_reversal_ties_missing (__main__.SummaryChecks.test_order_reversal_ties_missing) ... ok\ntest_single_zero_and_missing_threshold (__main__.SummaryChecks.test_single_zero_and_missing_threshold) ... FAIL\n\n======================================================================\nFAIL: test_single_zero_and_missing_threshold (__main__.SummaryChecks.test_single_zero_and_missing_threshold)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\HSINYH~1.YAN\\AppData\\Local\\Temp\\robustness_summary_mutants_qshgsnth\\unit\\verification\\motion_time_robustness\\summaries\\checks.py\", line 79, in test_single_zero_and_missing_threshold\n    self.assertTrue(all(x['sample_sd'] is None and x['status']=='NOT_ESTIMABLE_NO_REPEATS' for x in z['available']))\nAssertionError: False is not true\n\n----------------------------------------------------------------------\nRan 11 tests in 0.144s\n\nFAILED (failures=1)\n"
+      },
+      "repository": {
+        "exit_code": 1,
+        "tests": 11,
+        "assertion_failures": 1,
+        "errors": 0,
+        "log": "..........F\n======================================================================\nFAIL: test_single_zero_and_missing_threshold (robustness_summary_acceptance.SummaryChecks.test_single_zero_and_missing_threshold)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\Hsin.YH.Yang\\AppData\\Local\\Temp\\robustness_summary_mutants_qshgsnth\\unit\\verification\\motion_time_robustness\\summaries\\checks.py\", line 79, in test_single_zero_and_missing_threshold\n    self.assertTrue(all(x['sample_sd'] is None and x['status']=='NOT_ESTIMABLE_NO_REPEATS' for x in z['available']))\nAssertionError: False is not true\n\n----------------------------------------------------------------------\nRan 11 tests in 0.143s\n\nFAILED (failures=1)\n"
+      },
+      "classification": "assertion_killed"
+    },
+    {
+      "mutant": "mean_to_median",
+      "checks": {
+        "exit_code": 1,
+        "tests": 11,
+        "assertion_failures": 1,
+        "errors": 0,
+        "log": "test_closed_band_denominator (__main__.ReferenceContract.test_closed_band_denominator) ... ok\ntest_native_time_and_offset (__main__.ReferenceContract.test_native_time_and_offset) ... ok\ntest_sample_sd (__main__.ReferenceContract.test_sample_sd) ... FAIL\ntest_available_common_and_reason (__main__.SummaryChecks.test_available_common_and_reason) ... ok\ntest_bandwidth_sweep_and_empty (__main__.SummaryChecks.test_bandwidth_sweep_and_empty) ... ok\ntest_global_mask_median_and_empty_bins (__main__.SummaryChecks.test_global_mask_median_and_empty_bins) ... ok\ntest_grouping_and_pair_unit (__main__.SummaryChecks.test_grouping_and_pair_unit) ... ok\ntest_invalid_inputs_and_ignored_score (__main__.SummaryChecks.test_invalid_inputs_and_ignored_score) ... ok\ntest_invariance_reordering_and_input_not_mutated (__main__.SummaryChecks.test_invariance_reordering_and_input_not_mutated) ... ok\ntest_order_reversal_ties_missing (__main__.SummaryChecks.test_order_reversal_ties_missing) ... ok\ntest_single_zero_and_missing_threshold (__main__.SummaryChecks.test_single_zero_and_missing_threshold) ... ok\n\n======================================================================\nFAIL: test_sample_sd (__main__.ReferenceContract.test_sample_sd)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\HSINYH~1.YAN\\AppData\\Local\\Temp\\robustness_summary_mutants_qshgsnth\\unit\\verification\\motion_time_robustness\\summaries\\checks.py\", line 50, in test_sample_sd\n    self.assertEqual(next(x for x in means if x['metric']=='moving_speed_median')['mean'],30.)\nAssertionError: 10.0 != 30.0\n\n----------------------------------------------------------------------\nRan 11 tests in 0.163s\n\nFAILED (failures=1)\n"
+      },
+      "repository": {
+        "exit_code": 1,
+        "tests": 11,
+        "assertion_failures": 1,
+        "errors": 0,
+        "log": "..F........\n======================================================================\nFAIL: test_sample_sd (robustness_summary_acceptance.ReferenceContract.test_sample_sd)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\Hsin.YH.Yang\\AppData\\Local\\Temp\\robustness_summary_mutants_qshgsnth\\unit\\verification\\motion_time_robustness\\summaries\\checks.py\", line 50, in test_sample_sd\n    self.assertEqual(next(x for x in means if x['metric']=='moving_speed_median')['mean'],30.)\nAssertionError: 10.0 != 30.0\n\n----------------------------------------------------------------------\nRan 11 tests in 0.123s\n\nFAILED (failures=1)\n"
+      },
+      "classification": "assertion_killed"
+    },
+    {
+      "mutant": "common_ids_reporting",
+      "checks": {
+        "exit_code": 1,
+        "tests": 11,
+        "assertion_failures": 1,
+        "errors": 0,
+        "log": "test_closed_band_denominator (__main__.ReferenceContract.test_closed_band_denominator) ... ok\ntest_native_time_and_offset (__main__.ReferenceContract.test_native_time_and_offset) ... ok\ntest_sample_sd (__main__.ReferenceContract.test_sample_sd) ... ok\ntest_available_common_and_reason (__main__.SummaryChecks.test_available_common_and_reason) ... FAIL\ntest_bandwidth_sweep_and_empty (__main__.SummaryChecks.test_bandwidth_sweep_and_empty) ... ok\ntest_global_mask_median_and_empty_bins (__main__.SummaryChecks.test_global_mask_median_and_empty_bins) ... ok\ntest_grouping_and_pair_unit (__main__.SummaryChecks.test_grouping_and_pair_unit) ... ok\ntest_invalid_inputs_and_ignored_score (__main__.SummaryChecks.test_invalid_inputs_and_ignored_score) ... ok\ntest_invariance_reordering_and_input_not_mutated (__main__.SummaryChecks.test_invariance_reordering_and_input_not_mutated) ... ok\ntest_order_reversal_ties_missing (__main__.SummaryChecks.test_order_reversal_ties_missing) ... ok\ntest_single_zero_and_missing_threshold (__main__.SummaryChecks.test_single_zero_and_missing_threshold) ... ok\n\n======================================================================\nFAIL: test_available_common_and_reason (__main__.SummaryChecks.test_available_common_and_reason)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\HSINYH~1.YAN\\AppData\\Local\\Temp\\robustness_summary_mutants_qshgsnth\\unit\\verification\\motion_time_robustness\\summaries\\checks.py\", line 68, in test_available_common_and_reason\n    self.assertEqual(c['recording_ids'],['alpha','bravo'])\nAssertionError: Lists differ: ['alpha', 'bravo', 'charlie'] != ['alpha', 'bravo']\n\nFirst list contains 1 additional elements.\nFirst extra element 2:\n'charlie'\n\n- ['alpha', 'bravo', 'charlie']\n?                  -----------\n\n+ ['alpha', 'bravo']\n\n----------------------------------------------------------------------\nRan 11 tests in 0.121s\n\nFAILED (failures=1)\n"
+      },
+      "repository": {
+        "exit_code": 1,
+        "tests": 11,
+        "assertion_failures": 1,
+        "errors": 0,
+        "log": "...F.......\n======================================================================\nFAIL: test_available_common_and_reason (robustness_summary_acceptance.SummaryChecks.test_available_common_and_reason)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\Hsin.YH.Yang\\AppData\\Local\\Temp\\robustness_summary_mutants_qshgsnth\\unit\\verification\\motion_time_robustness\\summaries\\checks.py\", line 68, in test_available_common_and_reason\n    self.assertEqual(c['recording_ids'],['alpha','bravo'])\nAssertionError: Lists differ: ['alpha', 'bravo', 'charlie'] != ['alpha', 'bravo']\n\nFirst list contains 1 additional elements.\nFirst extra element 2:\n'charlie'\n\n- ['alpha', 'bravo', 'charlie']\n?                  -----------\n\n+ ['alpha', 'bravo']\n\n----------------------------------------------------------------------\nRan 11 tests in 0.121s\n\nFAILED (failures=1)\n"
+      },
+      "classification": "assertion_killed"
+    },
+    {
+      "mutant": "missing_value_zero",
+      "checks": {
+        "exit_code": 1,
+        "tests": 11,
+        "assertion_failures": 3,
+        "errors": 0,
+        "log": "test_closed_band_denominator (__main__.ReferenceContract.test_closed_band_denominator) ... ok\ntest_native_time_and_offset (__main__.ReferenceContract.test_native_time_and_offset) ... ok\ntest_sample_sd (__main__.ReferenceContract.test_sample_sd) ... ok\ntest_available_common_and_reason (__main__.SummaryChecks.test_available_common_and_reason) ... FAIL\ntest_bandwidth_sweep_and_empty (__main__.SummaryChecks.test_bandwidth_sweep_and_empty) ... ok\ntest_global_mask_median_and_empty_bins (__main__.SummaryChecks.test_global_mask_median_and_empty_bins) ... ok\ntest_grouping_and_pair_unit (__main__.SummaryChecks.test_grouping_and_pair_unit) ... ok\ntest_invalid_inputs_and_ignored_score (__main__.SummaryChecks.test_invalid_inputs_and_ignored_score) ... ok\ntest_invariance_reordering_and_input_not_mutated (__main__.SummaryChecks.test_invariance_reordering_and_input_not_mutated) ... ok\ntest_order_reversal_ties_missing (__main__.SummaryChecks.test_order_reversal_ties_missing) ... FAIL\ntest_single_zero_and_missing_threshold (__main__.SummaryChecks.test_single_zero_and_missing_threshold) ... FAIL\n\n======================================================================\nFAIL: test_available_common_and_reason (__main__.SummaryChecks.test_available_common_and_reason)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\HSINYH~1.YAN\\AppData\\Local\\Temp\\robustness_summary_mutants_qshgsnth\\unit\\verification\\motion_time_robustness\\summaries\\checks.py\", line 67, in test_available_common_and_reason\n    self.assertEqual(a['n'],3);self.assertEqual(c['n'],2)\n                               ^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: 3 != 2\n\n======================================================================\nFAIL: test_order_reversal_ties_missing (__main__.SummaryChecks.test_order_reversal_ties_missing)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\HSINYH~1.YAN\\AppData\\Local\\Temp\\robustness_summary_mutants_qshgsnth\\unit\\verification\\motion_time_robustness\\summaries\\checks.py\", line 105, in test_order_reversal_ties_missing\n    self.assertEqual(next(x for x in m.compare_recordings(rows,[1,2]) if x['metric']=='moving_speed_median')['status'],'NOT_ESTIMABLE')\nAssertionError: 'TIE_CHANGED' != 'NOT_ESTIMABLE'\n- TIE_CHANGED\n+ NOT_ESTIMABLE\n\n\n======================================================================\nFAIL: test_single_zero_and_missing_threshold (__main__.SummaryChecks.test_single_zero_and_missing_threshold)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\HSINYH~1.YAN\\AppData\\Local\\Temp\\robustness_summary_mutants_qshgsnth\\unit\\verification\\motion_time_robustness\\summaries\\checks.py\", line 82, in test_single_zero_and_missing_threshold\n    self.assertTrue(all(x['n']==0 and x['sample_sd'] is None and x['mean'] is None for x in z['available'] if x['metric']=='moving_speed_median'))\nAssertionError: False is not true\n\n----------------------------------------------------------------------\nRan 11 tests in 0.160s\n\nFAILED (failures=3)\n"
+      },
+      "repository": {
+        "exit_code": 1,
+        "tests": 11,
+        "assertion_failures": 3,
+        "errors": 0,
+        "log": "...F.....FF\n======================================================================\nFAIL: test_available_common_and_reason (robustness_summary_acceptance.SummaryChecks.test_available_common_and_reason)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\Hsin.YH.Yang\\AppData\\Local\\Temp\\robustness_summary_mutants_qshgsnth\\unit\\verification\\motion_time_robustness\\summaries\\checks.py\", line 67, in test_available_common_and_reason\n    self.assertEqual(a['n'],3);self.assertEqual(c['n'],2)\n                               ^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: 3 != 2\n\n======================================================================\nFAIL: test_order_reversal_ties_missing (robustness_summary_acceptance.SummaryChecks.test_order_reversal_ties_missing)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\Hsin.YH.Yang\\AppData\\Local\\Temp\\robustness_summary_mutants_qshgsnth\\unit\\verification\\motion_time_robustness\\summaries\\checks.py\", line 105, in test_order_reversal_ties_missing\n    self.assertEqual(next(x for x in m.compare_recordings(rows,[1,2]) if x['metric']=='moving_speed_median')['status'],'NOT_ESTIMABLE')\nAssertionError: 'TIE_CHANGED' != 'NOT_ESTIMABLE'\n- TIE_CHANGED\n+ NOT_ESTIMABLE\n\n\n======================================================================\nFAIL: test_single_zero_and_missing_threshold (robustness_summary_acceptance.SummaryChecks.test_single_zero_and_missing_threshold)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\Hsin.YH.Yang\\AppData\\Local\\Temp\\robustness_summary_mutants_qshgsnth\\unit\\verification\\motion_time_robustness\\summaries\\checks.py\", line 82, in test_single_zero_and_missing_threshold\n    self.assertTrue(all(x['n']==0 and x['sample_sd'] is None and x['mean'] is None for x in z['available'] if x['metric']=='moving_speed_median'))\nAssertionError: False is not true\n\n----------------------------------------------------------------------\nRan 11 tests in 0.163s\n\nFAILED (failures=3)\n"
+      },
+      "classification": "assertion_killed"
+    },
+    {
+      "mutant": "omit_condition",
+      "checks": {
+        "exit_code": 1,
+        "tests": 11,
+        "assertion_failures": 1,
+        "errors": 0,
+        "log": "test_closed_band_denominator (__main__.ReferenceContract.test_closed_band_denominator) ... ok\ntest_native_time_and_offset (__main__.ReferenceContract.test_native_time_and_offset) ... ok\ntest_sample_sd (__main__.ReferenceContract.test_sample_sd) ... ok\ntest_available_common_and_reason (__main__.SummaryChecks.test_available_common_and_reason) ... ok\ntest_bandwidth_sweep_and_empty (__main__.SummaryChecks.test_bandwidth_sweep_and_empty) ... ok\ntest_global_mask_median_and_empty_bins (__main__.SummaryChecks.test_global_mask_median_and_empty_bins) ... ok\ntest_grouping_and_pair_unit (__main__.SummaryChecks.test_grouping_and_pair_unit) ... FAIL\ntest_invalid_inputs_and_ignored_score (__main__.SummaryChecks.test_invalid_inputs_and_ignored_score) ... ok\ntest_invariance_reordering_and_input_not_mutated (__main__.SummaryChecks.test_invariance_reordering_and_input_not_mutated) ... ok\ntest_order_reversal_ties_missing (__main__.SummaryChecks.test_order_reversal_ties_missing) ... ok\ntest_single_zero_and_missing_threshold (__main__.SummaryChecks.test_single_zero_and_missing_threshold) ... ok\n\n======================================================================\nFAIL: test_grouping_and_pair_unit (__main__.SummaryChecks.test_grouping_and_pair_unit)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\HSINYH~1.YAN\\AppData\\Local\\Temp\\robustness_summary_mutants_qshgsnth\\unit\\verification\\motion_time_robustness\\summaries\\checks.py\", line 89, in test_grouping_and_pair_unit\n    z=m.repeatability(rows+other,[1,2]);self.assertEqual(len(z['available']),8)\n                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: 4 != 8\n\n----------------------------------------------------------------------\nRan 11 tests in 0.167s\n\nFAILED (failures=1)\n"
+      },
+      "repository": {
+        "exit_code": 1,
+        "tests": 11,
+        "assertion_failures": 1,
+        "errors": 0,
+        "log": "......F....\n======================================================================\nFAIL: test_grouping_and_pair_unit (robustness_summary_acceptance.SummaryChecks.test_grouping_and_pair_unit)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\Hsin.YH.Yang\\AppData\\Local\\Temp\\robustness_summary_mutants_qshgsnth\\unit\\verification\\motion_time_robustness\\summaries\\checks.py\", line 89, in test_grouping_and_pair_unit\n    z=m.repeatability(rows+other,[1,2]);self.assertEqual(len(z['available']),8)\n                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: 4 != 8\n\n----------------------------------------------------------------------\nRan 11 tests in 0.164s\n\nFAILED (failures=1)\n"
+      },
+      "classification": "assertion_killed"
+    },
+    {
+      "mutant": "pairs_independent",
+      "checks": {
+        "exit_code": 1,
+        "tests": 11,
+        "assertion_failures": 1,
+        "errors": 0,
+        "log": "test_closed_band_denominator (__main__.ReferenceContract.test_closed_band_denominator) ... ok\ntest_native_time_and_offset (__main__.ReferenceContract.test_native_time_and_offset) ... ok\ntest_sample_sd (__main__.ReferenceContract.test_sample_sd) ... ok\ntest_available_common_and_reason (__main__.SummaryChecks.test_available_common_and_reason) ... ok\ntest_bandwidth_sweep_and_empty (__main__.SummaryChecks.test_bandwidth_sweep_and_empty) ... ok\ntest_global_mask_median_and_empty_bins (__main__.SummaryChecks.test_global_mask_median_and_empty_bins) ... ok\ntest_grouping_and_pair_unit (__main__.SummaryChecks.test_grouping_and_pair_unit) ... FAIL\ntest_invalid_inputs_and_ignored_score (__main__.SummaryChecks.test_invalid_inputs_and_ignored_score) ... ok\ntest_invariance_reordering_and_input_not_mutated (__main__.SummaryChecks.test_invariance_reordering_and_input_not_mutated) ... ok\ntest_order_reversal_ties_missing (__main__.SummaryChecks.test_order_reversal_ties_missing) ... ok\ntest_single_zero_and_missing_threshold (__main__.SummaryChecks.test_single_zero_and_missing_threshold) ... ok\n\n======================================================================\nFAIL: test_grouping_and_pair_unit (__main__.SummaryChecks.test_grouping_and_pair_unit)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\HSINYH~1.YAN\\AppData\\Local\\Temp\\robustness_summary_mutants_qshgsnth\\unit\\verification\\motion_time_robustness\\summaries\\checks.py\", line 94, in test_grouping_and_pair_unit\n    self.assertTrue(all(p['pairs_are_independent_samples'] is False for p in z['pairs']))\nAssertionError: False is not true\n\n----------------------------------------------------------------------\nRan 11 tests in 0.168s\n\nFAILED (failures=1)\n"
+      },
+      "repository": {
+        "exit_code": 1,
+        "tests": 11,
+        "assertion_failures": 1,
+        "errors": 0,
+        "log": "......F....\n======================================================================\nFAIL: test_grouping_and_pair_unit (robustness_summary_acceptance.SummaryChecks.test_grouping_and_pair_unit)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\Hsin.YH.Yang\\AppData\\Local\\Temp\\robustness_summary_mutants_qshgsnth\\unit\\verification\\motion_time_robustness\\summaries\\checks.py\", line 94, in test_grouping_and_pair_unit\n    self.assertTrue(all(p['pairs_are_independent_samples'] is False for p in z['pairs']))\nAssertionError: False is not true\n\n----------------------------------------------------------------------\nRan 11 tests in 0.128s\n\nFAILED (failures=1)\n"
+      },
+      "classification": "assertion_killed"
+    },
+    {
+      "mutant": "pair_count_as_n",
+      "checks": {
+        "exit_code": 1,
+        "tests": 11,
+        "assertion_failures": 2,
+        "errors": 0,
+        "log": "test_closed_band_denominator (__main__.ReferenceContract.test_closed_band_denominator) ... ok\ntest_native_time_and_offset (__main__.ReferenceContract.test_native_time_and_offset) ... ok\ntest_sample_sd (__main__.ReferenceContract.test_sample_sd) ... ok\ntest_available_common_and_reason (__main__.SummaryChecks.test_available_common_and_reason) ... FAIL\ntest_bandwidth_sweep_and_empty (__main__.SummaryChecks.test_bandwidth_sweep_and_empty) ... ok\ntest_global_mask_median_and_empty_bins (__main__.SummaryChecks.test_global_mask_median_and_empty_bins) ... ok\ntest_grouping_and_pair_unit (__main__.SummaryChecks.test_grouping_and_pair_unit) ... ok\ntest_invalid_inputs_and_ignored_score (__main__.SummaryChecks.test_invalid_inputs_and_ignored_score) ... ok\ntest_invariance_reordering_and_input_not_mutated (__main__.SummaryChecks.test_invariance_reordering_and_input_not_mutated) ... ok\ntest_order_reversal_ties_missing (__main__.SummaryChecks.test_order_reversal_ties_missing) ... ok\ntest_single_zero_and_missing_threshold (__main__.SummaryChecks.test_single_zero_and_missing_threshold) ... FAIL\n\n======================================================================\nFAIL: test_available_common_and_reason (__main__.SummaryChecks.test_available_common_and_reason)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\HSINYH~1.YAN\\AppData\\Local\\Temp\\robustness_summary_mutants_qshgsnth\\unit\\verification\\motion_time_robustness\\summaries\\checks.py\", line 67, in test_available_common_and_reason\n    self.assertEqual(a['n'],3);self.assertEqual(c['n'],2)\n                               ^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: 1 != 2\n\n======================================================================\nFAIL: test_single_zero_and_missing_threshold (__main__.SummaryChecks.test_single_zero_and_missing_threshold)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\HSINYH~1.YAN\\AppData\\Local\\Temp\\robustness_summary_mutants_qshgsnth\\unit\\verification\\motion_time_robustness\\summaries\\checks.py\", line 79, in test_single_zero_and_missing_threshold\n    self.assertTrue(all(x['sample_sd'] is None and x['status']=='NOT_ESTIMABLE_NO_REPEATS' for x in z['available']))\nAssertionError: False is not true\n\n----------------------------------------------------------------------\nRan 11 tests in 0.127s\n\nFAILED (failures=2)\n"
+      },
+      "repository": {
+        "exit_code": 1,
+        "tests": 11,
+        "assertion_failures": 2,
+        "errors": 0,
+        "log": "...F......F\n======================================================================\nFAIL: test_available_common_and_reason (robustness_summary_acceptance.SummaryChecks.test_available_common_and_reason)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\Hsin.YH.Yang\\AppData\\Local\\Temp\\robustness_summary_mutants_qshgsnth\\unit\\verification\\motion_time_robustness\\summaries\\checks.py\", line 67, in test_available_common_and_reason\n    self.assertEqual(a['n'],3);self.assertEqual(c['n'],2)\n                               ^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: 1 != 2\n\n======================================================================\nFAIL: test_single_zero_and_missing_threshold (robustness_summary_acceptance.SummaryChecks.test_single_zero_and_missing_threshold)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\Hsin.YH.Yang\\AppData\\Local\\Temp\\robustness_summary_mutants_qshgsnth\\unit\\verification\\motion_time_robustness\\summaries\\checks.py\", line 79, in test_single_zero_and_missing_threshold\n    self.assertTrue(all(x['sample_sd'] is None and x['status']=='NOT_ESTIMABLE_NO_REPEATS' for x in z['available']))\nAssertionError: False is not true\n\n----------------------------------------------------------------------\nRan 11 tests in 0.138s\n\nFAILED (failures=2)\n"
+      },
+      "classification": "assertion_killed"
+    },
+    {
+      "mutant": "hide_reversal",
+      "checks": {
+        "exit_code": 1,
+        "tests": 11,
+        "assertion_failures": 1,
+        "errors": 0,
+        "log": "test_closed_band_denominator (__main__.ReferenceContract.test_closed_band_denominator) ... ok\ntest_native_time_and_offset (__main__.ReferenceContract.test_native_time_and_offset) ... ok\ntest_sample_sd (__main__.ReferenceContract.test_sample_sd) ... ok\ntest_available_common_and_reason (__main__.SummaryChecks.test_available_common_and_reason) ... ok\ntest_bandwidth_sweep_and_empty (__main__.SummaryChecks.test_bandwidth_sweep_and_empty) ... ok\ntest_global_mask_median_and_empty_bins (__main__.SummaryChecks.test_global_mask_median_and_empty_bins) ... ok\ntest_grouping_and_pair_unit (__main__.SummaryChecks.test_grouping_and_pair_unit) ... ok\ntest_invalid_inputs_and_ignored_score (__main__.SummaryChecks.test_invalid_inputs_and_ignored_score) ... ok\ntest_invariance_reordering_and_input_not_mutated (__main__.SummaryChecks.test_invariance_reordering_and_input_not_mutated) ... ok\ntest_order_reversal_ties_missing (__main__.SummaryChecks.test_order_reversal_ties_missing) ... FAIL\ntest_single_zero_and_missing_threshold (__main__.SummaryChecks.test_single_zero_and_missing_threshold) ... ok\n\n======================================================================\nFAIL: test_order_reversal_ties_missing (__main__.SummaryChecks.test_order_reversal_ties_missing)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\HSINYH~1.YAN\\AppData\\Local\\Temp\\robustness_summary_mutants_qshgsnth\\unit\\verification\\motion_time_robustness\\summaries\\checks.py\", line 101, in test_order_reversal_ties_missing\n    self.assertEqual(a['status'],'ORDER_REVERSED');self.assertEqual((a['sign_a'],a['sign_b']),(1,-1))\n    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: 'ORDER_PRESERVED' != 'ORDER_REVERSED'\n- ORDER_PRESERVED\n?       -  ^  ^\n+ ORDER_REVERSED\n?         ^  ^\n\n\n----------------------------------------------------------------------\nRan 11 tests in 0.145s\n\nFAILED (failures=1)\n"
+      },
+      "repository": {
+        "exit_code": 1,
+        "tests": 11,
+        "assertion_failures": 1,
+        "errors": 0,
+        "log": ".........F.\n======================================================================\nFAIL: test_order_reversal_ties_missing (robustness_summary_acceptance.SummaryChecks.test_order_reversal_ties_missing)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\Hsin.YH.Yang\\AppData\\Local\\Temp\\robustness_summary_mutants_qshgsnth\\unit\\verification\\motion_time_robustness\\summaries\\checks.py\", line 101, in test_order_reversal_ties_missing\n    self.assertEqual(a['status'],'ORDER_REVERSED');self.assertEqual((a['sign_a'],a['sign_b']),(1,-1))\n    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: 'ORDER_PRESERVED' != 'ORDER_REVERSED'\n- ORDER_PRESERVED\n?       -  ^  ^\n+ ORDER_REVERSED\n?         ^  ^\n\n\n----------------------------------------------------------------------\nRan 11 tests in 0.138s\n\nFAILED (failures=1)\n"
+      },
+      "classification": "assertion_killed"
+    },
+    {
+      "mutant": "missing_as_tie",
+      "checks": {
+        "exit_code": 1,
+        "tests": 11,
+        "assertion_failures": 1,
+        "errors": 0,
+        "log": "test_closed_band_denominator (__main__.ReferenceContract.test_closed_band_denominator) ... ok\ntest_native_time_and_offset (__main__.ReferenceContract.test_native_time_and_offset) ... ok\ntest_sample_sd (__main__.ReferenceContract.test_sample_sd) ... ok\ntest_available_common_and_reason (__main__.SummaryChecks.test_available_common_and_reason) ... ok\ntest_bandwidth_sweep_and_empty (__main__.SummaryChecks.test_bandwidth_sweep_and_empty) ... ok\ntest_global_mask_median_and_empty_bins (__main__.SummaryChecks.test_global_mask_median_and_empty_bins) ... ok\ntest_grouping_and_pair_unit (__main__.SummaryChecks.test_grouping_and_pair_unit) ... ok\ntest_invalid_inputs_and_ignored_score (__main__.SummaryChecks.test_invalid_inputs_and_ignored_score) ... ok\ntest_invariance_reordering_and_input_not_mutated (__main__.SummaryChecks.test_invariance_reordering_and_input_not_mutated) ... ok\ntest_order_reversal_ties_missing (__main__.SummaryChecks.test_order_reversal_ties_missing) ... FAIL\ntest_single_zero_and_missing_threshold (__main__.SummaryChecks.test_single_zero_and_missing_threshold) ... ok\n\n======================================================================\nFAIL: test_order_reversal_ties_missing (__main__.SummaryChecks.test_order_reversal_ties_missing)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\HSINYH~1.YAN\\AppData\\Local\\Temp\\robustness_summary_mutants_qshgsnth\\unit\\verification\\motion_time_robustness\\summaries\\checks.py\", line 105, in test_order_reversal_ties_missing\n    self.assertEqual(next(x for x in m.compare_recordings(rows,[1,2]) if x['metric']=='moving_speed_median')['status'],'NOT_ESTIMABLE')\nAssertionError: 'TIE_BOTH' != 'NOT_ESTIMABLE'\n- TIE_BOTH\n+ NOT_ESTIMABLE\n\n\n----------------------------------------------------------------------\nRan 11 tests in 0.151s\n\nFAILED (failures=1)\n"
+      },
+      "repository": {
+        "exit_code": 1,
+        "tests": 11,
+        "assertion_failures": 1,
+        "errors": 0,
+        "log": ".........F.\n======================================================================\nFAIL: test_order_reversal_ties_missing (robustness_summary_acceptance.SummaryChecks.test_order_reversal_ties_missing)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\Hsin.YH.Yang\\AppData\\Local\\Temp\\robustness_summary_mutants_qshgsnth\\unit\\verification\\motion_time_robustness\\summaries\\checks.py\", line 105, in test_order_reversal_ties_missing\n    self.assertEqual(next(x for x in m.compare_recordings(rows,[1,2]) if x['metric']=='moving_speed_median')['status'],'NOT_ESTIMABLE')\nAssertionError: 'TIE_BOTH' != 'NOT_ESTIMABLE'\n- TIE_BOTH\n+ NOT_ESTIMABLE\n\n\n----------------------------------------------------------------------\nRan 11 tests in 0.149s\n\nFAILED (failures=1)\n"
+      },
+      "classification": "assertion_killed"
+    },
+    {
+      "mutant": "ignore_global_mask",
+      "checks": {
+        "exit_code": 1,
+        "tests": 11,
+        "assertion_failures": 2,
+        "errors": 0,
+        "log": "test_closed_band_denominator (__main__.ReferenceContract.test_closed_band_denominator) ... ok\ntest_native_time_and_offset (__main__.ReferenceContract.test_native_time_and_offset) ... FAIL\ntest_sample_sd (__main__.ReferenceContract.test_sample_sd) ... ok\ntest_available_common_and_reason (__main__.SummaryChecks.test_available_common_and_reason) ... ok\ntest_bandwidth_sweep_and_empty (__main__.SummaryChecks.test_bandwidth_sweep_and_empty) ... ok\ntest_global_mask_median_and_empty_bins (__main__.SummaryChecks.test_global_mask_median_and_empty_bins) ... FAIL\ntest_grouping_and_pair_unit (__main__.SummaryChecks.test_grouping_and_pair_unit) ... ok\ntest_invalid_inputs_and_ignored_score (__main__.SummaryChecks.test_invalid_inputs_and_ignored_score) ... ok\ntest_invariance_reordering_and_input_not_mutated (__main__.SummaryChecks.test_invariance_reordering_and_input_not_mutated) ... ok\ntest_order_reversal_ties_missing (__main__.SummaryChecks.test_order_reversal_ties_missing) ... ok\ntest_single_zero_and_missing_threshold (__main__.SummaryChecks.test_single_zero_and_missing_threshold) ... ok\n\n======================================================================\nFAIL: test_native_time_and_offset (__main__.ReferenceContract.test_native_time_and_offset)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\HSINYH~1.YAN\\AppData\\Local\\Temp\\robustness_summary_mutants_qshgsnth\\unit\\verification\\motion_time_robustness\\summaries\\checks.py\", line 37, in test_native_time_and_offset\n    self.assertAlmostEqual(sum(x['low_time_s'] for x in z), 4/fs)\nAssertionError: 0.2 != 0.08 within 7 places (0.12000000000000001 difference)\n\n======================================================================\nFAIL: test_global_mask_median_and_empty_bins (__main__.SummaryChecks.test_global_mask_median_and_empty_bins)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\HSINYH~1.YAN\\AppData\\Local\\Temp\\robustness_summary_mutants_qshgsnth\\unit\\verification\\motion_time_robustness\\summaries\\checks.py\", line 110, in test_global_mask_median_and_empty_bins\n    self.assertEqual(z[1]['moving_speed_median'],0.)\nAssertionError: None != 0.0\n\n----------------------------------------------------------------------\nRan 11 tests in 0.172s\n\nFAILED (failures=2)\n"
+      },
+      "repository": {
+        "exit_code": 1,
+        "tests": 11,
+        "assertion_failures": 2,
+        "errors": 0,
+        "log": ".F...F.....\n======================================================================\nFAIL: test_native_time_and_offset (robustness_summary_acceptance.ReferenceContract.test_native_time_and_offset)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\Hsin.YH.Yang\\AppData\\Local\\Temp\\robustness_summary_mutants_qshgsnth\\unit\\verification\\motion_time_robustness\\summaries\\checks.py\", line 37, in test_native_time_and_offset\n    self.assertAlmostEqual(sum(x['low_time_s'] for x in z), 4/fs)\nAssertionError: 0.2 != 0.08 within 7 places (0.12000000000000001 difference)\n\n======================================================================\nFAIL: test_global_mask_median_and_empty_bins (robustness_summary_acceptance.SummaryChecks.test_global_mask_median_and_empty_bins)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\Hsin.YH.Yang\\AppData\\Local\\Temp\\robustness_summary_mutants_qshgsnth\\unit\\verification\\motion_time_robustness\\summaries\\checks.py\", line 110, in test_global_mask_median_and_empty_bins\n    self.assertEqual(z[1]['moving_speed_median'],0.)\nAssertionError: None != 0.0\n\n----------------------------------------------------------------------\nRan 11 tests in 0.176s\n\nFAILED (failures=2)\n"
+      },
+      "classification": "assertion_killed"
+    },
+    {
+      "mutant": "ceil_bins",
+      "checks": {
+        "exit_code": 1,
+        "tests": 11,
+        "assertion_failures": 2,
+        "errors": 0,
+        "log": "test_closed_band_denominator (__main__.ReferenceContract.test_closed_band_denominator) ... ok\ntest_native_time_and_offset (__main__.ReferenceContract.test_native_time_and_offset) ... FAIL\ntest_sample_sd (__main__.ReferenceContract.test_sample_sd) ... ok\ntest_available_common_and_reason (__main__.SummaryChecks.test_available_common_and_reason) ... ok\ntest_bandwidth_sweep_and_empty (__main__.SummaryChecks.test_bandwidth_sweep_and_empty) ... ok\ntest_global_mask_median_and_empty_bins (__main__.SummaryChecks.test_global_mask_median_and_empty_bins) ... FAIL\ntest_grouping_and_pair_unit (__main__.SummaryChecks.test_grouping_and_pair_unit) ... ok\ntest_invalid_inputs_and_ignored_score (__main__.SummaryChecks.test_invalid_inputs_and_ignored_score) ... ok\ntest_invariance_reordering_and_input_not_mutated (__main__.SummaryChecks.test_invariance_reordering_and_input_not_mutated) ... ok\ntest_order_reversal_ties_missing (__main__.SummaryChecks.test_order_reversal_ties_missing) ... ok\ntest_single_zero_and_missing_threshold (__main__.SummaryChecks.test_single_zero_and_missing_threshold) ... ok\n\n======================================================================\nFAIL: test_native_time_and_offset (__main__.ReferenceContract.test_native_time_and_offset)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\HSINYH~1.YAN\\AppData\\Local\\Temp\\robustness_summary_mutants_qshgsnth\\unit\\verification\\motion_time_robustness\\summaries\\checks.py\", line 35, in test_native_time_and_offset\n    self.assertEqual([x['raw_interval'] for x in z], [[13,16],[16,19],[19,23]])\nAssertionError: Lists differ: [[13, 17], [17, 20], [20, 23]] != [[13, 16], [16, 19], [19, 23]]\n\nFirst differing element 0:\n[13, 17]\n[13, 16]\n\n- [[13, 17], [17, 20], [20, 23]]\n?        ^     ^  ^^    ^^\n\n+ [[13, 16], [16, 19], [19, 23]]\n?        ^     ^  ^^    ^^\n\n\n======================================================================\nFAIL: test_global_mask_median_and_empty_bins (__main__.SummaryChecks.test_global_mask_median_and_empty_bins)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\HSINYH~1.YAN\\AppData\\Local\\Temp\\robustness_summary_mutants_qshgsnth\\unit\\verification\\motion_time_robustness\\summaries\\checks.py\", line 109, in test_global_mask_median_and_empty_bins\n    self.assertEqual(z[0]['status'],'EMPTY_TIME_BIN');self.assertIsNone(z[0]['low_speed_fraction'])\n    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: 'COMPUTED_PROVISIONAL' != 'EMPTY_TIME_BIN'\n- COMPUTED_PROVISIONAL\n+ EMPTY_TIME_BIN\n\n\n----------------------------------------------------------------------\nRan 11 tests in 0.136s\n\nFAILED (failures=2)\n"
+      },
+      "repository": {
+        "exit_code": 1,
+        "tests": 11,
+        "assertion_failures": 2,
+        "errors": 0,
+        "log": ".F...F.....\n======================================================================\nFAIL: test_native_time_and_offset (robustness_summary_acceptance.ReferenceContract.test_native_time_and_offset)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\Hsin.YH.Yang\\AppData\\Local\\Temp\\robustness_summary_mutants_qshgsnth\\unit\\verification\\motion_time_robustness\\summaries\\checks.py\", line 35, in test_native_time_and_offset\n    self.assertEqual([x['raw_interval'] for x in z], [[13,16],[16,19],[19,23]])\nAssertionError: Lists differ: [[13, 17], [17, 20], [20, 23]] != [[13, 16], [16, 19], [19, 23]]\n\nFirst differing element 0:\n[13, 17]\n[13, 16]\n\n- [[13, 17], [17, 20], [20, 23]]\n?        ^     ^  ^^    ^^\n\n+ [[13, 16], [16, 19], [19, 23]]\n?        ^     ^  ^^    ^^\n\n\n======================================================================\nFAIL: test_global_mask_median_and_empty_bins (robustness_summary_acceptance.SummaryChecks.test_global_mask_median_and_empty_bins)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\Hsin.YH.Yang\\AppData\\Local\\Temp\\robustness_summary_mutants_qshgsnth\\unit\\verification\\motion_time_robustness\\summaries\\checks.py\", line 109, in test_global_mask_median_and_empty_bins\n    self.assertEqual(z[0]['status'],'EMPTY_TIME_BIN');self.assertIsNone(z[0]['low_speed_fraction'])\n    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: 'COMPUTED_PROVISIONAL' != 'EMPTY_TIME_BIN'\n- COMPUTED_PROVISIONAL\n+ EMPTY_TIME_BIN\n\n\n----------------------------------------------------------------------\nRan 11 tests in 0.169s\n\nFAILED (failures=2)\n"
+      },
+      "classification": "assertion_killed"
+    },
+    {
+      "mutant": "offset",
+      "checks": {
+        "exit_code": 1,
+        "tests": 11,
+        "assertion_failures": 1,
+        "errors": 0,
+        "log": "test_closed_band_denominator (__main__.ReferenceContract.test_closed_band_denominator) ... ok\ntest_native_time_and_offset (__main__.ReferenceContract.test_native_time_and_offset) ... FAIL\ntest_sample_sd (__main__.ReferenceContract.test_sample_sd) ... ok\ntest_available_common_and_reason (__main__.SummaryChecks.test_available_common_and_reason) ... ok\ntest_bandwidth_sweep_and_empty (__main__.SummaryChecks.test_bandwidth_sweep_and_empty) ... ok\ntest_global_mask_median_and_empty_bins (__main__.SummaryChecks.test_global_mask_median_and_empty_bins) ... ok\ntest_grouping_and_pair_unit (__main__.SummaryChecks.test_grouping_and_pair_unit) ... ok\ntest_invalid_inputs_and_ignored_score (__main__.SummaryChecks.test_invalid_inputs_and_ignored_score) ... ok\ntest_invariance_reordering_and_input_not_mutated (__main__.SummaryChecks.test_invariance_reordering_and_input_not_mutated) ... ok\ntest_order_reversal_ties_missing (__main__.SummaryChecks.test_order_reversal_ties_missing) ... ok\ntest_single_zero_and_missing_threshold (__main__.SummaryChecks.test_single_zero_and_missing_threshold) ... ok\n\n======================================================================\nFAIL: test_native_time_and_offset (__main__.ReferenceContract.test_native_time_and_offset)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\HSINYH~1.YAN\\AppData\\Local\\Temp\\robustness_summary_mutants_qshgsnth\\unit\\verification\\motion_time_robustness\\summaries\\checks.py\", line 35, in test_native_time_and_offset\n    self.assertEqual([x['raw_interval'] for x in z], [[13,16],[16,19],[19,23]])\nAssertionError: Lists differ: [[0, 3], [3, 6], [6, 10]] != [[13, 16], [16, 19], [19, 23]]\n\nFirst differing element 0:\n[0, 3]\n[13, 16]\n\n- [[0, 3], [3, 6], [6, 10]]\n+ [[13, 16], [16, 19], [19, 23]]\n\n----------------------------------------------------------------------\nRan 11 tests in 0.159s\n\nFAILED (failures=1)\n"
+      },
+      "repository": {
+        "exit_code": 1,
+        "tests": 11,
+        "assertion_failures": 1,
+        "errors": 0,
+        "log": ".F.........\n======================================================================\nFAIL: test_native_time_and_offset (robustness_summary_acceptance.ReferenceContract.test_native_time_and_offset)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\Hsin.YH.Yang\\AppData\\Local\\Temp\\robustness_summary_mutants_qshgsnth\\unit\\verification\\motion_time_robustness\\summaries\\checks.py\", line 35, in test_native_time_and_offset\n    self.assertEqual([x['raw_interval'] for x in z], [[13,16],[16,19],[19,23]])\nAssertionError: Lists differ: [[0, 3], [3, 6], [6, 10]] != [[13, 16], [16, 19], [19, 23]]\n\nFirst differing element 0:\n[0, 3]\n[13, 16]\n\n- [[0, 3], [3, 6], [6, 10]]\n+ [[13, 16], [16, 19], [19, 23]]\n\n----------------------------------------------------------------------\nRan 11 tests in 0.158s\n\nFAILED (failures=1)\n"
+      },
+      "classification": "assertion_killed"
+    },
+    {
+      "mutant": "low_time_fs",
+      "checks": {
+        "exit_code": 1,
+        "tests": 11,
+        "assertion_failures": 1,
+        "errors": 0,
+        "log": "test_closed_band_denominator (__main__.ReferenceContract.test_closed_band_denominator) ... ok\ntest_native_time_and_offset (__main__.ReferenceContract.test_native_time_and_offset) ... FAIL\ntest_sample_sd (__main__.ReferenceContract.test_sample_sd) ... ok\ntest_available_common_and_reason (__main__.SummaryChecks.test_available_common_and_reason) ... ok\ntest_bandwidth_sweep_and_empty (__main__.SummaryChecks.test_bandwidth_sweep_and_empty) ... ok\ntest_global_mask_median_and_empty_bins (__main__.SummaryChecks.test_global_mask_median_and_empty_bins) ... ok\ntest_grouping_and_pair_unit (__main__.SummaryChecks.test_grouping_and_pair_unit) ... ok\ntest_invalid_inputs_and_ignored_score (__main__.SummaryChecks.test_invalid_inputs_and_ignored_score) ... ok\ntest_invariance_reordering_and_input_not_mutated (__main__.SummaryChecks.test_invariance_reordering_and_input_not_mutated) ... ok\ntest_order_reversal_ties_missing (__main__.SummaryChecks.test_order_reversal_ties_missing) ... ok\ntest_single_zero_and_missing_threshold (__main__.SummaryChecks.test_single_zero_and_missing_threshold) ... ok\n\n======================================================================\nFAIL: test_native_time_and_offset (__main__.ReferenceContract.test_native_time_and_offset)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\HSINYH~1.YAN\\AppData\\Local\\Temp\\robustness_summary_mutants_qshgsnth\\unit\\verification\\motion_time_robustness\\summaries\\checks.py\", line 37, in test_native_time_and_offset\n    self.assertAlmostEqual(sum(x['low_time_s'] for x in z), 4/fs)\nAssertionError: 0.04 != 0.08 within 7 places (0.04 difference)\n\n----------------------------------------------------------------------\nRan 11 tests in 0.173s\n\nFAILED (failures=1)\n"
+      },
+      "repository": {
+        "exit_code": 1,
+        "tests": 11,
+        "assertion_failures": 1,
+        "errors": 0,
+        "log": ".F.........\n======================================================================\nFAIL: test_native_time_and_offset (robustness_summary_acceptance.ReferenceContract.test_native_time_and_offset)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\Hsin.YH.Yang\\AppData\\Local\\Temp\\robustness_summary_mutants_qshgsnth\\unit\\verification\\motion_time_robustness\\summaries\\checks.py\", line 37, in test_native_time_and_offset\n    self.assertAlmostEqual(sum(x['low_time_s'] for x in z), 4/fs)\nAssertionError: 0.04 != 0.08 within 7 places (0.04 difference)\n\n----------------------------------------------------------------------\nRan 11 tests in 0.146s\n\nFAILED (failures=1)\n"
+      },
+      "classification": "assertion_killed"
+    },
+    {
+      "mutant": "bin_median_mean",
+      "checks": {
+        "exit_code": 1,
+        "tests": 11,
+        "assertion_failures": 1,
+        "errors": 0,
+        "log": "test_closed_band_denominator (__main__.ReferenceContract.test_closed_band_denominator) ... ok\ntest_native_time_and_offset (__main__.ReferenceContract.test_native_time_and_offset) ... ok\ntest_sample_sd (__main__.ReferenceContract.test_sample_sd) ... ok\ntest_available_common_and_reason (__main__.SummaryChecks.test_available_common_and_reason) ... ok\ntest_bandwidth_sweep_and_empty (__main__.SummaryChecks.test_bandwidth_sweep_and_empty) ... ok\ntest_global_mask_median_and_empty_bins (__main__.SummaryChecks.test_global_mask_median_and_empty_bins) ... FAIL\ntest_grouping_and_pair_unit (__main__.SummaryChecks.test_grouping_and_pair_unit) ... ok\ntest_invalid_inputs_and_ignored_score (__main__.SummaryChecks.test_invalid_inputs_and_ignored_score) ... ok\ntest_invariance_reordering_and_input_not_mutated (__main__.SummaryChecks.test_invariance_reordering_and_input_not_mutated) ... ok\ntest_order_reversal_ties_missing (__main__.SummaryChecks.test_order_reversal_ties_missing) ... ok\ntest_single_zero_and_missing_threshold (__main__.SummaryChecks.test_single_zero_and_missing_threshold) ... ok\n\n======================================================================\nFAIL: test_global_mask_median_and_empty_bins (__main__.SummaryChecks.test_global_mask_median_and_empty_bins)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\HSINYH~1.YAN\\AppData\\Local\\Temp\\robustness_summary_mutants_qshgsnth\\unit\\verification\\motion_time_robustness\\summaries\\checks.py\", line 117, in test_global_mask_median_and_empty_bins\n    self.assertEqual(m.time_bins([10,10,30],[True]*3,100,num_bins=1)[0]['moving_speed_median'],10.)\nAssertionError: 16.666666666666668 != 10.0\n\n----------------------------------------------------------------------\nRan 11 tests in 0.124s\n\nFAILED (failures=1)\n"
+      },
+      "repository": {
+        "exit_code": 1,
+        "tests": 11,
+        "assertion_failures": 1,
+        "errors": 0,
+        "log": ".....F.....\n======================================================================\nFAIL: test_global_mask_median_and_empty_bins (robustness_summary_acceptance.SummaryChecks.test_global_mask_median_and_empty_bins)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\Hsin.YH.Yang\\AppData\\Local\\Temp\\robustness_summary_mutants_qshgsnth\\unit\\verification\\motion_time_robustness\\summaries\\checks.py\", line 117, in test_global_mask_median_and_empty_bins\n    self.assertEqual(m.time_bins([10,10,30],[True]*3,100,num_bins=1)[0]['moving_speed_median'],10.)\nAssertionError: 16.666666666666668 != 10.0\n\n----------------------------------------------------------------------\nRan 11 tests in 0.137s\n\nFAILED (failures=1)\n"
+      },
+      "classification": "assertion_killed"
+    },
+    {
+      "mutant": "empty_bin_zero",
+      "checks": {
+        "exit_code": 1,
+        "tests": 11,
+        "assertion_failures": 1,
+        "errors": 0,
+        "log": "test_closed_band_denominator (__main__.ReferenceContract.test_closed_band_denominator) ... ok\ntest_native_time_and_offset (__main__.ReferenceContract.test_native_time_and_offset) ... ok\ntest_sample_sd (__main__.ReferenceContract.test_sample_sd) ... ok\ntest_available_common_and_reason (__main__.SummaryChecks.test_available_common_and_reason) ... ok\ntest_bandwidth_sweep_and_empty (__main__.SummaryChecks.test_bandwidth_sweep_and_empty) ... ok\ntest_global_mask_median_and_empty_bins (__main__.SummaryChecks.test_global_mask_median_and_empty_bins) ... FAIL\ntest_grouping_and_pair_unit (__main__.SummaryChecks.test_grouping_and_pair_unit) ... ok\ntest_invalid_inputs_and_ignored_score (__main__.SummaryChecks.test_invalid_inputs_and_ignored_score) ... ok\ntest_invariance_reordering_and_input_not_mutated (__main__.SummaryChecks.test_invariance_reordering_and_input_not_mutated) ... ok\ntest_order_reversal_ties_missing (__main__.SummaryChecks.test_order_reversal_ties_missing) ... ok\ntest_single_zero_and_missing_threshold (__main__.SummaryChecks.test_single_zero_and_missing_threshold) ... ok\n\n======================================================================\nFAIL: test_global_mask_median_and_empty_bins (__main__.SummaryChecks.test_global_mask_median_and_empty_bins)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\HSINYH~1.YAN\\AppData\\Local\\Temp\\robustness_summary_mutants_qshgsnth\\unit\\verification\\motion_time_robustness\\summaries\\checks.py\", line 109, in test_global_mask_median_and_empty_bins\n    self.assertEqual(z[0]['status'],'EMPTY_TIME_BIN');self.assertIsNone(z[0]['low_speed_fraction'])\n                                                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: 0.0 is not None\n\n----------------------------------------------------------------------\nRan 11 tests in 0.131s\n\nFAILED (failures=1)\n"
+      },
+      "repository": {
+        "exit_code": 1,
+        "tests": 11,
+        "assertion_failures": 1,
+        "errors": 0,
+        "log": ".....F.....\n======================================================================\nFAIL: test_global_mask_median_and_empty_bins (robustness_summary_acceptance.SummaryChecks.test_global_mask_median_and_empty_bins)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\Hsin.YH.Yang\\AppData\\Local\\Temp\\robustness_summary_mutants_qshgsnth\\unit\\verification\\motion_time_robustness\\summaries\\checks.py\", line 109, in test_global_mask_median_and_empty_bins\n    self.assertEqual(z[0]['status'],'EMPTY_TIME_BIN');self.assertIsNone(z[0]['low_speed_fraction'])\n                                                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: 0.0 is not None\n\n----------------------------------------------------------------------\nRan 11 tests in 0.132s\n\nFAILED (failures=1)\n"
+      },
+      "classification": "assertion_killed"
+    }
+  ],
+  "shared_repo_acceptance_cases": true,
+  "related_repo_files": [
+    "test_motion_time_robustness_summaries.py"
+  ]
+}

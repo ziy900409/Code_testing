@@ -1,0 +1,1267 @@
+{
+  "status": "PASS_59_ASSERTION_KILLED_ZERO_ERRORS",
+  "engineering_path": "C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\verification\\motion_time_robustness\\io_engineering\\evidence_03",
+  "engineering_seal_sha256": "4019413828f09f820074814fb0d411266ec735e1f6d7c7adeb7aae7a6af4fabf",
+  "source_files": 71,
+  "baseline_guard": {
+    "status": "PASS_HISTORICAL_BYTES_UNCHANGED",
+    "head": "36330992eefce84c0938b69ae6096a13bf23982c",
+    "files": 1204,
+    "manifest_sha256": "a9e891edd53de8d39aab6ed810ef2ca539aaccdf38756499355bc43175e338a4"
+  },
+  "fresh_mutants": 7,
+  "reused_mutants": 52,
+  "mutant_assertions": {
+    "checks": 98,
+    "repository": 104
+  },
+  "fresh_root_assertions": {
+    "checks": 7,
+    "repository": 13
+  },
+  "errors": {
+    "checks": 0,
+    "repository": 0
+  },
+  "rows": [
+    {
+      "unit": "masks",
+      "mutant": "threshold_equality",
+      "execution": "REUSED_IMMUTABLE_PRIOR_MUTATION_IDENTICAL_PRODUCTION_SHA",
+      "source_sha256": "db9cf479ddf008b08ea784270281e59975124f732056ea5df82472d65353c0de",
+      "evidence_path": "verification/motion_time_robustness/masks/evidence_02/mutations.json",
+      "evidence_sha256": "1dafeb3a45595fa0ca330f1f7fe52a729c00681b52d01de72b9dbc6386521735",
+      "classification": "assertion_killed",
+      "checks": {
+        "exit_code": 1,
+        "tests": 16,
+        "assertion_failures": 2,
+        "errors": 0
+      },
+      "repository": {
+        "exit_code": 1,
+        "tests": 16,
+        "assertion_failures": 2,
+        "errors": 0
+      }
+    },
+    {
+      "unit": "masks",
+      "mutant": "reversed_passes",
+      "execution": "REUSED_IMMUTABLE_PRIOR_MUTATION_IDENTICAL_PRODUCTION_SHA",
+      "source_sha256": "db9cf479ddf008b08ea784270281e59975124f732056ea5df82472d65353c0de",
+      "evidence_path": "verification/motion_time_robustness/masks/evidence_02/mutations.json",
+      "evidence_sha256": "1dafeb3a45595fa0ca330f1f7fe52a729c00681b52d01de72b9dbc6386521735",
+      "classification": "assertion_killed",
+      "checks": {
+        "exit_code": 1,
+        "tests": 16,
+        "assertion_failures": 3,
+        "errors": 0
+      },
+      "repository": {
+        "exit_code": 1,
+        "tests": 16,
+        "assertion_failures": 3,
+        "errors": 0
+      }
+    },
+    {
+      "unit": "masks",
+      "mutant": "minimum_equality",
+      "execution": "REUSED_IMMUTABLE_PRIOR_MUTATION_IDENTICAL_PRODUCTION_SHA",
+      "source_sha256": "db9cf479ddf008b08ea784270281e59975124f732056ea5df82472d65353c0de",
+      "evidence_path": "verification/motion_time_robustness/masks/evidence_02/mutations.json",
+      "evidence_sha256": "1dafeb3a45595fa0ca330f1f7fe52a729c00681b52d01de72b9dbc6386521735",
+      "classification": "assertion_killed",
+      "checks": {
+        "exit_code": 1,
+        "tests": 16,
+        "assertion_failures": 2,
+        "errors": 0
+      },
+      "repository": {
+        "exit_code": 1,
+        "tests": 16,
+        "assertion_failures": 2,
+        "errors": 0
+      }
+    },
+    {
+      "unit": "masks",
+      "mutant": "gap_equality",
+      "execution": "REUSED_IMMUTABLE_PRIOR_MUTATION_IDENTICAL_PRODUCTION_SHA",
+      "source_sha256": "db9cf479ddf008b08ea784270281e59975124f732056ea5df82472d65353c0de",
+      "evidence_path": "verification/motion_time_robustness/masks/evidence_02/mutations.json",
+      "evidence_sha256": "1dafeb3a45595fa0ca330f1f7fe52a729c00681b52d01de72b9dbc6386521735",
+      "classification": "assertion_killed",
+      "checks": {
+        "exit_code": 1,
+        "tests": 16,
+        "assertion_failures": 2,
+        "errors": 0
+      },
+      "repository": {
+        "exit_code": 1,
+        "tests": 16,
+        "assertion_failures": 2,
+        "errors": 0
+      }
+    },
+    {
+      "unit": "masks",
+      "mutant": "denominator",
+      "execution": "REUSED_IMMUTABLE_PRIOR_MUTATION_IDENTICAL_PRODUCTION_SHA",
+      "source_sha256": "db9cf479ddf008b08ea784270281e59975124f732056ea5df82472d65353c0de",
+      "evidence_path": "verification/motion_time_robustness/masks/evidence_02/mutations.json",
+      "evidence_sha256": "1dafeb3a45595fa0ca330f1f7fe52a729c00681b52d01de72b9dbc6386521735",
+      "classification": "assertion_killed",
+      "checks": {
+        "exit_code": 1,
+        "tests": 16,
+        "assertion_failures": 4,
+        "errors": 0
+      },
+      "repository": {
+        "exit_code": 1,
+        "tests": 16,
+        "assertion_failures": 4,
+        "errors": 0
+      }
+    },
+    {
+      "unit": "masks",
+      "mutant": "offset",
+      "execution": "REUSED_IMMUTABLE_PRIOR_MUTATION_IDENTICAL_PRODUCTION_SHA",
+      "source_sha256": "db9cf479ddf008b08ea784270281e59975124f732056ea5df82472d65353c0de",
+      "evidence_path": "verification/motion_time_robustness/masks/evidence_02/mutations.json",
+      "evidence_sha256": "1dafeb3a45595fa0ca330f1f7fe52a729c00681b52d01de72b9dbc6386521735",
+      "classification": "assertion_killed",
+      "checks": {
+        "exit_code": 1,
+        "tests": 16,
+        "assertion_failures": 2,
+        "errors": 0
+      },
+      "repository": {
+        "exit_code": 1,
+        "tests": 16,
+        "assertion_failures": 2,
+        "errors": 0
+      }
+    },
+    {
+      "unit": "masks",
+      "mutant": "jaccard_union",
+      "execution": "REUSED_IMMUTABLE_PRIOR_MUTATION_IDENTICAL_PRODUCTION_SHA",
+      "source_sha256": "db9cf479ddf008b08ea784270281e59975124f732056ea5df82472d65353c0de",
+      "evidence_path": "verification/motion_time_robustness/masks/evidence_02/mutations.json",
+      "evidence_sha256": "1dafeb3a45595fa0ca330f1f7fe52a729c00681b52d01de72b9dbc6386521735",
+      "classification": "assertion_killed",
+      "checks": {
+        "exit_code": 1,
+        "tests": 16,
+        "assertion_failures": 1,
+        "errors": 0
+      },
+      "repository": {
+        "exit_code": 1,
+        "tests": 16,
+        "assertion_failures": 1,
+        "errors": 0
+      }
+    },
+    {
+      "unit": "masks",
+      "mutant": "empty_jaccard",
+      "execution": "REUSED_IMMUTABLE_PRIOR_MUTATION_IDENTICAL_PRODUCTION_SHA",
+      "source_sha256": "db9cf479ddf008b08ea784270281e59975124f732056ea5df82472d65353c0de",
+      "evidence_path": "verification/motion_time_robustness/masks/evidence_02/mutations.json",
+      "evidence_sha256": "1dafeb3a45595fa0ca330f1f7fe52a729c00681b52d01de72b9dbc6386521735",
+      "classification": "assertion_killed",
+      "checks": {
+        "exit_code": 1,
+        "tests": 16,
+        "assertion_failures": 1,
+        "errors": 0
+      },
+      "repository": {
+        "exit_code": 1,
+        "tests": 16,
+        "assertion_failures": 1,
+        "errors": 0
+      }
+    },
+    {
+      "unit": "masks",
+      "mutant": "median_to_mean",
+      "execution": "REUSED_IMMUTABLE_PRIOR_MUTATION_IDENTICAL_PRODUCTION_SHA",
+      "source_sha256": "db9cf479ddf008b08ea784270281e59975124f732056ea5df82472d65353c0de",
+      "evidence_path": "verification/motion_time_robustness/masks/evidence_02/mutations.json",
+      "evidence_sha256": "1dafeb3a45595fa0ca330f1f7fe52a729c00681b52d01de72b9dbc6386521735",
+      "classification": "assertion_killed",
+      "checks": {
+        "exit_code": 1,
+        "tests": 16,
+        "assertion_failures": 3,
+        "errors": 0
+      },
+      "repository": {
+        "exit_code": 1,
+        "tests": 16,
+        "assertion_failures": 3,
+        "errors": 0
+      }
+    },
+    {
+      "unit": "masks",
+      "mutant": "merge_edge_gaps",
+      "execution": "REUSED_IMMUTABLE_PRIOR_MUTATION_IDENTICAL_PRODUCTION_SHA",
+      "source_sha256": "db9cf479ddf008b08ea784270281e59975124f732056ea5df82472d65353c0de",
+      "evidence_path": "verification/motion_time_robustness/masks/evidence_02/mutations.json",
+      "evidence_sha256": "1dafeb3a45595fa0ca330f1f7fe52a729c00681b52d01de72b9dbc6386521735",
+      "classification": "assertion_killed",
+      "checks": {
+        "exit_code": 1,
+        "tests": 16,
+        "assertion_failures": 3,
+        "errors": 0
+      },
+      "repository": {
+        "exit_code": 1,
+        "tests": 16,
+        "assertion_failures": 3,
+        "errors": 0
+      }
+    },
+    {
+      "unit": "masks",
+      "mutant": "split_hard_label",
+      "execution": "REUSED_IMMUTABLE_PRIOR_MUTATION_IDENTICAL_PRODUCTION_SHA",
+      "source_sha256": "db9cf479ddf008b08ea784270281e59975124f732056ea5df82472d65353c0de",
+      "evidence_path": "verification/motion_time_robustness/masks/evidence_02/mutations.json",
+      "evidence_sha256": "1dafeb3a45595fa0ca330f1f7fe52a729c00681b52d01de72b9dbc6386521735",
+      "classification": "assertion_killed",
+      "checks": {
+        "exit_code": 1,
+        "tests": 16,
+        "assertion_failures": 2,
+        "errors": 0
+      },
+      "repository": {
+        "exit_code": 1,
+        "tests": 16,
+        "assertion_failures": 2,
+        "errors": 0
+      }
+    },
+    {
+      "unit": "masks",
+      "mutant": "boundary_sign",
+      "execution": "REUSED_IMMUTABLE_PRIOR_MUTATION_IDENTICAL_PRODUCTION_SHA",
+      "source_sha256": "db9cf479ddf008b08ea784270281e59975124f732056ea5df82472d65353c0de",
+      "evidence_path": "verification/motion_time_robustness/masks/evidence_02/mutations.json",
+      "evidence_sha256": "1dafeb3a45595fa0ca330f1f7fe52a729c00681b52d01de72b9dbc6386521735",
+      "classification": "assertion_killed",
+      "checks": {
+        "exit_code": 1,
+        "tests": 16,
+        "assertion_failures": 2,
+        "errors": 0
+      },
+      "repository": {
+        "exit_code": 1,
+        "tests": 16,
+        "assertion_failures": 2,
+        "errors": 0
+      }
+    },
+    {
+      "unit": "masks",
+      "mutant": "duration_sign",
+      "execution": "REUSED_IMMUTABLE_PRIOR_MUTATION_IDENTICAL_PRODUCTION_SHA",
+      "source_sha256": "db9cf479ddf008b08ea784270281e59975124f732056ea5df82472d65353c0de",
+      "evidence_path": "verification/motion_time_robustness/masks/evidence_02/mutations.json",
+      "evidence_sha256": "1dafeb3a45595fa0ca330f1f7fe52a729c00681b52d01de72b9dbc6386521735",
+      "classification": "assertion_killed",
+      "checks": {
+        "exit_code": 1,
+        "tests": 16,
+        "assertion_failures": 1,
+        "errors": 0
+      },
+      "repository": {
+        "exit_code": 1,
+        "tests": 16,
+        "assertion_failures": 1,
+        "errors": 0
+      }
+    },
+    {
+      "unit": "masks",
+      "mutant": "graph_counts",
+      "execution": "REUSED_IMMUTABLE_PRIOR_MUTATION_IDENTICAL_PRODUCTION_SHA",
+      "source_sha256": "db9cf479ddf008b08ea784270281e59975124f732056ea5df82472d65353c0de",
+      "evidence_path": "verification/motion_time_robustness/masks/evidence_02/mutations.json",
+      "evidence_sha256": "1dafeb3a45595fa0ca330f1f7fe52a729c00681b52d01de72b9dbc6386521735",
+      "classification": "assertion_killed",
+      "checks": {
+        "exit_code": 1,
+        "tests": 16,
+        "assertion_failures": 2,
+        "errors": 0
+      },
+      "repository": {
+        "exit_code": 1,
+        "tests": 16,
+        "assertion_failures": 2,
+        "errors": 0
+      }
+    },
+    {
+      "unit": "masks",
+      "mutant": "drop_overlap_edges",
+      "execution": "REUSED_IMMUTABLE_PRIOR_MUTATION_IDENTICAL_PRODUCTION_SHA",
+      "source_sha256": "db9cf479ddf008b08ea784270281e59975124f732056ea5df82472d65353c0de",
+      "evidence_path": "verification/motion_time_robustness/masks/evidence_02/mutations.json",
+      "evidence_sha256": "1dafeb3a45595fa0ca330f1f7fe52a729c00681b52d01de72b9dbc6386521735",
+      "classification": "assertion_killed",
+      "checks": {
+        "exit_code": 1,
+        "tests": 16,
+        "assertion_failures": 2,
+        "errors": 0
+      },
+      "repository": {
+        "exit_code": 1,
+        "tests": 16,
+        "assertion_failures": 2,
+        "errors": 0
+      }
+    },
+    {
+      "unit": "masks",
+      "mutant": "exposure",
+      "execution": "REUSED_IMMUTABLE_PRIOR_MUTATION_IDENTICAL_PRODUCTION_SHA",
+      "source_sha256": "db9cf479ddf008b08ea784270281e59975124f732056ea5df82472d65353c0de",
+      "evidence_path": "verification/motion_time_robustness/masks/evidence_02/mutations.json",
+      "evidence_sha256": "1dafeb3a45595fa0ca330f1f7fe52a729c00681b52d01de72b9dbc6386521735",
+      "classification": "assertion_killed",
+      "checks": {
+        "exit_code": 1,
+        "tests": 16,
+        "assertion_failures": 3,
+        "errors": 0
+      },
+      "repository": {
+        "exit_code": 1,
+        "tests": 16,
+        "assertion_failures": 3,
+        "errors": 0
+      }
+    },
+    {
+      "unit": "summaries",
+      "mutant": "open_band",
+      "execution": "REUSED_IMMUTABLE_PRIOR_MUTATION_IDENTICAL_PRODUCTION_SHA",
+      "source_sha256": "bcbe4232e44ec9d2eccb1e30e7c391f60ab4b5f40392867f406705158c440bd4",
+      "evidence_path": "verification/motion_time_robustness/summaries/evidence_02/mutations.json",
+      "evidence_sha256": "f9d5aeeed5a01b2582669ce722186c213c4196389aa8c0b803c9b2904c202b32",
+      "classification": "assertion_killed",
+      "checks": {
+        "exit_code": 1,
+        "tests": 11,
+        "assertion_failures": 2,
+        "errors": 0
+      },
+      "repository": {
+        "exit_code": 1,
+        "tests": 11,
+        "assertion_failures": 2,
+        "errors": 0
+      }
+    },
+    {
+      "unit": "summaries",
+      "mutant": "near_denominator",
+      "execution": "REUSED_IMMUTABLE_PRIOR_MUTATION_IDENTICAL_PRODUCTION_SHA",
+      "source_sha256": "bcbe4232e44ec9d2eccb1e30e7c391f60ab4b5f40392867f406705158c440bd4",
+      "evidence_path": "verification/motion_time_robustness/summaries/evidence_02/mutations.json",
+      "evidence_sha256": "f9d5aeeed5a01b2582669ce722186c213c4196389aa8c0b803c9b2904c202b32",
+      "classification": "assertion_killed",
+      "checks": {
+        "exit_code": 1,
+        "tests": 11,
+        "assertion_failures": 2,
+        "errors": 0
+      },
+      "repository": {
+        "exit_code": 1,
+        "tests": 11,
+        "assertion_failures": 2,
+        "errors": 0
+      }
+    },
+    {
+      "unit": "summaries",
+      "mutant": "equal_threshold",
+      "execution": "REUSED_IMMUTABLE_PRIOR_MUTATION_IDENTICAL_PRODUCTION_SHA",
+      "source_sha256": "bcbe4232e44ec9d2eccb1e30e7c391f60ab4b5f40392867f406705158c440bd4",
+      "evidence_path": "verification/motion_time_robustness/summaries/evidence_02/mutations.json",
+      "evidence_sha256": "f9d5aeeed5a01b2582669ce722186c213c4196389aa8c0b803c9b2904c202b32",
+      "classification": "assertion_killed",
+      "checks": {
+        "exit_code": 1,
+        "tests": 11,
+        "assertion_failures": 1,
+        "errors": 0
+      },
+      "repository": {
+        "exit_code": 1,
+        "tests": 11,
+        "assertion_failures": 1,
+        "errors": 0
+      }
+    },
+    {
+      "unit": "summaries",
+      "mutant": "sd_ddof",
+      "execution": "REUSED_IMMUTABLE_PRIOR_MUTATION_IDENTICAL_PRODUCTION_SHA",
+      "source_sha256": "bcbe4232e44ec9d2eccb1e30e7c391f60ab4b5f40392867f406705158c440bd4",
+      "evidence_path": "verification/motion_time_robustness/summaries/evidence_02/mutations.json",
+      "evidence_sha256": "f9d5aeeed5a01b2582669ce722186c213c4196389aa8c0b803c9b2904c202b32",
+      "classification": "assertion_killed",
+      "checks": {
+        "exit_code": 1,
+        "tests": 11,
+        "assertion_failures": 2,
+        "errors": 0
+      },
+      "repository": {
+        "exit_code": 1,
+        "tests": 11,
+        "assertion_failures": 2,
+        "errors": 0
+      }
+    },
+    {
+      "unit": "summaries",
+      "mutant": "single_sd_zero",
+      "execution": "REUSED_IMMUTABLE_PRIOR_MUTATION_IDENTICAL_PRODUCTION_SHA",
+      "source_sha256": "bcbe4232e44ec9d2eccb1e30e7c391f60ab4b5f40392867f406705158c440bd4",
+      "evidence_path": "verification/motion_time_robustness/summaries/evidence_02/mutations.json",
+      "evidence_sha256": "f9d5aeeed5a01b2582669ce722186c213c4196389aa8c0b803c9b2904c202b32",
+      "classification": "assertion_killed",
+      "checks": {
+        "exit_code": 1,
+        "tests": 11,
+        "assertion_failures": 1,
+        "errors": 0
+      },
+      "repository": {
+        "exit_code": 1,
+        "tests": 11,
+        "assertion_failures": 1,
+        "errors": 0
+      }
+    },
+    {
+      "unit": "summaries",
+      "mutant": "mean_to_median",
+      "execution": "REUSED_IMMUTABLE_PRIOR_MUTATION_IDENTICAL_PRODUCTION_SHA",
+      "source_sha256": "bcbe4232e44ec9d2eccb1e30e7c391f60ab4b5f40392867f406705158c440bd4",
+      "evidence_path": "verification/motion_time_robustness/summaries/evidence_02/mutations.json",
+      "evidence_sha256": "f9d5aeeed5a01b2582669ce722186c213c4196389aa8c0b803c9b2904c202b32",
+      "classification": "assertion_killed",
+      "checks": {
+        "exit_code": 1,
+        "tests": 11,
+        "assertion_failures": 1,
+        "errors": 0
+      },
+      "repository": {
+        "exit_code": 1,
+        "tests": 11,
+        "assertion_failures": 1,
+        "errors": 0
+      }
+    },
+    {
+      "unit": "summaries",
+      "mutant": "common_ids_reporting",
+      "execution": "REUSED_IMMUTABLE_PRIOR_MUTATION_IDENTICAL_PRODUCTION_SHA",
+      "source_sha256": "bcbe4232e44ec9d2eccb1e30e7c391f60ab4b5f40392867f406705158c440bd4",
+      "evidence_path": "verification/motion_time_robustness/summaries/evidence_02/mutations.json",
+      "evidence_sha256": "f9d5aeeed5a01b2582669ce722186c213c4196389aa8c0b803c9b2904c202b32",
+      "classification": "assertion_killed",
+      "checks": {
+        "exit_code": 1,
+        "tests": 11,
+        "assertion_failures": 1,
+        "errors": 0
+      },
+      "repository": {
+        "exit_code": 1,
+        "tests": 11,
+        "assertion_failures": 1,
+        "errors": 0
+      }
+    },
+    {
+      "unit": "summaries",
+      "mutant": "missing_value_zero",
+      "execution": "REUSED_IMMUTABLE_PRIOR_MUTATION_IDENTICAL_PRODUCTION_SHA",
+      "source_sha256": "bcbe4232e44ec9d2eccb1e30e7c391f60ab4b5f40392867f406705158c440bd4",
+      "evidence_path": "verification/motion_time_robustness/summaries/evidence_02/mutations.json",
+      "evidence_sha256": "f9d5aeeed5a01b2582669ce722186c213c4196389aa8c0b803c9b2904c202b32",
+      "classification": "assertion_killed",
+      "checks": {
+        "exit_code": 1,
+        "tests": 11,
+        "assertion_failures": 3,
+        "errors": 0
+      },
+      "repository": {
+        "exit_code": 1,
+        "tests": 11,
+        "assertion_failures": 3,
+        "errors": 0
+      }
+    },
+    {
+      "unit": "summaries",
+      "mutant": "omit_condition",
+      "execution": "REUSED_IMMUTABLE_PRIOR_MUTATION_IDENTICAL_PRODUCTION_SHA",
+      "source_sha256": "bcbe4232e44ec9d2eccb1e30e7c391f60ab4b5f40392867f406705158c440bd4",
+      "evidence_path": "verification/motion_time_robustness/summaries/evidence_02/mutations.json",
+      "evidence_sha256": "f9d5aeeed5a01b2582669ce722186c213c4196389aa8c0b803c9b2904c202b32",
+      "classification": "assertion_killed",
+      "checks": {
+        "exit_code": 1,
+        "tests": 11,
+        "assertion_failures": 1,
+        "errors": 0
+      },
+      "repository": {
+        "exit_code": 1,
+        "tests": 11,
+        "assertion_failures": 1,
+        "errors": 0
+      }
+    },
+    {
+      "unit": "summaries",
+      "mutant": "pairs_independent",
+      "execution": "REUSED_IMMUTABLE_PRIOR_MUTATION_IDENTICAL_PRODUCTION_SHA",
+      "source_sha256": "bcbe4232e44ec9d2eccb1e30e7c391f60ab4b5f40392867f406705158c440bd4",
+      "evidence_path": "verification/motion_time_robustness/summaries/evidence_02/mutations.json",
+      "evidence_sha256": "f9d5aeeed5a01b2582669ce722186c213c4196389aa8c0b803c9b2904c202b32",
+      "classification": "assertion_killed",
+      "checks": {
+        "exit_code": 1,
+        "tests": 11,
+        "assertion_failures": 1,
+        "errors": 0
+      },
+      "repository": {
+        "exit_code": 1,
+        "tests": 11,
+        "assertion_failures": 1,
+        "errors": 0
+      }
+    },
+    {
+      "unit": "summaries",
+      "mutant": "pair_count_as_n",
+      "execution": "REUSED_IMMUTABLE_PRIOR_MUTATION_IDENTICAL_PRODUCTION_SHA",
+      "source_sha256": "bcbe4232e44ec9d2eccb1e30e7c391f60ab4b5f40392867f406705158c440bd4",
+      "evidence_path": "verification/motion_time_robustness/summaries/evidence_02/mutations.json",
+      "evidence_sha256": "f9d5aeeed5a01b2582669ce722186c213c4196389aa8c0b803c9b2904c202b32",
+      "classification": "assertion_killed",
+      "checks": {
+        "exit_code": 1,
+        "tests": 11,
+        "assertion_failures": 2,
+        "errors": 0
+      },
+      "repository": {
+        "exit_code": 1,
+        "tests": 11,
+        "assertion_failures": 2,
+        "errors": 0
+      }
+    },
+    {
+      "unit": "summaries",
+      "mutant": "hide_reversal",
+      "execution": "REUSED_IMMUTABLE_PRIOR_MUTATION_IDENTICAL_PRODUCTION_SHA",
+      "source_sha256": "bcbe4232e44ec9d2eccb1e30e7c391f60ab4b5f40392867f406705158c440bd4",
+      "evidence_path": "verification/motion_time_robustness/summaries/evidence_02/mutations.json",
+      "evidence_sha256": "f9d5aeeed5a01b2582669ce722186c213c4196389aa8c0b803c9b2904c202b32",
+      "classification": "assertion_killed",
+      "checks": {
+        "exit_code": 1,
+        "tests": 11,
+        "assertion_failures": 1,
+        "errors": 0
+      },
+      "repository": {
+        "exit_code": 1,
+        "tests": 11,
+        "assertion_failures": 1,
+        "errors": 0
+      }
+    },
+    {
+      "unit": "summaries",
+      "mutant": "missing_as_tie",
+      "execution": "REUSED_IMMUTABLE_PRIOR_MUTATION_IDENTICAL_PRODUCTION_SHA",
+      "source_sha256": "bcbe4232e44ec9d2eccb1e30e7c391f60ab4b5f40392867f406705158c440bd4",
+      "evidence_path": "verification/motion_time_robustness/summaries/evidence_02/mutations.json",
+      "evidence_sha256": "f9d5aeeed5a01b2582669ce722186c213c4196389aa8c0b803c9b2904c202b32",
+      "classification": "assertion_killed",
+      "checks": {
+        "exit_code": 1,
+        "tests": 11,
+        "assertion_failures": 1,
+        "errors": 0
+      },
+      "repository": {
+        "exit_code": 1,
+        "tests": 11,
+        "assertion_failures": 1,
+        "errors": 0
+      }
+    },
+    {
+      "unit": "summaries",
+      "mutant": "ignore_global_mask",
+      "execution": "REUSED_IMMUTABLE_PRIOR_MUTATION_IDENTICAL_PRODUCTION_SHA",
+      "source_sha256": "bcbe4232e44ec9d2eccb1e30e7c391f60ab4b5f40392867f406705158c440bd4",
+      "evidence_path": "verification/motion_time_robustness/summaries/evidence_02/mutations.json",
+      "evidence_sha256": "f9d5aeeed5a01b2582669ce722186c213c4196389aa8c0b803c9b2904c202b32",
+      "classification": "assertion_killed",
+      "checks": {
+        "exit_code": 1,
+        "tests": 11,
+        "assertion_failures": 2,
+        "errors": 0
+      },
+      "repository": {
+        "exit_code": 1,
+        "tests": 11,
+        "assertion_failures": 2,
+        "errors": 0
+      }
+    },
+    {
+      "unit": "summaries",
+      "mutant": "ceil_bins",
+      "execution": "REUSED_IMMUTABLE_PRIOR_MUTATION_IDENTICAL_PRODUCTION_SHA",
+      "source_sha256": "bcbe4232e44ec9d2eccb1e30e7c391f60ab4b5f40392867f406705158c440bd4",
+      "evidence_path": "verification/motion_time_robustness/summaries/evidence_02/mutations.json",
+      "evidence_sha256": "f9d5aeeed5a01b2582669ce722186c213c4196389aa8c0b803c9b2904c202b32",
+      "classification": "assertion_killed",
+      "checks": {
+        "exit_code": 1,
+        "tests": 11,
+        "assertion_failures": 2,
+        "errors": 0
+      },
+      "repository": {
+        "exit_code": 1,
+        "tests": 11,
+        "assertion_failures": 2,
+        "errors": 0
+      }
+    },
+    {
+      "unit": "summaries",
+      "mutant": "offset",
+      "execution": "REUSED_IMMUTABLE_PRIOR_MUTATION_IDENTICAL_PRODUCTION_SHA",
+      "source_sha256": "bcbe4232e44ec9d2eccb1e30e7c391f60ab4b5f40392867f406705158c440bd4",
+      "evidence_path": "verification/motion_time_robustness/summaries/evidence_02/mutations.json",
+      "evidence_sha256": "f9d5aeeed5a01b2582669ce722186c213c4196389aa8c0b803c9b2904c202b32",
+      "classification": "assertion_killed",
+      "checks": {
+        "exit_code": 1,
+        "tests": 11,
+        "assertion_failures": 1,
+        "errors": 0
+      },
+      "repository": {
+        "exit_code": 1,
+        "tests": 11,
+        "assertion_failures": 1,
+        "errors": 0
+      }
+    },
+    {
+      "unit": "summaries",
+      "mutant": "low_time_fs",
+      "execution": "REUSED_IMMUTABLE_PRIOR_MUTATION_IDENTICAL_PRODUCTION_SHA",
+      "source_sha256": "bcbe4232e44ec9d2eccb1e30e7c391f60ab4b5f40392867f406705158c440bd4",
+      "evidence_path": "verification/motion_time_robustness/summaries/evidence_02/mutations.json",
+      "evidence_sha256": "f9d5aeeed5a01b2582669ce722186c213c4196389aa8c0b803c9b2904c202b32",
+      "classification": "assertion_killed",
+      "checks": {
+        "exit_code": 1,
+        "tests": 11,
+        "assertion_failures": 1,
+        "errors": 0
+      },
+      "repository": {
+        "exit_code": 1,
+        "tests": 11,
+        "assertion_failures": 1,
+        "errors": 0
+      }
+    },
+    {
+      "unit": "summaries",
+      "mutant": "bin_median_mean",
+      "execution": "REUSED_IMMUTABLE_PRIOR_MUTATION_IDENTICAL_PRODUCTION_SHA",
+      "source_sha256": "bcbe4232e44ec9d2eccb1e30e7c391f60ab4b5f40392867f406705158c440bd4",
+      "evidence_path": "verification/motion_time_robustness/summaries/evidence_02/mutations.json",
+      "evidence_sha256": "f9d5aeeed5a01b2582669ce722186c213c4196389aa8c0b803c9b2904c202b32",
+      "classification": "assertion_killed",
+      "checks": {
+        "exit_code": 1,
+        "tests": 11,
+        "assertion_failures": 1,
+        "errors": 0
+      },
+      "repository": {
+        "exit_code": 1,
+        "tests": 11,
+        "assertion_failures": 1,
+        "errors": 0
+      }
+    },
+    {
+      "unit": "summaries",
+      "mutant": "empty_bin_zero",
+      "execution": "REUSED_IMMUTABLE_PRIOR_MUTATION_IDENTICAL_PRODUCTION_SHA",
+      "source_sha256": "bcbe4232e44ec9d2eccb1e30e7c391f60ab4b5f40392867f406705158c440bd4",
+      "evidence_path": "verification/motion_time_robustness/summaries/evidence_02/mutations.json",
+      "evidence_sha256": "f9d5aeeed5a01b2582669ce722186c213c4196389aa8c0b803c9b2904c202b32",
+      "classification": "assertion_killed",
+      "checks": {
+        "exit_code": 1,
+        "tests": 11,
+        "assertion_failures": 1,
+        "errors": 0
+      },
+      "repository": {
+        "exit_code": 1,
+        "tests": 11,
+        "assertion_failures": 1,
+        "errors": 0
+      }
+    },
+    {
+      "unit": "signals",
+      "mutant": "unit_scale",
+      "execution": "REUSED_IMMUTABLE_PRIOR_MUTATION_IDENTICAL_PRODUCTION_SHA",
+      "source_sha256": "e4a4c320961145499fccc535de539fccfcf2b80640803aaf146bdfd25562ed4a",
+      "evidence_path": "verification/motion_time_robustness/signals/evidence_02/mutations.json",
+      "evidence_sha256": "c780a2897ba43b16d8ca6df006258d9070c7b4d78a1ef6f8f9fff3843f599fe0",
+      "classification": "assertion_killed",
+      "checks": {
+        "tests": 12,
+        "assertion_failures": 1,
+        "errors": 0,
+        "exit_code": 1
+      },
+      "repository": {
+        "tests": 12,
+        "assertion_failures": 1,
+        "errors": 0,
+        "exit_code": 1
+      }
+    },
+    {
+      "unit": "signals",
+      "mutant": "centroid_sum",
+      "execution": "REUSED_IMMUTABLE_PRIOR_MUTATION_IDENTICAL_PRODUCTION_SHA",
+      "source_sha256": "e4a4c320961145499fccc535de539fccfcf2b80640803aaf146bdfd25562ed4a",
+      "evidence_path": "verification/motion_time_robustness/signals/evidence_02/mutations.json",
+      "evidence_sha256": "c780a2897ba43b16d8ca6df006258d9070c7b4d78a1ef6f8f9fff3843f599fe0",
+      "classification": "assertion_killed",
+      "checks": {
+        "tests": 12,
+        "assertion_failures": 4,
+        "errors": 0,
+        "exit_code": 1
+      },
+      "repository": {
+        "tests": 12,
+        "assertion_failures": 4,
+        "errors": 0,
+        "exit_code": 1
+      }
+    },
+    {
+      "unit": "signals",
+      "mutant": "z_as_horizontal",
+      "execution": "REUSED_IMMUTABLE_PRIOR_MUTATION_IDENTICAL_PRODUCTION_SHA",
+      "source_sha256": "e4a4c320961145499fccc535de539fccfcf2b80640803aaf146bdfd25562ed4a",
+      "evidence_path": "verification/motion_time_robustness/signals/evidence_02/mutations.json",
+      "evidence_sha256": "c780a2897ba43b16d8ca6df006258d9070c7b4d78a1ef6f8f9fff3843f599fe0",
+      "classification": "assertion_killed",
+      "checks": {
+        "tests": 12,
+        "assertion_failures": 4,
+        "errors": 0,
+        "exit_code": 1
+      },
+      "repository": {
+        "tests": 12,
+        "assertion_failures": 4,
+        "errors": 0,
+        "exit_code": 1
+      }
+    },
+    {
+      "unit": "signals",
+      "mutant": "fs_division",
+      "execution": "REUSED_IMMUTABLE_PRIOR_MUTATION_IDENTICAL_PRODUCTION_SHA",
+      "source_sha256": "e4a4c320961145499fccc535de539fccfcf2b80640803aaf146bdfd25562ed4a",
+      "evidence_path": "verification/motion_time_robustness/signals/evidence_02/mutations.json",
+      "evidence_sha256": "c780a2897ba43b16d8ca6df006258d9070c7b4d78a1ef6f8f9fff3843f599fe0",
+      "classification": "assertion_killed",
+      "checks": {
+        "tests": 12,
+        "assertion_failures": 4,
+        "errors": 0,
+        "exit_code": 1
+      },
+      "repository": {
+        "tests": 12,
+        "assertion_failures": 4,
+        "errors": 0,
+        "exit_code": 1
+      }
+    },
+    {
+      "unit": "signals",
+      "mutant": "interval_origin",
+      "execution": "REUSED_IMMUTABLE_PRIOR_MUTATION_IDENTICAL_PRODUCTION_SHA",
+      "source_sha256": "e4a4c320961145499fccc535de539fccfcf2b80640803aaf146bdfd25562ed4a",
+      "evidence_path": "verification/motion_time_robustness/signals/evidence_02/mutations.json",
+      "evidence_sha256": "c780a2897ba43b16d8ca6df006258d9070c7b4d78a1ef6f8f9fff3843f599fe0",
+      "classification": "assertion_killed",
+      "checks": {
+        "tests": 12,
+        "assertion_failures": 1,
+        "errors": 0,
+        "exit_code": 1
+      },
+      "repository": {
+        "tests": 12,
+        "assertion_failures": 1,
+        "errors": 0,
+        "exit_code": 1
+      }
+    },
+    {
+      "unit": "signals",
+      "mutant": "exposure",
+      "execution": "REUSED_IMMUTABLE_PRIOR_MUTATION_IDENTICAL_PRODUCTION_SHA",
+      "source_sha256": "e4a4c320961145499fccc535de539fccfcf2b80640803aaf146bdfd25562ed4a",
+      "evidence_path": "verification/motion_time_robustness/signals/evidence_02/mutations.json",
+      "evidence_sha256": "c780a2897ba43b16d8ca6df006258d9070c7b4d78a1ef6f8f9fff3843f599fe0",
+      "classification": "assertion_killed",
+      "checks": {
+        "tests": 12,
+        "assertion_failures": 1,
+        "errors": 0,
+        "exit_code": 1
+      },
+      "repository": {
+        "tests": 12,
+        "assertion_failures": 1,
+        "errors": 0,
+        "exit_code": 1
+      }
+    },
+    {
+      "unit": "signals",
+      "mutant": "pair_ignored",
+      "execution": "REUSED_IMMUTABLE_PRIOR_MUTATION_IDENTICAL_PRODUCTION_SHA",
+      "source_sha256": "e4a4c320961145499fccc535de539fccfcf2b80640803aaf146bdfd25562ed4a",
+      "evidence_path": "verification/motion_time_robustness/signals/evidence_02/mutations.json",
+      "evidence_sha256": "c780a2897ba43b16d8ca6df006258d9070c7b4d78a1ef6f8f9fff3843f599fe0",
+      "classification": "assertion_killed",
+      "checks": {
+        "tests": 12,
+        "assertion_failures": 1,
+        "errors": 0,
+        "exit_code": 1
+      },
+      "repository": {
+        "tests": 12,
+        "assertion_failures": 1,
+        "errors": 0,
+        "exit_code": 1
+      }
+    },
+    {
+      "unit": "signals",
+      "mutant": "residual_gate",
+      "execution": "REUSED_IMMUTABLE_PRIOR_MUTATION_IDENTICAL_PRODUCTION_SHA",
+      "source_sha256": "e4a4c320961145499fccc535de539fccfcf2b80640803aaf146bdfd25562ed4a",
+      "evidence_path": "verification/motion_time_robustness/signals/evidence_02/mutations.json",
+      "evidence_sha256": "c780a2897ba43b16d8ca6df006258d9070c7b4d78a1ef6f8f9fff3843f599fe0",
+      "classification": "assertion_killed",
+      "checks": {
+        "tests": 12,
+        "assertion_failures": 1,
+        "errors": 0,
+        "exit_code": 1
+      },
+      "repository": {
+        "tests": 12,
+        "assertion_failures": 1,
+        "errors": 0,
+        "exit_code": 1
+      }
+    },
+    {
+      "unit": "signals",
+      "mutant": "duplicate_subset",
+      "execution": "REUSED_IMMUTABLE_PRIOR_MUTATION_IDENTICAL_PRODUCTION_SHA",
+      "source_sha256": "e4a4c320961145499fccc535de539fccfcf2b80640803aaf146bdfd25562ed4a",
+      "evidence_path": "verification/motion_time_robustness/signals/evidence_02/mutations.json",
+      "evidence_sha256": "c780a2897ba43b16d8ca6df006258d9070c7b4d78a1ef6f8f9fff3843f599fe0",
+      "classification": "assertion_killed",
+      "checks": {
+        "tests": 12,
+        "assertion_failures": 1,
+        "errors": 0,
+        "exit_code": 1
+      },
+      "repository": {
+        "tests": 12,
+        "assertion_failures": 1,
+        "errors": 0,
+        "exit_code": 1
+      }
+    },
+    {
+      "unit": "signals",
+      "mutant": "single_point_window",
+      "execution": "REUSED_IMMUTABLE_PRIOR_MUTATION_IDENTICAL_PRODUCTION_SHA",
+      "source_sha256": "e4a4c320961145499fccc535de539fccfcf2b80640803aaf146bdfd25562ed4a",
+      "evidence_path": "verification/motion_time_robustness/signals/evidence_02/mutations.json",
+      "evidence_sha256": "c780a2897ba43b16d8ca6df006258d9070c7b4d78a1ef6f8f9fff3843f599fe0",
+      "classification": "assertion_killed",
+      "checks": {
+        "tests": 12,
+        "assertion_failures": 1,
+        "errors": 0,
+        "exit_code": 1
+      },
+      "repository": {
+        "tests": 12,
+        "assertion_failures": 1,
+        "errors": 0,
+        "exit_code": 1
+      }
+    },
+    {
+      "unit": "signals",
+      "mutant": "force_odd_padding",
+      "execution": "REUSED_IMMUTABLE_PRIOR_MUTATION_IDENTICAL_PRODUCTION_SHA",
+      "source_sha256": "e4a4c320961145499fccc535de539fccfcf2b80640803aaf146bdfd25562ed4a",
+      "evidence_path": "verification/motion_time_robustness/signals/evidence_02/mutations.json",
+      "evidence_sha256": "c780a2897ba43b16d8ca6df006258d9070c7b4d78a1ef6f8f9fff3843f599fe0",
+      "classification": "assertion_killed",
+      "checks": {
+        "tests": 12,
+        "assertion_failures": 1,
+        "errors": 0,
+        "exit_code": 1
+      },
+      "repository": {
+        "tests": 12,
+        "assertion_failures": 1,
+        "errors": 0,
+        "exit_code": 1
+      }
+    },
+    {
+      "unit": "signals",
+      "mutant": "double_filter",
+      "execution": "REUSED_IMMUTABLE_PRIOR_MUTATION_IDENTICAL_PRODUCTION_SHA",
+      "source_sha256": "e4a4c320961145499fccc535de539fccfcf2b80640803aaf146bdfd25562ed4a",
+      "evidence_path": "verification/motion_time_robustness/signals/evidence_02/mutations.json",
+      "evidence_sha256": "c780a2897ba43b16d8ca6df006258d9070c7b4d78a1ef6f8f9fff3843f599fe0",
+      "classification": "assertion_killed",
+      "checks": {
+        "tests": 12,
+        "assertion_failures": 3,
+        "errors": 0,
+        "exit_code": 1
+      },
+      "repository": {
+        "tests": 12,
+        "assertion_failures": 3,
+        "errors": 0,
+        "exit_code": 1
+      }
+    },
+    {
+      "unit": "signals",
+      "mutant": "adapt_nyquist",
+      "execution": "REUSED_IMMUTABLE_PRIOR_MUTATION_IDENTICAL_PRODUCTION_SHA",
+      "source_sha256": "e4a4c320961145499fccc535de539fccfcf2b80640803aaf146bdfd25562ed4a",
+      "evidence_path": "verification/motion_time_robustness/signals/evidence_02/mutations.json",
+      "evidence_sha256": "c780a2897ba43b16d8ca6df006258d9070c7b4d78a1ef6f8f9fff3843f599fe0",
+      "classification": "assertion_killed",
+      "checks": {
+        "tests": 12,
+        "assertion_failures": 1,
+        "errors": 0,
+        "exit_code": 1
+      },
+      "repository": {
+        "tests": 12,
+        "assertion_failures": 1,
+        "errors": 0,
+        "exit_code": 1
+      }
+    },
+    {
+      "unit": "signals",
+      "mutant": "adapt_length",
+      "execution": "REUSED_IMMUTABLE_PRIOR_MUTATION_IDENTICAL_PRODUCTION_SHA",
+      "source_sha256": "e4a4c320961145499fccc535de539fccfcf2b80640803aaf146bdfd25562ed4a",
+      "evidence_path": "verification/motion_time_robustness/signals/evidence_02/mutations.json",
+      "evidence_sha256": "c780a2897ba43b16d8ca6df006258d9070c7b4d78a1ef6f8f9fff3843f599fe0",
+      "classification": "assertion_killed",
+      "checks": {
+        "tests": 12,
+        "assertion_failures": 1,
+        "errors": 0,
+        "exit_code": 1
+      },
+      "repository": {
+        "tests": 12,
+        "assertion_failures": 1,
+        "errors": 0,
+        "exit_code": 1
+      }
+    },
+    {
+      "unit": "signals",
+      "mutant": "numeric_failure_hidden",
+      "execution": "REUSED_IMMUTABLE_PRIOR_MUTATION_IDENTICAL_PRODUCTION_SHA",
+      "source_sha256": "e4a4c320961145499fccc535de539fccfcf2b80640803aaf146bdfd25562ed4a",
+      "evidence_path": "verification/motion_time_robustness/signals/evidence_02/mutations.json",
+      "evidence_sha256": "c780a2897ba43b16d8ca6df006258d9070c7b4d78a1ef6f8f9fff3843f599fe0",
+      "classification": "assertion_killed",
+      "checks": {
+        "tests": 12,
+        "assertion_failures": 1,
+        "errors": 0,
+        "exit_code": 1
+      },
+      "repository": {
+        "tests": 12,
+        "assertion_failures": 1,
+        "errors": 0,
+        "exit_code": 1
+      }
+    },
+    {
+      "unit": "signals",
+      "mutant": "branch_identity",
+      "execution": "REUSED_IMMUTABLE_PRIOR_MUTATION_IDENTICAL_PRODUCTION_SHA",
+      "source_sha256": "e4a4c320961145499fccc535de539fccfcf2b80640803aaf146bdfd25562ed4a",
+      "evidence_path": "verification/motion_time_robustness/signals/evidence_02/mutations.json",
+      "evidence_sha256": "c780a2897ba43b16d8ca6df006258d9070c7b4d78a1ef6f8f9fff3843f599fe0",
+      "classification": "assertion_killed",
+      "checks": {
+        "tests": 12,
+        "assertion_failures": 2,
+        "errors": 0,
+        "exit_code": 1
+      },
+      "repository": {
+        "tests": 12,
+        "assertion_failures": 2,
+        "errors": 0,
+        "exit_code": 1
+      }
+    },
+    {
+      "unit": "signals",
+      "mutant": "output_finite_gate",
+      "execution": "REUSED_IMMUTABLE_PRIOR_MUTATION_IDENTICAL_PRODUCTION_SHA",
+      "source_sha256": "e4a4c320961145499fccc535de539fccfcf2b80640803aaf146bdfd25562ed4a",
+      "evidence_path": "verification/motion_time_robustness/signals/evidence_02/mutations.json",
+      "evidence_sha256": "c780a2897ba43b16d8ca6df006258d9070c7b4d78a1ef6f8f9fff3843f599fe0",
+      "classification": "assertion_killed",
+      "checks": {
+        "tests": 12,
+        "assertion_failures": 1,
+        "errors": 0,
+        "exit_code": 1
+      },
+      "repository": {
+        "tests": 12,
+        "assertion_failures": 1,
+        "errors": 0,
+        "exit_code": 1
+      }
+    },
+    {
+      "unit": "root_io",
+      "mutant": "seal_gate",
+      "execution": "FRESH_ENGINEERING_03_SCRATCH",
+      "source_sha256": "12bef06558596cdd62e4ca2e7cd958786dc7909e6e498cfcc7bddb42cf372fad",
+      "evidence_path": "verification/motion_time_robustness/io_engineering/evidence_03/mutations.json",
+      "evidence_sha256": "ed073ffee212cb1cb5105f630beb40e0f5580016ace9d1cf0efd86d2c44d8e8b",
+      "classification": "assertion_killed",
+      "checks": {
+        "tests": 5,
+        "assertion_failures": 1,
+        "errors": 0,
+        "exit_code": 1
+      },
+      "repository": {
+        "tests": 10,
+        "assertion_failures": 2,
+        "errors": 0,
+        "exit_code": 1
+      }
+    },
+    {
+      "unit": "root_io",
+      "mutant": "cached_offset",
+      "execution": "FRESH_ENGINEERING_03_SCRATCH",
+      "source_sha256": "12bef06558596cdd62e4ca2e7cd958786dc7909e6e498cfcc7bddb42cf372fad",
+      "evidence_path": "verification/motion_time_robustness/io_engineering/evidence_03/mutations.json",
+      "evidence_sha256": "ed073ffee212cb1cb5105f630beb40e0f5580016ace9d1cf0efd86d2c44d8e8b",
+      "classification": "assertion_killed",
+      "checks": {
+        "tests": 5,
+        "assertion_failures": 1,
+        "errors": 0,
+        "exit_code": 1
+      },
+      "repository": {
+        "tests": 10,
+        "assertion_failures": 3,
+        "errors": 0,
+        "exit_code": 1
+      }
+    },
+    {
+      "unit": "root_io",
+      "mutant": "pack_length",
+      "execution": "FRESH_ENGINEERING_03_SCRATCH",
+      "source_sha256": "12bef06558596cdd62e4ca2e7cd958786dc7909e6e498cfcc7bddb42cf372fad",
+      "evidence_path": "verification/motion_time_robustness/io_engineering/evidence_03/mutations.json",
+      "evidence_sha256": "ed073ffee212cb1cb5105f630beb40e0f5580016ace9d1cf0efd86d2c44d8e8b",
+      "classification": "assertion_killed",
+      "checks": {
+        "tests": 5,
+        "assertion_failures": 1,
+        "errors": 0,
+        "exit_code": 1
+      },
+      "repository": {
+        "tests": 10,
+        "assertion_failures": 2,
+        "errors": 0,
+        "exit_code": 1
+      }
+    },
+    {
+      "unit": "root_io",
+      "mutant": "score_gate",
+      "execution": "FRESH_ENGINEERING_03_SCRATCH",
+      "source_sha256": "12bef06558596cdd62e4ca2e7cd958786dc7909e6e498cfcc7bddb42cf372fad",
+      "evidence_path": "verification/motion_time_robustness/io_engineering/evidence_03/mutations.json",
+      "evidence_sha256": "ed073ffee212cb1cb5105f630beb40e0f5580016ace9d1cf0efd86d2c44d8e8b",
+      "classification": "assertion_killed",
+      "checks": {
+        "tests": 5,
+        "assertion_failures": 1,
+        "errors": 0,
+        "exit_code": 1
+      },
+      "repository": {
+        "tests": 10,
+        "assertion_failures": 2,
+        "errors": 0,
+        "exit_code": 1
+      }
+    },
+    {
+      "unit": "root_io",
+      "mutant": "freeze_tests_omitted",
+      "execution": "FRESH_ENGINEERING_03_SCRATCH",
+      "source_sha256": "12bef06558596cdd62e4ca2e7cd958786dc7909e6e498cfcc7bddb42cf372fad",
+      "evidence_path": "verification/motion_time_robustness/io_engineering/evidence_03/mutations.json",
+      "evidence_sha256": "ed073ffee212cb1cb5105f630beb40e0f5580016ace9d1cf0efd86d2c44d8e8b",
+      "classification": "assertion_killed",
+      "checks": {
+        "tests": 5,
+        "assertion_failures": 1,
+        "errors": 0,
+        "exit_code": 1
+      },
+      "repository": {
+        "tests": 10,
+        "assertion_failures": 1,
+        "errors": 0,
+        "exit_code": 1
+      }
+    },
+    {
+      "unit": "root_io",
+      "mutant": "consumed_unique",
+      "execution": "FRESH_ENGINEERING_03_SCRATCH",
+      "source_sha256": "12bef06558596cdd62e4ca2e7cd958786dc7909e6e498cfcc7bddb42cf372fad",
+      "evidence_path": "verification/motion_time_robustness/io_engineering/evidence_03/mutations.json",
+      "evidence_sha256": "ed073ffee212cb1cb5105f630beb40e0f5580016ace9d1cf0efd86d2c44d8e8b",
+      "classification": "assertion_killed",
+      "checks": {
+        "tests": 5,
+        "assertion_failures": 1,
+        "errors": 0,
+        "exit_code": 1
+      },
+      "repository": {
+        "tests": 10,
+        "assertion_failures": 2,
+        "errors": 0,
+        "exit_code": 1
+      }
+    },
+    {
+      "unit": "root_io",
+      "mutant": "copy_retired_source",
+      "execution": "FRESH_ENGINEERING_03_SCRATCH",
+      "source_sha256": "12bef06558596cdd62e4ca2e7cd958786dc7909e6e498cfcc7bddb42cf372fad",
+      "evidence_path": "verification/motion_time_robustness/io_engineering/evidence_03/mutations.json",
+      "evidence_sha256": "ed073ffee212cb1cb5105f630beb40e0f5580016ace9d1cf0efd86d2c44d8e8b",
+      "classification": "assertion_killed",
+      "checks": {
+        "tests": 5,
+        "assertion_failures": 1,
+        "errors": 0,
+        "exit_code": 1
+      },
+      "repository": {
+        "tests": 10,
+        "assertion_failures": 1,
+        "errors": 0,
+        "exit_code": 1
+      }
+    }
+  ]
+}

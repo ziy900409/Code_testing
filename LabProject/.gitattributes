@@ -3,3 +3,6 @@ non2run/tools/motion_time_validation*.py -text
 non2run/tools/motion_reference_inventory.py -text
 non2run/tests/test_motion_time_validation.py -text
 non2run/tests/test_motion_reference_inventory.py -text
+# Preserve bytes of the new existing-data robustness implementation.
+non2run/tools/motion_time_robustness*.py -text
+non2run/tests/test_motion_time_robustness*.py -text

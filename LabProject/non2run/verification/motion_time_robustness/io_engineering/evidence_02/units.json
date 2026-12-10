@@ -1,0 +1,74 @@
+{
+  "masks": {
+    "status": "PASS_CURRENT_SOURCE_AND_FRESH_CHECKS",
+    "source_sha256": "db9cf479ddf008b08ea784270281e59975124f732056ea5df82472d65353c0de",
+    "evidence_path": "verification/motion_time_robustness/masks/evidence_02/mutations.json",
+    "evidence_sha256": "1dafeb3a45595fa0ca330f1f7fe52a729c00681b52d01de72b9dbc6386521735",
+    "reused_mutants": 16,
+    "reuse": "IMMUTABLE_PRIOR_MUTATIONS_IDENTICAL_PRODUCTION_SHA",
+    "fresh": {
+      "checks": {
+        "tests": 16,
+        "assertion_failures": 0,
+        "errors": 0,
+        "exit_code": 0,
+        "log": "test_absence_and_degeneracy (__main__.ComparisonKnown.test_absence_and_degeneracy) ... ok\ntest_jaccard_disagreement (__main__.ComparisonKnown.test_jaccard_disagreement) ... ok\ntest_baseline_old_kernel_equivalence (__main__.ScalarAndGraph.test_baseline_old_kernel_equivalence) ... ok\ntest_complete_graph_oracle (__main__.ScalarAndGraph.test_complete_graph_oracle) ... ok\ntest_grid_size_and_baseline (__main__.ScalarAndGraph.test_grid_size_and_baseline) ... ok\ntest_inputs_and_stage_arrays_are_independent (__main__.ScalarAndGraph.test_inputs_and_stage_arrays_are_independent) ... ok\ntest_invalid_inputs (__main__.ScalarAndGraph.test_invalid_inputs) ... ok\ntest_nonzero_duration_and_reversed_direction (__main__.ScalarAndGraph.test_nonzero_duration_and_reversed_direction) ... ok\ntest_one_to_one_offsets_censoring (__main__.ScalarAndGraph.test_one_to_one_offsets_censoring) ... ok\ntest_positive_overlap_not_touch (__main__.ScalarAndGraph.test_positive_overlap_not_touch) ... ok\ntest_scalar_stage_oracle (__main__.ScalarAndGraph.test_scalar_stage_oracle) ... ok\ntest_split_merge_no_forced_pair (__main__.ScalarAndGraph.test_split_merge_no_forced_pair) ... ok\ntest_edge_gaps_and_pooled_median (__main__.StageKnown.test_edge_gaps_and_pooled_median) ... ok\ntest_equal_rules_and_threshold (__main__.StageKnown.test_equal_rules_and_threshold) ... ok\ntest_fraction_median_origin (__main__.StageKnown.test_fraction_median_origin) ... ok\ntest_order_and_net_counts (__main__.StageKnown.test_order_and_net_counts) ... ok\n\n----------------------------------------------------------------------\nRan 16 tests in 4.800s\n\nOK\n"
+      },
+      "repository": {
+        "tests": 16,
+        "assertion_failures": 0,
+        "errors": 0,
+        "exit_code": 0,
+        "log": "................\n----------------------------------------------------------------------\nRan 16 tests in 6.457s\n\nOK\n"
+      }
+    }
+  },
+  "summaries": {
+    "status": "PASS_CURRENT_SOURCE_AND_FRESH_CHECKS",
+    "source_sha256": "bcbe4232e44ec9d2eccb1e30e7c391f60ab4b5f40392867f406705158c440bd4",
+    "evidence_path": "verification/motion_time_robustness/summaries/evidence_02/mutations.json",
+    "evidence_sha256": "f9d5aeeed5a01b2582669ce722186c213c4196389aa8c0b803c9b2904c202b32",
+    "reused_mutants": 19,
+    "reuse": "IMMUTABLE_PRIOR_MUTATIONS_IDENTICAL_PRODUCTION_SHA",
+    "fresh": {
+      "checks": {
+        "tests": 11,
+        "assertion_failures": 0,
+        "errors": 0,
+        "exit_code": 0,
+        "log": "test_closed_band_denominator (__main__.ReferenceContract.test_closed_band_denominator) ... ok\ntest_native_time_and_offset (__main__.ReferenceContract.test_native_time_and_offset) ... ok\ntest_sample_sd (__main__.ReferenceContract.test_sample_sd) ... ok\ntest_available_common_and_reason (__main__.SummaryChecks.test_available_common_and_reason) ... ok\ntest_bandwidth_sweep_and_empty (__main__.SummaryChecks.test_bandwidth_sweep_and_empty) ... ok\ntest_global_mask_median_and_empty_bins (__main__.SummaryChecks.test_global_mask_median_and_empty_bins) ... ok\ntest_grouping_and_pair_unit (__main__.SummaryChecks.test_grouping_and_pair_unit) ... ok\ntest_invalid_inputs_and_ignored_score (__main__.SummaryChecks.test_invalid_inputs_and_ignored_score) ... ok\ntest_invariance_reordering_and_input_not_mutated (__main__.SummaryChecks.test_invariance_reordering_and_input_not_mutated) ... ok\ntest_order_reversal_ties_missing (__main__.SummaryChecks.test_order_reversal_ties_missing) ... ok\ntest_single_zero_and_missing_threshold (__main__.SummaryChecks.test_single_zero_and_missing_threshold) ... ok\n\n----------------------------------------------------------------------\nRan 11 tests in 0.197s\n\nOK\n"
+      },
+      "repository": {
+        "tests": 11,
+        "assertion_failures": 0,
+        "errors": 0,
+        "exit_code": 0,
+        "log": "...........\n----------------------------------------------------------------------\nRan 11 tests in 0.193s\n\nOK\n"
+      }
+    }
+  },
+  "signals": {
+    "status": "PASS_CURRENT_SOURCE_AND_FRESH_CHECKS",
+    "source_sha256": "e4a4c320961145499fccc535de539fccfcf2b80640803aaf146bdfd25562ed4a",
+    "evidence_path": "verification/motion_time_robustness/signals/evidence_02/mutations.json",
+    "evidence_sha256": "c780a2897ba43b16d8ca6df006258d9070c7b4d78a1ef6f8f9fff3843f599fe0",
+    "reused_mutants": 17,
+    "reuse": "IMMUTABLE_PRIOR_MUTATIONS_IDENTICAL_PRODUCTION_SHA",
+    "fresh": {
+      "checks": {
+        "tests": 12,
+        "assertion_failures": 0,
+        "errors": 0,
+        "exit_code": 0,
+        "log": "test_baseline_exact_legacy_windows (__main__.SignalChecks.test_baseline_exact_legacy_windows) ... ok\ntest_independent_ba_oracle_all_branches (__main__.SignalChecks.test_independent_ba_oracle_all_branches) ... ok\ntest_invalid_inputs_and_configuration (__main__.SignalChecks.test_invalid_inputs_and_configuration) ... ok\ntest_invariances (__main__.SignalChecks.test_invariances) ... ok\ntest_no_velocity_window_rejected_even_without_padding (__main__.SignalChecks.test_no_velocity_window_rejected_even_without_padding) ... ok\ntest_numeric_failure_is_not_filter_unsupported (__main__.SignalChecks.test_numeric_failure_is_not_filter_unsupported) ... ok\ntest_once_per_branch_and_input_immutability (__main__.SignalChecks.test_once_per_branch_and_input_immutability) ... ok\ntest_unsupported_is_not_invalid_source (__main__.SignalChecks.test_unsupported_is_not_invalid_source) ... ok\ntest_all_three_required_for_pair (__main__.SpecAnswers.test_all_three_required_for_pair) ... ok\ntest_centered_rotation_is_not_marker_noise (__main__.SpecAnswers.test_centered_rotation_is_not_marker_noise) ... ok\ntest_known_velocity_and_native_axis (__main__.SpecAnswers.test_known_velocity_and_native_axis) ... ok\ntest_source_unit_conversion (__main__.SpecAnswers.test_source_unit_conversion) ... ok\n\n----------------------------------------------------------------------\nRan 12 tests in 3.011s\n\nOK\n"
+      },
+      "repository": {
+        "tests": 12,
+        "assertion_failures": 0,
+        "errors": 0,
+        "exit_code": 0,
+        "log": "............\n----------------------------------------------------------------------\nRan 12 tests in 2.877s\n\nOK\n"
+      }
+    }
+  }
+}

@@ -1,0 +1,15 @@
+Traceback (most recent call last):
+  File "C:\Users\Hsin.YH.Yang\AppData\Local\Temp\motion_robustness_pipeline_5wmi1_9m\synthetic_study\6.Reproducibility\secondary\code\tools\motion_time_robustness_run.py", line 229, in main
+    digest=finish(out,c,run,a.mode,root,**options);print(run['status'],digest,flush=True)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hsin.YH.Yang\AppData\Local\Temp\motion_robustness_pipeline_5wmi1_9m\synthetic_study\6.Reproducibility\secondary\code\tools\motion_time_robustness_io.py", line 191, in finish
+    dump(out/'analysis_config.json',c);freeze(out);run_command(out,mode,root,**options);dump(out/'run.json',run)
+                                       ^^^^^^^^^^^
+  File "C:\Users\Hsin.YH.Yang\AppData\Local\Temp\motion_robustness_pipeline_5wmi1_9m\synthetic_study\6.Reproducibility\secondary\code\tools\motion_time_robustness_io.py", line 160, in freeze
+    shutil.copytree(UNIT/name,dest/name,ignore=shutil.ignore_patterns('__pycache__'))
+  File "C:\Users\Hsin.YH.Yang\AppData\Local\Programs\Python\Python312\Lib\shutil.py", line 600, in copytree
+    return _copytree(entries=entries, src=src, dst=dst, symlinks=symlinks,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hsin.YH.Yang\AppData\Local\Programs\Python\Python312\Lib\shutil.py", line 554, in _copytree
+    raise Error(errors)
+shutil.Error: [('C:\\Users\\Hsin.YH.Yang\\AppData\\Local\\Temp\\motion_robustness_pipeline_5wmi1_9m\\synthetic_study\\6.Reproducibility\\secondary\\code\\verification\\motion_time_robustness\\io_engineering\\evidence_02_source\\verification\\motion_time_robustness\\check_pipeline.py', 'C:\\Users\\Hsin.YH.Yang\\AppData\\Local\\Temp\\motion_robustness_pipeline_5wmi1_9m\\synthetic_study\\6.Reproducibility\\secondary_validation\\code\\verification\\motion_time_robustness\\io_engineering\\evidence_02_source\\verification\\motion_time_robustness\\check_pipeline.py', '[WinError 3] The system cannot find the path specified')]

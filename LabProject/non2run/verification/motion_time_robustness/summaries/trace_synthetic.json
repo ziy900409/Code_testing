@@ -1,0 +1,779 @@
+{
+ "targets": [
+  "motion_time_robustness_summaries:near_threshold",
+  "motion_time_robustness_summaries:time_bins"
+ ],
+ "inputs": "C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\verification\\motion_time_robustness\\summaries\\trace_inputs.py",
+ "cases": [
+  {
+   "name": "closed_band",
+   "steps": [
+    {
+     "func": "near_threshold",
+     "file": "../../../tools/motion_time_robustness_summaries.py",
+     "line": 84,
+     "source": "def near_threshold(speed, fs, thresholds, relative_half_widths):",
+     "changes": {
+      "speed": [
+       4,
+       5,
+       6,
+       8
+      ],
+      "fs": 100,
+      "thresholds": [
+       5
+      ],
+      "relative_half_widths": [
+       0.2
+      ]
+     }
+    },
+    {
+     "func": "near_threshold",
+     "file": "../../../tools/motion_time_robustness_summaries.py",
+     "line": 86,
+     "source": "s, fs = _axis(speed, fs)",
+     "changes": {
+      "fs": 100.0,
+      "s": {
+       "type": "ndarray",
+       "shape": [
+        4
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 4.0,
+       "max": 8.0,
+       "values": [
+        4.0,
+        5.0,
+        6.0,
+        8.0
+       ]
+      }
+     }
+    },
+    {
+     "func": "near_threshold",
+     "file": "../../../tools/motion_time_robustness_summaries.py",
+     "line": 87,
+     "source": "thresholds = _numbers(thresholds, 'THRESHOLDS', positive=True)",
+     "changes": {
+      "thresholds": [
+       5.0
+      ]
+     }
+    },
+    {
+     "func": "near_threshold",
+     "file": "../../../tools/motion_time_robustness_summaries.py",
+     "line": 88,
+     "source": "widths = _numbers(relative_half_widths, 'BANDWIDTHS')",
+     "changes": {
+      "widths": [
+       0.2
+      ]
+     }
+    },
+    {
+     "func": "near_threshold",
+     "file": "../../../tools/motion_time_robustness_summaries.py",
+     "line": 89,
+     "source": "rows = [];n = len(s)",
+     "changes": {
+      "rows": [],
+      "n": 4
+     }
+    },
+    {
+     "func": "near_threshold",
+     "file": "../../../tools/motion_time_robustness_summaries.py",
+     "line": 90,
+     "source": "for threshold in thresholds:",
+     "changes": {
+      "threshold": 5.0
+     }
+    },
+    {
+     "func": "near_threshold",
+     "file": "../../../tools/motion_time_robustness_summaries.py",
+     "line": 91,
+     "source": "for width in widths:",
+     "changes": {
+      "width": 0.2
+     }
+    },
+    {
+     "func": "near_threshold",
+     "file": "../../../tools/motion_time_robustness_summaries.py",
+     "line": 92,
+     "source": "lower = threshold*(1-width);upper = threshold*(1+width)",
+     "changes": {
+      "lower": 4.0,
+      "upper": 6.0
+     }
+    },
+    {
+     "func": "near_threshold",
+     "file": "../../../tools/motion_time_robustness_summaries.py",
+     "line": 93,
+     "source": "count = int(np.count_nonzero((s >= lower) & (s <= upper)))",
+     "changes": {
+      "count": 3
+     }
+    },
+    {
+     "func": "near_threshold",
+     "file": "../../../tools/motion_time_robustness_summaries.py",
+     "line": 94,
+     "source": "equal = int(np.count_nonzero(s == threshold))",
+     "changes": {
+      "equal": 1
+     }
+    },
+    {
+     "func": "near_threshold",
+     "file": "../../../tools/motion_time_robustness_summaries.py",
+     "line": 95,
+     "source": "rows.append(dict(threshold_mm_s=threshold, relative_half_width=width,",
+     "changes": {
+      "rows": [
+       {
+        "threshold_mm_s": 5.0,
+        "relative_half_width": 0.2,
+        "lower_mm_s": 4.0,
+        "upper_mm_s": 6.0,
+        "intervals": 4,
+        "near_intervals": 3,
+        "equal_threshold_intervals": 1,
+        "near_fraction": 0.75,
+        "near_time_s": 0.03,
+        "equal_threshold_time_s": 0.01,
+        "exposure_s": 0.04,
+        "status": "COMPUTED_PROVISIONAL",
+        "basis": "ASSUMED_DIAGNOSTIC_BAND_NOT_MEASUREMENT_UNCERTAINTY"
+       }
+      ]
+     }
+    },
+    {
+     "func": "near_threshold",
+     "file": "../../../tools/motion_time_robustness_summaries.py",
+     "line": 102,
+     "source": "return",
+     "changes": {
+      "<return>": [
+       {
+        "threshold_mm_s": 5.0,
+        "relative_half_width": 0.2,
+        "lower_mm_s": 4.0,
+        "upper_mm_s": 6.0,
+        "intervals": 4,
+        "near_intervals": 3,
+        "equal_threshold_intervals": 1,
+        "near_fraction": 0.75,
+        "near_time_s": 0.03,
+        "equal_threshold_time_s": 0.01,
+        "exposure_s": 0.04,
+        "status": "COMPUTED_PROVISIONAL",
+        "basis": "ASSUMED_DIAGNOSTIC_BAND_NOT_MEASUREMENT_UNCERTAINTY"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "name": "global_mask_three_bins",
+   "steps": [
+    {
+     "func": "time_bins",
+     "file": "../../../tools/motion_time_robustness_summaries.py",
+     "line": 195,
+     "source": "def time_bins(speed, mask, fs, offset=0, num_bins=3):",
+     "changes": {
+      "speed": [
+       0,
+       0,
+       10,
+       10,
+       0,
+       0,
+       10,
+       10,
+       10,
+       10
+      ],
+      "mask": [
+       false,
+       false,
+       true,
+       true,
+       false,
+       false,
+       true,
+       true,
+       true,
+       true
+      ],
+      "fs": 100,
+      "offset": 13,
+      "num_bins": 3
+     }
+    },
+    {
+     "func": "time_bins",
+     "file": "../../../tools/motion_time_robustness_summaries.py",
+     "line": 197,
+     "source": "s, fs = _axis(speed, fs);mask = np.asarray(mask)",
+     "changes": {
+      "mask": {
+       "type": "ndarray",
+       "shape": [
+        10
+       ],
+       "dtype": "bool",
+       "nan": 0,
+       "min": 0.0,
+       "max": 1.0,
+       "values": [
+        false,
+        false,
+        true,
+        true,
+        false,
+        false,
+        true,
+        true,
+        true,
+        true
+       ]
+      },
+      "fs": 100.0,
+      "s": {
+       "type": "ndarray",
+       "shape": [
+        10
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 0.0,
+       "max": 10.0,
+       "values": [
+        0.0,
+        0.0,
+        10.0,
+        10.0,
+        0.0,
+        0.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0
+       ]
+      }
+     }
+    },
+    {
+     "func": "time_bins",
+     "file": "../../../tools/motion_time_robustness_summaries.py",
+     "line": 205,
+     "source": "n = len(s);result = []",
+     "changes": {
+      "n": 10,
+      "result": []
+     }
+    },
+    {
+     "func": "time_bins",
+     "file": "../../../tools/motion_time_robustness_summaries.py",
+     "line": 206,
+     "source": "for k in range(num_bins):",
+     "changes": {
+      "k": 0
+     }
+    },
+    {
+     "func": "time_bins",
+     "file": "../../../tools/motion_time_robustness_summaries.py",
+     "line": 207,
+     "source": "a = k*n//num_bins;b = (k+1)*n//num_bins",
+     "changes": {
+      "a": 0,
+      "b": 3
+     }
+    },
+    {
+     "func": "time_bins",
+     "file": "../../../tools/motion_time_robustness_summaries.py",
+     "line": 208,
+     "source": "local = mask[a:b];count = b-a;moving = int(local.sum());low = count-moving",
+     "changes": {
+      "local": {
+       "type": "ndarray",
+       "shape": [
+        3
+       ],
+       "dtype": "bool",
+       "nan": 0,
+       "min": 0.0,
+       "max": 1.0,
+       "values": [
+        false,
+        false,
+        true
+       ]
+      },
+      "count": 3,
+      "moving": 1,
+      "low": 2
+     }
+    },
+    {
+     "func": "time_bins",
+     "file": "../../../tools/motion_time_robustness_summaries.py",
+     "line": 209,
+     "source": "selected = s[a:b][local]",
+     "changes": {
+      "selected": {
+       "type": "ndarray",
+       "shape": [
+        1
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 10.0,
+       "max": 10.0,
+       "values": [
+        10.0
+       ]
+      }
+     }
+    },
+    {
+     "func": "time_bins",
+     "file": "../../../tools/motion_time_robustness_summaries.py",
+     "line": 210,
+     "source": "result.append(dict(bin_index=k, raw_interval=[offset+a, offset+b],",
+     "changes": {
+      "result": [
+       {
+        "bin_index": 0,
+        "raw_interval": [
+         13,
+         16
+        ],
+        "time_interval_s": [
+         0.13,
+         0.16
+        ],
+        "intervals": 3,
+        "exposure_s": 0.03,
+        "low_time_s": 0.02,
+        "moving_time_s": 0.01,
+        "moving_intervals": 1,
+        "low_speed_intervals": 2,
+        "low_speed_fraction": 0.6666666666666666,
+        "moving_speed_median": 10.0,
+        "low_speed_fraction_status": "COMPUTED_PROVISIONAL",
+        "moving_speed_median_status": "COMPUTED_PROVISIONAL",
+        "status": "COMPUTED_PROVISIONAL",
+        "left_censored": true,
+        "right_censored": true,
+        "continues_from_previous_bin": false,
+        "continues_into_next_bin": true,
+        "start_state": "low_speed",
+        "end_state": "moving",
+        "segmentation_policy": "GLOBAL_MASK_SLICE_NO_RESEGMENTATION",
+        "method_status": "PROVISIONAL"
+       }
+      ]
+     }
+    },
+    {
+     "func": "time_bins",
+     "file": "../../../tools/motion_time_robustness_summaries.py",
+     "line": 206,
+     "source": "for k in range(num_bins):",
+     "changes": {
+      "k": 1
+     }
+    },
+    {
+     "func": "time_bins",
+     "file": "../../../tools/motion_time_robustness_summaries.py",
+     "line": 207,
+     "source": "a = k*n//num_bins;b = (k+1)*n//num_bins",
+     "changes": {
+      "a": 3,
+      "b": 6
+     }
+    },
+    {
+     "func": "time_bins",
+     "file": "../../../tools/motion_time_robustness_summaries.py",
+     "line": 208,
+     "source": "local = mask[a:b];count = b-a;moving = int(local.sum());low = count-moving",
+     "changes": {
+      "local": {
+       "type": "ndarray",
+       "shape": [
+        3
+       ],
+       "dtype": "bool",
+       "nan": 0,
+       "min": 0.0,
+       "max": 1.0,
+       "values": [
+        true,
+        false,
+        false
+       ]
+      }
+     }
+    },
+    {
+     "func": "time_bins",
+     "file": "../../../tools/motion_time_robustness_summaries.py",
+     "line": 210,
+     "source": "result.append(dict(bin_index=k, raw_interval=[offset+a, offset+b],",
+     "changes": {
+      "result": [
+       {
+        "bin_index": 0,
+        "raw_interval": [
+         13,
+         16
+        ],
+        "time_interval_s": [
+         0.13,
+         0.16
+        ],
+        "intervals": 3,
+        "exposure_s": 0.03,
+        "low_time_s": 0.02,
+        "moving_time_s": 0.01,
+        "moving_intervals": 1,
+        "low_speed_intervals": 2,
+        "low_speed_fraction": 0.6666666666666666,
+        "moving_speed_median": 10.0,
+        "low_speed_fraction_status": "COMPUTED_PROVISIONAL",
+        "moving_speed_median_status": "COMPUTED_PROVISIONAL",
+        "status": "COMPUTED_PROVISIONAL",
+        "left_censored": true,
+        "right_censored": true,
+        "continues_from_previous_bin": false,
+        "continues_into_next_bin": true,
+        "start_state": "low_speed",
+        "end_state": "moving",
+        "segmentation_policy": "GLOBAL_MASK_SLICE_NO_RESEGMENTATION",
+        "method_status": "PROVISIONAL"
+       },
+       {
+        "bin_index": 1,
+        "raw_interval": [
+         16,
+         19
+        ],
+        "time_interval_s": [
+         0.16,
+         0.19
+        ],
+        "intervals": 3,
+        "exposure_s": 0.03,
+        "low_time_s": 0.02,
+        "moving_time_s": 0.01,
+        "moving_intervals": 1,
+        "low_speed_intervals": 2,
+        "low_speed_fraction": 0.6666666666666666,
+        "moving_speed_median": 10.0,
+        "low_speed_fraction_status": "COMPUTED_PROVISIONAL",
+        "moving_speed_median_status": "COMPUTED_PROVISIONAL",
+        "status": "COMPUTED_PROVISIONAL",
+        "left_censored": true,
+        "right_censored": true,
+        "continues_from_previous_bin": true,
+        "continues_into_next_bin": false,
+        "start_state": "moving",
+        "end_state": "low_speed",
+        "segmentation_policy": "GLOBAL_MASK_SLICE_NO_RESEGMENTATION",
+        "method_status": "PROVISIONAL"
+       }
+      ]
+     }
+    },
+    {
+     "func": "time_bins",
+     "file": "../../../tools/motion_time_robustness_summaries.py",
+     "line": 206,
+     "source": "for k in range(num_bins):",
+     "changes": {
+      "k": 2
+     }
+    },
+    {
+     "func": "time_bins",
+     "file": "../../../tools/motion_time_robustness_summaries.py",
+     "line": 207,
+     "source": "a = k*n//num_bins;b = (k+1)*n//num_bins",
+     "changes": {
+      "a": 6,
+      "b": 10
+     }
+    },
+    {
+     "func": "time_bins",
+     "file": "../../../tools/motion_time_robustness_summaries.py",
+     "line": 208,
+     "source": "local = mask[a:b];count = b-a;moving = int(local.sum());low = count-moving",
+     "changes": {
+      "local": {
+       "type": "ndarray",
+       "shape": [
+        4
+       ],
+       "dtype": "bool",
+       "nan": 0,
+       "min": 1.0,
+       "max": 1.0,
+       "values": [
+        true,
+        true,
+        true,
+        true
+       ]
+      },
+      "count": 4,
+      "moving": 4,
+      "low": 0
+     }
+    },
+    {
+     "func": "time_bins",
+     "file": "../../../tools/motion_time_robustness_summaries.py",
+     "line": 209,
+     "source": "selected = s[a:b][local]",
+     "changes": {
+      "selected": {
+       "type": "ndarray",
+       "shape": [
+        4
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 10.0,
+       "max": 10.0,
+       "values": [
+        10.0,
+        10.0,
+        10.0,
+        10.0
+       ]
+      }
+     }
+    },
+    {
+     "func": "time_bins",
+     "file": "../../../tools/motion_time_robustness_summaries.py",
+     "line": 210,
+     "source": "result.append(dict(bin_index=k, raw_interval=[offset+a, offset+b],",
+     "changes": {
+      "result": [
+       {
+        "bin_index": 0,
+        "raw_interval": [
+         13,
+         16
+        ],
+        "time_interval_s": [
+         0.13,
+         0.16
+        ],
+        "intervals": 3,
+        "exposure_s": 0.03,
+        "low_time_s": 0.02,
+        "moving_time_s": 0.01,
+        "moving_intervals": 1,
+        "low_speed_intervals": 2,
+        "low_speed_fraction": 0.6666666666666666,
+        "moving_speed_median": 10.0,
+        "low_speed_fraction_status": "COMPUTED_PROVISIONAL",
+        "moving_speed_median_status": "COMPUTED_PROVISIONAL",
+        "status": "COMPUTED_PROVISIONAL",
+        "left_censored": true,
+        "right_censored": true,
+        "continues_from_previous_bin": false,
+        "continues_into_next_bin": true,
+        "start_state": "low_speed",
+        "end_state": "moving",
+        "segmentation_policy": "GLOBAL_MASK_SLICE_NO_RESEGMENTATION",
+        "method_status": "PROVISIONAL"
+       },
+       {
+        "bin_index": 1,
+        "raw_interval": [
+         16,
+         19
+        ],
+        "time_interval_s": [
+         0.16,
+         0.19
+        ],
+        "intervals": 3,
+        "exposure_s": 0.03,
+        "low_time_s": 0.02,
+        "moving_time_s": 0.01,
+        "moving_intervals": 1,
+        "low_speed_intervals": 2,
+        "low_speed_fraction": 0.6666666666666666,
+        "moving_speed_median": 10.0,
+        "low_speed_fraction_status": "COMPUTED_PROVISIONAL",
+        "moving_speed_median_status": "COMPUTED_PROVISIONAL",
+        "status": "COMPUTED_PROVISIONAL",
+        "left_censored": true,
+        "right_censored": true,
+        "continues_from_previous_bin": true,
+        "continues_into_next_bin": false,
+        "start_state": "moving",
+        "end_state": "low_speed",
+        "segmentation_policy": "GLOBAL_MASK_SLICE_NO_RESEGMENTATION",
+        "method_status": "PROVISIONAL"
+       },
+       {
+        "bin_index": 2,
+        "raw_interval": [
+         19,
+         23
+        ],
+        "time_interval_s": [
+         0.19,
+         0.23
+        ],
+        "intervals": 4,
+        "exposure_s": 0.04,
+        "low_time_s": 0.0,
+        "moving_time_s": 0.04,
+        "moving_intervals": 4,
+        "low_speed_intervals": 0,
+        "low_speed_fraction": 0.0,
+        "moving_speed_median": 10.0,
+        "low_speed_fraction_status": "COMPUTED_PROVISIONAL",
+        "moving_speed_median_status": "COMPUTED_PROVISIONAL",
+        "status": "COMPUTED_PROVISIONAL",
+        "left_censored": true,
+        "right_censored": true,
+        "continues_from_previous_bin": false,
+        "continues_into_next_bin": false,
+        "start_state": "moving",
+        "end_state": "moving",
+        "segmentation_policy": "GLOBAL_MASK_SLICE_NO_RESEGMENTATION",
+        "method_status": "PROVISIONAL"
+       }
+      ]
+     }
+    },
+    {
+     "func": "time_bins",
+     "file": "../../../tools/motion_time_robustness_summaries.py",
+     "line": 226,
+     "source": "return",
+     "changes": {
+      "<return>": [
+       {
+        "bin_index": 0,
+        "raw_interval": [
+         13,
+         16
+        ],
+        "time_interval_s": [
+         0.13,
+         0.16
+        ],
+        "intervals": 3,
+        "exposure_s": 0.03,
+        "low_time_s": 0.02,
+        "moving_time_s": 0.01,
+        "moving_intervals": 1,
+        "low_speed_intervals": 2,
+        "low_speed_fraction": 0.6666666666666666,
+        "moving_speed_median": 10.0,
+        "low_speed_fraction_status": "COMPUTED_PROVISIONAL",
+        "moving_speed_median_status": "COMPUTED_PROVISIONAL",
+        "status": "COMPUTED_PROVISIONAL",
+        "left_censored": true,
+        "right_censored": true,
+        "continues_from_previous_bin": false,
+        "continues_into_next_bin": true,
+        "start_state": "low_speed",
+        "end_state": "moving",
+        "segmentation_policy": "GLOBAL_MASK_SLICE_NO_RESEGMENTATION",
+        "method_status": "PROVISIONAL"
+       },
+       {
+        "bin_index": 1,
+        "raw_interval": [
+         16,
+         19
+        ],
+        "time_interval_s": [
+         0.16,
+         0.19
+        ],
+        "intervals": 3,
+        "exposure_s": 0.03,
+        "low_time_s": 0.02,
+        "moving_time_s": 0.01,
+        "moving_intervals": 1,
+        "low_speed_intervals": 2,
+        "low_speed_fraction": 0.6666666666666666,
+        "moving_speed_median": 10.0,
+        "low_speed_fraction_status": "COMPUTED_PROVISIONAL",
+        "moving_speed_median_status": "COMPUTED_PROVISIONAL",
+        "status": "COMPUTED_PROVISIONAL",
+        "left_censored": true,
+        "right_censored": true,
+        "continues_from_previous_bin": true,
+        "continues_into_next_bin": false,
+        "start_state": "moving",
+        "end_state": "low_speed",
+        "segmentation_policy": "GLOBAL_MASK_SLICE_NO_RESEGMENTATION",
+        "method_status": "PROVISIONAL"
+       },
+       {
+        "bin_index": 2,
+        "raw_interval": [
+         19,
+         23
+        ],
+        "time_interval_s": [
+         0.19,
+         0.23
+        ],
+        "intervals": 4,
+        "exposure_s": 0.04,
+        "low_time_s": 0.0,
+        "moving_time_s": 0.04,
+        "moving_intervals": 4,
+        "low_speed_intervals": 0,
+        "low_speed_fraction": 0.0,
+        "moving_speed_median": 10.0,
+        "low_speed_fraction_status": "COMPUTED_PROVISIONAL",
+        "moving_speed_median_status": "COMPUTED_PROVISIONAL",
+        "status": "COMPUTED_PROVISIONAL",
+        "left_censored": true,
+        "right_censored": true,
+        "continues_from_previous_bin": false,
+        "continues_into_next_bin": false,
+        "start_state": "moving",
+        "end_state": "moving",
+        "segmentation_policy": "GLOBAL_MASK_SLICE_NO_RESEGMENTATION",
+        "method_status": "PROVISIONAL"
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

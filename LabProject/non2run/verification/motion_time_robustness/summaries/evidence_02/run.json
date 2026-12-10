@@ -1,0 +1,7 @@
+{
+  "status": "PASS_SUMMARIES_SYNTHETIC_ENGINEERING",
+  "checks": 11,
+  "mutants": 19,
+  "source_sha256": "bcbe4232e44ec9d2eccb1e30e7c391f60ab4b5f40392867f406705158c440bd4",
+  "method_status": "PROVISIONAL"
+}

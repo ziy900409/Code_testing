@@ -1,0 +1,1302 @@
+{
+ "targets": [
+  "motion_time_robustness_masks:stage_masks",
+  "motion_time_robustness_masks:compare_masks"
+ ],
+ "inputs": "C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\verification\\motion_time_robustness\\masks\\inputs.py",
+ "cases": [
+  {
+   "name": "merge_before_remove",
+   "steps": [
+    {
+     "func": "stage_masks",
+     "file": "../../../tools/motion_time_robustness_masks.py",
+     "line": 73,
+     "source": "def stage_masks(speed, fs, threshold, minimum=.1, gap=.05, offset=0, *, include_segments=True):",
+     "changes": {
+      "speed": {
+       "type": "ndarray",
+       "shape": [
+        22
+       ],
+       "dtype": "int32",
+       "nan": 0,
+       "min": 0.0,
+       "max": 10.0,
+       "values": [
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        0,
+        0,
+        0,
+        0,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10
+       ]
+      },
+      "fs": 100,
+      "threshold": 5,
+      "minimum": 0.1,
+      "gap": 0.05,
+      "offset": 13,
+      "include_segments": true
+     }
+    },
+    {
+     "func": "stage_masks",
+     "file": "../../../tools/motion_time_robustness_masks.py",
+     "line": 80,
+     "source": "fs, offset = _axis(fs, offset)",
+     "changes": {
+      "fs": 100.0
+     }
+    },
+    {
+     "func": "stage_masks",
+     "file": "../../../tools/motion_time_robustness_masks.py",
+     "line": 81,
+     "source": "s = _speed(speed)",
+     "changes": {
+      "s": {
+       "type": "ndarray",
+       "shape": [
+        22
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": 0.0,
+       "max": 10.0,
+       "values": [
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0,
+        10.0
+       ]
+      }
+     }
+    },
+    {
+     "func": "stage_masks",
+     "file": "../../../tools/motion_time_robustness_masks.py",
+     "line": 82,
+     "source": "threshold = _number(threshold, 'THRESHOLD')",
+     "changes": {
+      "threshold": 5.0
+     }
+    },
+    {
+     "func": "stage_masks",
+     "file": "../../../tools/motion_time_robustness_masks.py",
+     "line": 84,
+     "source": "raw = s > threshold",
+     "changes": {
+      "raw": {
+       "type": "ndarray",
+       "shape": [
+        22
+       ],
+       "dtype": "bool",
+       "nan": 0,
+       "min": 0.0,
+       "max": 1.0,
+       "values": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        false,
+        false,
+        false,
+        false,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+       ]
+      }
+     }
+    },
+    {
+     "func": "stage_masks",
+     "file": "../../../tools/motion_time_robustness_masks.py",
+     "line": 85,
+     "source": "after_gap = raw.copy()",
+     "changes": {
+      "after_gap": {
+       "type": "ndarray",
+       "shape": [
+        22
+       ],
+       "dtype": "bool",
+       "nan": 0,
+       "min": 0.0,
+       "max": 1.0,
+       "values": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        false,
+        false,
+        false,
+        false,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+       ]
+      }
+     }
+    },
+    {
+     "func": "stage_masks",
+     "file": "../../../tools/motion_time_robustness_masks.py",
+     "line": 86,
+     "source": "for a,b,state in _runs(raw):",
+     "changes": {
+      "a": 0,
+      "b": 9,
+      "state": true
+     }
+    },
+    {
+     "func": "stage_masks",
+     "file": "../../../tools/motion_time_robustness_masks.py",
+     "line": 86,
+     "source": "for a,b,state in _runs(raw):",
+     "changes": {
+      "a": 9,
+      "b": 13,
+      "state": false
+     }
+    },
+    {
+     "func": "stage_masks",
+     "file": "../../../tools/motion_time_robustness_masks.py",
+     "line": 88,
+     "source": "after_gap[a:b] = True",
+     "changes": {
+      "after_gap": {
+       "type": "ndarray",
+       "shape": [
+        22
+       ],
+       "dtype": "bool",
+       "nan": 0,
+       "min": 1.0,
+       "max": 1.0,
+       "values": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+       ]
+      }
+     }
+    },
+    {
+     "func": "stage_masks",
+     "file": "../../../tools/motion_time_robustness_masks.py",
+     "line": 86,
+     "source": "for a,b,state in _runs(raw):",
+     "changes": {
+      "a": 13,
+      "b": 22,
+      "state": true
+     }
+    },
+    {
+     "func": "stage_masks",
+     "file": "../../../tools/motion_time_robustness_masks.py",
+     "line": 89,
+     "source": "final = after_gap.copy()",
+     "changes": {
+      "final": {
+       "type": "ndarray",
+       "shape": [
+        22
+       ],
+       "dtype": "bool",
+       "nan": 0,
+       "min": 1.0,
+       "max": 1.0,
+       "values": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+       ]
+      }
+     }
+    },
+    {
+     "func": "stage_masks",
+     "file": "../../../tools/motion_time_robustness_masks.py",
+     "line": 90,
+     "source": "for a,b,state in _runs(after_gap):",
+     "changes": {
+      "a": 0
+     }
+    },
+    {
+     "func": "stage_masks",
+     "file": "../../../tools/motion_time_robustness_masks.py",
+     "line": 93,
+     "source": "added = after_gap & ~raw",
+     "changes": {
+      "added": {
+       "type": "ndarray",
+       "shape": [
+        22
+       ],
+       "dtype": "bool",
+       "nan": 0,
+       "min": 0.0,
+       "max": 1.0,
+       "values": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true,
+        true,
+        true,
+        true,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+       ]
+      }
+     }
+    },
+    {
+     "func": "stage_masks",
+     "file": "../../../tools/motion_time_robustness_masks.py",
+     "line": 94,
+     "source": "removed = after_gap & ~final",
+     "changes": {
+      "removed": {
+       "type": "ndarray",
+       "shape": [
+        22
+       ],
+       "dtype": "bool",
+       "nan": 0,
+       "min": 0.0,
+       "max": 0.0,
+       "values": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+       ]
+      }
+     }
+    },
+    {
+     "func": "stage_masks",
+     "file": "../../../tools/motion_time_robustness_masks.py",
+     "line": 95,
+     "source": "masks = dict(raw=raw, after_gap=after_gap, final=final)",
+     "changes": {
+      "masks": {
+       "raw": {
+        "type": "ndarray",
+        "shape": [
+         22
+        ],
+        "dtype": "bool",
+        "nan": 0,
+        "min": 0.0,
+        "max": 1.0,
+        "values": [
+         true,
+         true,
+         true,
+         true,
+         true,
+         true,
+         true,
+         true,
+         true,
+         false,
+         false,
+         false,
+         false,
+         true,
+         true,
+         true,
+         true,
+         true,
+         true,
+         true,
+         true,
+         true
+        ]
+       },
+       "after_gap": {
+        "type": "ndarray",
+        "shape": [
+         22
+        ],
+        "dtype": "bool",
+        "nan": 0,
+        "min": 1.0,
+        "max": 1.0,
+        "values": [
+         true,
+         true,
+         true,
+         true,
+         true,
+         true,
+         true,
+         true,
+         true,
+         true,
+         true,
+         true,
+         true,
+         true,
+         true,
+         true,
+         true,
+         true,
+         true,
+         true,
+         true,
+         true
+        ]
+       },
+       "final": {
+        "type": "ndarray",
+        "shape": [
+         22
+        ],
+        "dtype": "bool",
+        "nan": 0,
+        "min": 1.0,
+        "max": 1.0,
+        "values": [
+         true,
+         true,
+         true,
+         true,
+         true,
+         true,
+         true,
+         true,
+         true,
+         true,
+         true,
+         true,
+         true,
+         true,
+         true,
+         true,
+         true,
+         true,
+         true,
+         true,
+         true,
+         true
+        ]
+       }
+      }
+     }
+    },
+    {
+     "func": "stage_masks",
+     "file": "../../../tools/motion_time_robustness_masks.py",
+     "line": 96,
+     "source": "stages = [_summary(s, masks[key], fs, offset, stage, include_segments) for key,stage in",
+     "changes": {
+      "key": "raw",
+      "stage": "RAW_THRESHOLD"
+     }
+    },
+    {
+     "func": "stage_masks",
+     "file": "../../../tools/motion_time_robustness_masks.py",
+     "line": 96,
+     "source": "stages = [_summary(s, masks[key], fs, offset, stage, include_segments) for key,stage in",
+     "changes": {
+      "key": "after_gap",
+      "stage": "AFTER_GAP_MERGE"
+     }
+    },
+    {
+     "func": "stage_masks",
+     "file": "../../../tools/motion_time_robustness_masks.py",
+     "line": 96,
+     "source": "stages = [_summary(s, masks[key], fs, offset, stage, include_segments) for key,stage in",
+     "changes": {
+      "key": "final",
+      "stage": "FINAL_AFTER_MINIMUM"
+     }
+    },
+    {
+     "func": "stage_masks",
+     "file": "../../../tools/motion_time_robustness_masks.py",
+     "line": 96,
+     "source": "stages = [_summary(s, masks[key], fs, offset, stage, include_segments) for key,stage in",
+     "changes": {
+      "stages": [
+       {
+        "stage": "RAW_THRESHOLD",
+        "low_speed_fraction": 0.18181818181818182,
+        "moving_speed_median": 10.0,
+        "low_speed_fraction_status": "COMPUTED_PROVISIONAL",
+        "moving_speed_median_status": "COMPUTED_PROVISIONAL",
+        "exposure_s": 0.22,
+        "moving_intervals": 18,
+        "low_speed_intervals": 4,
+        "segments": [
+         {
+          "type": "dict",
+          "repr": "{'state': 'moving', 'raw_interval': [13, 22], 'time_interval_s': [0.13, 0.22], 'duration_s': 0.09, 'censored': True}"
+         },
+         {
+          "type": "dict",
+          "repr": "{'state': 'low_speed', 'raw_interval': [22, 26], 'time_interval_s': [0.22, 0.26], 'duration_s': 0.04, 'censored': False}"
+         },
+         {
+          "type": "dict",
+          "repr": "{'state': 'moving', 'raw_interval': [26, 35], 'time_interval_s': [0.26, 0.35], 'duration_s': 0.09, 'censored': True}"
+         }
+        ]
+       },
+       {
+        "stage": "AFTER_GAP_MERGE",
+        "low_speed_fraction": 0.0,
+        "moving_speed_median": 10.0,
+        "low_speed_fraction_status": "COMPUTED_PROVISIONAL",
+        "moving_speed_median_status": "COMPUTED_PROVISIONAL",
+        "exposure_s": 0.22,
+        "moving_intervals": 22,
+        "low_speed_intervals": 0,
+        "segments": [
+         {
+          "type": "dict",
+          "repr": "{'state': 'moving', 'raw_interval': [13, 35], 'time_interval_s': [0.13, 0.35], 'duration_s': 0.22, 'censored': True}"
+         }
+        ]
+       },
+       {
+        "stage": "FINAL_AFTER_MINIMUM",
+        "low_speed_fraction": 0.0,
+        "moving_speed_median": 10.0,
+        "low_speed_fraction_status": "COMPUTED_PROVISIONAL",
+        "moving_speed_median_status": "COMPUTED_PROVISIONAL",
+        "exposure_s": 0.22,
+        "moving_intervals": 22,
+        "low_speed_intervals": 0,
+        "segments": [
+         {
+          "type": "dict",
+          "repr": "{'state': 'moving', 'raw_interval': [13, 35], 'time_interval_s': [0.13, 0.35], 'duration_s': 0.22, 'censored': True}"
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "func": "stage_masks",
+     "file": "../../../tools/motion_time_robustness_masks.py",
+     "line": 98,
+     "source": "counts = dict(added_by_gap=int(added.sum()), removed_after_minimum=int(removed.sum()),",
+     "changes": {
+      "counts": {
+       "added_by_gap": 4,
+       "removed_after_minimum": 0,
+       "added_then_removed": 0,
+       "net_low_count_delta": -4
+      }
+     }
+    },
+    {
+     "func": "stage_masks",
+     "file": "../../../tools/motion_time_robustness_masks.py",
+     "line": 101,
+     "source": "return",
+     "changes": {
+      "<return>": {
+       "masks": {
+        "raw": {
+         "type": "ndarray",
+         "shape": [
+          22
+         ],
+         "dtype": "bool",
+         "nan": 0,
+         "min": 0.0,
+         "max": 1.0,
+         "values": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          false,
+          false,
+          false,
+          false,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+         ]
+        },
+        "after_gap": {
+         "type": "ndarray",
+         "shape": [
+          22
+         ],
+         "dtype": "bool",
+         "nan": 0,
+         "min": 1.0,
+         "max": 1.0,
+         "values": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+         ]
+        },
+        "final": {
+         "type": "ndarray",
+         "shape": [
+          22
+         ],
+         "dtype": "bool",
+         "nan": 0,
+         "min": 1.0,
+         "max": 1.0,
+         "values": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+         ]
+        }
+       },
+       "change_masks": {
+        "added_by_gap": {
+         "type": "ndarray",
+         "shape": [
+          22
+         ],
+         "dtype": "bool",
+         "nan": 0,
+         "min": 0.0,
+         "max": 1.0,
+         "values": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          true,
+          true,
+          true,
+          true,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+         ]
+        },
+        "removed_after_minimum": {
+         "type": "ndarray",
+         "shape": [
+          22
+         ],
+         "dtype": "bool",
+         "nan": 0,
+         "min": 0.0,
+         "max": 0.0,
+         "values": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+         ]
+        },
+        "added_then_removed": {
+         "type": "ndarray",
+         "shape": [
+          22
+         ],
+         "dtype": "bool",
+         "nan": 0,
+         "min": 0.0,
+         "max": 0.0,
+         "values": [
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false,
+          false
+         ]
+        }
+       },
+       "stages": [
+        {
+         "stage": "RAW_THRESHOLD",
+         "low_speed_fraction": 0.18181818181818182,
+         "moving_speed_median": 10.0,
+         "low_speed_fraction_status": "COMPUTED_PROVISIONAL",
+         "moving_speed_median_status": "COMPUTED_PROVISIONAL",
+         "exposure_s": 0.22,
+         "moving_intervals": 18,
+         "low_speed_intervals": 4,
+         "segments": {
+          "type": "list",
+          "repr": "[{'state': 'moving', 'raw_interval': [13, 22], 'time_interval_s': [0.13, 0.22], 'duration_s': 0.09, 'censored': True}, {'state': 'low_speed', 'raw_interval': [22, 26], 'time_interval_s': [0.22, 0.2..."
+         }
+        },
+        {
+         "stage": "AFTER_GAP_MERGE",
+         "low_speed_fraction": 0.0,
+         "moving_speed_median": 10.0,
+         "low_speed_fraction_status": "COMPUTED_PROVISIONAL",
+         "moving_speed_median_status": "COMPUTED_PROVISIONAL",
+         "exposure_s": 0.22,
+         "moving_intervals": 22,
+         "low_speed_intervals": 0,
+         "segments": {
+          "type": "list",
+          "repr": "[{'state': 'moving', 'raw_interval': [13, 35], 'time_interval_s': [0.13, 0.35], 'duration_s': 0.22, 'censored': True}]"
+         }
+        },
+        {
+         "stage": "FINAL_AFTER_MINIMUM",
+         "low_speed_fraction": 0.0,
+         "moving_speed_median": 10.0,
+         "low_speed_fraction_status": "COMPUTED_PROVISIONAL",
+         "moving_speed_median_status": "COMPUTED_PROVISIONAL",
+         "exposure_s": 0.22,
+         "moving_intervals": 22,
+         "low_speed_intervals": 0,
+         "segments": {
+          "type": "list",
+          "repr": "[{'state': 'moving', 'raw_interval': [13, 35], 'time_interval_s': [0.13, 0.35], 'duration_s': 0.22, 'censored': True}]"
+         }
+        }
+       ],
+       "counts": {
+        "added_by_gap": 4,
+        "removed_after_minimum": 0,
+        "added_then_removed": 0,
+        "net_low_count_delta": -4
+       },
+       "fs": 100.0,
+       "offset": 13,
+       "interval_count": 22,
+       "raw_interval": [
+        13,
+        35
+       ],
+       "threshold_mm_s": 5.0,
+       "minimum_move_s": 0.1,
+       "merge_low_gap_s": 0.05,
+       "method_status": "PROVISIONAL"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "name": "same_low_fraction_different_intervals",
+   "steps": [
+    {
+     "func": "compare_masks",
+     "file": "../../../tools/motion_time_robustness_masks.py",
+     "line": 108,
+     "source": "def compare_masks(a, b, fs, offset=0):",
+     "changes": {
+      "a": [
+       1,
+       1,
+       0,
+       0
+      ],
+      "b": [
+       1,
+       0,
+       1,
+       0
+      ],
+      "fs": 100,
+      "offset": 17
+     }
+    },
+    {
+     "func": "compare_masks",
+     "file": "../../../tools/motion_time_robustness_masks.py",
+     "line": 110,
+     "source": "a,b,fs,offset = _paired(a,b,fs,offset)",
+     "changes": {
+      "a": {
+       "type": "ndarray",
+       "shape": [
+        4
+       ],
+       "dtype": "bool",
+       "nan": 0,
+       "min": 0.0,
+       "max": 1.0,
+       "values": [
+        true,
+        true,
+        false,
+        false
+       ]
+      },
+      "b": {
+       "type": "ndarray",
+       "shape": [
+        4
+       ],
+       "dtype": "bool",
+       "nan": 0,
+       "min": 0.0,
+       "max": 1.0,
+       "values": [
+        true,
+        false,
+        true,
+        false
+       ]
+      },
+      "fs": 100.0
+     }
+    },
+    {
+     "func": "compare_masks",
+     "file": "../../../tools/motion_time_robustness_masks.py",
+     "line": 111,
+     "source": "n = len(a)",
+     "changes": {
+      "n": 4
+     }
+    },
+    {
+     "func": "compare_masks",
+     "file": "../../../tools/motion_time_robustness_masks.py",
+     "line": 112,
+     "source": "disagreement = int(np.count_nonzero(a != b))",
+     "changes": {
+      "disagreement": 2
+     }
+    },
+    {
+     "func": "compare_masks",
+     "file": "../../../tools/motion_time_robustness_masks.py",
+     "line": 113,
+     "source": "states = {}",
+     "changes": {
+      "states": {}
+     }
+    },
+    {
+     "func": "compare_masks",
+     "file": "../../../tools/motion_time_robustness_masks.py",
+     "line": 114,
+     "source": "for name,state in [('moving',True),('low_speed',False)]:",
+     "changes": {
+      "name": "moving",
+      "state": true
+     }
+    },
+    {
+     "func": "compare_masks",
+     "file": "../../../tools/motion_time_robustness_masks.py",
+     "line": 115,
+     "source": "sa, sb = a == state, b == state",
+     "changes": {
+      "sa": {
+       "type": "ndarray",
+       "shape": [
+        4
+       ],
+       "dtype": "bool",
+       "nan": 0,
+       "min": 0.0,
+       "max": 1.0,
+       "values": [
+        true,
+        true,
+        false,
+        false
+       ]
+      },
+      "sb": {
+       "type": "ndarray",
+       "shape": [
+        4
+       ],
+       "dtype": "bool",
+       "nan": 0,
+       "min": 0.0,
+       "max": 1.0,
+       "values": [
+        true,
+        false,
+        true,
+        false
+       ]
+      }
+     }
+    },
+    {
+     "func": "compare_masks",
+     "file": "../../../tools/motion_time_robustness_masks.py",
+     "line": 116,
+     "source": "intersection = int(np.count_nonzero(sa & sb))",
+     "changes": {
+      "intersection": 1
+     }
+    },
+    {
+     "func": "compare_masks",
+     "file": "../../../tools/motion_time_robustness_masks.py",
+     "line": 117,
+     "source": "union = int(np.count_nonzero(sa | sb))",
+     "changes": {
+      "union": 3
+     }
+    },
+    {
+     "func": "compare_masks",
+     "file": "../../../tools/motion_time_robustness_masks.py",
+     "line": 118,
+     "source": "states[name] = dict(a_intervals=int(sa.sum()), b_intervals=int(sb.sum()),",
+     "changes": {
+      "states": {
+       "moving": {
+        "a_intervals": 2,
+        "b_intervals": 2,
+        "intersection_intervals": 1,
+        "union_intervals": 3,
+        "intersection_s": 0.01,
+        "union_s": 0.03,
+        "jaccard": 0.3333333333333333,
+        "status": "COMPUTED"
+       }
+      }
+     }
+    },
+    {
+     "func": "compare_masks",
+     "file": "../../../tools/motion_time_robustness_masks.py",
+     "line": 114,
+     "source": "for name,state in [('moving',True),('low_speed',False)]:",
+     "changes": {
+      "name": "low_speed",
+      "state": false
+     }
+    },
+    {
+     "func": "compare_masks",
+     "file": "../../../tools/motion_time_robustness_masks.py",
+     "line": 115,
+     "source": "sa, sb = a == state, b == state",
+     "changes": {
+      "sa": {
+       "type": "ndarray",
+       "shape": [
+        4
+       ],
+       "dtype": "bool",
+       "nan": 0,
+       "min": 0.0,
+       "max": 1.0,
+       "values": [
+        false,
+        false,
+        true,
+        true
+       ]
+      },
+      "sb": {
+       "type": "ndarray",
+       "shape": [
+        4
+       ],
+       "dtype": "bool",
+       "nan": 0,
+       "min": 0.0,
+       "max": 1.0,
+       "values": [
+        false,
+        true,
+        false,
+        true
+       ]
+      }
+     }
+    },
+    {
+     "func": "compare_masks",
+     "file": "../../../tools/motion_time_robustness_masks.py",
+     "line": 118,
+     "source": "states[name] = dict(a_intervals=int(sa.sum()), b_intervals=int(sb.sum()),",
+     "changes": {
+      "states": {
+       "moving": {
+        "a_intervals": 2,
+        "b_intervals": 2,
+        "intersection_intervals": 1,
+        "union_intervals": 3,
+        "intersection_s": 0.01,
+        "union_s": 0.03,
+        "jaccard": 0.3333333333333333,
+        "status": "COMPUTED"
+       },
+       "low_speed": {
+        "a_intervals": 2,
+        "b_intervals": 2,
+        "intersection_intervals": 1,
+        "union_intervals": 3,
+        "intersection_s": 0.01,
+        "union_s": 0.03,
+        "jaccard": 0.3333333333333333,
+        "status": "COMPUTED"
+       }
+      }
+     }
+    },
+    {
+     "func": "compare_masks",
+     "file": "../../../tools/motion_time_robustness_masks.py",
+     "line": 124,
+     "source": "for key,mask in [('a',a),('b',b)]}",
+     "changes": {
+      "key": "a",
+      "mask": {
+       "type": "ndarray",
+       "shape": [
+        4
+       ],
+       "dtype": "bool",
+       "nan": 0,
+       "min": 0.0,
+       "max": 1.0,
+       "values": [
+        true,
+        true,
+        false,
+        false
+       ]
+      }
+     }
+    },
+    {
+     "func": "compare_masks",
+     "file": "../../../tools/motion_time_robustness_masks.py",
+     "line": 124,
+     "source": "for key,mask in [('a',a),('b',b)]}",
+     "changes": {
+      "key": "b",
+      "mask": {
+       "type": "ndarray",
+       "shape": [
+        4
+       ],
+       "dtype": "bool",
+       "nan": 0,
+       "min": 0.0,
+       "max": 1.0,
+       "values": [
+        true,
+        false,
+        true,
+        false
+       ]
+      }
+     }
+    },
+    {
+     "func": "compare_masks",
+     "file": "../../../tools/motion_time_robustness_masks.py",
+     "line": 123,
+     "source": "degeneracy = {key:('ALL_MOVING' if mask.all() else 'ALL_LOW_SPEED' if not mask.any() else 'MIXED')",
+     "changes": {
+      "degeneracy": {
+       "a": "MIXED",
+       "b": "MIXED"
+      }
+     }
+    },
+    {
+     "func": "compare_masks",
+     "file": "../../../tools/motion_time_robustness_masks.py",
+     "line": 125,
+     "source": "low_a, low_b = int(np.count_nonzero(~a))/n, int(np.count_nonzero(~b))/n",
+     "changes": {
+      "low_a": 0.5,
+      "low_b": 0.5
+     }
+    },
+    {
+     "func": "compare_masks",
+     "file": "../../../tools/motion_time_robustness_masks.py",
+     "line": 126,
+     "source": "return",
+     "changes": {
+      "<return>": {
+       "interval_count": 4,
+       "raw_interval": [
+        17,
+        21
+       ],
+       "exposure_s": 0.04,
+       "disagreement_intervals": 2,
+       "disagreement_s": 0.02,
+       "disagreement_fraction": 0.5,
+       "states": {
+        "moving": {
+         "a_intervals": 2,
+         "b_intervals": 2,
+         "intersection_intervals": 1,
+         "union_intervals": 3,
+         "intersection_s": 0.01,
+         "union_s": 0.03,
+         "jaccard": 0.3333333333333333,
+         "status": "COMPUTED"
+        },
+        "low_speed": {
+         "a_intervals": 2,
+         "b_intervals": 2,
+         "intersection_intervals": 1,
+         "union_intervals": 3,
+         "intersection_s": 0.01,
+         "union_s": 0.03,
+         "jaccard": 0.3333333333333333,
+         "status": "COMPUTED"
+        }
+       },
+       "degeneracy": {
+        "a": "MIXED",
+        "b": "MIXED"
+       },
+       "low_speed_fraction_a": 0.5,
+       "low_speed_fraction_b": 0.5,
+       "low_speed_fraction_delta": 0.0,
+       "comparison_direction": "B_MINUS_A",
+       "comparison_kind": "WITHIN_RECORDING_SETTING_DIFFERENCE_NOT_ACCURACY"
+      }
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,136 @@
+{
+ "targets": [
+  "motion_time_robustness_io:packed_masks"
+ ],
+ "inputs": "LabProject/non2run/verification/motion_time_robustness/io_engineering/trace_inputs.py",
+ "cases": [
+  {
+   "name": "eleven_intervals_offset13",
+   "steps": [
+    {
+     "func": "packed_masks",
+     "file": "../../../tools/motion_time_robustness_io.py",
+     "line": 170,
+     "source": "def packed_masks(path, masks, fs, offset):",
+     "changes": {
+      "path": {
+       "type": "WindowsPath",
+       "repr": "WindowsPath('C:/Users/HSINYH~1.YAN/AppData/Local/Temp/robustness_pack_trace_uf80zpv7/mask.npz')"
+      },
+      "masks": {
+       "one": {
+        "type": "ndarray",
+        "shape": [
+         11
+        ],
+        "dtype": "bool",
+        "nan": 0,
+        "min": 0.0,
+        "max": 1.0,
+        "values": [
+         true,
+         false,
+         true,
+         true,
+         false,
+         false,
+         true,
+         false,
+         true,
+         false,
+         true
+        ]
+       }
+      },
+      "fs": 180.0,
+      "offset": 13
+     }
+    },
+    {
+     "func": "packed_masks",
+     "file": "../../../tools/motion_time_robustness_io.py",
+     "line": 171,
+     "source": "names=list(masks);lengths=[len(masks[n]) for n in names]",
+     "changes": {
+      "names": [
+       "one"
+      ],
+      "n": "one"
+     }
+    },
+    {
+     "func": "packed_masks",
+     "file": "../../../tools/motion_time_robustness_io.py",
+     "line": 171,
+     "source": "names=list(masks);lengths=[len(masks[n]) for n in names]",
+     "changes": {
+      "lengths": [
+       11
+      ]
+     }
+    },
+    {
+     "func": "packed_masks",
+     "file": "../../../tools/motion_time_robustness_io.py",
+     "line": 173,
+     "source": "n=lengths[0]",
+     "changes": {
+      "n": 11
+     }
+    },
+    {
+     "func": "packed_masks",
+     "file": "../../../tools/motion_time_robustness_io.py",
+     "line": 174,
+     "source": "packed=np.stack([np.packbits(np.asarray(masks[nm],bool),bitorder='little') for nm in names])",
+     "changes": {
+      "nm": "one"
+     }
+    },
+    {
+     "func": "packed_masks",
+     "file": "../../../tools/motion_time_robustness_io.py",
+     "line": 174,
+     "source": "packed=np.stack([np.packbits(np.asarray(masks[nm],bool),bitorder='little') for nm in names])",
+     "changes": {
+      "packed": {
+       "type": "ndarray",
+       "shape": [
+        1,
+        2
+       ],
+       "dtype": "uint8",
+       "nan": 0,
+       "min": 5.0,
+       "max": 77.0,
+       "values": [
+        [
+         77,
+         5
+        ]
+       ]
+      }
+     }
+    },
+    {
+     "func": "packed_masks",
+     "file": "../../../tools/motion_time_robustness_io.py",
+     "line": 176,
+     "source": "for i,nm in enumerate(names):",
+     "changes": {
+      "i": 0
+     }
+    },
+    {
+     "func": "packed_masks",
+     "file": "../../../tools/motion_time_robustness_io.py",
+     "line": 176,
+     "source": "return",
+     "changes": {
+      "<return>": null
+     }
+    }
+   ]
+  }
+ ]
+}

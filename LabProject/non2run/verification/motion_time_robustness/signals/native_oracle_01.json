@@ -1,0 +1,185 @@
+{
+  "source_sha256": "e4a4c320961145499fccc535de539fccfcf2b80640803aaf146bdfd25562ed4a",
+  "rows": [
+    {
+      "fs": 50,
+      "branch": "baseline",
+      "speed_max_abs_difference_mm_s": 5.262457136723242e-13,
+      "passed": true
+    },
+    {
+      "fs": 50,
+      "branch": "cutoff_6",
+      "speed_max_abs_difference_mm_s": 6.723510637129948e-13,
+      "passed": true
+    },
+    {
+      "fs": 50,
+      "branch": "cutoff_20",
+      "speed_max_abs_difference_mm_s": 1.2789769243681803e-12,
+      "passed": true
+    },
+    {
+      "fs": 50,
+      "branch": "pad_even",
+      "speed_max_abs_difference_mm_s": 5.102585021177219e-13,
+      "passed": true
+    },
+    {
+      "fs": 50,
+      "branch": "pad_constant",
+      "speed_max_abs_difference_mm_s": 5.795364188543317e-13,
+      "passed": true
+    },
+    {
+      "fs": 50,
+      "branch": "padlen_21",
+      "speed_max_abs_difference_mm_s": 5.293543381412746e-13,
+      "passed": true
+    },
+    {
+      "fs": 100,
+      "branch": "baseline",
+      "speed_max_abs_difference_mm_s": 1.3962164757685969e-12,
+      "passed": true
+    },
+    {
+      "fs": 100,
+      "branch": "cutoff_6",
+      "speed_max_abs_difference_mm_s": 1.4206413823103503e-12,
+      "passed": true
+    },
+    {
+      "fs": 100,
+      "branch": "cutoff_20",
+      "speed_max_abs_difference_mm_s": 1.2545520178264269e-12,
+      "passed": true
+    },
+    {
+      "fs": 100,
+      "branch": "pad_even",
+      "speed_max_abs_difference_mm_s": 1.071587263368201e-12,
+      "passed": true
+    },
+    {
+      "fs": 100,
+      "branch": "pad_constant",
+      "speed_max_abs_difference_mm_s": 1.0942358130705543e-12,
+      "passed": true
+    },
+    {
+      "fs": 100,
+      "branch": "padlen_21",
+      "speed_max_abs_difference_mm_s": 1.2283507544452732e-12,
+      "passed": true
+    },
+    {
+      "fs": 180,
+      "branch": "baseline",
+      "speed_max_abs_difference_mm_s": 2.6565416533230746e-12,
+      "passed": true
+    },
+    {
+      "fs": 180,
+      "branch": "cutoff_6",
+      "speed_max_abs_difference_mm_s": 3.526068326209497e-12,
+      "passed": true
+    },
+    {
+      "fs": 180,
+      "branch": "cutoff_20",
+      "speed_max_abs_difference_mm_s": 1.9975132659055816e-12,
+      "passed": true
+    },
+    {
+      "fs": 180,
+      "branch": "pad_even",
+      "speed_max_abs_difference_mm_s": 2.632560835991171e-12,
+      "passed": true
+    },
+    {
+      "fs": 180,
+      "branch": "pad_constant",
+      "speed_max_abs_difference_mm_s": 2.71282996067157e-12,
+      "passed": true
+    },
+    {
+      "fs": 180,
+      "branch": "padlen_21",
+      "speed_max_abs_difference_mm_s": 1.9957369090661814e-12,
+      "passed": true
+    },
+    {
+      "fs": 200,
+      "branch": "baseline",
+      "speed_max_abs_difference_mm_s": 2.5561774918969604e-12,
+      "passed": true
+    },
+    {
+      "fs": 200,
+      "branch": "cutoff_6",
+      "speed_max_abs_difference_mm_s": 3.595790332155957e-12,
+      "passed": true
+    },
+    {
+      "fs": 200,
+      "branch": "cutoff_20",
+      "speed_max_abs_difference_mm_s": 3.0104807535735745e-12,
+      "passed": true
+    },
+    {
+      "fs": 200,
+      "branch": "pad_even",
+      "speed_max_abs_difference_mm_s": 2.561506562415161e-12,
+      "passed": true
+    },
+    {
+      "fs": 200,
+      "branch": "pad_constant",
+      "speed_max_abs_difference_mm_s": 3.163691530971846e-12,
+      "passed": true
+    },
+    {
+      "fs": 200,
+      "branch": "padlen_21",
+      "speed_max_abs_difference_mm_s": 2.993827408204197e-12,
+      "passed": true
+    },
+    {
+      "fs": 250,
+      "branch": "baseline",
+      "speed_max_abs_difference_mm_s": 4.11581879689038e-12,
+      "passed": true
+    },
+    {
+      "fs": 250,
+      "branch": "cutoff_6",
+      "speed_max_abs_difference_mm_s": 5.291322935363496e-12,
+      "passed": true
+    },
+    {
+      "fs": 250,
+      "branch": "cutoff_20",
+      "speed_max_abs_difference_mm_s": 3.1796787425264483e-12,
+      "passed": true
+    },
+    {
+      "fs": 250,
+      "branch": "pad_even",
+      "speed_max_abs_difference_mm_s": 3.880451515669847e-12,
+      "passed": true
+    },
+    {
+      "fs": 250,
+      "branch": "pad_constant",
+      "speed_max_abs_difference_mm_s": 3.467004461299439e-12,
+      "passed": true
+    },
+    {
+      "fs": 250,
+      "branch": "padlen_21",
+      "speed_max_abs_difference_mm_s": 4.037770118259232e-12,
+      "passed": true
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+PRIMARY_RECORDINGS 0
+MOTION_TIME_ROBUSTNESS_PRIMARY_COMPLETE 747853f7204a7361f9993ab382ee79f3155ce1af9378461635967f1bb837664a
+findfont: Font family ['cmsy10'] not found. Falling back to DejaVu Sans.
+findfont: Font family ['cmr10'] not found. Falling back to DejaVu Sans.
+findfont: Font family ['cmtt10'] not found. Falling back to DejaVu Sans.
+findfont: Font family ['cmmi10'] not found. Falling back to DejaVu Sans.
+findfont: Font family ['cmb10'] not found. Falling back to DejaVu Sans.
+findfont: Font family ['cmss10'] not found. Falling back to DejaVu Sans.
+findfont: Font family ['cmex10'] not found. Falling back to DejaVu Sans.
+C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\tools\motion_time_robustness_report.py:17: UserWarning: This figure includes Axes that are not compatible with tight_layout, so results might be incorrect.
+  fig.suptitle(title+' | PROVISIONAL');fig.tight_layout(rect=(0,0,1,.96))
+C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\tools\motion_time_robustness_report.py:17: UserWarning: This figure includes Axes that are not compatible with tight_layout, so results might be incorrect.
+  fig.suptitle(title+' | PROVISIONAL');fig.tight_layout(rect=(0,0,1,.96))
+C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\tools\motion_time_robustness_report.py:17: UserWarning: This figure includes Axes that are not compatible with tight_layout, so results might be incorrect.
+  fig.suptitle(title+' | PROVISIONAL');fig.tight_layout(rect=(0,0,1,.96))
+C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\tools\motion_time_robustness_report.py:17: UserWarning: This figure includes Axes that are not compatible with tight_layout, so results might be incorrect.
+  fig.suptitle(title+' | PROVISIONAL');fig.tight_layout(rect=(0,0,1,.96))
+C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\tools\motion_time_robustness_report.py:17: UserWarning: This figure includes Axes that are not compatible with tight_layout, so results might be incorrect.
+  fig.suptitle(title+' | PROVISIONAL');fig.tight_layout(rect=(0,0,1,.96))
+C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\tools\motion_time_robustness_report.py:17: UserWarning: This figure includes Axes that are not compatible with tight_layout, so results might be incorrect.
+  fig.suptitle(title+' | PROVISIONAL');fig.tight_layout(rect=(0,0,1,.96))

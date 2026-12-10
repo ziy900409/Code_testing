@@ -1,0 +1,123 @@
+{
+  "source_sha256": "82c469d0db396395157dc4dd0042fe362f314c3dcfb4d0897844120d7ee064b1",
+  "acceptance_sha256": {
+    "verification/motion_time_robustness/io_engineering/checks.py": "247077d98a843241e2cb2be212973197b86aac247ddb8edbc6b7d15998dcfab2",
+    "tests/test_motion_time_robustness_io_engineering.py": "40610314b2568060c1f72aebd9cefad51ac841d6f67d195237f37cbab4aa3356",
+    "tests/test_motion_time_robustness_io.py": "0e7472a6950a6b25088552014ae81015c8f1fd0f99850604b51ec6ce02968774"
+  },
+  "rows": [
+    {
+      "mutant": "M0",
+      "checks": {
+        "tests": 4,
+        "assertion_failures": 0,
+        "errors": 0,
+        "exit_code": 0,
+        "log": "test_fixed_seal_and_nonzero_offset (__main__.RootIOChecks.test_fixed_seal_and_nonzero_offset) ... ok\ntest_freeze_includes_tests (__main__.RootIOChecks.test_freeze_includes_tests) ... ok\ntest_pack_length_offset_and_padding (__main__.RootIOChecks.test_pack_length_offset_and_padding) ... ok\ntest_score_closed (__main__.RootIOChecks.test_score_closed) ... ok\n\n----------------------------------------------------------------------\nRan 4 tests in 2.299s\n\nOK\n"
+      },
+      "repository": {
+        "tests": 8,
+        "assertion_failures": 0,
+        "errors": 0,
+        "exit_code": 0,
+        "log": "........\n----------------------------------------------------------------------\nRan 8 tests in 3.241s\n\nOK\n"
+      },
+      "classification": "baseline"
+    },
+    {
+      "mutant": "seal_gate",
+      "checks": {
+        "tests": 4,
+        "assertion_failures": 1,
+        "errors": 0,
+        "exit_code": 1,
+        "log": "test_fixed_seal_and_nonzero_offset (__main__.RootIOChecks.test_fixed_seal_and_nonzero_offset) ... FAIL\ntest_freeze_includes_tests (__main__.RootIOChecks.test_freeze_includes_tests) ... ok\ntest_pack_length_offset_and_padding (__main__.RootIOChecks.test_pack_length_offset_and_padding) ... ok\ntest_score_closed (__main__.RootIOChecks.test_score_closed) ... ok\n\n======================================================================\nFAIL: test_fixed_seal_and_nonzero_offset (__main__.RootIOChecks.test_fixed_seal_and_nonzero_offset)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\HSINYH~1.YAN\\AppData\\Local\\Temp\\robustness_root_mutations_hsvwg24l\\unit\\verification\\motion_time_robustness\\io_engineering\\checks.py\", line 23, in test_fixed_seal_and_nonzero_offset\n    with self.assertRaises(ValueError):io.sources(root,bad)\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: ValueError not raised\n\n----------------------------------------------------------------------\nRan 4 tests in 2.487s\n\nFAILED (failures=1)\n"
+      },
+      "repository": {
+        "tests": 8,
+        "assertion_failures": 2,
+        "errors": 0,
+        "exit_code": 1,
+        "log": "...FF...\n======================================================================\nFAIL: test_source_links_and_cached_axis (test_motion_time_robustness_io.IOChecks.test_source_links_and_cached_axis)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\HSINYH~1.YAN\\AppData\\Local\\Temp\\robustness_root_mutations_hsvwg24l\\unit\\tests\\test_motion_time_robustness_io.py\", line 49, in test_source_links_and_cached_axis\n    with self.assertRaises(ValueError):sources(root,bad)\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: ValueError not raised\n\n======================================================================\nFAIL: test_fixed_seal_and_nonzero_offset (robustness_root_io_checks.RootIOChecks.test_fixed_seal_and_nonzero_offset)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\Hsin.YH.Yang\\AppData\\Local\\Temp\\robustness_root_mutations_hsvwg24l\\unit\\verification\\motion_time_robustness\\io_engineering\\checks.py\", line 23, in test_fixed_seal_and_nonzero_offset\n    with self.assertRaises(ValueError):io.sources(root,bad)\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: ValueError not raised\n\n----------------------------------------------------------------------\nRan 8 tests in 3.488s\n\nFAILED (failures=2)\n"
+      },
+      "classification": "assertion_killed"
+    },
+    {
+      "mutant": "cached_offset",
+      "checks": {
+        "tests": 4,
+        "assertion_failures": 1,
+        "errors": 0,
+        "exit_code": 1,
+        "log": "test_fixed_seal_and_nonzero_offset (__main__.RootIOChecks.test_fixed_seal_and_nonzero_offset) ... FAIL\ntest_freeze_includes_tests (__main__.RootIOChecks.test_freeze_includes_tests) ... ok\ntest_pack_length_offset_and_padding (__main__.RootIOChecks.test_pack_length_offset_and_padding) ... ok\ntest_score_closed (__main__.RootIOChecks.test_score_closed) ... ok\n\n======================================================================\nFAIL: test_fixed_seal_and_nonzero_offset (__main__.RootIOChecks.test_fixed_seal_and_nonzero_offset)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\HSINYH~1.YAN\\AppData\\Local\\Temp\\robustness_root_mutations_hsvwg24l\\unit\\verification\\motion_time_robustness\\io_engineering\\checks.py\", line 20, in test_fixed_seal_and_nonzero_offset\n    self.assertEqual((fs,lo),(100.,13))\nAssertionError: Tuples differ: (100.0, 0) != (100.0, 13)\n\nFirst differing element 1:\n0\n13\n\n- (100.0, 0)\n?         ^\n\n+ (100.0, 13)\n?         ^^\n\n\n----------------------------------------------------------------------\nRan 4 tests in 2.218s\n\nFAILED (failures=1)\n"
+      },
+      "repository": {
+        "tests": 8,
+        "assertion_failures": 3,
+        "errors": 0,
+        "exit_code": 1,
+        "log": ".F.FF...\n======================================================================\nFAIL: test_fractional_native_fs_window (test_motion_time_robustness_io.IOChecks.test_fractional_native_fs_window)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\HSINYH~1.YAN\\AppData\\Local\\Temp\\robustness_root_mutations_hsvwg24l\\unit\\tests\\test_motion_time_robustness_io.py\", line 41, in test_fractional_native_fs_window\n    self.assertEqual((len(result[0]),result[1],result[2]),(2002,fs,13))\nAssertionError: Tuples differ: (2002, 100.125, 0) != (2002, 100.125, 13)\n\nFirst differing element 2:\n0\n13\n\n- (2002, 100.125, 0)\n?                 ^\n\n+ (2002, 100.125, 13)\n?                 ^^\n\n\n======================================================================\nFAIL: test_source_links_and_cached_axis (test_motion_time_robustness_io.IOChecks.test_source_links_and_cached_axis)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\HSINYH~1.YAN\\AppData\\Local\\Temp\\robustness_root_mutations_hsvwg24l\\unit\\tests\\test_motion_time_robustness_io.py\", line 47, in test_source_links_and_cached_axis\n    self.assertEqual((len(s),fs,lo),(1999,100.,13))\nAssertionError: Tuples differ: (1999, 100.0, 0) != (1999, 100.0, 13)\n\nFirst differing element 2:\n0\n13\n\n- (1999, 100.0, 0)\n?               ^\n\n+ (1999, 100.0, 13)\n?               ^^\n\n\n======================================================================\nFAIL: test_fixed_seal_and_nonzero_offset (robustness_root_io_checks.RootIOChecks.test_fixed_seal_and_nonzero_offset)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\Hsin.YH.Yang\\AppData\\Local\\Temp\\robustness_root_mutations_hsvwg24l\\unit\\verification\\motion_time_robustness\\io_engineering\\checks.py\", line 20, in test_fixed_seal_and_nonzero_offset\n    self.assertEqual((fs,lo),(100.,13))\nAssertionError: Tuples differ: (100.0, 0) != (100.0, 13)\n\nFirst differing element 1:\n0\n13\n\n- (100.0, 0)\n?         ^\n\n+ (100.0, 13)\n?         ^^\n\n\n----------------------------------------------------------------------\nRan 8 tests in 2.864s\n\nFAILED (failures=3)\n"
+      },
+      "classification": "assertion_killed"
+    },
+    {
+      "mutant": "pack_length",
+      "checks": {
+        "tests": 4,
+        "assertion_failures": 1,
+        "errors": 0,
+        "exit_code": 1,
+        "log": "test_fixed_seal_and_nonzero_offset (__main__.RootIOChecks.test_fixed_seal_and_nonzero_offset) ... ok\ntest_freeze_includes_tests (__main__.RootIOChecks.test_freeze_includes_tests) ... ok\ntest_pack_length_offset_and_padding (__main__.RootIOChecks.test_pack_length_offset_and_padding) ... FAIL\ntest_score_closed (__main__.RootIOChecks.test_score_closed) ... ok\n\n======================================================================\nFAIL: test_pack_length_offset_and_padding (__main__.RootIOChecks.test_pack_length_offset_and_padding)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\HSINYH~1.YAN\\AppData\\Local\\Temp\\robustness_root_mutations_hsvwg24l\\unit\\verification\\motion_time_robustness\\io_engineering\\checks.py\", line 30, in test_pack_length_offset_and_padding\n    self.assertEqual(int(z['n']),11);self.assertEqual(int(z['offset']),13)\n    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: 16 != 11\n\n----------------------------------------------------------------------\nRan 4 tests in 2.452s\n\nFAILED (failures=1)\n"
+      },
+      "repository": {
+        "tests": 8,
+        "assertion_failures": 2,
+        "errors": 0,
+        "exit_code": 1,
+        "log": "..F...F.\n======================================================================\nFAIL: test_score_policy_and_packbits (test_motion_time_robustness_io.IOChecks.test_score_policy_and_packbits)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\HSINYH~1.YAN\\AppData\\Local\\Temp\\robustness_root_mutations_hsvwg24l\\unit\\tests\\test_motion_time_robustness_io.py\", line 56, in test_score_policy_and_packbits\n    self.assertEqual(int(z['n']),11);np.testing.assert_array_equal(np.unpackbits(z['packed'][0],bitorder='little')[:11].astype(bool),masks['a'])\n    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: 16 != 11\n\n======================================================================\nFAIL: test_pack_length_offset_and_padding (robustness_root_io_checks.RootIOChecks.test_pack_length_offset_and_padding)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\Hsin.YH.Yang\\AppData\\Local\\Temp\\robustness_root_mutations_hsvwg24l\\unit\\verification\\motion_time_robustness\\io_engineering\\checks.py\", line 30, in test_pack_length_offset_and_padding\n    self.assertEqual(int(z['n']),11);self.assertEqual(int(z['offset']),13)\n    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: 16 != 11\n\n----------------------------------------------------------------------\nRan 8 tests in 3.015s\n\nFAILED (failures=2)\n"
+      },
+      "classification": "assertion_killed"
+    },
+    {
+      "mutant": "score_gate",
+      "checks": {
+        "tests": 4,
+        "assertion_failures": 1,
+        "errors": 0,
+        "exit_code": 1,
+        "log": "test_fixed_seal_and_nonzero_offset (__main__.RootIOChecks.test_fixed_seal_and_nonzero_offset) ... ok\ntest_freeze_includes_tests (__main__.RootIOChecks.test_freeze_includes_tests) ... ok\ntest_pack_length_offset_and_padding (__main__.RootIOChecks.test_pack_length_offset_and_padding) ... ok\ntest_score_closed (__main__.RootIOChecks.test_score_closed) ... FAIL\n\n======================================================================\nFAIL: test_score_closed (__main__.RootIOChecks.test_score_closed)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\HSINYH~1.YAN\\AppData\\Local\\Temp\\robustness_root_mutations_hsvwg24l\\unit\\verification\\motion_time_robustness\\io_engineering\\checks.py\", line 39, in test_score_closed\n    with self.assertRaises(ValueError):io.configuration(p)\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: ValueError not raised\n\n----------------------------------------------------------------------\nRan 4 tests in 2.353s\n\nFAILED (failures=1)\n"
+      },
+      "repository": {
+        "tests": 8,
+        "assertion_failures": 2,
+        "errors": 0,
+        "exit_code": 1,
+        "log": "..F....F\n======================================================================\nFAIL: test_score_policy_and_packbits (test_motion_time_robustness_io.IOChecks.test_score_policy_and_packbits)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\HSINYH~1.YAN\\AppData\\Local\\Temp\\robustness_root_mutations_hsvwg24l\\unit\\tests\\test_motion_time_robustness_io.py\", line 58, in test_score_policy_and_packbits\n    with self.assertRaises(ValueError):configuration(q)\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: ValueError not raised\n\n======================================================================\nFAIL: test_score_closed (robustness_root_io_checks.RootIOChecks.test_score_closed)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\Hsin.YH.Yang\\AppData\\Local\\Temp\\robustness_root_mutations_hsvwg24l\\unit\\verification\\motion_time_robustness\\io_engineering\\checks.py\", line 39, in test_score_closed\n    with self.assertRaises(ValueError):io.configuration(p)\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: ValueError not raised\n\n----------------------------------------------------------------------\nRan 8 tests in 2.885s\n\nFAILED (failures=2)\n"
+      },
+      "classification": "assertion_killed"
+    },
+    {
+      "mutant": "freeze_tests_omitted",
+      "checks": {
+        "tests": 4,
+        "assertion_failures": 1,
+        "errors": 0,
+        "exit_code": 1,
+        "log": "test_fixed_seal_and_nonzero_offset (__main__.RootIOChecks.test_fixed_seal_and_nonzero_offset) ... ok\ntest_freeze_includes_tests (__main__.RootIOChecks.test_freeze_includes_tests) ... FAIL\ntest_pack_length_offset_and_padding (__main__.RootIOChecks.test_pack_length_offset_and_padding) ... ok\ntest_score_closed (__main__.RootIOChecks.test_score_closed) ... ok\n\n======================================================================\nFAIL: test_freeze_includes_tests (__main__.RootIOChecks.test_freeze_includes_tests)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\HSINYH~1.YAN\\AppData\\Local\\Temp\\robustness_root_mutations_hsvwg24l\\unit\\verification\\motion_time_robustness\\io_engineering\\checks.py\", line 45, in test_freeze_includes_tests\n    self.assertTrue((out/'code'/name).is_file())\nAssertionError: False is not true\n\n----------------------------------------------------------------------\nRan 4 tests in 2.499s\n\nFAILED (failures=1)\n"
+      },
+      "repository": {
+        "tests": 8,
+        "assertion_failures": 1,
+        "errors": 0,
+        "exit_code": 1,
+        "log": ".....F..\n======================================================================\nFAIL: test_freeze_includes_tests (robustness_root_io_checks.RootIOChecks.test_freeze_includes_tests)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\Hsin.YH.Yang\\AppData\\Local\\Temp\\robustness_root_mutations_hsvwg24l\\unit\\verification\\motion_time_robustness\\io_engineering\\checks.py\", line 45, in test_freeze_includes_tests\n    self.assertTrue((out/'code'/name).is_file())\nAssertionError: False is not true\n\n----------------------------------------------------------------------\nRan 8 tests in 2.996s\n\nFAILED (failures=1)\n"
+      },
+      "classification": "assertion_killed"
+    }
+  ],
+  "passed": true,
+  "reused_numeric_mutations": {
+    "denominator": "masks/denominator and summaries/near_denominator",
+    "sd_collection": "summaries/common_ids_reporting, pairs_independent, sd_ddof"
+  }
+}

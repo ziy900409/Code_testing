@@ -1,0 +1,96 @@
+{
+  "status": "PASS_MOTION_TIME_ROBUSTNESS_SYNTHETIC_SMOKE",
+  "sources": {
+    "tools/motion_time_robustness_io.py": "82c469d0db396395157dc4dd0042fe362f314c3dcfb4d0897844120d7ee064b1",
+    "tools/motion_time_robustness_masks.py": "db9cf479ddf008b08ea784270281e59975124f732056ea5df82472d65353c0de",
+    "tools/motion_time_robustness_report.py": "ad4ca8f8e53c63854ac4aed36785854a4a2d97f2c028a9a71bd8745f3f994dcf",
+    "tools/motion_time_robustness_run.py": "854b99cd2374d5e3d99b8c9f926e8a4d59391c916e66025c649b31d8836c9c4d",
+    "tools/motion_time_robustness_signals.py": "e4a4c320961145499fccc535de539fccfcf2b80640803aaf146bdfd25562ed4a",
+    "tools/motion_time_robustness_summaries.py": "bcbe4232e44ec9d2eccb1e30e7c391f60ab4b5f40392867f406705158c440bd4",
+    "tools/motion_time_robustness_validate.py": "5543b411544684b488d7ade68b97ea4f6cf32ca996454a02ca928258049e8a98",
+    "tests/test_motion_time_robustness_io.py": "0e7472a6950a6b25088552014ae81015c8f1fd0f99850604b51ec6ce02968774",
+    "verification/motion_time_robustness/check_pipeline.py": "e88aa16d43e6d360668fb79564e7db24b4ac2704a5810684086c1a52e50dfafb",
+    "verification/motion_time_robustness/io_fixture.py": "beeb0e27da961729e8e8d872ad07e6e3d722faf5c8d578de6712886b3832d0d0",
+    "verification/motion_time_robustness/analysis_config.json": "a3992c9ce39b8b55e7f5745a8a730289c40c057b0e398cda53ac316f564c0943"
+  },
+  "steps": [
+    {
+      "name": "preflight",
+      "status": "PASS_MOTION_TIME_ROBUSTNESS_PREFLIGHT",
+      "exit_code": 0,
+      "seal_sha256": "aae70e0d7efe668d818248869b8fc84f69c8d3d164ea67dc6a3fd9c9c38e3143"
+    },
+    {
+      "name": "primary",
+      "status": "MOTION_TIME_ROBUSTNESS_PRIMARY_COMPLETE",
+      "exit_code": 0,
+      "seal_sha256": "65a7cfc384e39f6be178912e5e1670a5012053e771423274c8e5294d58ad652c"
+    },
+    {
+      "name": "primary_validation",
+      "status": "PASS_MOTION_TIME_ROBUSTNESS_POSTSEAL",
+      "exit_code": 0,
+      "seal_sha256": "c126a4e8a204f28b287f8fcb0fdea96433c59d70ab4ea3f7a20e215ac4f45c3f"
+    },
+    {
+      "name": "secondary",
+      "status": "MOTION_TIME_ROBUSTNESS_SECONDARY_COMPLETE",
+      "exit_code": 0,
+      "seal_sha256": "654971ad8d41ea263c68a08b7c18a2a6d0e60d22c5686d6afa4b22c74b2ddfb5"
+    },
+    {
+      "name": "secondary_validation",
+      "status": "PASS_MOTION_TIME_ROBUSTNESS_POSTSEAL",
+      "exit_code": 0,
+      "seal_sha256": "86b1a028fcd29e0b015e443d32fcc9e96b43fdeeec8994ca2c0e2956ce78dc81"
+    },
+    {
+      "name": "delivery",
+      "status": "PASS_MOTION_TIME_ROBUSTNESS_DELIVERY_PROVISIONAL",
+      "exit_code": 0,
+      "seal_sha256": "b67e75aef543d4ba548f06befbbad51c1969996da301c7bee62f6c02ae8a8c29"
+    }
+  ],
+  "sealed_stages": [
+    {
+      "name": "preflight",
+      "status": "PASS_MOTION_TIME_ROBUSTNESS_PREFLIGHT",
+      "exit_code": 0,
+      "seal_sha256": "aae70e0d7efe668d818248869b8fc84f69c8d3d164ea67dc6a3fd9c9c38e3143"
+    },
+    {
+      "name": "primary",
+      "status": "MOTION_TIME_ROBUSTNESS_PRIMARY_COMPLETE",
+      "exit_code": 0,
+      "seal_sha256": "65a7cfc384e39f6be178912e5e1670a5012053e771423274c8e5294d58ad652c"
+    },
+    {
+      "name": "primary_validation",
+      "status": "PASS_MOTION_TIME_ROBUSTNESS_POSTSEAL",
+      "exit_code": 0,
+      "seal_sha256": "c126a4e8a204f28b287f8fcb0fdea96433c59d70ab4ea3f7a20e215ac4f45c3f"
+    },
+    {
+      "name": "secondary",
+      "status": "MOTION_TIME_ROBUSTNESS_SECONDARY_COMPLETE",
+      "exit_code": 0,
+      "seal_sha256": "654971ad8d41ea263c68a08b7c18a2a6d0e60d22c5686d6afa4b22c74b2ddfb5"
+    },
+    {
+      "name": "secondary_validation",
+      "status": "PASS_MOTION_TIME_ROBUSTNESS_POSTSEAL",
+      "exit_code": 0,
+      "seal_sha256": "86b1a028fcd29e0b015e443d32fcc9e96b43fdeeec8994ca2c0e2956ce78dc81"
+    },
+    {
+      "name": "delivery",
+      "status": "PASS_MOTION_TIME_ROBUSTNESS_DELIVERY_PROVISIONAL",
+      "exit_code": 0,
+      "seal_sha256": "b67e75aef543d4ba548f06befbbad51c1969996da301c7bee62f6c02ae8a8c29"
+    }
+  ],
+  "frozen_validation": true,
+  "synthetic_recordings": 5,
+  "temporary_preflight_gate_used": true,
+  "independence_limits": "Synthetic cache fixture shares old C3D writer/filter. Postseal masks, statistics and BA signals use separate arithmetic. Not physical truth."
+}

@@ -1,0 +1,24 @@
+Traceback (most recent call last):
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\tools\motion_time_robustness_run.py", line 216, in main
+    elif a.mode=='analyze':run=analyze(root,out,a,c);options=dict(preflight=a.preflight,preflight_seal=a.preflight_seal,phase=a.phase)
+                               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\tools\motion_time_robustness_run.py", line 186, in analyze
+    data=primary(root,out,a,c,rows,report) if a.phase=='primary' else secondary(root,out,a,c,rows,report)
+                                                                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\tools\motion_time_robustness_run.py", line 146, in secondary
+    np.testing.assert_allclose(rawbase['speed'],s,rtol=1e-8,atol=1e-8)
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 1504, in assert_allclose
+    assert_array_compare(compare, actual, desired, err_msg=str(err_msg),
+  File "C:\Users\Hsin.YH.Yang\AppData\Local\Programs\Python\Python312\Lib\contextlib.py", line 81, in inner
+    return func(*args, **kwds)
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 797, in assert_array_compare
+    raise AssertionError(msg)
+AssertionError: 
+Not equal to tolerance rtol=1e-08, atol=1e-08
+
+Mismatched elements: 1999 / 1999 (100%)
+Max absolute difference: 3.98866412e-05
+Max relative difference: 7.99238824e-05
+ x: array([0.498824, 0.499208, 0.499642, ..., 0.498737, 0.498343, 0.499098])
+ y: array([0.498831, 0.499215, 0.499649, ..., 0.498719, 0.498312, 0.499058])

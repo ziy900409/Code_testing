@@ -1,0 +1,77 @@
+{
+  "scope": "stage and mask comparison hand-known contracts only; graph/grid not claimed as reference prototype; throwaway source discarded",
+  "rows": [
+    {
+      "mutant": "M0",
+      "tests": 6,
+      "assertion_failures": 0,
+      "errors": 0,
+      "exit_code": 0,
+      "log": "test_edge_gaps_and_pooled_median (known_contract.StageKnown.test_edge_gaps_and_pooled_median) ... ok\ntest_equal_rules_and_threshold (known_contract.StageKnown.test_equal_rules_and_threshold) ... ok\ntest_fraction_median_origin (known_contract.StageKnown.test_fraction_median_origin) ... ok\ntest_order_and_net_counts (known_contract.StageKnown.test_order_and_net_counts) ... ok\ntest_absence_and_degeneracy (known_contract.ComparisonKnown.test_absence_and_degeneracy) ... ok\ntest_jaccard_disagreement (known_contract.ComparisonKnown.test_jaccard_disagreement) ... ok\n\n----------------------------------------------------------------------\nRan 6 tests in 0.001s\n\nOK\n"
+    },
+    {
+      "mutant": "threshold",
+      "tests": 6,
+      "assertion_failures": 1,
+      "errors": 0,
+      "exit_code": 1,
+      "log": "test_edge_gaps_and_pooled_median (known_contract.StageKnown.test_edge_gaps_and_pooled_median) ... ok\ntest_equal_rules_and_threshold (known_contract.StageKnown.test_equal_rules_and_threshold) ... FAIL\ntest_fraction_median_origin (known_contract.StageKnown.test_fraction_median_origin) ... ok\ntest_order_and_net_counts (known_contract.StageKnown.test_order_and_net_counts) ... ok\ntest_absence_and_degeneracy (known_contract.ComparisonKnown.test_absence_and_degeneracy) ... ok\ntest_jaccard_disagreement (known_contract.ComparisonKnown.test_jaccard_disagreement) ... ok\n\n======================================================================\nFAIL: test_equal_rules_and_threshold (known_contract.StageKnown.test_equal_rules_and_threshold)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\verification\\motion_time_robustness\\masks\\checks.py\", line 95, in test_equal_rules_and_threshold\n    self.assertFalse(m.stage_masks([5]*10,100,5)['masks']['final'].any())\nAssertionError: True is not false\n\n----------------------------------------------------------------------\nRan 6 tests in 0.001s\n\nFAILED (failures=1)\n"
+    },
+    {
+      "mutant": "minimum",
+      "tests": 6,
+      "assertion_failures": 4,
+      "errors": 0,
+      "exit_code": 1,
+      "log": "test_edge_gaps_and_pooled_median (known_contract.StageKnown.test_edge_gaps_and_pooled_median) ... FAIL\ntest_equal_rules_and_threshold (known_contract.StageKnown.test_equal_rules_and_threshold) ... FAIL\ntest_fraction_median_origin (known_contract.StageKnown.test_fraction_median_origin) ... FAIL\ntest_order_and_net_counts (known_contract.StageKnown.test_order_and_net_counts) ... FAIL\ntest_absence_and_degeneracy (known_contract.ComparisonKnown.test_absence_and_degeneracy) ... ok\ntest_jaccard_disagreement (known_contract.ComparisonKnown.test_jaccard_disagreement) ... ok\n\n======================================================================\nFAIL: test_edge_gaps_and_pooled_median (known_contract.StageKnown.test_edge_gaps_and_pooled_median)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\verification\\motion_time_robustness\\masks\\checks.py\", line 100, in test_edge_gaps_and_pooled_median\n    self.assertEqual(z['stages'][-1]['low_speed_fraction'],4/24)\nAssertionError: 1.0 != 0.16666666666666666\n\n======================================================================\nFAIL: test_equal_rules_and_threshold (known_contract.StageKnown.test_equal_rules_and_threshold)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\verification\\motion_time_robustness\\masks\\checks.py\", line 96, in test_equal_rules_and_threshold\n    self.assertFalse(m.stage_masks([10]*9,100,5)['masks']['final'].any())\nAssertionError: True is not false\n\n======================================================================\nFAIL: test_fraction_median_origin (known_contract.StageKnown.test_fraction_median_origin)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\verification\\motion_time_robustness\\masks\\checks.py\", line 75, in test_fraction_median_origin\n    self.assertEqual(s['low_speed_fraction'],.5);self.assertEqual(s['moving_speed_median'],10)\n    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: 1.0 != 0.5\n\n======================================================================\nFAIL: test_order_and_net_counts (known_contract.StageKnown.test_order_and_net_counts)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\verification\\motion_time_robustness\\masks\\checks.py\", line 82, in test_order_and_net_counts\n    self.assertEqual(z['counts']['removed_after_minimum'],0)\nAssertionError: 22 != 0\n\n----------------------------------------------------------------------\nRan 6 tests in 0.001s\n\nFAILED (failures=4)\n"
+    },
+    {
+      "mutant": "gap",
+      "tests": 6,
+      "assertion_failures": 1,
+      "errors": 0,
+      "exit_code": 1,
+      "log": "test_edge_gaps_and_pooled_median (known_contract.StageKnown.test_edge_gaps_and_pooled_median) ... ok\ntest_equal_rules_and_threshold (known_contract.StageKnown.test_equal_rules_and_threshold) ... ok\ntest_fraction_median_origin (known_contract.StageKnown.test_fraction_median_origin) ... ok\ntest_order_and_net_counts (known_contract.StageKnown.test_order_and_net_counts) ... FAIL\ntest_absence_and_degeneracy (known_contract.ComparisonKnown.test_absence_and_degeneracy) ... ok\ntest_jaccard_disagreement (known_contract.ComparisonKnown.test_jaccard_disagreement) ... ok\n\n======================================================================\nFAIL: test_order_and_net_counts (known_contract.StageKnown.test_order_and_net_counts)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\verification\\motion_time_robustness\\masks\\checks.py\", line 81, in test_order_and_net_counts\n    self.assertEqual(z['counts']['added_by_gap'],4)\nAssertionError: 0 != 4\n\n----------------------------------------------------------------------\nRan 6 tests in 0.001s\n\nFAILED (failures=1)\n"
+    },
+    {
+      "mutant": "fraction",
+      "tests": 6,
+      "assertion_failures": 2,
+      "errors": 0,
+      "exit_code": 1,
+      "log": "test_edge_gaps_and_pooled_median (known_contract.StageKnown.test_edge_gaps_and_pooled_median) ... FAIL\ntest_equal_rules_and_threshold (known_contract.StageKnown.test_equal_rules_and_threshold) ... ok\ntest_fraction_median_origin (known_contract.StageKnown.test_fraction_median_origin) ... FAIL\ntest_order_and_net_counts (known_contract.StageKnown.test_order_and_net_counts) ... ok\ntest_absence_and_degeneracy (known_contract.ComparisonKnown.test_absence_and_degeneracy) ... ok\ntest_jaccard_disagreement (known_contract.ComparisonKnown.test_jaccard_disagreement) ... ok\n\n======================================================================\nFAIL: test_edge_gaps_and_pooled_median (known_contract.StageKnown.test_edge_gaps_and_pooled_median)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\verification\\motion_time_robustness\\masks\\checks.py\", line 100, in test_edge_gaps_and_pooled_median\n    self.assertEqual(z['stages'][-1]['low_speed_fraction'],4/24)\nAssertionError: 0.16 != 0.16666666666666666\n\n======================================================================\nFAIL: test_fraction_median_origin (known_contract.StageKnown.test_fraction_median_origin)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\verification\\motion_time_robustness\\masks\\checks.py\", line 75, in test_fraction_median_origin\n    self.assertEqual(s['low_speed_fraction'],.5);self.assertEqual(s['moving_speed_median'],10)\n    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: 0.4878048780487805 != 0.5\n\n----------------------------------------------------------------------\nRan 6 tests in 0.001s\n\nFAILED (failures=2)\n"
+    },
+    {
+      "mutant": "offset",
+      "tests": 6,
+      "assertion_failures": 1,
+      "errors": 0,
+      "exit_code": 1,
+      "log": "test_edge_gaps_and_pooled_median (known_contract.StageKnown.test_edge_gaps_and_pooled_median) ... ok\ntest_equal_rules_and_threshold (known_contract.StageKnown.test_equal_rules_and_threshold) ... ok\ntest_fraction_median_origin (known_contract.StageKnown.test_fraction_median_origin) ... FAIL\ntest_order_and_net_counts (known_contract.StageKnown.test_order_and_net_counts) ... ok\ntest_absence_and_degeneracy (known_contract.ComparisonKnown.test_absence_and_degeneracy) ... ok\ntest_jaccard_disagreement (known_contract.ComparisonKnown.test_jaccard_disagreement) ... ok\n\n======================================================================\nFAIL: test_fraction_median_origin (known_contract.StageKnown.test_fraction_median_origin)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\verification\\motion_time_robustness\\masks\\checks.py\", line 77, in test_fraction_median_origin\n    self.assertEqual([x['raw_interval'] for x in s['segments']],[[13,33],[33,53]])\nAssertionError: Lists differ: [[0, 20], [20, 40]] != [[13, 33], [33, 53]]\n\nFirst differing element 0:\n[0, 20]\n[13, 33]\n\n- [[0, 20], [20, 40]]\n+ [[13, 33], [33, 53]]\n\n----------------------------------------------------------------------\nRan 6 tests in 0.001s\n\nFAILED (failures=1)\n"
+    },
+    {
+      "mutant": "median",
+      "tests": 6,
+      "assertion_failures": 1,
+      "errors": 0,
+      "exit_code": 1,
+      "log": "test_edge_gaps_and_pooled_median (known_contract.StageKnown.test_edge_gaps_and_pooled_median) ... FAIL\ntest_equal_rules_and_threshold (known_contract.StageKnown.test_equal_rules_and_threshold) ... ok\ntest_fraction_median_origin (known_contract.StageKnown.test_fraction_median_origin) ... ok\ntest_order_and_net_counts (known_contract.StageKnown.test_order_and_net_counts) ... ok\ntest_absence_and_degeneracy (known_contract.ComparisonKnown.test_absence_and_degeneracy) ... ok\ntest_jaccard_disagreement (known_contract.ComparisonKnown.test_jaccard_disagreement) ... ok\n\n======================================================================\nFAIL: test_edge_gaps_and_pooled_median (known_contract.StageKnown.test_edge_gaps_and_pooled_median)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\verification\\motion_time_robustness\\masks\\checks.py\", line 102, in test_edge_gaps_and_pooled_median\n    self.assertEqual(z['stages'][-1]['moving_speed_median'],10)\nAssertionError: 15.714285714285714 != 10\n\n----------------------------------------------------------------------\nRan 6 tests in 0.001s\n\nFAILED (failures=1)\n"
+    },
+    {
+      "mutant": "union",
+      "tests": 6,
+      "assertion_failures": 1,
+      "errors": 0,
+      "exit_code": 1,
+      "log": "test_edge_gaps_and_pooled_median (known_contract.StageKnown.test_edge_gaps_and_pooled_median) ... ok\ntest_equal_rules_and_threshold (known_contract.StageKnown.test_equal_rules_and_threshold) ... ok\ntest_fraction_median_origin (known_contract.StageKnown.test_fraction_median_origin) ... ok\ntest_order_and_net_counts (known_contract.StageKnown.test_order_and_net_counts) ... ok\ntest_absence_and_degeneracy (known_contract.ComparisonKnown.test_absence_and_degeneracy) ... ok\ntest_jaccard_disagreement (known_contract.ComparisonKnown.test_jaccard_disagreement) ... FAIL\n\n======================================================================\nFAIL: test_jaccard_disagreement (known_contract.ComparisonKnown.test_jaccard_disagreement)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\verification\\motion_time_robustness\\masks\\checks.py\", line 111, in test_jaccard_disagreement\n    self.assertEqual(z['states'][state]['jaccard'],1/3)\nAssertionError: 1.0 != 0.3333333333333333\n\n----------------------------------------------------------------------\nRan 6 tests in 0.001s\n\nFAILED (failures=1)\n"
+    },
+    {
+      "mutant": "empty",
+      "tests": 6,
+      "assertion_failures": 1,
+      "errors": 0,
+      "exit_code": 1,
+      "log": "test_edge_gaps_and_pooled_median (known_contract.StageKnown.test_edge_gaps_and_pooled_median) ... ok\ntest_equal_rules_and_threshold (known_contract.StageKnown.test_equal_rules_and_threshold) ... ok\ntest_fraction_median_origin (known_contract.StageKnown.test_fraction_median_origin) ... ok\ntest_order_and_net_counts (known_contract.StageKnown.test_order_and_net_counts) ... ok\ntest_absence_and_degeneracy (known_contract.ComparisonKnown.test_absence_and_degeneracy) ... FAIL\ntest_jaccard_disagreement (known_contract.ComparisonKnown.test_jaccard_disagreement) ... ok\n\n======================================================================\nFAIL: test_absence_and_degeneracy (known_contract.ComparisonKnown.test_absence_and_degeneracy)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\verification\\motion_time_robustness\\masks\\checks.py\", line 115, in test_absence_and_degeneracy\n    self.assertIsNone(z['states']['moving']['jaccard'])\nAssertionError: 1.0 is not None\n\n----------------------------------------------------------------------\nRan 6 tests in 0.001s\n\nFAILED (failures=1)\n"
+    }
+  ]
+}

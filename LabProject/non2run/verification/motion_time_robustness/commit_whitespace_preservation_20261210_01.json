@@ -1,0 +1,45 @@
+{
+  "status": "PASS_ACTIVE_SOURCE_WHITESPACE_GENERATED_EVIDENCE_BYTES_PRESERVED",
+  "full_index_whitespace_exit_code": 2,
+  "generated_evidence_warnings": [
+    {
+      "path": "LabProject/non2run/verification/motion_time_robustness/io_engineering/TRACE.md",
+      "line": 11,
+      "warning": "new blank line at EOF."
+    },
+    {
+      "path": "LabProject/non2run/verification/motion_time_robustness/masks/TRACE.md",
+      "line": 21,
+      "warning": "new blank line at EOF."
+    },
+    {
+      "path": "LabProject/non2run/verification/motion_time_robustness/pipeline_01/secondary_failure.txt",
+      "line": 17,
+      "warning": "trailing whitespace."
+    },
+    {
+      "path": "LabProject/non2run/verification/motion_time_robustness/signals/TRACE.md",
+      "line": 26,
+      "warning": "new blank line at EOF."
+    },
+    {
+      "path": "LabProject/non2run/verification/motion_time_robustness/summaries/TRACE.md",
+      "line": 27,
+      "warning": "new blank line at EOF."
+    },
+    {
+      "path": "LabProject/non2run/verification/motion_time_robustness/summaries/TRACE_02.md",
+      "line": 27,
+      "warning": "new blank line at EOF."
+    }
+  ],
+  "policy": "Keep original generated trace/failure bytes. Do not edit frozen engineering evidence merely to remove blank EOF lines or raw traceback trailing spaces.",
+  "all_other_index_paths_whitespace_exit_code": 0,
+  "unchanged_engineering_seal_sha256": "4019413828f09f820074814fb0d411266ec735e1f6d7c7adeb7aae7a6af4fabf",
+  "related_repository_tests": {
+    "tests": 53,
+    "assertion_failures": 0,
+    "errors": 0,
+    "exit_code": 0
+  }
+}
