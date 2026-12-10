@@ -1,5 +1,16 @@
 # Asymmetry 完整重現 readiness
 
+## GridShot 150 秒 EMG 疲勞斜率（JASA）支線狀態（2026-12-10）
+
+接續入口見 [GridShot JASA HANDOFF](verification/gridshot_jasa_fatigue/HANDOFF.md) 與 [事前規格](verification/gridshot_jasa_fatigue/SPEC.md)。本支線為納入 Vicon 與 Cortex 十二人之探索性疲勞分析規劃，尚未進入實作或真實交付。
+
+| 層次 | 目前狀態 | 邊界／後續 |
+|---|---|---|
+| 事前規格與方法契約 | 已起草待研究者確認 | 採原生多速率、不重取樣、空白∪延伸零值∪緩衝遮罩、分段帶通＋系統特定陷波、純淨 1s Welch 子段、滑鼠速度協變量與固定 F1/F2 家族（各 18） |
+| Cortex 150 秒唯讀預檢 | 已於研究區封存 | 詳細逐試次／通道結果與 seal 只存研究區 `6.Reproducibility/`；確認須處理 `float32` 時間欄捨入、相連延伸零值與重錄／短休息敏感度 |
+| 通用實作與合成驗收 | 尚未開始 | 待規格確認後依 SPEC §7 建置已知答案、獨立 Oracle 與 M0／突變驗收 |
+| 真實十二人分析與交付 | 尚未執行 | 嚴禁將規劃／預檢誤判為已完成；方法層維持 `PROVISIONAL`（Vicon 順序未由數位檔證實、Cortex 延遲／漂移無紀錄、單試次設計、HPF 零值未官方重匯） |
+
 ## 三方關聯整合的目前判定（2026-12-03）
 
 目前續作入口為 [accuracy／hittcount HANDOFF](verification/accuracy_hittcount/HANDOFF.md)，前輪主要結果見 [角度—EMG—Score HANDOFF](verification/angle_emg_score/HANDOFF.md)。來源唯一性、同錄製同窗、各端點獨立集合、四任務條件調整的人內探索、群聚區間、診斷／敏感度、出版與獨立來源／模型重播均已完成並封存；實際數值與有效集合只在研究區。

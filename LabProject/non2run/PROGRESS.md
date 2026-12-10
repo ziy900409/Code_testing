@@ -10,6 +10,13 @@
 
 # 專案進度
 
+## 目前規劃：GridShot 150 秒 EMG 疲勞斜率（JASA）事前規格（2026-12-10）
+
+新增事後探索性疲勞支線（納入 Vicon 與 Cortex 十二人一致規格）；**目前僅完成事前規格起草與研究區 Cortex 原始檔唯讀預檢封存，尚未實作通用程式、合成驗收或執行真實十二人分析**，不可誤認為已交付。入口見 [HANDOFF](verification/gridshot_jasa_fatigue/HANDOFF.md)、[事前規格](verification/gridshot_jasa_fatigue/SPEC.md) 與 [單元說明](verification/gridshot_jasa_fatigue/README.md)。
+
+- 唯讀預檢（真實清單、缺口明細、採集時間與 seal 只存研究區 `6.Reproducibility/`）確認 Cortex 150 秒試次可透過原生 `.hpf` 標稱速率與 `float32_division` 時間欄相容性納入，但必須以「內部空白時間欄 ∪ 連續精確零值 ∪ ±0.05 s 濾波緩衝」建立遮罩，並於每 10 秒大窗採純淨 1 秒 Welch 子段計算 MDF／MNF、分段施作帶通與系統特定市電陷波（50/60 Hz），同時並列同 150 秒窗滑鼠質心速度斜率（`slope_speed`）與重錄／短休息間隔之敏感度檢核。
+- 主分析固定 6 條前臂／手部主力肌 × 3 個 B 對比（家族 F1 `Δslope_MDF` = 18、F2 `Δslope_RMS` = 18，精確 sign-flip 與 Bonferroni）；近端 2 肌（Biceps、Triceps）列為次要附錄。方法層維持 `PROVISIONAL`，待研究者審閱規格（及確認是否補入 Vicon 施測順序表）後再進入工程實作與合成驗收。
+
 ## 目前接續：accuracy／hittcount 次要探索已交付（2026-12-03）
 
 最新入口為 [次要端點 HANDOFF](verification/accuracy_hittcount/HANDOFF.md)、[操作說明](verification/accuracy_hittcount/README.md) 與 [事前規格](verification/accuracy_hittcount/SPEC.md)。本輪已完成各端點獨立整合、A／C 主模型、固定敏感度、診斷／逐人移除、PNG／SVG、繁中報告及封存後獨立驗證。實際科學判讀、有效人數／筆數、係數／區間與來源 seal 只存研究區。
