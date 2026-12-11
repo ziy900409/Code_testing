@@ -1,0 +1,15 @@
+RESULT_JSON={"tests": 15, "assertion_failures": 1, "errors": 0}
+.........F.....
+======================================================================
+FAIL: test_legacy_audit_summary_requires_each_true_field_and_figures (test_motion_time_association_sources.SourceTests.test_legacy_audit_summary_requires_each_true_field_and_figures) (fault='false')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_sources_mutation_2v0frsh7\unit\tests\test_motion_time_association_sources.py", line 81, in test_legacy_audit_summary_requires_each_true_field_and_figures
+    with self.assertRaisesRegex(ValueError, 'UPSTREAM_AUDIT_SUMMARY_NOT_PASS'):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+----------------------------------------------------------------------
+Ran 15 tests in 3.948s
+
+FAILED (failures=1)

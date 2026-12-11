@@ -1,0 +1,2763 @@
+{
+ "targets": [
+  "motion_time_association_models:fit_model"
+ ],
+ "inputs": "LabProject/non2run/verification/motion_time_association/models/trace_inputs.py",
+ "cases": [
+  {
+   "name": "analytic_adjusted",
+   "steps": [
+    {
+     "func": "fit_model",
+     "file": "../../../tools/motion_time_association_models.py",
+     "line": 133,
+     "source": "def fit_model(frame, outcome, metric, family=96, adjust=True, inferential=True):",
+     "changes": {
+      "frame": {
+       "type": "DataFrame",
+       "repr": "        subject        task condition  ...   Score  accuracy  hittcount\n0   synthetic_0  LargeFlick         B  ...   999.0     49.99        101\n1   synthetic_0  LargeFlick         B  ...   998.0   ..."
+      },
+      "outcome": "Score",
+      "metric": "moving_speed_median",
+      "family": 96,
+      "adjust": true,
+      "inferential": true
+     }
+    },
+    {
+     "func": "fit_model",
+     "file": "../../../tools/motion_time_association_models.py",
+     "line": 144,
+     "source": "f = _validate_frame(frame, outcome, metric)",
+     "changes": {
+      "f": {
+       "type": "DataFrame",
+       "repr": "        subject        task condition  ...   Score  accuracy  hittcount\n0   synthetic_0  LargeFlick         B  ...   999.0     49.99        101\n1   synthetic_0  LargeFlick         B  ...   998.0   ..."
+      }
+     }
+    },
+    {
+     "func": "fit_model",
+     "file": "../../../tools/motion_time_association_models.py",
+     "line": 145,
+     "source": "model, diagnostic, included = fit_association(f, outcome, metric, adjust=adjust)",
+     "changes": {
+      "model": {
+       "type": "dict",
+       "repr": "{'status': 'ESTIMATED', 'n_observations': 72, 'n_subjects': 6, 'outcome': 'Score', 'predictors': ['moving_speed_median'], 'family': 8, 'condition_adjusted': True, 'method': 'Subject fixed intercept..."
+      },
+      "diagnostic": {
+       "type": "DataFrame",
+       "repr": "        subject        task condition  ...  fitted  residual  leverage\n0   synthetic_0  LargeFlick         B  ...   998.0       1.0  0.145833\n1   synthetic_0  LargeFlick         B  ...  1000.0     ..."
+      },
+      "included": {
+       "type": "DataFrame",
+       "repr": "        subject        task condition  ...   Score  accuracy  hittcount\n0   synthetic_0  LargeFlick         B  ...   999.0     49.99        101\n1   synthetic_0  LargeFlick         B  ...   998.0   ..."
+      }
+     }
+    },
+    {
+     "func": "fit_model",
+     "file": "../../../tools/motion_time_association_models.py",
+     "line": 147,
+     "source": "legacy_family = model['family']",
+     "changes": {
+      "legacy_family": 8
+     }
+    },
+    {
+     "func": "fit_model",
+     "file": "../../../tools/motion_time_association_models.py",
+     "line": 148,
+     "source": "model.update(schema_version=1, family=int(family), legacy_kernel_family=legacy_family,",
+     "changes": {
+      "model": {
+       "type": "dict",
+       "repr": "{'status': 'ESTIMATED', 'n_observations': 72, 'n_subjects': 6, 'outcome': 'Score', 'predictors': ['moving_speed_median'], 'family': 96, 'condition_adjusted': True, 'method': 'Subject fixed intercep..."
+      }
+     }
+    },
+    {
+     "func": "fit_model",
+     "file": "../../../tools/motion_time_association_models.py",
+     "line": 155,
+     "source": "degrees = model['clusters_df']",
+     "changes": {
+      "degrees": 5
+     }
+    },
+    {
+     "func": "fit_model",
+     "file": "../../../tools/motion_time_association_models.py",
+     "line": 156,
+     "source": "simultaneous = float(stats.t.ppf(1-.05/(2*family), degrees))",
+     "changes": {
+      "simultaneous": 7.9064515590965625
+     }
+    },
+    {
+     "func": "fit_model",
+     "file": "../../../tools/motion_time_association_models.py",
+     "line": 157,
+     "source": "for coefficient in model['coefficients'].values():",
+     "changes": {
+      "coefficient": {
+       "estimate": 1008.9999999999995,
+       "se": 2.151231364789436e-13,
+       "ci_low": 1008.999999999999,
+       "ci_high": 1009.0000000000001,
+       "simultaneous_ci_low": 1008.9999999999985,
+       "simultaneous_ci_high": 1009.0000000000006,
+       "p": 8.361489269711587e-78,
+       "p_bonferroni": 6.6891914157692695e-77
+      }
+     }
+    },
+    {
+     "func": "fit_model",
+     "file": "../../../tools/motion_time_association_models.py",
+     "line": 158,
+     "source": "coefficient['p_bonferroni'] = (min(1., coefficient['p']*family)",
+     "changes": {
+      "coefficient": {
+       "estimate": 1008.9999999999995,
+       "se": 2.151231364789436e-13,
+       "ci_low": 1008.999999999999,
+       "ci_high": 1009.0000000000001,
+       "simultaneous_ci_low": 1008.9999999999985,
+       "simultaneous_ci_high": 1009.0000000000006,
+       "p": 8.361489269711587e-78,
+       "p_bonferroni": 8.027029698923123e-76
+      }
+     }
+    },
+    {
+     "func": "fit_model",
+     "file": "../../../tools/motion_time_association_models.py",
+     "line": 160,
+     "source": "coefficient['simultaneous_ci_low'] = coefficient['estimate']-simultaneous*coefficient['se']",
+     "changes": {
+      "coefficient": {
+       "estimate": 1008.9999999999995,
+       "se": 2.151231364789436e-13,
+       "ci_low": 1008.999999999999,
+       "ci_high": 1009.0000000000001,
+       "simultaneous_ci_low": 1008.9999999999978,
+       "simultaneous_ci_high": 1009.0000000000006,
+       "p": 8.361489269711587e-78,
+       "p_bonferroni": 8.027029698923123e-76
+      }
+     }
+    },
+    {
+     "func": "fit_model",
+     "file": "../../../tools/motion_time_association_models.py",
+     "line": 161,
+     "source": "coefficient['simultaneous_ci_high'] = coefficient['estimate']+simultaneous*coefficient['se']",
+     "changes": {
+      "coefficient": {
+       "estimate": 1008.9999999999995,
+       "se": 2.151231364789436e-13,
+       "ci_low": 1008.999999999999,
+       "ci_high": 1009.0000000000001,
+       "simultaneous_ci_low": 1008.9999999999978,
+       "simultaneous_ci_high": 1009.0000000000013,
+       "p": 8.361489269711587e-78,
+       "p_bonferroni": 8.027029698923123e-76
+      }
+     }
+    },
+    {
+     "func": "fit_model",
+     "file": "../../../tools/motion_time_association_models.py",
+     "line": 157,
+     "source": "for coefficient in model['coefficients'].values():",
+     "changes": {
+      "coefficient": {
+       "estimate": -99.99999999999963,
+       "se": 4.787135803029874e-13,
+       "ci_low": -100.00000000000087,
+       "ci_high": -99.9999999999984,
+       "simultaneous_ci_low": -100.00000000000179,
+       "simultaneous_ci_high": -99.99999999999747,
+       "p": 4.77180404592928e-71,
+       "p_bonferroni": 3.817443236743424e-70
+      }
+     }
+    },
+    {
+     "func": "fit_model",
+     "file": "../../../tools/motion_time_association_models.py",
+     "line": 158,
+     "source": "coefficient['p_bonferroni'] = (min(1., coefficient['p']*family)",
+     "changes": {
+      "coefficient": {
+       "estimate": -99.99999999999963,
+       "se": 4.787135803029874e-13,
+       "ci_low": -100.00000000000087,
+       "ci_high": -99.9999999999984,
+       "simultaneous_ci_low": -100.00000000000179,
+       "simultaneous_ci_high": -99.99999999999747,
+       "p": 4.77180404592928e-71,
+       "p_bonferroni": 4.5809318840921083e-69
+      }
+     }
+    },
+    {
+     "func": "fit_model",
+     "file": "../../../tools/motion_time_association_models.py",
+     "line": 160,
+     "source": "coefficient['simultaneous_ci_low'] = coefficient['estimate']-simultaneous*coefficient['se']",
+     "changes": {
+      "coefficient": {
+       "estimate": -99.99999999999963,
+       "se": 4.787135803029874e-13,
+       "ci_low": -100.00000000000087,
+       "ci_high": -99.9999999999984,
+       "simultaneous_ci_low": -100.00000000000341,
+       "simultaneous_ci_high": -99.99999999999747,
+       "p": 4.77180404592928e-71,
+       "p_bonferroni": 4.5809318840921083e-69
+      }
+     }
+    },
+    {
+     "func": "fit_model",
+     "file": "../../../tools/motion_time_association_models.py",
+     "line": 161,
+     "source": "coefficient['simultaneous_ci_high'] = coefficient['estimate']+simultaneous*coefficient['se']",
+     "changes": {
+      "coefficient": {
+       "estimate": -99.99999999999963,
+       "se": 4.787135803029874e-13,
+       "ci_low": -100.00000000000087,
+       "ci_high": -99.9999999999984,
+       "simultaneous_ci_low": -100.00000000000341,
+       "simultaneous_ci_high": -99.99999999999585,
+       "p": 4.77180404592928e-71,
+       "p_bonferroni": 4.5809318840921083e-69
+      }
+     }
+    },
+    {
+     "func": "fit_model",
+     "file": "../../../tools/motion_time_association_models.py",
+     "line": 157,
+     "source": "for coefficient in model['coefficients'].values():",
+     "changes": {
+      "coefficient": {
+       "estimate": -200.00000000000009,
+       "se": 1.0535960839554367e-13,
+       "ci_low": -200.00000000000037,
+       "ci_high": -199.9999999999998,
+       "simultaneous_ci_low": -200.00000000000057,
+       "simultaneous_ci_high": -199.9999999999996,
+       "p": 7.700601014567953e-76,
+       "p_bonferroni": 6.160480811654363e-75
+      }
+     }
+    },
+    {
+     "func": "fit_model",
+     "file": "../../../tools/motion_time_association_models.py",
+     "line": 158,
+     "source": "coefficient['p_bonferroni'] = (min(1., coefficient['p']*family)",
+     "changes": {
+      "coefficient": {
+       "estimate": -200.00000000000009,
+       "se": 1.0535960839554367e-13,
+       "ci_low": -200.00000000000037,
+       "ci_high": -199.9999999999998,
+       "simultaneous_ci_low": -200.00000000000057,
+       "simultaneous_ci_high": -199.9999999999996,
+       "p": 7.700601014567953e-76,
+       "p_bonferroni": 7.392576973985236e-74
+      }
+     }
+    },
+    {
+     "func": "fit_model",
+     "file": "../../../tools/motion_time_association_models.py",
+     "line": 160,
+     "source": "coefficient['simultaneous_ci_low'] = coefficient['estimate']-simultaneous*coefficient['se']",
+     "changes": {
+      "coefficient": {
+       "estimate": -200.00000000000009,
+       "se": 1.0535960839554367e-13,
+       "ci_low": -200.00000000000037,
+       "ci_high": -199.9999999999998,
+       "simultaneous_ci_low": -200.0000000000009,
+       "simultaneous_ci_high": -199.9999999999996,
+       "p": 7.700601014567953e-76,
+       "p_bonferroni": 7.392576973985236e-74
+      }
+     }
+    },
+    {
+     "func": "fit_model",
+     "file": "../../../tools/motion_time_association_models.py",
+     "line": 161,
+     "source": "coefficient['simultaneous_ci_high'] = coefficient['estimate']+simultaneous*coefficient['se']",
+     "changes": {
+      "coefficient": {
+       "estimate": -200.00000000000009,
+       "se": 1.0535960839554367e-13,
+       "ci_low": -200.00000000000037,
+       "ci_high": -199.9999999999998,
+       "simultaneous_ci_low": -200.0000000000009,
+       "simultaneous_ci_high": -199.99999999999926,
+       "p": 7.700601014567953e-76,
+       "p_bonferroni": 7.392576973985236e-74
+      }
+     }
+    },
+    {
+     "func": "fit_model",
+     "file": "../../../tools/motion_time_association_models.py",
+     "line": 157,
+     "source": "for coefficient in model['coefficients'].values():",
+     "changes": {
+      "coefficient": {
+       "estimate": -299.9999999999998,
+       "se": 2.906686401053926e-13,
+       "ci_low": -300.0000000000005,
+       "ci_high": -299.99999999999903,
+       "simultaneous_ci_low": -300.0000000000011,
+       "simultaneous_ci_high": -299.99999999999847,
+       "p": 1.6206471956546727e-74,
+       "p_bonferroni": 1.2965177565237382e-73
+      }
+     }
+    },
+    {
+     "func": "fit_model",
+     "file": "../../../tools/motion_time_association_models.py",
+     "line": 158,
+     "source": "coefficient['p_bonferroni'] = (min(1., coefficient['p']*family)",
+     "changes": {
+      "coefficient": {
+       "estimate": -299.9999999999998,
+       "se": 2.906686401053926e-13,
+       "ci_low": -300.0000000000005,
+       "ci_high": -299.99999999999903,
+       "simultaneous_ci_low": -300.0000000000011,
+       "simultaneous_ci_high": -299.99999999999847,
+       "p": 1.6206471956546727e-74,
+       "p_bonferroni": 1.5558213078284858e-72
+      }
+     }
+    },
+    {
+     "func": "fit_model",
+     "file": "../../../tools/motion_time_association_models.py",
+     "line": 160,
+     "source": "coefficient['simultaneous_ci_low'] = coefficient['estimate']-simultaneous*coefficient['se']",
+     "changes": {
+      "coefficient": {
+       "estimate": -299.9999999999998,
+       "se": 2.906686401053926e-13,
+       "ci_low": -300.0000000000005,
+       "ci_high": -299.99999999999903,
+       "simultaneous_ci_low": -300.00000000000205,
+       "simultaneous_ci_high": -299.99999999999847,
+       "p": 1.6206471956546727e-74,
+       "p_bonferroni": 1.5558213078284858e-72
+      }
+     }
+    },
+    {
+     "func": "fit_model",
+     "file": "../../../tools/motion_time_association_models.py",
+     "line": 161,
+     "source": "coefficient['simultaneous_ci_high'] = coefficient['estimate']+simultaneous*coefficient['se']",
+     "changes": {
+      "coefficient": {
+       "estimate": -299.9999999999998,
+       "se": 2.906686401053926e-13,
+       "ci_low": -300.0000000000005,
+       "ci_high": -299.99999999999903,
+       "simultaneous_ci_low": -300.00000000000205,
+       "simultaneous_ci_high": -299.9999999999975,
+       "p": 1.6206471956546727e-74,
+       "p_bonferroni": 1.5558213078284858e-72
+      }
+     }
+    },
+    {
+     "func": "fit_model",
+     "file": "../../../tools/motion_time_association_models.py",
+     "line": 157,
+     "source": "for coefficient in model['coefficients'].values():",
+     "changes": {
+      "coefficient": {
+       "estimate": -400.0000000000001,
+       "se": 1.0535960839554369e-13,
+       "ci_low": -400.0000000000004,
+       "ci_high": -399.99999999999983,
+       "simultaneous_ci_low": -400.00000000000057,
+       "simultaneous_ci_high": -399.99999999999966,
+       "p": 2.4064378170524854e-77,
+       "p_bonferroni": 1.9251502536419883e-76
+      }
+     }
+    },
+    {
+     "func": "fit_model",
+     "file": "../../../tools/motion_time_association_models.py",
+     "line": 158,
+     "source": "coefficient['p_bonferroni'] = (min(1., coefficient['p']*family)",
+     "changes": {
+      "coefficient": {
+       "estimate": -400.0000000000001,
+       "se": 1.0535960839554369e-13,
+       "ci_low": -400.0000000000004,
+       "ci_high": -399.99999999999983,
+       "simultaneous_ci_low": -400.00000000000057,
+       "simultaneous_ci_high": -399.99999999999966,
+       "p": 2.4064378170524854e-77,
+       "p_bonferroni": 2.3101803043703863e-75
+      }
+     }
+    },
+    {
+     "func": "fit_model",
+     "file": "../../../tools/motion_time_association_models.py",
+     "line": 160,
+     "source": "coefficient['simultaneous_ci_low'] = coefficient['estimate']-simultaneous*coefficient['se']",
+     "changes": {
+      "coefficient": {
+       "estimate": -400.0000000000001,
+       "se": 1.0535960839554369e-13,
+       "ci_low": -400.0000000000004,
+       "ci_high": -399.99999999999983,
+       "simultaneous_ci_low": -400.00000000000097,
+       "simultaneous_ci_high": -399.99999999999966,
+       "p": 2.4064378170524854e-77,
+       "p_bonferroni": 2.3101803043703863e-75
+      }
+     }
+    },
+    {
+     "func": "fit_model",
+     "file": "../../../tools/motion_time_association_models.py",
+     "line": 161,
+     "source": "coefficient['simultaneous_ci_high'] = coefficient['estimate']+simultaneous*coefficient['se']",
+     "changes": {
+      "coefficient": {
+       "estimate": -400.0000000000001,
+       "se": 1.0535960839554369e-13,
+       "ci_low": -400.0000000000004,
+       "ci_high": -399.99999999999983,
+       "simultaneous_ci_low": -400.00000000000097,
+       "simultaneous_ci_high": -399.99999999999926,
+       "p": 2.4064378170524854e-77,
+       "p_bonferroni": 2.3101803043703863e-75
+      }
+     }
+    },
+    {
+     "func": "fit_model",
+     "file": "../../../tools/motion_time_association_models.py",
+     "line": 157,
+     "source": "for coefficient in model['coefficients'].values():",
+     "changes": {
+      "coefficient": {
+       "estimate": -500.00000000000034,
+       "se": 3.680052912546228e-13,
+       "ci_low": -500.0000000000013,
+       "ci_high": -499.9999999999994,
+       "simultaneous_ci_low": -500.000000000002,
+       "simultaneous_ci_high": -499.9999999999987,
+       "p": 4.0994364237361636e-75,
+       "p_bonferroni": 3.279549138988931e-74
+      }
+     }
+    },
+    {
+     "func": "fit_model",
+     "file": "../../../tools/motion_time_association_models.py",
+     "line": 158,
+     "source": "coefficient['p_bonferroni'] = (min(1., coefficient['p']*family)",
+     "changes": {
+      "coefficient": {
+       "estimate": -500.00000000000034,
+       "se": 3.680052912546228e-13,
+       "ci_low": -500.0000000000013,
+       "ci_high": -499.9999999999994,
+       "simultaneous_ci_low": -500.000000000002,
+       "simultaneous_ci_high": -499.9999999999987,
+       "p": 4.0994364237361636e-75,
+       "p_bonferroni": 3.935458966786717e-73
+      }
+     }
+    },
+    {
+     "func": "fit_model",
+     "file": "../../../tools/motion_time_association_models.py",
+     "line": 160,
+     "source": "coefficient['simultaneous_ci_low'] = coefficient['estimate']-simultaneous*coefficient['se']",
+     "changes": {
+      "coefficient": {
+       "estimate": -500.00000000000034,
+       "se": 3.680052912546228e-13,
+       "ci_low": -500.0000000000013,
+       "ci_high": -499.9999999999994,
+       "simultaneous_ci_low": -500.00000000000324,
+       "simultaneous_ci_high": -499.9999999999987,
+       "p": 4.0994364237361636e-75,
+       "p_bonferroni": 3.935458966786717e-73
+      }
+     }
+    },
+    {
+     "func": "fit_model",
+     "file": "../../../tools/motion_time_association_models.py",
+     "line": 161,
+     "source": "coefficient['simultaneous_ci_high'] = coefficient['estimate']+simultaneous*coefficient['se']",
+     "changes": {
+      "coefficient": {
+       "estimate": -500.00000000000034,
+       "se": 3.680052912546228e-13,
+       "ci_low": -500.0000000000013,
+       "ci_high": -499.9999999999994,
+       "simultaneous_ci_low": -500.00000000000324,
+       "simultaneous_ci_high": -499.99999999999744,
+       "p": 4.0994364237361636e-75,
+       "p_bonferroni": 3.935458966786717e-73
+      }
+     }
+    },
+    {
+     "func": "fit_model",
+     "file": "../../../tools/motion_time_association_models.py",
+     "line": 157,
+     "source": "for coefficient in model['coefficients'].values():",
+     "changes": {
+      "coefficient": {
+       "estimate": -0.9999999999993747,
+       "se": 2.986422435946088e-13,
+       "ci_low": -1.0000000000001423,
+       "ci_high": -0.999999999998607,
+       "simultaneous_ci_low": -1.0000000000007263,
+       "simultaneous_ci_high": -0.9999999999980231,
+       "p": 4.508790536731966e-62,
+       "p_bonferroni": 3.607032429385573e-61
+      }
+     }
+    },
+    {
+     "func": "fit_model",
+     "file": "../../../tools/motion_time_association_models.py",
+     "line": 158,
+     "source": "coefficient['p_bonferroni'] = (min(1., coefficient['p']*family)",
+     "changes": {
+      "coefficient": {
+       "estimate": -0.9999999999993747,
+       "se": 2.986422435946088e-13,
+       "ci_low": -1.0000000000001423,
+       "ci_high": -0.999999999998607,
+       "simultaneous_ci_low": -1.0000000000007263,
+       "simultaneous_ci_high": -0.9999999999980231,
+       "p": 4.508790536731966e-62,
+       "p_bonferroni": 4.3284389152626874e-60
+      }
+     }
+    },
+    {
+     "func": "fit_model",
+     "file": "../../../tools/motion_time_association_models.py",
+     "line": 160,
+     "source": "coefficient['simultaneous_ci_low'] = coefficient['estimate']-simultaneous*coefficient['se']",
+     "changes": {
+      "coefficient": {
+       "estimate": -0.9999999999993747,
+       "se": 2.986422435946088e-13,
+       "ci_low": -1.0000000000001423,
+       "ci_high": -0.999999999998607,
+       "simultaneous_ci_low": -1.000000000001736,
+       "simultaneous_ci_high": -0.9999999999980231,
+       "p": 4.508790536731966e-62,
+       "p_bonferroni": 4.3284389152626874e-60
+      }
+     }
+    },
+    {
+     "func": "fit_model",
+     "file": "../../../tools/motion_time_association_models.py",
+     "line": 161,
+     "source": "coefficient['simultaneous_ci_high'] = coefficient['estimate']+simultaneous*coefficient['se']",
+     "changes": {
+      "coefficient": {
+       "estimate": -0.9999999999993747,
+       "se": 2.986422435946088e-13,
+       "ci_low": -1.0000000000001423,
+       "ci_high": -0.999999999998607,
+       "simultaneous_ci_low": -1.000000000001736,
+       "simultaneous_ci_high": -0.9999999999970135,
+       "p": 4.508790536731966e-62,
+       "p_bonferroni": 4.3284389152626874e-60
+      }
+     }
+    },
+    {
+     "func": "fit_model",
+     "file": "../../../tools/motion_time_association_models.py",
+     "line": 157,
+     "source": "for coefficient in model['coefficients'].values():",
+     "changes": {
+      "coefficient": {
+       "estimate": -1.9999999999991935,
+       "se": 3.7983437285215613e-13,
+       "ci_low": -2.00000000000017,
+       "ci_high": -1.9999999999982172,
+       "simultaneous_ci_low": -2.0000000000009126,
+       "simultaneous_ci_high": -1.9999999999974745,
+       "p": 4.689485531182854e-63,
+       "p_bonferroni": 3.7515884249462833e-62
+      }
+     }
+    },
+    {
+     "func": "fit_model",
+     "file": "../../../tools/motion_time_association_models.py",
+     "line": 158,
+     "source": "coefficient['p_bonferroni'] = (min(1., coefficient['p']*family)",
+     "changes": {
+      "coefficient": {
+       "estimate": -1.9999999999991935,
+       "se": 3.7983437285215613e-13,
+       "ci_low": -2.00000000000017,
+       "ci_high": -1.9999999999982172,
+       "simultaneous_ci_low": -2.0000000000009126,
+       "simultaneous_ci_high": -1.9999999999974745,
+       "p": 4.689485531182854e-63,
+       "p_bonferroni": 4.50190610993554e-61
+      }
+     }
+    },
+    {
+     "func": "fit_model",
+     "file": "../../../tools/motion_time_association_models.py",
+     "line": 160,
+     "source": "coefficient['simultaneous_ci_low'] = coefficient['estimate']-simultaneous*coefficient['se']",
+     "changes": {
+      "coefficient": {
+       "estimate": -1.9999999999991935,
+       "se": 3.7983437285215613e-13,
+       "ci_low": -2.00000000000017,
+       "ci_high": -1.9999999999982172,
+       "simultaneous_ci_low": -2.0000000000021965,
+       "simultaneous_ci_high": -1.9999999999974745,
+       "p": 4.689485531182854e-63,
+       "p_bonferroni": 4.50190610993554e-61
+      }
+     }
+    },
+    {
+     "func": "fit_model",
+     "file": "../../../tools/motion_time_association_models.py",
+     "line": 161,
+     "source": "coefficient['simultaneous_ci_high'] = coefficient['estimate']+simultaneous*coefficient['se']",
+     "changes": {
+      "coefficient": {
+       "estimate": -1.9999999999991935,
+       "se": 3.7983437285215613e-13,
+       "ci_low": -2.00000000000017,
+       "ci_high": -1.9999999999982172,
+       "simultaneous_ci_low": -2.0000000000021965,
+       "simultaneous_ci_high": -1.9999999999961904,
+       "p": 4.689485531182854e-63,
+       "p_bonferroni": 4.50190610993554e-61
+      }
+     }
+    },
+    {
+     "func": "fit_model",
+     "file": "../../../tools/motion_time_association_models.py",
+     "line": 157,
+     "source": "for coefficient in model['coefficients'].values():",
+     "changes": {
+      "coefficient": {
+       "estimate": -2.9999999999994884,
+       "se": 2.324398595707455e-13,
+       "ci_low": -3.0000000000000857,
+       "ci_high": -2.999999999998891,
+       "simultaneous_ci_low": -3.0000000000005405,
+       "simultaneous_ci_high": -2.9999999999984364,
+       "p": 5.299691749332386e-65,
+       "p_bonferroni": 4.2397533994659085e-64
+      }
+     }
+    },
+    {
+     "func": "fit_model",
+     "file": "../../../tools/motion_time_association_models.py",
+     "line": 158,
+     "source": "coefficient['p_bonferroni'] = (min(1., coefficient['p']*family)",
+     "changes": {
+      "coefficient": {
+       "estimate": -2.9999999999994884,
+       "se": 2.324398595707455e-13,
+       "ci_low": -3.0000000000000857,
+       "ci_high": -2.999999999998891,
+       "simultaneous_ci_low": -3.0000000000005405,
+       "simultaneous_ci_high": -2.9999999999984364,
+       "p": 5.299691749332386e-65,
+       "p_bonferroni": 5.08770407935909e-63
+      }
+     }
+    },
+    {
+     "func": "fit_model",
+     "file": "../../../tools/motion_time_association_models.py",
+     "line": 160,
+     "source": "coefficient['simultaneous_ci_low'] = coefficient['estimate']-simultaneous*coefficient['se']",
+     "changes": {
+      "coefficient": {
+       "estimate": -2.9999999999994884,
+       "se": 2.324398595707455e-13,
+       "ci_low": -3.0000000000000857,
+       "ci_high": -2.999999999998891,
+       "simultaneous_ci_low": -3.000000000001326,
+       "simultaneous_ci_high": -2.9999999999984364,
+       "p": 5.299691749332386e-65,
+       "p_bonferroni": 5.08770407935909e-63
+      }
+     }
+    },
+    {
+     "func": "fit_model",
+     "file": "../../../tools/motion_time_association_models.py",
+     "line": 161,
+     "source": "coefficient['simultaneous_ci_high'] = coefficient['estimate']+simultaneous*coefficient['se']",
+     "changes": {
+      "coefficient": {
+       "estimate": -2.9999999999994884,
+       "se": 2.324398595707455e-13,
+       "ci_low": -3.0000000000000857,
+       "ci_high": -2.999999999998891,
+       "simultaneous_ci_low": -3.000000000001326,
+       "simultaneous_ci_high": -2.9999999999976508,
+       "p": 5.299691749332386e-65,
+       "p_bonferroni": 5.08770407935909e-63
+      }
+     }
+    },
+    {
+     "func": "fit_model",
+     "file": "../../../tools/motion_time_association_models.py",
+     "line": 157,
+     "source": "for coefficient in model['coefficients'].values():",
+     "changes": {
+      "coefficient": {
+       "estimate": 1.9999999999999476,
+       "se": 2.5747918591558803e-14,
+       "ci_low": 1.9999999999998814,
+       "ci_high": 2.0000000000000138,
+       "simultaneous_ci_low": 1.999999999999831,
+       "simultaneous_ci_high": 2.000000000000064,
+       "p": 6.712194306348091e-69,
+       "p_bonferroni": 5.369755445078473e-68
+      }
+     }
+    },
+    {
+     "func": "fit_model",
+     "file": "../../../tools/motion_time_association_models.py",
+     "line": 158,
+     "source": "coefficient['p_bonferroni'] = (min(1., coefficient['p']*family)",
+     "changes": {
+      "coefficient": {
+       "estimate": 1.9999999999999476,
+       "se": 2.5747918591558803e-14,
+       "ci_low": 1.9999999999998814,
+       "ci_high": 2.0000000000000138,
+       "simultaneous_ci_low": 1.999999999999831,
+       "simultaneous_ci_high": 2.000000000000064,
+       "p": 6.712194306348091e-69,
+       "p_bonferroni": 6.443706534094168e-67
+      }
+     }
+    },
+    {
+     "func": "fit_model",
+     "file": "../../../tools/motion_time_association_models.py",
+     "line": 160,
+     "source": "coefficient['simultaneous_ci_low'] = coefficient['estimate']-simultaneous*coefficient['se']",
+     "changes": {
+      "coefficient": {
+       "estimate": 1.9999999999999476,
+       "se": 2.5747918591558803e-14,
+       "ci_low": 1.9999999999998814,
+       "ci_high": 2.0000000000000138,
+       "simultaneous_ci_low": 1.999999999999744,
+       "simultaneous_ci_high": 2.000000000000064,
+       "p": 6.712194306348091e-69,
+       "p_bonferroni": 6.443706534094168e-67
+      }
+     }
+    },
+    {
+     "func": "fit_model",
+     "file": "../../../tools/motion_time_association_models.py",
+     "line": 161,
+     "source": "coefficient['simultaneous_ci_high'] = coefficient['estimate']+simultaneous*coefficient['se']",
+     "changes": {
+      "coefficient": {
+       "estimate": 1.9999999999999476,
+       "se": 2.5747918591558803e-14,
+       "ci_low": 1.9999999999998814,
+       "ci_high": 2.0000000000000138,
+       "simultaneous_ci_low": 1.999999999999744,
+       "simultaneous_ci_high": 2.000000000000151,
+       "p": 6.712194306348091e-69,
+       "p_bonferroni": 6.443706534094168e-67
+      }
+     }
+    },
+    {
+     "func": "fit_model",
+     "file": "../../../tools/motion_time_association_models.py",
+     "line": 162,
+     "source": "x = diagnostic[metric+'_partial'].to_numpy(float)",
+     "changes": {
+      "x": {
+       "type": "ndarray",
+       "shape": [
+        72
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": -1.0000000000000098,
+       "max": 1.000000000000008
+      }
+     }
+    },
+    {
+     "func": "fit_model",
+     "file": "../../../tools/motion_time_association_models.py",
+     "line": 163,
+     "source": "y = diagnostic[metric+'_y_partial'].to_numpy(float)",
+     "changes": {
+      "y": {
+       "type": "ndarray",
+       "shape": [
+        72
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": -2.0000000000012506,
+       "max": 2.9999999999995453
+      }
+     }
+    },
+    {
+     "func": "fit_model",
+     "file": "../../../tools/motion_time_association_models.py",
+     "line": 164,
+     "source": "denominator = float(np.linalg.norm(x)*np.linalg.norm(y))",
+     "changes": {
+      "denominator": 126.99606293110034
+     }
+    },
+    {
+     "func": "fit_model",
+     "file": "../../../tools/motion_time_association_models.py",
+     "line": 167,
+     "source": "r = float((x/np.linalg.norm(x)) @ (y/np.linalg.norm(y)))",
+     "changes": {
+      "r": 0.7559289460184545
+     }
+    },
+    {
+     "func": "fit_model",
+     "file": "../../../tools/motion_time_association_models.py",
+     "line": 175,
+     "source": "return",
+     "changes": {
+      "<return>": [
+       {
+        "type": "dict",
+        "repr": "{'status': 'ESTIMATED', 'n_observations': 72, 'n_subjects': 6, 'outcome': 'Score', 'predictors': ['moving_speed_median'], 'family': 96, 'condition_adjusted': True, 'method': 'Subject fixed intercep..."
+       },
+       {
+        "type": "DataFrame",
+        "repr": "        subject        task condition  ...  fitted  residual  leverage\n0   synthetic_0  LargeFlick         B  ...   998.0       1.0  0.145833\n1   synthetic_0  LargeFlick         B  ...  1000.0     ..."
+       },
+       {
+        "type": "DataFrame",
+        "repr": "        subject        task condition  ...   Score  accuracy  hittcount\n0   synthetic_0  LargeFlick         B  ...   999.0     49.99        101\n1   synthetic_0  LargeFlick         B  ...   998.0   ..."
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "name": "varying_slopes_family144",
+   "steps": [
+    {
+     "func": "fit_model",
+     "file": "../../../tools/motion_time_association_models.py",
+     "line": 133,
+     "source": "def fit_model(frame, outcome, metric, family=96, adjust=True, inferential=True):",
+     "changes": {
+      "frame": {
+       "type": "DataFrame",
+       "repr": "        subject        task condition  ...    Score  accuracy  hittcount\n0   synthetic_0  LargeFlick         B  ...   999.25   49.9925        101\n1   synthetic_0  LargeFlick         B  ...   998.00..."
+      },
+      "outcome": "accuracy",
+      "metric": "moving_speed_median",
+      "family": 144,
+      "adjust": true,
+      "inferential": true
+     }
+    },
+    {
+     "func": "fit_model",
+     "file": "../../../tools/motion_time_association_models.py",
+     "line": 144,
+     "source": "f = _validate_frame(frame, outcome, metric)",
+     "changes": {
+      "f": {
+       "type": "DataFrame",
+       "repr": "        subject        task condition  ...    Score  accuracy  hittcount\n0   synthetic_0  LargeFlick         B  ...   999.25   49.9925        101\n1   synthetic_0  LargeFlick         B  ...   998.00..."
+      }
+     }
+    },
+    {
+     "func": "fit_model",
+     "file": "../../../tools/motion_time_association_models.py",
+     "line": 145,
+     "source": "model, diagnostic, included = fit_association(f, outcome, metric, adjust=adjust)",
+     "changes": {
+      "model": {
+       "type": "dict",
+       "repr": "{'status': 'ESTIMATED', 'n_observations': 72, 'n_subjects': 6, 'outcome': 'accuracy', 'predictors': ['moving_speed_median'], 'family': 12, 'condition_adjusted': True, 'method': 'Subject fixed inter..."
+      },
+      "diagnostic": {
+       "type": "DataFrame",
+       "repr": "        subject        task condition  ...  fitted  residual  leverage\n0   synthetic_0  LargeFlick         B  ...   49.98    0.0125  0.145833\n1   synthetic_0  LargeFlick         B  ...   50.00   -0..."
+      },
+      "included": {
+       "type": "DataFrame",
+       "repr": "        subject        task condition  ...    Score  accuracy  hittcount\n0   synthetic_0  LargeFlick         B  ...   999.25   49.9925        101\n1   synthetic_0  LargeFlick         B  ...   998.00..."
+      }
+     }
+    },
+    {
+     "func": "fit_model",
+     "file": "../../../tools/motion_time_association_models.py",
+     "line": 147,
+     "source": "legacy_family = model['family']",
+     "changes": {
+      "legacy_family": 12
+     }
+    },
+    {
+     "func": "fit_model",
+     "file": "../../../tools/motion_time_association_models.py",
+     "line": 148,
+     "source": "model.update(schema_version=1, family=int(family), legacy_kernel_family=legacy_family,",
+     "changes": {
+      "model": {
+       "type": "dict",
+       "repr": "{'status': 'ESTIMATED', 'n_observations': 72, 'n_subjects': 6, 'outcome': 'accuracy', 'predictors': ['moving_speed_median'], 'family': 144, 'condition_adjusted': True, 'method': 'Subject fixed inte..."
+      }
+     }
+    },
+    {
+     "func": "fit_model",
+     "file": "../../../tools/motion_time_association_models.py",
+     "line": 155,
+     "source": "degrees = model['clusters_df']",
+     "changes": {
+      "degrees": 5
+     }
+    },
+    {
+     "func": "fit_model",
+     "file": "../../../tools/motion_time_association_models.py",
+     "line": 156,
+     "source": "simultaneous = float(stats.t.ppf(1-.05/(2*family), degrees))",
+     "changes": {
+      "simultaneous": 8.617864889704988
+     }
+    },
+    {
+     "func": "fit_model",
+     "file": "../../../tools/motion_time_association_models.py",
+     "line": 157,
+     "source": "for coefficient in model['coefficients'].values():",
+     "changes": {
+      "coefficient": {
+       "estimate": 50.08999999999996,
+       "se": 0.003677936614706787,
+       "ci_low": 50.080545562945574,
+       "ci_high": 50.09945443705435,
+       "simultaneous_ci_low": 50.07167457650303,
+       "simultaneous_ci_high": 50.10832542349689,
+       "p": 4.051071235537711e-20,
+       "p_bonferroni": 4.861285482645253e-19
+      }
+     }
+    },
+    {
+     "func": "fit_model",
+     "file": "../../../tools/motion_time_association_models.py",
+     "line": 158,
+     "source": "coefficient['p_bonferroni'] = (min(1., coefficient['p']*family)",
+     "changes": {
+      "coefficient": {
+       "estimate": 50.08999999999996,
+       "se": 0.003677936614706787,
+       "ci_low": 50.080545562945574,
+       "ci_high": 50.09945443705435,
+       "simultaneous_ci_low": 50.07167457650303,
+       "simultaneous_ci_high": 50.10832542349689,
+       "p": 4.051071235537711e-20,
+       "p_bonferroni": 5.8335425791743035e-18
+      }
+     }
+    },
+    {
+     "func": "fit_model",
+     "file": "../../../tools/motion_time_association_models.py",
+     "line": 160,
+     "source": "coefficient['simultaneous_ci_low'] = coefficient['estimate']-simultaneous*coefficient['se']",
+     "changes": {
+      "coefficient": {
+       "estimate": 50.08999999999996,
+       "se": 0.003677936614706787,
+       "ci_low": 50.080545562945574,
+       "ci_high": 50.09945443705435,
+       "simultaneous_ci_low": 50.05830403918152,
+       "simultaneous_ci_high": 50.10832542349689,
+       "p": 4.051071235537711e-20,
+       "p_bonferroni": 5.8335425791743035e-18
+      }
+     }
+    },
+    {
+     "func": "fit_model",
+     "file": "../../../tools/motion_time_association_models.py",
+     "line": 161,
+     "source": "coefficient['simultaneous_ci_high'] = coefficient['estimate']+simultaneous*coefficient['se']",
+     "changes": {
+      "coefficient": {
+       "estimate": 50.08999999999996,
+       "se": 0.003677936614706787,
+       "ci_low": 50.080545562945574,
+       "ci_high": 50.09945443705435,
+       "simultaneous_ci_low": 50.05830403918152,
+       "simultaneous_ci_high": 50.1216959608184,
+       "p": 4.051071235537711e-20,
+       "p_bonferroni": 5.8335425791743035e-18
+      }
+     }
+    },
+    {
+     "func": "fit_model",
+     "file": "../../../tools/motion_time_association_models.py",
+     "line": 157,
+     "source": "for coefficient in model['coefficients'].values():",
+     "changes": {
+      "coefficient": {
+       "estimate": 3.313484035760705e-14,
+       "se": 3.165752002828343e-14,
+       "ci_low": -4.824340558839117e-14,
+       "ci_high": 1.1451308630360527e-13,
+       "simultaneous_ci_low": -1.2459965105835197e-13,
+       "simultaneous_ci_high": 1.9086933177356607e-13,
+       "p": 0.34319020771774755,
+       "p_bonferroni": 1.0
+      }
+     }
+    },
+    {
+     "func": "fit_model",
+     "file": "../../../tools/motion_time_association_models.py",
+     "line": 160,
+     "source": "coefficient['simultaneous_ci_low'] = coefficient['estimate']-simultaneous*coefficient['se']",
+     "changes": {
+      "coefficient": {
+       "estimate": 3.313484035760705e-14,
+       "se": 3.165752002828343e-14,
+       "ci_low": -4.824340558839117e-14,
+       "ci_high": 1.1451308630360527e-13,
+       "simultaneous_ci_low": -2.3968538998926917e-13,
+       "simultaneous_ci_high": 1.9086933177356607e-13,
+       "p": 0.34319020771774755,
+       "p_bonferroni": 1.0
+      }
+     }
+    },
+    {
+     "func": "fit_model",
+     "file": "../../../tools/motion_time_association_models.py",
+     "line": 161,
+     "source": "coefficient['simultaneous_ci_high'] = coefficient['estimate']+simultaneous*coefficient['se']",
+     "changes": {
+      "coefficient": {
+       "estimate": 3.313484035760705e-14,
+       "se": 3.165752002828343e-14,
+       "ci_low": -4.824340558839117e-14,
+       "ci_high": 1.1451308630360527e-13,
+       "simultaneous_ci_low": -2.3968538998926917e-13,
+       "simultaneous_ci_high": 3.0595507070448326e-13,
+       "p": 0.34319020771774755,
+       "p_bonferroni": 1.0
+      }
+     }
+    },
+    {
+     "func": "fit_model",
+     "file": "../../../tools/motion_time_association_models.py",
+     "line": 157,
+     "source": "for coefficient in model['coefficients'].values():",
+     "changes": {
+      "coefficient": {
+       "estimate": 1.183342009450361e-14,
+       "se": 3.2498744955443236e-14,
+       "ci_low": -7.17072633689361e-14,
+       "ci_high": 9.537410355794331e-14,
+       "simultaneous_ci_low": -1.5009249837996886e-13,
+       "simultaneous_ci_high": 1.737593385689761e-13,
+       "p": 0.7306600042906995,
+       "p_bonferroni": 1.0
+      }
+     }
+    },
+    {
+     "func": "fit_model",
+     "file": "../../../tools/motion_time_association_models.py",
+     "line": 160,
+     "source": "coefficient['simultaneous_ci_low'] = coefficient['estimate']-simultaneous*coefficient['se']",
+     "changes": {
+      "coefficient": {
+       "estimate": 1.183342009450361e-14,
+       "se": 3.2498744955443236e-14,
+       "ci_low": -7.17072633689361e-14,
+       "ci_high": 9.537410355794331e-14,
+       "simultaneous_ci_low": -2.6823637301648774e-13,
+       "simultaneous_ci_high": 1.737593385689761e-13,
+       "p": 0.7306600042906995,
+       "p_bonferroni": 1.0
+      }
+     }
+    },
+    {
+     "func": "fit_model",
+     "file": "../../../tools/motion_time_association_models.py",
+     "line": 161,
+     "source": "coefficient['simultaneous_ci_high'] = coefficient['estimate']+simultaneous*coefficient['se']",
+     "changes": {
+      "coefficient": {
+       "estimate": 1.183342009450361e-14,
+       "se": 3.2498744955443236e-14,
+       "ci_low": -7.17072633689361e-14,
+       "ci_high": 9.537410355794331e-14,
+       "simultaneous_ci_low": -2.6823637301648774e-13,
+       "simultaneous_ci_high": 2.9190321320549493e-13,
+       "p": 0.7306600042906995,
+       "p_bonferroni": 1.0
+      }
+     }
+    },
+    {
+     "func": "fit_model",
+     "file": "../../../tools/motion_time_association_models.py",
+     "line": 157,
+     "source": "for coefficient in model['coefficients'].values():",
+     "changes": {
+      "coefficient": {
+       "estimate": 7.722546343721937e-15,
+       "se": 3.776594539968339e-14,
+       "ci_low": -8.935790690633706e-14,
+       "ci_high": 1.0480299959378092e-13,
+       "simultaneous_ci_low": -1.8044734773325715e-13,
+       "simultaneous_ci_high": 1.9589244042070104e-13,
+       "p": 0.8460381119181363,
+       "p_bonferroni": 1.0
+      }
+     }
+    },
+    {
+     "func": "fit_model",
+     "file": "../../../tools/motion_time_association_models.py",
+     "line": 160,
+     "source": "coefficient['simultaneous_ci_low'] = coefficient['estimate']-simultaneous*coefficient['se']",
+     "changes": {
+      "coefficient": {
+       "estimate": 7.722546343721937e-15,
+       "se": 3.776594539968339e-14,
+       "ci_low": -8.935790690633706e-14,
+       "ci_high": 1.0480299959378092e-13,
+       "simultaneous_ci_low": -3.1773926854272517e-13,
+       "simultaneous_ci_high": 1.9589244042070104e-13,
+       "p": 0.8460381119181363,
+       "p_bonferroni": 1.0
+      }
+     }
+    },
+    {
+     "func": "fit_model",
+     "file": "../../../tools/motion_time_association_models.py",
+     "line": 161,
+     "source": "coefficient['simultaneous_ci_high'] = coefficient['estimate']+simultaneous*coefficient['se']",
+     "changes": {
+      "coefficient": {
+       "estimate": 7.722546343721937e-15,
+       "se": 3.776594539968339e-14,
+       "ci_low": -8.935790690633706e-14,
+       "ci_high": 1.0480299959378092e-13,
+       "simultaneous_ci_low": -3.1773926854272517e-13,
+       "simultaneous_ci_high": 3.3318436123016905e-13,
+       "p": 0.8460381119181363,
+       "p_bonferroni": 1.0
+      }
+     }
+    },
+    {
+     "func": "fit_model",
+     "file": "../../../tools/motion_time_association_models.py",
+     "line": 157,
+     "source": "for coefficient in model['coefficients'].values():",
+     "changes": {
+      "coefficient": {
+       "estimate": 2.0219910273032432e-14,
+       "se": 3.074061997047744e-14,
+       "ci_low": -5.880136903927584e-14,
+       "ci_high": 9.92411895853407e-14,
+       "simultaneous_ci_low": -1.3294610059965982e-13,
+       "simultaneous_ci_high": 1.7338592114572467e-13,
+       "p": 0.5397646588491907,
+       "p_bonferroni": 1.0
+      }
+     }
+    },
+    {
+     "func": "fit_model",
+     "file": "../../../tools/motion_time_association_models.py",
+     "line": 160,
+     "source": "coefficient['simultaneous_ci_low'] = coefficient['estimate']-simultaneous*coefficient['se']",
+     "changes": {
+      "coefficient": {
+       "estimate": 2.0219910273032432e-14,
+       "se": 3.074061997047744e-14,
+       "ci_low": -5.880136903927584e-14,
+       "ci_high": 9.92411895853407e-14,
+       "simultaneous_ci_low": -2.446985992583091e-13,
+       "simultaneous_ci_high": 1.7338592114572467e-13,
+       "p": 0.5397646588491907,
+       "p_bonferroni": 1.0
+      }
+     }
+    },
+    {
+     "func": "fit_model",
+     "file": "../../../tools/motion_time_association_models.py",
+     "line": 161,
+     "source": "coefficient['simultaneous_ci_high'] = coefficient['estimate']+simultaneous*coefficient['se']",
+     "changes": {
+      "coefficient": {
+       "estimate": 2.0219910273032432e-14,
+       "se": 3.074061997047744e-14,
+       "ci_low": -5.880136903927584e-14,
+       "ci_high": 9.92411895853407e-14,
+       "simultaneous_ci_low": -2.446985992583091e-13,
+       "simultaneous_ci_high": 2.8513841980437395e-13,
+       "p": 0.5397646588491907,
+       "p_bonferroni": 1.0
+      }
+     }
+    },
+    {
+     "func": "fit_model",
+     "file": "../../../tools/motion_time_association_models.py",
+     "line": 157,
+     "source": "for coefficient in model['coefficients'].values():",
+     "changes": {
+      "coefficient": {
+       "estimate": -1.5987211554602254e-14,
+       "se": 5.622284239275861e-14,
+       "ci_low": -1.6051262895727092e-13,
+       "ci_high": 1.285382058480664e-13,
+       "simultaneous_ci_low": -2.9611911837668775e-13,
+       "simultaneous_ci_high": 2.6414469526748324e-13,
+       "p": 0.7875390712165882,
+       "p_bonferroni": 1.0
+      }
+     }
+    },
+    {
+     "func": "fit_model",
+     "file": "../../../tools/motion_time_association_models.py",
+     "line": 160,
+     "source": "coefficient['simultaneous_ci_low'] = coefficient['estimate']-simultaneous*coefficient['se']",
+     "changes": {
+      "coefficient": {
+       "estimate": -1.5987211554602254e-14,
+       "se": 5.622284239275861e-14,
+       "ci_low": -1.6051262895727092e-13,
+       "ci_high": 1.285382058480664e-13,
+       "simultaneous_ci_low": -5.005080710105738e-13,
+       "simultaneous_ci_high": 2.6414469526748324e-13,
+       "p": 0.7875390712165882,
+       "p_bonferroni": 1.0
+      }
+     }
+    },
+    {
+     "func": "fit_model",
+     "file": "../../../tools/motion_time_association_models.py",
+     "line": 161,
+     "source": "coefficient['simultaneous_ci_high'] = coefficient['estimate']+simultaneous*coefficient['se']",
+     "changes": {
+      "coefficient": {
+       "estimate": -1.5987211554602254e-14,
+       "se": 5.622284239275861e-14,
+       "ci_low": -1.6051262895727092e-13,
+       "ci_high": 1.285382058480664e-13,
+       "simultaneous_ci_low": -5.005080710105738e-13,
+       "simultaneous_ci_high": 4.685336479013693e-13,
+       "p": 0.7875390712165882,
+       "p_bonferroni": 1.0
+      }
+     }
+    },
+    {
+     "func": "fit_model",
+     "file": "../../../tools/motion_time_association_models.py",
+     "line": 157,
+     "source": "for coefficient in model['coefficients'].values():",
+     "changes": {
+      "coefficient": {
+       "estimate": -0.05999999999998451,
+       "se": 0.002451957743150443,
+       "ci_low": -0.06630295803627485,
+       "ci_high": -0.05369704196369417,
+       "simultaneous_ci_low": -0.07221694899800206,
+       "simultaneous_ci_high": -0.04778305100196696,
+       "p": 2.1250681621501587e-06,
+       "p_bonferroni": 2.5500817945801906e-05
+      }
+     }
+    },
+    {
+     "func": "fit_model",
+     "file": "../../../tools/motion_time_association_models.py",
+     "line": 158,
+     "source": "coefficient['p_bonferroni'] = (min(1., coefficient['p']*family)",
+     "changes": {
+      "coefficient": {
+       "estimate": -0.05999999999998451,
+       "se": 0.002451957743150443,
+       "ci_low": -0.06630295803627485,
+       "ci_high": -0.05369704196369417,
+       "simultaneous_ci_low": -0.07221694899800206,
+       "simultaneous_ci_high": -0.04778305100196696,
+       "p": 2.1250681621501587e-06,
+       "p_bonferroni": 0.0003060098153496229
+      }
+     }
+    },
+    {
+     "func": "fit_model",
+     "file": "../../../tools/motion_time_association_models.py",
+     "line": 160,
+     "source": "coefficient['simultaneous_ci_low'] = coefficient['estimate']-simultaneous*coefficient['se']",
+     "changes": {
+      "coefficient": {
+       "estimate": -0.05999999999998451,
+       "se": 0.002451957743150443,
+       "ci_low": -0.06630295803627485,
+       "ci_high": -0.05369704196369417,
+       "simultaneous_ci_low": -0.081130640545721,
+       "simultaneous_ci_high": -0.04778305100196696,
+       "p": 2.1250681621501587e-06,
+       "p_bonferroni": 0.0003060098153496229
+      }
+     }
+    },
+    {
+     "func": "fit_model",
+     "file": "../../../tools/motion_time_association_models.py",
+     "line": 161,
+     "source": "coefficient['simultaneous_ci_high'] = coefficient['estimate']+simultaneous*coefficient['se']",
+     "changes": {
+      "coefficient": {
+       "estimate": -0.05999999999998451,
+       "se": 0.002451957743150443,
+       "ci_low": -0.06630295803627485,
+       "ci_high": -0.05369704196369417,
+       "simultaneous_ci_low": -0.081130640545721,
+       "simultaneous_ci_high": -0.03886935945424803,
+       "p": 2.1250681621501587e-06,
+       "p_bonferroni": 0.0003060098153496229
+      }
+     }
+    },
+    {
+     "func": "fit_model",
+     "file": "../../../tools/motion_time_association_models.py",
+     "line": 157,
+     "source": "for coefficient in model['coefficients'].values():",
+     "changes": {
+      "coefficient": {
+       "estimate": -0.11999999999998241,
+       "se": 0.00490391548629989,
+       "ci_low": -0.13260591607256053,
+       "ci_high": -0.1073940839274043,
+       "simultaneous_ci_low": -0.14443389799601256,
+       "simultaneous_ci_high": -0.09556610200395227,
+       "p": 2.1250681621468375e-06,
+       "p_bonferroni": 2.550081794576205e-05
+      }
+     }
+    },
+    {
+     "func": "fit_model",
+     "file": "../../../tools/motion_time_association_models.py",
+     "line": 158,
+     "source": "coefficient['p_bonferroni'] = (min(1., coefficient['p']*family)",
+     "changes": {
+      "coefficient": {
+       "estimate": -0.11999999999998241,
+       "se": 0.00490391548629989,
+       "ci_low": -0.13260591607256053,
+       "ci_high": -0.1073940839274043,
+       "simultaneous_ci_low": -0.14443389799601256,
+       "simultaneous_ci_high": -0.09556610200395227,
+       "p": 2.1250681621468375e-06,
+       "p_bonferroni": 0.0003060098153491446
+      }
+     }
+    },
+    {
+     "func": "fit_model",
+     "file": "../../../tools/motion_time_association_models.py",
+     "line": 160,
+     "source": "coefficient['simultaneous_ci_low'] = coefficient['estimate']-simultaneous*coefficient['se']",
+     "changes": {
+      "coefficient": {
+       "estimate": -0.11999999999998241,
+       "se": 0.00490391548629989,
+       "ci_low": -0.13260591607256053,
+       "ci_high": -0.1073940839274043,
+       "simultaneous_ci_low": -0.1622612810914468,
+       "simultaneous_ci_high": -0.09556610200395227,
+       "p": 2.1250681621468375e-06,
+       "p_bonferroni": 0.0003060098153491446
+      }
+     }
+    },
+    {
+     "func": "fit_model",
+     "file": "../../../tools/motion_time_association_models.py",
+     "line": 161,
+     "source": "coefficient['simultaneous_ci_high'] = coefficient['estimate']+simultaneous*coefficient['se']",
+     "changes": {
+      "coefficient": {
+       "estimate": -0.11999999999998241,
+       "se": 0.00490391548629989,
+       "ci_low": -0.13260591607256053,
+       "ci_high": -0.1073940839274043,
+       "simultaneous_ci_low": -0.1622612810914468,
+       "simultaneous_ci_high": -0.07773871890851802,
+       "p": 2.1250681621468375e-06,
+       "p_bonferroni": 0.0003060098153491446
+      }
+     }
+    },
+    {
+     "func": "fit_model",
+     "file": "../../../tools/motion_time_association_models.py",
+     "line": 157,
+     "source": "for coefficient in model['coefficients'].values():",
+     "changes": {
+      "coefficient": {
+       "estimate": -0.1799999999999784,
+       "se": 0.007355873229449836,
+       "ci_low": -0.19890887410884558,
+       "ci_high": -0.16109112589111121,
+       "simultaneous_ci_low": -0.21665084699402362,
+       "simultaneous_ci_high": -0.14334915300593318,
+       "p": 2.1250681621465597e-06,
+       "p_bonferroni": 2.5500817945758715e-05
+      }
+     }
+    },
+    {
+     "func": "fit_model",
+     "file": "../../../tools/motion_time_association_models.py",
+     "line": 158,
+     "source": "coefficient['p_bonferroni'] = (min(1., coefficient['p']*family)",
+     "changes": {
+      "coefficient": {
+       "estimate": -0.1799999999999784,
+       "se": 0.007355873229449836,
+       "ci_low": -0.19890887410884558,
+       "ci_high": -0.16109112589111121,
+       "simultaneous_ci_low": -0.21665084699402362,
+       "simultaneous_ci_high": -0.14334915300593318,
+       "p": 2.1250681621465597e-06,
+       "p_bonferroni": 0.0003060098153491046
+      }
+     }
+    },
+    {
+     "func": "fit_model",
+     "file": "../../../tools/motion_time_association_models.py",
+     "line": 160,
+     "source": "coefficient['simultaneous_ci_low'] = coefficient['estimate']-simultaneous*coefficient['se']",
+     "changes": {
+      "coefficient": {
+       "estimate": -0.1799999999999784,
+       "se": 0.007355873229449836,
+       "ci_low": -0.19890887410884558,
+       "ci_high": -0.16109112589111121,
+       "simultaneous_ci_low": -0.243391921637175,
+       "simultaneous_ci_high": -0.14334915300593318,
+       "p": 2.1250681621465597e-06,
+       "p_bonferroni": 0.0003060098153491046
+      }
+     }
+    },
+    {
+     "func": "fit_model",
+     "file": "../../../tools/motion_time_association_models.py",
+     "line": 161,
+     "source": "coefficient['simultaneous_ci_high'] = coefficient['estimate']+simultaneous*coefficient['se']",
+     "changes": {
+      "coefficient": {
+       "estimate": -0.1799999999999784,
+       "se": 0.007355873229449836,
+       "ci_low": -0.19890887410884558,
+       "ci_high": -0.16109112589111121,
+       "simultaneous_ci_low": -0.243391921637175,
+       "simultaneous_ci_high": -0.11660807836278182,
+       "p": 2.1250681621465597e-06,
+       "p_bonferroni": 0.0003060098153491046
+      }
+     }
+    },
+    {
+     "func": "fit_model",
+     "file": "../../../tools/motion_time_association_models.py",
+     "line": 157,
+     "source": "for coefficient in model['coefficients'].values():",
+     "changes": {
+      "coefficient": {
+       "estimate": 0.019999999999998224,
+       "se": 0.0008173192477166485,
+       "ci_low": 0.01789901398790187,
+       "ci_high": 0.02210098601209458,
+       "simultaneous_ci_low": 0.015927683667326532,
+       "simultaneous_ci_high": 0.024072316332669916,
+       "p": 2.1250681621462298e-06,
+       "p_bonferroni": 2.5500817945754757e-05
+      }
+     }
+    },
+    {
+     "func": "fit_model",
+     "file": "../../../tools/motion_time_association_models.py",
+     "line": 158,
+     "source": "coefficient['p_bonferroni'] = (min(1., coefficient['p']*family)",
+     "changes": {
+      "coefficient": {
+       "estimate": 0.019999999999998224,
+       "se": 0.0008173192477166485,
+       "ci_low": 0.01789901398790187,
+       "ci_high": 0.02210098601209458,
+       "simultaneous_ci_low": 0.015927683667326532,
+       "simultaneous_ci_high": 0.024072316332669916,
+       "p": 2.1250681621462298e-06,
+       "p_bonferroni": 0.0003060098153490571
+      }
+     }
+    },
+    {
+     "func": "fit_model",
+     "file": "../../../tools/motion_time_association_models.py",
+     "line": 160,
+     "source": "coefficient['simultaneous_ci_low'] = coefficient['estimate']-simultaneous*coefficient['se']",
+     "changes": {
+      "coefficient": {
+       "estimate": 0.019999999999998224,
+       "se": 0.0008173192477166485,
+       "ci_low": 0.01789901398790187,
+       "ci_high": 0.02210098601209458,
+       "simultaneous_ci_low": 0.012956453151420827,
+       "simultaneous_ci_high": 0.024072316332669916,
+       "p": 2.1250681621462298e-06,
+       "p_bonferroni": 0.0003060098153490571
+      }
+     }
+    },
+    {
+     "func": "fit_model",
+     "file": "../../../tools/motion_time_association_models.py",
+     "line": 161,
+     "source": "coefficient['simultaneous_ci_high'] = coefficient['estimate']+simultaneous*coefficient['se']",
+     "changes": {
+      "coefficient": {
+       "estimate": 0.019999999999998224,
+       "se": 0.0008173192477166485,
+       "ci_low": 0.01789901398790187,
+       "ci_high": 0.02210098601209458,
+       "simultaneous_ci_low": 0.012956453151420827,
+       "simultaneous_ci_high": 0.02704354684857562,
+       "p": 2.1250681621462298e-06,
+       "p_bonferroni": 0.0003060098153490571
+      }
+     }
+    },
+    {
+     "func": "fit_model",
+     "file": "../../../tools/motion_time_association_models.py",
+     "line": 162,
+     "source": "x = diagnostic[metric+'_partial'].to_numpy(float)",
+     "changes": {
+      "x": {
+       "type": "ndarray",
+       "shape": [
+        72
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": -1.0000000000000098,
+       "max": 1.000000000000008
+      }
+     }
+    },
+    {
+     "func": "fit_model",
+     "file": "../../../tools/motion_time_association_models.py",
+     "line": 163,
+     "source": "y = diagnostic[metric+'_y_partial'].to_numpy(float)",
+     "changes": {
+      "y": {
+       "type": "ndarray",
+       "shape": [
+        72
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": -0.02000000000005997,
+       "max": 0.032499999999963336
+      }
+     }
+    },
+    {
+     "func": "fit_model",
+     "file": "../../../tools/motion_time_association_models.py",
+     "line": 164,
+     "source": "denominator = float(np.linalg.norm(x)*np.linalg.norm(y))",
+     "changes": {
+      "denominator": 1.2726036303579484
+     }
+    },
+    {
+     "func": "fit_model",
+     "file": "../../../tools/motion_time_association_models.py",
+     "line": 167,
+     "source": "r = float((x/np.linalg.norm(x)) @ (y/np.linalg.norm(y)))",
+     "changes": {
+      "r": 0.7543589984337973
+     }
+    },
+    {
+     "func": "fit_model",
+     "file": "../../../tools/motion_time_association_models.py",
+     "line": 175,
+     "source": "return",
+     "changes": {
+      "<return>": [
+       {
+        "type": "dict",
+        "repr": "{'status': 'ESTIMATED', 'n_observations': 72, 'n_subjects': 6, 'outcome': 'accuracy', 'predictors': ['moving_speed_median'], 'family': 144, 'condition_adjusted': True, 'method': 'Subject fixed inte..."
+       },
+       {
+        "type": "DataFrame",
+        "repr": "        subject        task condition  ...  fitted  residual  leverage\n0   synthetic_0  LargeFlick         B  ...   49.98    0.0125  0.145833\n1   synthetic_0  LargeFlick         B  ...   50.00   -0..."
+       },
+       {
+        "type": "DataFrame",
+        "repr": "        subject        task condition  ...    Score  accuracy  hittcount\n0   synthetic_0  LargeFlick         B  ...   999.25   49.9925        101\n1   synthetic_0  LargeFlick         B  ...   998.00..."
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "name": "stress_no_inference",
+   "steps": [
+    {
+     "func": "fit_model",
+     "file": "../../../tools/motion_time_association_models.py",
+     "line": 133,
+     "source": "def fit_model(frame, outcome, metric, family=96, adjust=True, inferential=True):",
+     "changes": {
+      "frame": {
+       "type": "DataFrame",
+       "repr": "        subject        task condition  ...    Score  accuracy  hittcount\n0   synthetic_0  LargeFlick         B  ...   999.25   49.9925        101\n1   synthetic_0  LargeFlick         B  ...   998.00..."
+      },
+      "outcome": "Score",
+      "metric": "moving_speed_median",
+      "family": 96,
+      "adjust": true,
+      "inferential": false
+     }
+    },
+    {
+     "func": "fit_model",
+     "file": "../../../tools/motion_time_association_models.py",
+     "line": 144,
+     "source": "f = _validate_frame(frame, outcome, metric)",
+     "changes": {
+      "f": {
+       "type": "DataFrame",
+       "repr": "        subject        task condition  ...    Score  accuracy  hittcount\n0   synthetic_0  LargeFlick         B  ...   999.25   49.9925        101\n1   synthetic_0  LargeFlick         B  ...   998.00..."
+      }
+     }
+    },
+    {
+     "func": "fit_model",
+     "file": "../../../tools/motion_time_association_models.py",
+     "line": 145,
+     "source": "model, diagnostic, included = fit_association(f, outcome, metric, adjust=adjust)",
+     "changes": {
+      "model": {
+       "type": "dict",
+       "repr": "{'status': 'ESTIMATED', 'n_observations': 72, 'n_subjects': 6, 'outcome': 'Score', 'predictors': ['moving_speed_median'], 'family': 8, 'condition_adjusted': True, 'method': 'Subject fixed intercept..."
+      },
+      "diagnostic": {
+       "type": "DataFrame",
+       "repr": "        subject        task condition  ...  fitted  residual  leverage\n0   synthetic_0  LargeFlick         B  ...   998.0      1.25  0.145833\n1   synthetic_0  LargeFlick         B  ...  1000.0     ..."
+      },
+      "included": {
+       "type": "DataFrame",
+       "repr": "        subject        task condition  ...    Score  accuracy  hittcount\n0   synthetic_0  LargeFlick         B  ...   999.25   49.9925        101\n1   synthetic_0  LargeFlick         B  ...   998.00..."
+      }
+     }
+    },
+    {
+     "func": "fit_model",
+     "file": "../../../tools/motion_time_association_models.py",
+     "line": 147,
+     "source": "legacy_family = model['family']",
+     "changes": {
+      "legacy_family": 8
+     }
+    },
+    {
+     "func": "fit_model",
+     "file": "../../../tools/motion_time_association_models.py",
+     "line": 148,
+     "source": "model.update(schema_version=1, family=int(family), legacy_kernel_family=legacy_family,",
+     "changes": {
+      "model": {
+       "type": "dict",
+       "repr": "{'status': 'ESTIMATED', 'n_observations': 72, 'n_subjects': 6, 'outcome': 'Score', 'predictors': ['moving_speed_median'], 'family': 96, 'condition_adjusted': True, 'method': 'Subject fixed intercep..."
+      }
+     }
+    },
+    {
+     "func": "fit_model",
+     "file": "../../../tools/motion_time_association_models.py",
+     "line": 155,
+     "source": "degrees = model['clusters_df']",
+     "changes": {
+      "degrees": 5
+     }
+    },
+    {
+     "func": "fit_model",
+     "file": "../../../tools/motion_time_association_models.py",
+     "line": 156,
+     "source": "simultaneous = float(stats.t.ppf(1-.05/(2*family), degrees))",
+     "changes": {
+      "simultaneous": 7.9064515590965625
+     }
+    },
+    {
+     "func": "fit_model",
+     "file": "../../../tools/motion_time_association_models.py",
+     "line": 157,
+     "source": "for coefficient in model['coefficients'].values():",
+     "changes": {
+      "coefficient": {
+       "estimate": 1008.9999999999993,
+       "se": 0.36779366147233367,
+       "ci_low": 1008.0545562945564,
+       "ci_high": 1009.9454437054422,
+       "simultaneous_ci_low": 1007.3354702464443,
+       "simultaneous_ci_high": 1010.6645297535543,
+       "p": 1.2214300885418126e-16,
+       "p_bonferroni": 9.7714407083345e-16
+      }
+     }
+    },
+    {
+     "func": "fit_model",
+     "file": "../../../tools/motion_time_association_models.py",
+     "line": 158,
+     "source": "coefficient['p_bonferroni'] = (min(1., coefficient['p']*family)",
+     "changes": {
+      "coefficient": {
+       "estimate": 1008.9999999999993,
+       "se": 0.36779366147233367,
+       "ci_low": 1008.0545562945564,
+       "ci_high": 1009.9454437054422,
+       "simultaneous_ci_low": 1007.3354702464443,
+       "simultaneous_ci_high": 1010.6645297535543,
+       "p": 1.2214300885418126e-16,
+       "p_bonferroni": 1.1725728850001401e-14
+      }
+     }
+    },
+    {
+     "func": "fit_model",
+     "file": "../../../tools/motion_time_association_models.py",
+     "line": 160,
+     "source": "coefficient['simultaneous_ci_low'] = coefficient['estimate']-simultaneous*coefficient['se']",
+     "changes": {
+      "coefficient": {
+       "estimate": 1008.9999999999993,
+       "se": 0.36779366147233367,
+       "ci_low": 1008.0545562945564,
+       "ci_high": 1009.9454437054422,
+       "simultaneous_ci_low": 1006.0920572318256,
+       "simultaneous_ci_high": 1010.6645297535543,
+       "p": 1.2214300885418126e-16,
+       "p_bonferroni": 1.1725728850001401e-14
+      }
+     }
+    },
+    {
+     "func": "fit_model",
+     "file": "../../../tools/motion_time_association_models.py",
+     "line": 161,
+     "source": "coefficient['simultaneous_ci_high'] = coefficient['estimate']+simultaneous*coefficient['se']",
+     "changes": {
+      "coefficient": {
+       "estimate": 1008.9999999999993,
+       "se": 0.36779366147233367,
+       "ci_low": 1008.0545562945564,
+       "ci_high": 1009.9454437054422,
+       "simultaneous_ci_low": 1006.0920572318256,
+       "simultaneous_ci_high": 1011.907942768173,
+       "p": 1.2214300885418126e-16,
+       "p_bonferroni": 1.1725728850001401e-14
+      }
+     }
+    },
+    {
+     "func": "fit_model",
+     "file": "../../../tools/motion_time_association_models.py",
+     "line": 157,
+     "source": "for coefficient in model['coefficients'].values():",
+     "changes": {
+      "coefficient": {
+       "estimate": -99.99999999999964,
+       "se": 2.8454166929094534e-13,
+       "ci_low": -100.00000000000037,
+       "ci_high": -99.99999999999892,
+       "simultaneous_ci_low": -100.00000000000094,
+       "simultaneous_ci_high": -99.99999999999835,
+       "p": 3.5402443374088807e-72,
+       "p_bonferroni": 2.8321954699271046e-71
+      }
+     }
+    },
+    {
+     "func": "fit_model",
+     "file": "../../../tools/motion_time_association_models.py",
+     "line": 158,
+     "source": "coefficient['p_bonferroni'] = (min(1., coefficient['p']*family)",
+     "changes": {
+      "coefficient": {
+       "estimate": -99.99999999999964,
+       "se": 2.8454166929094534e-13,
+       "ci_low": -100.00000000000037,
+       "ci_high": -99.99999999999892,
+       "simultaneous_ci_low": -100.00000000000094,
+       "simultaneous_ci_high": -99.99999999999835,
+       "p": 3.5402443374088807e-72,
+       "p_bonferroni": 3.3986345639125256e-70
+      }
+     }
+    },
+    {
+     "func": "fit_model",
+     "file": "../../../tools/motion_time_association_models.py",
+     "line": 160,
+     "source": "coefficient['simultaneous_ci_low'] = coefficient['estimate']-simultaneous*coefficient['se']",
+     "changes": {
+      "coefficient": {
+       "estimate": -99.99999999999964,
+       "se": 2.8454166929094534e-13,
+       "ci_low": -100.00000000000037,
+       "ci_high": -99.99999999999892,
+       "simultaneous_ci_low": -100.00000000000189,
+       "simultaneous_ci_high": -99.99999999999835,
+       "p": 3.5402443374088807e-72,
+       "p_bonferroni": 3.3986345639125256e-70
+      }
+     }
+    },
+    {
+     "func": "fit_model",
+     "file": "../../../tools/motion_time_association_models.py",
+     "line": 161,
+     "source": "coefficient['simultaneous_ci_high'] = coefficient['estimate']+simultaneous*coefficient['se']",
+     "changes": {
+      "coefficient": {
+       "estimate": -99.99999999999964,
+       "se": 2.8454166929094534e-13,
+       "ci_low": -100.00000000000037,
+       "ci_high": -99.99999999999892,
+       "simultaneous_ci_low": -100.00000000000189,
+       "simultaneous_ci_high": -99.9999999999974,
+       "p": 3.5402443374088807e-72,
+       "p_bonferroni": 3.3986345639125256e-70
+      }
+     }
+    },
+    {
+     "func": "fit_model",
+     "file": "../../../tools/motion_time_association_models.py",
+     "line": 157,
+     "source": "for coefficient in model['coefficients'].values():",
+     "changes": {
+      "coefficient": {
+       "estimate": -200.00000000000003,
+       "se": 3.1418682271498594e-13,
+       "ci_low": -200.00000000000082,
+       "ci_high": -199.99999999999923,
+       "simultaneous_ci_low": -200.00000000000145,
+       "simultaneous_ci_high": -199.9999999999986,
+       "p": 1.8159074705494853e-73,
+       "p_bonferroni": 1.4527259764395883e-72
+      }
+     }
+    },
+    {
+     "func": "fit_model",
+     "file": "../../../tools/motion_time_association_models.py",
+     "line": 158,
+     "source": "coefficient['p_bonferroni'] = (min(1., coefficient['p']*family)",
+     "changes": {
+      "coefficient": {
+       "estimate": -200.00000000000003,
+       "se": 3.1418682271498594e-13,
+       "ci_low": -200.00000000000082,
+       "ci_high": -199.99999999999923,
+       "simultaneous_ci_low": -200.00000000000145,
+       "simultaneous_ci_high": -199.9999999999986,
+       "p": 1.8159074705494853e-73,
+       "p_bonferroni": 1.743271171727506e-71
+      }
+     }
+    },
+    {
+     "func": "fit_model",
+     "file": "../../../tools/motion_time_association_models.py",
+     "line": 160,
+     "source": "coefficient['simultaneous_ci_low'] = coefficient['estimate']-simultaneous*coefficient['se']",
+     "changes": {
+      "coefficient": {
+       "estimate": -200.00000000000003,
+       "se": 3.1418682271498594e-13,
+       "ci_low": -200.00000000000082,
+       "ci_high": -199.99999999999923,
+       "simultaneous_ci_low": -200.0000000000025,
+       "simultaneous_ci_high": -199.9999999999986,
+       "p": 1.8159074705494853e-73,
+       "p_bonferroni": 1.743271171727506e-71
+      }
+     }
+    },
+    {
+     "func": "fit_model",
+     "file": "../../../tools/motion_time_association_models.py",
+     "line": 161,
+     "source": "coefficient['simultaneous_ci_high'] = coefficient['estimate']+simultaneous*coefficient['se']",
+     "changes": {
+      "coefficient": {
+       "estimate": -200.00000000000003,
+       "se": 3.1418682271498594e-13,
+       "ci_low": -200.00000000000082,
+       "ci_high": -199.99999999999923,
+       "simultaneous_ci_low": -200.0000000000025,
+       "simultaneous_ci_high": -199.99999999999756,
+       "p": 1.8159074705494853e-73,
+       "p_bonferroni": 1.743271171727506e-71
+      }
+     }
+    },
+    {
+     "func": "fit_model",
+     "file": "../../../tools/motion_time_association_models.py",
+     "line": 157,
+     "source": "for coefficient in model['coefficients'].values():",
+     "changes": {
+      "coefficient": {
+       "estimate": -299.99999999999983,
+       "se": 2.234312710419344e-13,
+       "ci_low": -300.0000000000004,
+       "ci_high": -299.99999999999926,
+       "simultaneous_ci_low": -300.00000000000085,
+       "simultaneous_ci_high": -299.9999999999988,
+       "p": 4.3492800093942402e-75,
+       "p_bonferroni": 3.4794240075153922e-74
+      }
+     }
+    },
+    {
+     "func": "fit_model",
+     "file": "../../../tools/motion_time_association_models.py",
+     "line": 158,
+     "source": "coefficient['p_bonferroni'] = (min(1., coefficient['p']*family)",
+     "changes": {
+      "coefficient": {
+       "estimate": -299.99999999999983,
+       "se": 2.234312710419344e-13,
+       "ci_low": -300.0000000000004,
+       "ci_high": -299.99999999999926,
+       "simultaneous_ci_low": -300.00000000000085,
+       "simultaneous_ci_high": -299.9999999999988,
+       "p": 4.3492800093942402e-75,
+       "p_bonferroni": 4.1753088090184705e-73
+      }
+     }
+    },
+    {
+     "func": "fit_model",
+     "file": "../../../tools/motion_time_association_models.py",
+     "line": 160,
+     "source": "coefficient['simultaneous_ci_low'] = coefficient['estimate']-simultaneous*coefficient['se']",
+     "changes": {
+      "coefficient": {
+       "estimate": -299.99999999999983,
+       "se": 2.234312710419344e-13,
+       "ci_low": -300.0000000000004,
+       "ci_high": -299.99999999999926,
+       "simultaneous_ci_low": -300.0000000000016,
+       "simultaneous_ci_high": -299.9999999999988,
+       "p": 4.3492800093942402e-75,
+       "p_bonferroni": 4.1753088090184705e-73
+      }
+     }
+    },
+    {
+     "func": "fit_model",
+     "file": "../../../tools/motion_time_association_models.py",
+     "line": 161,
+     "source": "coefficient['simultaneous_ci_high'] = coefficient['estimate']+simultaneous*coefficient['se']",
+     "changes": {
+      "coefficient": {
+       "estimate": -299.99999999999983,
+       "se": 2.234312710419344e-13,
+       "ci_low": -300.0000000000004,
+       "ci_high": -299.99999999999926,
+       "simultaneous_ci_low": -300.0000000000016,
+       "simultaneous_ci_high": -299.99999999999807,
+       "p": 4.3492800093942402e-75,
+       "p_bonferroni": 4.1753088090184705e-73
+      }
+     }
+    },
+    {
+     "func": "fit_model",
+     "file": "../../../tools/motion_time_association_models.py",
+     "line": 157,
+     "source": "for coefficient in model['coefficients'].values():",
+     "changes": {
+      "coefficient": {
+       "estimate": -400.00000000000017,
+       "se": 5.370333884796499e-13,
+       "ci_low": -400.00000000000153,
+       "ci_high": -399.9999999999988,
+       "simultaneous_ci_low": -400.0000000000026,
+       "simultaneous_ci_high": -399.9999999999977,
+       "p": 8.279618814310099e-74,
+       "p_bonferroni": 6.623695051448079e-73
+      }
+     }
+    },
+    {
+     "func": "fit_model",
+     "file": "../../../tools/motion_time_association_models.py",
+     "line": 158,
+     "source": "coefficient['p_bonferroni'] = (min(1., coefficient['p']*family)",
+     "changes": {
+      "coefficient": {
+       "estimate": -400.00000000000017,
+       "se": 5.370333884796499e-13,
+       "ci_low": -400.00000000000153,
+       "ci_high": -399.9999999999988,
+       "simultaneous_ci_low": -400.0000000000026,
+       "simultaneous_ci_high": -399.9999999999977,
+       "p": 8.279618814310099e-74,
+       "p_bonferroni": 7.948434061737694e-72
+      }
+     }
+    },
+    {
+     "func": "fit_model",
+     "file": "../../../tools/motion_time_association_models.py",
+     "line": 160,
+     "source": "coefficient['simultaneous_ci_low'] = coefficient['estimate']-simultaneous*coefficient['se']",
+     "changes": {
+      "coefficient": {
+       "estimate": -400.00000000000017,
+       "se": 5.370333884796499e-13,
+       "ci_low": -400.00000000000153,
+       "ci_high": -399.9999999999988,
+       "simultaneous_ci_low": -400.00000000000443,
+       "simultaneous_ci_high": -399.9999999999977,
+       "p": 8.279618814310099e-74,
+       "p_bonferroni": 7.948434061737694e-72
+      }
+     }
+    },
+    {
+     "func": "fit_model",
+     "file": "../../../tools/motion_time_association_models.py",
+     "line": 161,
+     "source": "coefficient['simultaneous_ci_high'] = coefficient['estimate']+simultaneous*coefficient['se']",
+     "changes": {
+      "coefficient": {
+       "estimate": -400.00000000000017,
+       "se": 5.370333884796499e-13,
+       "ci_low": -400.00000000000153,
+       "ci_high": -399.9999999999988,
+       "simultaneous_ci_low": -400.00000000000443,
+       "simultaneous_ci_high": -399.9999999999959,
+       "p": 8.279618814310099e-74,
+       "p_bonferroni": 7.948434061737694e-72
+      }
+     }
+    },
+    {
+     "func": "fit_model",
+     "file": "../../../tools/motion_time_association_models.py",
+     "line": 157,
+     "source": "for coefficient in model['coefficients'].values():",
+     "changes": {
+      "coefficient": {
+       "estimate": -500.0000000000002,
+       "se": 5.574125659799475e-13,
+       "ci_low": -500.00000000000165,
+       "ci_high": -499.9999999999988,
+       "simultaneous_ci_low": -500.00000000000273,
+       "simultaneous_ci_high": -499.9999999999977,
+       "p": 3.2684181602587023e-74,
+       "p_bonferroni": 2.6147345282069618e-73
+      }
+     }
+    },
+    {
+     "func": "fit_model",
+     "file": "../../../tools/motion_time_association_models.py",
+     "line": 158,
+     "source": "coefficient['p_bonferroni'] = (min(1., coefficient['p']*family)",
+     "changes": {
+      "coefficient": {
+       "estimate": -500.0000000000002,
+       "se": 5.574125659799475e-13,
+       "ci_low": -500.00000000000165,
+       "ci_high": -499.9999999999988,
+       "simultaneous_ci_low": -500.00000000000273,
+       "simultaneous_ci_high": -499.9999999999977,
+       "p": 3.2684181602587023e-74,
+       "p_bonferroni": 3.1376814338483544e-72
+      }
+     }
+    },
+    {
+     "func": "fit_model",
+     "file": "../../../tools/motion_time_association_models.py",
+     "line": 160,
+     "source": "coefficient['simultaneous_ci_low'] = coefficient['estimate']-simultaneous*coefficient['se']",
+     "changes": {
+      "coefficient": {
+       "estimate": -500.0000000000002,
+       "se": 5.574125659799475e-13,
+       "ci_low": -500.00000000000165,
+       "ci_high": -499.9999999999988,
+       "simultaneous_ci_low": -500.00000000000466,
+       "simultaneous_ci_high": -499.9999999999977,
+       "p": 3.2684181602587023e-74,
+       "p_bonferroni": 3.1376814338483544e-72
+      }
+     }
+    },
+    {
+     "func": "fit_model",
+     "file": "../../../tools/motion_time_association_models.py",
+     "line": 161,
+     "source": "coefficient['simultaneous_ci_high'] = coefficient['estimate']+simultaneous*coefficient['se']",
+     "changes": {
+      "coefficient": {
+       "estimate": -500.0000000000002,
+       "se": 5.574125659799475e-13,
+       "ci_low": -500.00000000000165,
+       "ci_high": -499.9999999999988,
+       "simultaneous_ci_low": -500.00000000000466,
+       "simultaneous_ci_high": -499.9999999999958,
+       "p": 3.2684181602587023e-74,
+       "p_bonferroni": 3.1376814338483544e-72
+      }
+     }
+    },
+    {
+     "func": "fit_model",
+     "file": "../../../tools/motion_time_association_models.py",
+     "line": 157,
+     "source": "for coefficient in model['coefficients'].values():",
+     "changes": {
+      "coefficient": {
+       "estimate": -0.9999999999994884,
+       "se": 0.24519577431497647,
+       "ci_low": -1.6302958036283481,
+       "ci_high": -0.36970419637062857,
+       "simultaneous_ci_low": -2.109686502369941,
+       "simultaneous_ci_high": 0.10968650237096411,
+       "p": 0.009555087409503645,
+       "p_bonferroni": 0.07644069927602916
+      }
+     }
+    },
+    {
+     "func": "fit_model",
+     "file": "../../../tools/motion_time_association_models.py",
+     "line": 158,
+     "source": "coefficient['p_bonferroni'] = (min(1., coefficient['p']*family)",
+     "changes": {
+      "coefficient": {
+       "estimate": -0.9999999999994884,
+       "se": 0.24519577431497647,
+       "ci_low": -1.6302958036283481,
+       "ci_high": -0.36970419637062857,
+       "simultaneous_ci_low": -2.109686502369941,
+       "simultaneous_ci_high": 0.10968650237096411,
+       "p": 0.009555087409503645,
+       "p_bonferroni": 0.91728839131235
+      }
+     }
+    },
+    {
+     "func": "fit_model",
+     "file": "../../../tools/motion_time_association_models.py",
+     "line": 160,
+     "source": "coefficient['simultaneous_ci_low'] = coefficient['estimate']-simultaneous*coefficient['se']",
+     "changes": {
+      "coefficient": {
+       "estimate": -0.9999999999994884,
+       "se": 0.24519577431497647,
+       "ci_low": -1.6302958036283481,
+       "ci_high": -0.36970419637062857,
+       "simultaneous_ci_low": -2.938628512116023,
+       "simultaneous_ci_high": 0.10968650237096411,
+       "p": 0.009555087409503645,
+       "p_bonferroni": 0.91728839131235
+      }
+     }
+    },
+    {
+     "func": "fit_model",
+     "file": "../../../tools/motion_time_association_models.py",
+     "line": 161,
+     "source": "coefficient['simultaneous_ci_high'] = coefficient['estimate']+simultaneous*coefficient['se']",
+     "changes": {
+      "coefficient": {
+       "estimate": -0.9999999999994884,
+       "se": 0.24519577431497647,
+       "ci_low": -1.6302958036283481,
+       "ci_high": -0.36970419637062857,
+       "simultaneous_ci_low": -2.938628512116023,
+       "simultaneous_ci_high": 0.9386285121170461,
+       "p": 0.009555087409503645,
+       "p_bonferroni": 0.91728839131235
+      }
+     }
+    },
+    {
+     "func": "fit_model",
+     "file": "../../../tools/motion_time_association_models.py",
+     "line": 157,
+     "source": "for coefficient in model['coefficients'].values():",
+     "changes": {
+      "coefficient": {
+       "estimate": -1.9999999999991935,
+       "se": 0.49039154862995604,
+       "ci_low": -3.260591607256921,
+       "ci_high": -0.7394083927414659,
+       "simultaneous_ci_low": -4.219373004740113,
+       "simultaneous_ci_high": 0.21937300474172572,
+       "p": 0.009555087409499738,
+       "p_bonferroni": 0.0764406992759979
+      }
+     }
+    },
+    {
+     "func": "fit_model",
+     "file": "../../../tools/motion_time_association_models.py",
+     "line": 158,
+     "source": "coefficient['p_bonferroni'] = (min(1., coefficient['p']*family)",
+     "changes": {
+      "coefficient": {
+       "estimate": -1.9999999999991935,
+       "se": 0.49039154862995604,
+       "ci_low": -3.260591607256921,
+       "ci_high": -0.7394083927414659,
+       "simultaneous_ci_low": -4.219373004740113,
+       "simultaneous_ci_high": 0.21937300474172572,
+       "p": 0.009555087409499738,
+       "p_bonferroni": 0.9172883913119749
+      }
+     }
+    },
+    {
+     "func": "fit_model",
+     "file": "../../../tools/motion_time_association_models.py",
+     "line": 160,
+     "source": "coefficient['simultaneous_ci_low'] = coefficient['estimate']-simultaneous*coefficient['se']",
+     "changes": {
+      "coefficient": {
+       "estimate": -1.9999999999991935,
+       "se": 0.49039154862995604,
+       "ci_low": -3.260591607256921,
+       "ci_high": -0.7394083927414659,
+       "simultaneous_ci_low": -5.8772570242322875,
+       "simultaneous_ci_high": 0.21937300474172572,
+       "p": 0.009555087409499738,
+       "p_bonferroni": 0.9172883913119749
+      }
+     }
+    },
+    {
+     "func": "fit_model",
+     "file": "../../../tools/motion_time_association_models.py",
+     "line": 161,
+     "source": "coefficient['simultaneous_ci_high'] = coefficient['estimate']+simultaneous*coefficient['se']",
+     "changes": {
+      "coefficient": {
+       "estimate": -1.9999999999991935,
+       "se": 0.49039154862995604,
+       "ci_low": -3.260591607256921,
+       "ci_high": -0.7394083927414659,
+       "simultaneous_ci_low": -5.8772570242322875,
+       "simultaneous_ci_high": 1.8772570242339,
+       "p": 0.009555087409499738,
+       "p_bonferroni": 0.9172883913119749
+      }
+     }
+    },
+    {
+     "func": "fit_model",
+     "file": "../../../tools/motion_time_association_models.py",
+     "line": 157,
+     "source": "for coefficient in model['coefficients'].values():",
+     "changes": {
+      "coefficient": {
+       "estimate": -2.9999999999993463,
+       "se": 0.7355873229449345,
+       "ci_low": -4.890887410885939,
+       "ci_high": -1.1091125891127538,
+       "simultaneous_ci_low": -6.329059507110727,
+       "simultaneous_ci_high": 0.32905950711203413,
+       "p": 0.009555087409492673,
+       "p_bonferroni": 0.07644069927594138
+      }
+     }
+    },
+    {
+     "func": "fit_model",
+     "file": "../../../tools/motion_time_association_models.py",
+     "line": 158,
+     "source": "coefficient['p_bonferroni'] = (min(1., coefficient['p']*family)",
+     "changes": {
+      "coefficient": {
+       "estimate": -2.9999999999993463,
+       "se": 0.7355873229449345,
+       "ci_low": -4.890887410885939,
+       "ci_high": -1.1091125891127538,
+       "simultaneous_ci_low": -6.329059507110727,
+       "simultaneous_ci_high": 0.32905950711203413,
+       "p": 0.009555087409492673,
+       "p_bonferroni": 0.9172883913112966
+      }
+     }
+    },
+    {
+     "func": "fit_model",
+     "file": "../../../tools/motion_time_association_models.py",
+     "line": 160,
+     "source": "coefficient['simultaneous_ci_low'] = coefficient['estimate']-simultaneous*coefficient['se']",
+     "changes": {
+      "coefficient": {
+       "estimate": -2.9999999999993463,
+       "se": 0.7355873229449345,
+       "ci_low": -4.890887410885939,
+       "ci_high": -1.1091125891127538,
+       "simultaneous_ci_low": -8.81588553634899,
+       "simultaneous_ci_high": 0.32905950711203413,
+       "p": 0.009555087409492673,
+       "p_bonferroni": 0.9172883913112966
+      }
+     }
+    },
+    {
+     "func": "fit_model",
+     "file": "../../../tools/motion_time_association_models.py",
+     "line": 161,
+     "source": "coefficient['simultaneous_ci_high'] = coefficient['estimate']+simultaneous*coefficient['se']",
+     "changes": {
+      "coefficient": {
+       "estimate": -2.9999999999993463,
+       "se": 0.7355873229449345,
+       "ci_low": -4.890887410885939,
+       "ci_high": -1.1091125891127538,
+       "simultaneous_ci_low": -8.81588553634899,
+       "simultaneous_ci_high": 2.8158855363502973,
+       "p": 0.009555087409492673,
+       "p_bonferroni": 0.9172883913112966
+      }
+     }
+    },
+    {
+     "func": "fit_model",
+     "file": "../../../tools/motion_time_association_models.py",
+     "line": 157,
+     "source": "for coefficient in model['coefficients'].values():",
+     "changes": {
+      "coefficient": {
+       "estimate": 1.9999999999999565,
+       "se": 0.08173192477165986,
+       "ci_low": 1.7899013987903338,
+       "ci_high": 2.210098601209579,
+       "simultaneous_ci_low": 1.6301044992098008,
+       "simultaneous_ci_high": 2.369895500790112,
+       "p": 2.125068162144878e-06,
+       "p_bonferroni": 1.7000545297159023e-05
+      }
+     }
+    },
+    {
+     "func": "fit_model",
+     "file": "../../../tools/motion_time_association_models.py",
+     "line": 158,
+     "source": "coefficient['p_bonferroni'] = (min(1., coefficient['p']*family)",
+     "changes": {
+      "coefficient": {
+       "estimate": 1.9999999999999565,
+       "se": 0.08173192477165986,
+       "ci_low": 1.7899013987903338,
+       "ci_high": 2.210098601209579,
+       "simultaneous_ci_low": 1.6301044992098008,
+       "simultaneous_ci_high": 2.369895500790112,
+       "p": 2.125068162144878e-06,
+       "p_bonferroni": 0.00020400654356590828
+      }
+     }
+    },
+    {
+     "func": "fit_model",
+     "file": "../../../tools/motion_time_association_models.py",
+     "line": 160,
+     "source": "coefficient['simultaneous_ci_low'] = coefficient['estimate']-simultaneous*coefficient['se']",
+     "changes": {
+      "coefficient": {
+       "estimate": 1.9999999999999565,
+       "se": 0.08173192477165986,
+       "ci_low": 1.7899013987903338,
+       "ci_high": 2.210098601209579,
+       "simultaneous_ci_low": 1.3537904959611033,
+       "simultaneous_ci_high": 2.369895500790112,
+       "p": 2.125068162144878e-06,
+       "p_bonferroni": 0.00020400654356590828
+      }
+     }
+    },
+    {
+     "func": "fit_model",
+     "file": "../../../tools/motion_time_association_models.py",
+     "line": 161,
+     "source": "coefficient['simultaneous_ci_high'] = coefficient['estimate']+simultaneous*coefficient['se']",
+     "changes": {
+      "coefficient": {
+       "estimate": 1.9999999999999565,
+       "se": 0.08173192477165986,
+       "ci_low": 1.7899013987903338,
+       "ci_high": 2.210098601209579,
+       "simultaneous_ci_low": 1.3537904959611033,
+       "simultaneous_ci_high": 2.6462095040388096,
+       "p": 2.125068162144878e-06,
+       "p_bonferroni": 0.00020400654356590828
+      }
+     }
+    },
+    {
+     "func": "fit_model",
+     "file": "../../../tools/motion_time_association_models.py",
+     "line": 162,
+     "source": "x = diagnostic[metric+'_partial'].to_numpy(float)",
+     "changes": {
+      "x": {
+       "type": "ndarray",
+       "shape": [
+        72
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": -1.0000000000000098,
+       "max": 1.000000000000008
+      }
+     }
+    },
+    {
+     "func": "fit_model",
+     "file": "../../../tools/motion_time_association_models.py",
+     "line": 163,
+     "source": "y = diagnostic[metric+'_y_partial'].to_numpy(float)",
+     "changes": {
+      "y": {
+       "type": "ndarray",
+       "shape": [
+        72
+       ],
+       "dtype": "float64",
+       "nan": 0,
+       "min": -2.0000000000012506,
+       "max": 3.249999999999261
+      }
+     }
+    },
+    {
+     "func": "fit_model",
+     "file": "../../../tools/motion_time_association_models.py",
+     "line": 164,
+     "source": "denominator = float(np.linalg.norm(x)*np.linalg.norm(y))",
+     "changes": {
+      "denominator": 127.26036303578577
+     }
+    },
+    {
+     "func": "fit_model",
+     "file": "../../../tools/motion_time_association_models.py",
+     "line": 167,
+     "source": "r = float((x/np.linalg.norm(x)) @ (y/np.linalg.norm(y)))",
+     "changes": {
+      "r": 0.7543589984338226
+     }
+    },
+    {
+     "func": "fit_model",
+     "file": "../../../tools/motion_time_association_models.py",
+     "line": 175,
+     "source": "return",
+     "changes": {
+      "<return>": [
+       {
+        "type": "dict",
+        "repr": "{'status': 'ESTIMATED', 'n_observations': 72, 'n_subjects': 6, 'outcome': 'Score', 'predictors': ['moving_speed_median'], 'family': 96, 'condition_adjusted': True, 'method': 'Subject fixed intercep..."
+       },
+       {
+        "type": "DataFrame",
+        "repr": "        subject        task condition  ...  fitted  residual  leverage\n0   synthetic_0  LargeFlick         B  ...   998.0      1.25  0.145833\n1   synthetic_0  LargeFlick         B  ...  1000.0     ..."
+       },
+       {
+        "type": "DataFrame",
+        "repr": "        subject        task condition  ...    Score  accuracy  hittcount\n0   synthetic_0  LargeFlick         B  ...   999.25   49.9925        101\n1   synthetic_0  LargeFlick         B  ...   998.00..."
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "name": "five_people",
+   "steps": [
+    {
+     "func": "fit_model",
+     "file": "../../../tools/motion_time_association_models.py",
+     "line": 133,
+     "source": "def fit_model(frame, outcome, metric, family=96, adjust=True, inferential=True):",
+     "changes": {
+      "frame": {
+       "type": "DataFrame",
+       "repr": "        subject        task condition  ...   Score  accuracy  hittcount\n0   synthetic_0  LargeFlick         B  ...   999.0     49.99        101\n1   synthetic_0  LargeFlick         B  ...   998.0   ..."
+      },
+      "outcome": "Score",
+      "metric": "moving_speed_median",
+      "family": 96,
+      "adjust": true,
+      "inferential": true
+     }
+    },
+    {
+     "func": "fit_model",
+     "file": "../../../tools/motion_time_association_models.py",
+     "line": 144,
+     "source": "f = _validate_frame(frame, outcome, metric)",
+     "changes": {
+      "f": {
+       "type": "DataFrame",
+       "repr": "        subject        task condition  ...   Score  accuracy  hittcount\n0   synthetic_0  LargeFlick         B  ...   999.0     49.99        101\n1   synthetic_0  LargeFlick         B  ...   998.0   ..."
+      }
+     }
+    },
+    {
+     "func": "fit_model",
+     "file": "../../../tools/motion_time_association_models.py",
+     "line": 145,
+     "source": "model, diagnostic, included = fit_association(f, outcome, metric, adjust=adjust)",
+     "changes": {
+      "model": {
+       "type": "dict",
+       "repr": "{'status': 'NOT_ESTIMABLE', 'n_observations': 60, 'n_subjects': 5, 'outcome': 'Score', 'predictors': ['moving_speed_median'], 'family': 8, 'condition_adjusted': True, 'method': 'Subject fixed inter..."
+      },
+      "diagnostic": {
+       "type": "DataFrame",
+       "repr": "Empty DataFrame\nColumns: []\nIndex: []"
+      },
+      "included": {
+       "type": "DataFrame",
+       "repr": "        subject        task condition  ...   Score  accuracy  hittcount\n0   synthetic_0  LargeFlick         B  ...   999.0     49.99        101\n1   synthetic_0  LargeFlick         B  ...   998.0   ..."
+      }
+     }
+    },
+    {
+     "func": "fit_model",
+     "file": "../../../tools/motion_time_association_models.py",
+     "line": 147,
+     "source": "legacy_family = model['family']",
+     "changes": {
+      "legacy_family": 8
+     }
+    },
+    {
+     "func": "fit_model",
+     "file": "../../../tools/motion_time_association_models.py",
+     "line": 148,
+     "source": "model.update(schema_version=1, family=int(family), legacy_kernel_family=legacy_family,",
+     "changes": {
+      "model": {
+       "type": "dict",
+       "repr": "{'status': 'NOT_ESTIMABLE', 'n_observations': 60, 'n_subjects': 5, 'outcome': 'Score', 'predictors': ['moving_speed_median'], 'family': 96, 'condition_adjusted': True, 'method': 'Subject fixed inte..."
+      }
+     }
+    },
+    {
+     "func": "fit_model",
+     "file": "../../../tools/motion_time_association_models.py",
+     "line": 172,
+     "source": "model.update({k: None for k in INFERENCE_FIELDS if k != 'covariance'})",
+     "changes": {
+      "k": "simultaneous_ci_high"
+     }
+    },
+    {
+     "func": "fit_model",
+     "file": "../../../tools/motion_time_association_models.py",
+     "line": 172,
+     "source": "model.update({k: None for k in INFERENCE_FIELDS if k != 'covariance'})",
+     "changes": {
+      "k": "t"
+     }
+    },
+    {
+     "func": "fit_model",
+     "file": "../../../tools/motion_time_association_models.py",
+     "line": 172,
+     "source": "model.update({k: None for k in INFERENCE_FIELDS if k != 'covariance'})",
+     "changes": {
+      "k": "p_bonferroni"
+     }
+    },
+    {
+     "func": "fit_model",
+     "file": "../../../tools/motion_time_association_models.py",
+     "line": 172,
+     "source": "model.update({k: None for k in INFERENCE_FIELDS if k != 'covariance'})",
+     "changes": {
+      "k": "p"
+     }
+    },
+    {
+     "func": "fit_model",
+     "file": "../../../tools/motion_time_association_models.py",
+     "line": 172,
+     "source": "model.update({k: None for k in INFERENCE_FIELDS if k != 'covariance'})",
+     "changes": {
+      "k": "ci_high"
+     }
+    },
+    {
+     "func": "fit_model",
+     "file": "../../../tools/motion_time_association_models.py",
+     "line": 172,
+     "source": "model.update({k: None for k in INFERENCE_FIELDS if k != 'covariance'})",
+     "changes": {
+      "k": "simultaneous_ci_low"
+     }
+    },
+    {
+     "func": "fit_model",
+     "file": "../../../tools/motion_time_association_models.py",
+     "line": 172,
+     "source": "model.update({k: None for k in INFERENCE_FIELDS if k != 'covariance'})",
+     "changes": {
+      "k": "ci_low"
+     }
+    },
+    {
+     "func": "fit_model",
+     "file": "../../../tools/motion_time_association_models.py",
+     "line": 172,
+     "source": "model.update({k: None for k in INFERENCE_FIELDS if k != 'covariance'})",
+     "changes": {
+      "k": "covariance"
+     }
+    },
+    {
+     "func": "fit_model",
+     "file": "../../../tools/motion_time_association_models.py",
+     "line": 172,
+     "source": "model.update({k: None for k in INFERENCE_FIELDS if k != 'covariance'})",
+     "changes": {
+      "k": "se"
+     }
+    },
+    {
+     "func": "fit_model",
+     "file": "../../../tools/motion_time_association_models.py",
+     "line": 175,
+     "source": "return",
+     "changes": {
+      "<return>": [
+       {
+        "type": "dict",
+        "repr": "{'status': 'NOT_ESTIMABLE', 'n_observations': 60, 'n_subjects': 5, 'outcome': 'Score', 'predictors': ['moving_speed_median'], 'family': 96, 'condition_adjusted': True, 'method': 'Subject fixed inte..."
+       },
+       {
+        "type": "DataFrame",
+        "repr": "Empty DataFrame\nColumns: []\nIndex: []"
+       },
+       {
+        "type": "DataFrame",
+        "repr": "        subject        task condition  ...   Score  accuracy  hittcount\n0   synthetic_0  LargeFlick         B  ...   999.0     49.99        101\n1   synthetic_0  LargeFlick         B  ...   998.0   ..."
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

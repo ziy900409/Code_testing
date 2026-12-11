@@ -1,0 +1,236 @@
+[
+  {
+    "name": "M0",
+    "repo_tests": {
+      "assertion_failures": 0,
+      "errors": 0,
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": ".........\n----------------------------------------------------------------------\nRan 9 tests in 3.973s\n\nOK\n"
+    },
+    "independent_checks": {
+      "assertion_failures": 0,
+      "errors": 0,
+      "exit_code": 0,
+      "stdout": "PASS hand_slope_partial_r_and_condition_confounding\nPASS independent_statsmodels_full_CR1_t_Bonferroni_scale_1\nPASS independent_statsmodels_full_CR1_t_Bonferroni_scale_1000\nPASS independent_statsmodels_full_CR1_t_Bonferroni_scale_100000\nPASS nonestimable_one_group\nPASS nonestimable_five_groups\nPASS nonestimable_no_x\nPASS nonestimable_no_adjusted_y\nPASS nonestimable_rank\n{\"passed\": [\"hand_slope_partial_r_and_condition_confounding\", \"independent_statsmodels_full_CR1_t_Bonferroni_scale_1\", \"independent_statsmodels_full_CR1_t_Bonferroni_scale_1000\", \"independent_statsmodels_full_CR1_t_Bonferroni_scale_100000\", \"nonestimable_one_group\", \"nonestimable_five_groups\", \"nonestimable_no_x\", \"nonestimable_no_adjusted_y\", \"nonestimable_rank\"], \"assertion_failures\": [], \"errors\": [], \"exit_code\": 0}\n",
+      "stderr": ""
+    },
+    "killed_by_assertion_without_error": false
+  },
+  {
+    "name": "legacy_family",
+    "repo_tests": {
+      "assertion_failures": 2,
+      "errors": 0,
+      "exit_code": 1,
+      "stdout": "",
+      "stderr": "F.F......\n======================================================================\nFAIL: test_all_coefficients_use_new_family (test_motion_time_association_models.AssociationModelTests.test_all_coefficients_use_new_family)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\HSINYH~1.YAN\\AppData\\Local\\Temp\\motion_association_model_hx1f579u\\tests\\test_motion_time_association_models.py\", line 29, in test_all_coefficients_use_new_family\n    self.assertEqual(model['family'], family)\nAssertionError: 8 != 96\n\n======================================================================\nFAIL: test_fixed_slots_endpoint_cohorts_empty_fit_and_audit (test_motion_time_association_models.AssociationModelTests.test_fixed_slots_endpoint_cohorts_empty_fit_and_audit)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\HSINYH~1.YAN\\AppData\\Local\\Temp\\motion_association_model_hx1f579u\\tests\\test_motion_time_association_models.py\", line 119, in test_fixed_slots_endpoint_cohorts_empty_fit_and_audit\n    self.assertTrue(all(m['family'] == (96 if m['outcome'] == 'Score' else 144) for m in fitted['models']))\nAssertionError: False is not true\n\n----------------------------------------------------------------------\nRan 9 tests in 4.057s\n\nFAILED (failures=2)\n"
+    },
+    "independent_checks": {
+      "assertion_failures": 1,
+      "errors": 0,
+      "exit_code": 1,
+      "stdout": "PASS hand_slope_partial_r_and_condition_confounding\n{\"passed\": [\"hand_slope_partial_r_and_condition_confounding\"], \"assertion_failures\": [\"\\nNot equal to tolerance rtol=1e-09, atol=1e-12\\n\\nMismatched elements: 1 / 1 (100%)\\nMax absolute difference: 0.00018701\\nMax relative difference: 0.91666667\\n x: array(1.700055e-05)\\n y: array(0.000204)\"], \"errors\": [], \"exit_code\": 1}\n",
+      "stderr": ""
+    },
+    "killed_by_assertion_without_error": true
+  },
+  {
+    "name": "raw_correlation",
+    "repo_tests": {
+      "assertion_failures": 0,
+      "errors": 0,
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": ".........\n----------------------------------------------------------------------\nRan 9 tests in 4.112s\n\nOK\n"
+    },
+    "independent_checks": {
+      "assertion_failures": 1,
+      "errors": 0,
+      "exit_code": 1,
+      "stdout": "{\"passed\": [], \"assertion_failures\": [\"\\nNot equal to tolerance rtol=1e-09, atol=1e-09\\n\\nMismatched elements: 1 / 1 (100%)\\nMax absolute difference: 1.72875777\\nMax relative difference: 2.28693157\\n x: array(-0.972829)\\n y: array(0.755929)\"], \"errors\": [], \"exit_code\": 1}\n",
+      "stderr": ""
+    },
+    "killed_by_assertion_without_error": true
+  },
+  {
+    "name": "no_condition_adjustment",
+    "repo_tests": {
+      "assertion_failures": 0,
+      "errors": 0,
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": ".........\n----------------------------------------------------------------------\nRan 9 tests in 4.436s\n\nOK\n"
+    },
+    "independent_checks": {
+      "assertion_failures": 1,
+      "errors": 0,
+      "exit_code": 1,
+      "stdout": "{\"passed\": [], \"assertion_failures\": [\"\\nNot equal to tolerance rtol=1e-09, atol=1e-09\\n\\nMismatched elements: 1 / 1 (100%)\\nMax absolute difference: 0.31468531\\nMax relative difference: 0.15734266\\n x: array(1.685315)\\n y: array(2.)\"], \"errors\": [], \"exit_code\": 1}\n",
+      "stderr": ""
+    },
+    "killed_by_assertion_without_error": true
+  },
+  {
+    "name": "stress_leaks_inference",
+    "repo_tests": {
+      "assertion_failures": 1,
+      "errors": 0,
+      "exit_code": 1,
+      "stdout": "",
+      "stderr": "....F....\n======================================================================\nFAIL: test_no_inference_anywhere_in_stress (test_motion_time_association_models.AssociationModelTests.test_no_inference_anywhere_in_stress)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\HSINYH~1.YAN\\AppData\\Local\\Temp\\motion_association_model_7gwam1ea\\tests\\test_motion_time_association_models.py\", line 45, in test_no_inference_anywhere_in_stress\n    visit(model)\n  File \"C:\\Users\\HSINYH~1.YAN\\AppData\\Local\\Temp\\motion_association_model_7gwam1ea\\tests\\test_motion_time_association_models.py\", line 41, in visit\n    self.assertFalse(INFERENCE_FIELDS.intersection(value))\nAssertionError: frozenset({'covariance'}) is not false\n\n----------------------------------------------------------------------\nRan 9 tests in 3.539s\n\nFAILED (failures=1)\n"
+    },
+    "independent_checks": {
+      "assertion_failures": 0,
+      "errors": 0,
+      "exit_code": 0,
+      "stdout": "PASS hand_slope_partial_r_and_condition_confounding\nPASS independent_statsmodels_full_CR1_t_Bonferroni_scale_1\nPASS independent_statsmodels_full_CR1_t_Bonferroni_scale_1000\nPASS independent_statsmodels_full_CR1_t_Bonferroni_scale_100000\nPASS nonestimable_one_group\nPASS nonestimable_five_groups\nPASS nonestimable_no_x\nPASS nonestimable_no_adjusted_y\nPASS nonestimable_rank\n{\"passed\": [\"hand_slope_partial_r_and_condition_confounding\", \"independent_statsmodels_full_CR1_t_Bonferroni_scale_1\", \"independent_statsmodels_full_CR1_t_Bonferroni_scale_1000\", \"independent_statsmodels_full_CR1_t_Bonferroni_scale_100000\", \"nonestimable_one_group\", \"nonestimable_five_groups\", \"nonestimable_no_x\", \"nonestimable_no_adjusted_y\", \"nonestimable_rank\"], \"assertion_failures\": [], \"errors\": [], \"exit_code\": 0}\n",
+      "stderr": ""
+    },
+    "killed_by_assertion_without_error": true
+  },
+  {
+    "name": "allow_nan",
+    "repo_tests": {
+      "assertion_failures": 2,
+      "errors": 0,
+      "exit_code": 1,
+      "stdout": "",
+      "stderr": ".F......F\n======================================================================\nFAIL: test_explicit_none_retains_other_recordings_but_nan_rejected (test_motion_time_association_models.AssociationModelTests.test_explicit_none_retains_other_recordings_but_nan_rejected)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\HSINYH~1.YAN\\AppData\\Local\\Temp\\motion_association_model_0nsiu6tj\\tests\\test_motion_time_association_models.py\", line 58, in test_explicit_none_retains_other_recordings_but_nan_rejected\n    with self.assertRaisesRegex(ValueError, 'NONFINITE'):\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: ValueError not raised\n\n======================================================================\nFAIL: test_types_ranges_duplicates_and_task (test_motion_time_association_models.AssociationModelTests.test_types_ranges_duplicates_and_task) (name='moving_speed_median', value=inf)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\HSINYH~1.YAN\\AppData\\Local\\Temp\\motion_association_model_0nsiu6tj\\tests\\test_motion_time_association_models.py\", line 68, in test_types_ranges_duplicates_and_task\n    with self.subTest(name=name, value=value), self.assertRaises(ValueError):\n                                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: ValueError not raised\n\n----------------------------------------------------------------------\nRan 9 tests in 4.164s\n\nFAILED (failures=2)\n"
+    },
+    "independent_checks": {
+      "assertion_failures": 0,
+      "errors": 0,
+      "exit_code": 0,
+      "stdout": "PASS hand_slope_partial_r_and_condition_confounding\nPASS independent_statsmodels_full_CR1_t_Bonferroni_scale_1\nPASS independent_statsmodels_full_CR1_t_Bonferroni_scale_1000\nPASS independent_statsmodels_full_CR1_t_Bonferroni_scale_100000\nPASS nonestimable_one_group\nPASS nonestimable_five_groups\nPASS nonestimable_no_x\nPASS nonestimable_no_adjusted_y\nPASS nonestimable_rank\n{\"passed\": [\"hand_slope_partial_r_and_condition_confounding\", \"independent_statsmodels_full_CR1_t_Bonferroni_scale_1\", \"independent_statsmodels_full_CR1_t_Bonferroni_scale_1000\", \"independent_statsmodels_full_CR1_t_Bonferroni_scale_100000\", \"nonestimable_one_group\", \"nonestimable_five_groups\", \"nonestimable_no_x\", \"nonestimable_no_adjusted_y\", \"nonestimable_rank\"], \"assertion_failures\": [], \"errors\": [], \"exit_code\": 0}\n",
+      "stderr": ""
+    },
+    "killed_by_assertion_without_error": true
+  },
+  {
+    "name": "drop_subject_b_gate",
+    "repo_tests": {
+      "assertion_failures": 1,
+      "errors": 0,
+      "exit_code": 1,
+      "stdout": "",
+      "stderr": "......F..\n======================================================================\nFAIL: test_subject_gate_actual_included_ids_and_nulls (test_motion_time_association_models.AssociationModelTests.test_subject_gate_actual_included_ids_and_nulls)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\HSINYH~1.YAN\\AppData\\Local\\Temp\\motion_association_model_uysb8h22\\tests\\test_motion_time_association_models.py\", line 82, in test_subject_gate_actual_included_ids_and_nulls\n    self.assertEqual(model['n_subjects'], 6)\nAssertionError: 7 != 6\n\n----------------------------------------------------------------------\nRan 9 tests in 3.404s\n\nFAILED (failures=1)\n"
+    },
+    "independent_checks": {
+      "assertion_failures": 0,
+      "errors": 0,
+      "exit_code": 0,
+      "stdout": "PASS hand_slope_partial_r_and_condition_confounding\nPASS independent_statsmodels_full_CR1_t_Bonferroni_scale_1\nPASS independent_statsmodels_full_CR1_t_Bonferroni_scale_1000\nPASS independent_statsmodels_full_CR1_t_Bonferroni_scale_100000\nPASS nonestimable_one_group\nPASS nonestimable_five_groups\nPASS nonestimable_no_x\nPASS nonestimable_no_adjusted_y\nPASS nonestimable_rank\n{\"passed\": [\"hand_slope_partial_r_and_condition_confounding\", \"independent_statsmodels_full_CR1_t_Bonferroni_scale_1\", \"independent_statsmodels_full_CR1_t_Bonferroni_scale_1000\", \"independent_statsmodels_full_CR1_t_Bonferroni_scale_100000\", \"nonestimable_one_group\", \"nonestimable_five_groups\", \"nonestimable_no_x\", \"nonestimable_no_adjusted_y\", \"nonestimable_rank\"], \"assertion_failures\": [], \"errors\": [], \"exit_code\": 0}\n",
+      "stderr": ""
+    },
+    "killed_by_assertion_without_error": true
+  },
+  {
+    "name": "no_CR1_correction",
+    "repo_tests": {
+      "assertion_failures": 0,
+      "errors": 0,
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": ".........\n----------------------------------------------------------------------\nRan 9 tests in 3.564s\n\nOK\n"
+    },
+    "independent_checks": {
+      "assertion_failures": 1,
+      "errors": 0,
+      "exit_code": 1,
+      "stdout": "PASS hand_slope_partial_r_and_condition_confounding\n{\"passed\": [\"hand_slope_partial_r_and_condition_confounding\"], \"assertion_failures\": [\"\\nNot equal to tolerance rtol=1e-09, atol=1e-08\\n\\nMismatched elements: 25 / 100 (25%)\\nMax absolute difference: 0.14733871\\nMax relative difference: 0.27230047\\n x: array([[ 9.843750e-02,  5.261597e-14,  2.847326e-14,  3.632846e-14,\\n         8.254515e-14,  1.173568e-13, -6.562500e-02, -1.312500e-01,\\n        -1.968750e-01,  2.187500e-02],...\\n y: array([[ 1.352722e-01,  7.230452e-14,  3.912776e-14,  4.992233e-14,\\n         1.134330e-13,  1.612710e-13, -9.018145e-02, -1.803629e-01,\\n        -2.705444e-01,  3.006048e-02],...\"], \"errors\": [], \"exit_code\": 1}\n",
+      "stderr": ""
+    },
+    "killed_by_assertion_without_error": true
+  },
+  {
+    "name": "normal_instead_of_cluster_t",
+    "repo_tests": {
+      "assertion_failures": 0,
+      "errors": 0,
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": ".........\n----------------------------------------------------------------------\nRan 9 tests in 4.769s\n\nOK\n"
+    },
+    "independent_checks": {
+      "assertion_failures": 1,
+      "errors": 0,
+      "exit_code": 1,
+      "stdout": "PASS hand_slope_partial_r_and_condition_confounding\n{\"passed\": [\"hand_slope_partial_r_and_condition_confounding\"], \"assertion_failures\": [\"\\nNot equal to tolerance rtol=1e-09, atol=1e-12\\n\\nMismatched elements: 1 / 1 (100%)\\nMax absolute difference: 2.12506816e-06\\nMax relative difference: 1.\\n x: array(3.064676e-132)\\n y: array(2.125068e-06)\"], \"errors\": [], \"exit_code\": 1}\n",
+      "stderr": ""
+    },
+    "killed_by_assertion_without_error": true
+  },
+  {
+    "name": "row_scores_not_subject_scores",
+    "repo_tests": {
+      "assertion_failures": 0,
+      "errors": 0,
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": ".........\n----------------------------------------------------------------------\nRan 9 tests in 3.766s\n\nOK\n"
+    },
+    "independent_checks": {
+      "assertion_failures": 1,
+      "errors": 0,
+      "exit_code": 1,
+      "stdout": "PASS hand_slope_partial_r_and_condition_confounding\n{\"passed\": [\"hand_slope_partial_r_and_condition_confounding\"], \"assertion_failures\": [\"\\nNot equal to tolerance rtol=1e-09, atol=1e-08\\n\\nMismatched elements: 100 / 100 (100%)\\nMax absolute difference: 2.15384427\\nMax relative difference: 9.27509343e+24\\n x: array([[ 0.860193, -0.216626, -0.199449, -0.182272, -0.165094, -0.147917,\\n        -0.523308, -0.892444, -1.261579,  0.123045],\\n       [-0.216626,  0.464554,  0.233804,  0.233804,  0.233804,  0.233804,...\\n y: array([[ 1.352722e-01,  7.230452e-14,  3.912776e-14,  4.992233e-14,\\n         1.134330e-13,  1.612710e-13, -9.018145e-02, -1.803629e-01,\\n        -2.705444e-01,  3.006048e-02],...\"], \"errors\": [], \"exit_code\": 1}\n",
+      "stderr": ""
+    },
+    "killed_by_assertion_without_error": true
+  },
+  {
+    "name": "common_uses_available",
+    "repo_tests": {
+      "assertion_failures": 2,
+      "errors": 0,
+      "exit_code": 1,
+      "stdout": "",
+      "stderr": "..F..F...\n======================================================================\nFAIL: test_fixed_slots_endpoint_cohorts_empty_fit_and_audit (test_motion_time_association_models.AssociationModelTests.test_fixed_slots_endpoint_cohorts_empty_fit_and_audit)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\HSINYH~1.YAN\\AppData\\Local\\Temp\\motion_association_model_wdaxlynq\\tests\\test_motion_time_association_models.py\", line 111, in test_fixed_slots_endpoint_cohorts_empty_fit_and_audit\n    self.assertEqual(common['recording_ids'], ['synthetic_1_B', 'synthetic_1_I'])\nAssertionError: Lists differ: ['synthetic_0_B', 'synthetic_0_DA', 'synthetic_0_I', [28 chars]1_I'] != ['synthetic_1_B', 'synthetic_1_I']\n\nFirst differing element 0:\n'synthetic_0_B'\n'synthetic_1_B'\n\nFirst list contains 3 additional elements.\nFirst extra element 2:\n'synthetic_0_I'\n\n+ ['synthetic_1_B', 'synthetic_1_I']\n- ['synthetic_0_B',\n-  'synthetic_0_DA',\n-  'synthetic_0_I',\n-  'synthetic_1_B',\n-  'synthetic_1_I']\n\n======================================================================\nFAIL: test_stress_summary_preserves_cohort_change_and_no_inference (test_motion_time_association_models.AssociationModelTests.test_stress_summary_preserves_cohort_change_and_no_inference)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\HSINYH~1.YAN\\AppData\\Local\\Temp\\motion_association_model_wdaxlynq\\tests\\test_motion_time_association_models.py\", line 131, in test_stress_summary_preserves_cohort_change_and_no_inference\n    self.assertEqual(set(cell['recording_ids']),\nAssertionError: Items in the first set but not the second:\n'synthetic_0_I'\n\n----------------------------------------------------------------------\nRan 9 tests in 0.516s\n\nFAILED (failures=2)\n"
+    },
+    "independent_checks": {
+      "assertion_failures": 0,
+      "errors": 0,
+      "exit_code": 0,
+      "stdout": "PASS hand_slope_partial_r_and_condition_confounding\nPASS independent_statsmodels_full_CR1_t_Bonferroni_scale_1\nPASS independent_statsmodels_full_CR1_t_Bonferroni_scale_1000\nPASS independent_statsmodels_full_CR1_t_Bonferroni_scale_100000\nPASS nonestimable_one_group\nPASS nonestimable_five_groups\nPASS nonestimable_no_x\nPASS nonestimable_no_adjusted_y\nPASS nonestimable_rank\n{\"passed\": [\"hand_slope_partial_r_and_condition_confounding\", \"independent_statsmodels_full_CR1_t_Bonferroni_scale_1\", \"independent_statsmodels_full_CR1_t_Bonferroni_scale_1000\", \"independent_statsmodels_full_CR1_t_Bonferroni_scale_100000\", \"nonestimable_one_group\", \"nonestimable_five_groups\", \"nonestimable_no_x\", \"nonestimable_no_adjusted_y\", \"nonestimable_rank\"], \"assertion_failures\": [], \"errors\": [], \"exit_code\": 0}\n",
+      "stderr": ""
+    },
+    "killed_by_assertion_without_error": true
+  },
+  {
+    "name": "common_only_first_scenario",
+    "repo_tests": {
+      "assertion_failures": 1,
+      "errors": 0,
+      "exit_code": 1,
+      "stdout": "",
+      "stderr": ".....F...\n======================================================================\nFAIL: test_stress_summary_preserves_cohort_change_and_no_inference (test_motion_time_association_models.AssociationModelTests.test_stress_summary_preserves_cohort_change_and_no_inference)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\HSINYH~1.YAN\\AppData\\Local\\Temp\\motion_association_model_bm1y91q9\\tests\\test_motion_time_association_models.py\", line 131, in test_stress_summary_preserves_cohort_change_and_no_inference\n    self.assertEqual(set(cell['recording_ids']),\nAssertionError: Items in the first set but not the second:\n'synthetic_0_I'\n\n----------------------------------------------------------------------\nRan 9 tests in 4.593s\n\nFAILED (failures=1)\n"
+    },
+    "independent_checks": {
+      "assertion_failures": 0,
+      "errors": 0,
+      "exit_code": 0,
+      "stdout": "PASS hand_slope_partial_r_and_condition_confounding\nPASS independent_statsmodels_full_CR1_t_Bonferroni_scale_1\nPASS independent_statsmodels_full_CR1_t_Bonferroni_scale_1000\nPASS independent_statsmodels_full_CR1_t_Bonferroni_scale_100000\nPASS nonestimable_one_group\nPASS nonestimable_five_groups\nPASS nonestimable_no_x\nPASS nonestimable_no_adjusted_y\nPASS nonestimable_rank\n{\"passed\": [\"hand_slope_partial_r_and_condition_confounding\", \"independent_statsmodels_full_CR1_t_Bonferroni_scale_1\", \"independent_statsmodels_full_CR1_t_Bonferroni_scale_1000\", \"independent_statsmodels_full_CR1_t_Bonferroni_scale_100000\", \"nonestimable_one_group\", \"nonestimable_five_groups\", \"nonestimable_no_x\", \"nonestimable_no_adjusted_y\", \"nonestimable_rank\"], \"assertion_failures\": [], \"errors\": [], \"exit_code\": 0}\n",
+      "stderr": ""
+    },
+    "killed_by_assertion_without_error": true
+  },
+  {
+    "name": "cohort_no_b_gate",
+    "repo_tests": {
+      "assertion_failures": 1,
+      "errors": 0,
+      "exit_code": 1,
+      "stdout": "",
+      "stderr": "..F......\n======================================================================\nFAIL: test_fixed_slots_endpoint_cohorts_empty_fit_and_audit (test_motion_time_association_models.AssociationModelTests.test_fixed_slots_endpoint_cohorts_empty_fit_and_audit)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"C:\\Users\\HSINYH~1.YAN\\AppData\\Local\\Temp\\motion_association_model_txc16_1w\\tests\\test_motion_time_association_models.py\", line 111, in test_fixed_slots_endpoint_cohorts_empty_fit_and_audit\n    self.assertEqual(common['recording_ids'], ['synthetic_1_B', 'synthetic_1_I'])\nAssertionError: Lists differ: ['synthetic_0_DA', 'synthetic_0_I', 'synthetic_1_B', 'synthetic_1_I'] != ['synthetic_1_B', 'synthetic_1_I']\n\nFirst differing element 0:\n'synthetic_0_DA'\n'synthetic_1_B'\n\nFirst list contains 2 additional elements.\nFirst extra element 2:\n'synthetic_1_B'\n\n- ['synthetic_0_DA', 'synthetic_0_I', 'synthetic_1_B', 'synthetic_1_I']\n+ ['synthetic_1_B', 'synthetic_1_I']\n\n----------------------------------------------------------------------\nRan 9 tests in 0.722s\n\nFAILED (failures=1)\n"
+    },
+    "independent_checks": {
+      "assertion_failures": 0,
+      "errors": 0,
+      "exit_code": 0,
+      "stdout": "PASS hand_slope_partial_r_and_condition_confounding\nPASS independent_statsmodels_full_CR1_t_Bonferroni_scale_1\nPASS independent_statsmodels_full_CR1_t_Bonferroni_scale_1000\nPASS independent_statsmodels_full_CR1_t_Bonferroni_scale_100000\nPASS nonestimable_one_group\nPASS nonestimable_five_groups\nPASS nonestimable_no_x\nPASS nonestimable_no_adjusted_y\nPASS nonestimable_rank\n{\"passed\": [\"hand_slope_partial_r_and_condition_confounding\", \"independent_statsmodels_full_CR1_t_Bonferroni_scale_1\", \"independent_statsmodels_full_CR1_t_Bonferroni_scale_1000\", \"independent_statsmodels_full_CR1_t_Bonferroni_scale_100000\", \"nonestimable_one_group\", \"nonestimable_five_groups\", \"nonestimable_no_x\", \"nonestimable_no_adjusted_y\", \"nonestimable_rank\"], \"assertion_failures\": [], \"errors\": [], \"exit_code\": 0}\n",
+      "stderr": ""
+    },
+    "killed_by_assertion_without_error": true
+  }
+]

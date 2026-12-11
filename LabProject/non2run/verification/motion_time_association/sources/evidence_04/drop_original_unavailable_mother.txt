@@ -1,0 +1,18 @@
+RESULT_JSON={"tests": 15, "assertion_failures": 1, "errors": 0}
+........F......
+======================================================================
+FAIL: test_independent_normalizer_known_answers (test_motion_time_association_sources.SourceTests.test_independent_normalizer_known_answers)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_sources_mutation_2v0frsh7\unit\tests\test_motion_time_association_sources.py", line 178, in test_independent_normalizer_known_answers
+    self.assertEqual(len(list(module.check_normalize(sut.normalize_rows))), 4)
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hsin.YH.Yang\AppData\Local\Temp\association_sources_mutation_2v0frsh7\unit\verification\motion_time_association\validation\cohort_checks.py", line 71, in check_normalize
+    assert len(rows) == 324
+           ^^^^^^^^^^^^^^^^
+AssertionError
+
+----------------------------------------------------------------------
+Ran 15 tests in 5.893s
+
+FAILED (failures=1)

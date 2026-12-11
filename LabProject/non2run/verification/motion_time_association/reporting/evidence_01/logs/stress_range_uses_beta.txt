@@ -1,0 +1,274 @@
+== unittest ==
+RESULT_JSON={"tests": 33, "assertion_failures": 33, "errors": 0}
+..........................FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF......
+======================================================================
+FAIL: test_stress_figures_and_ranges_bind_all_cells (test_motion_time_association_report.EstimableReportTests.test_stress_figures_and_ranges_bind_all_cells) (axis='rule_grid', outcome='Score', task='LargeFlick', metric='low_speed_fraction', kind='COMMON_ALL_AXIS_AND_THRESHOLDS')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\stress_range_uses_beta\tests\test_motion_time_association_report.py", line 508, in test_stress_figures_and_ranges_bind_all_cells
+    self.assertEqual(row['partial_r_min'], min(finite) if finite else None)
+AssertionError: 236.3532472909344 != 0.9693809574055111
+
+======================================================================
+FAIL: test_stress_figures_and_ranges_bind_all_cells (test_motion_time_association_report.EstimableReportTests.test_stress_figures_and_ranges_bind_all_cells) (axis='rule_grid', outcome='Score', task='LargeFlick', metric='low_speed_fraction', kind='AVAILABLE')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\stress_range_uses_beta\tests\test_motion_time_association_report.py", line 508, in test_stress_figures_and_ranges_bind_all_cells
+    self.assertEqual(row['partial_r_min'], min(finite) if finite else None)
+AssertionError: 236.3532472909344 != 0.9693809574055111
+
+======================================================================
+FAIL: test_stress_figures_and_ranges_bind_all_cells (test_motion_time_association_report.EstimableReportTests.test_stress_figures_and_ranges_bind_all_cells) (axis='rule_grid', outcome='Score', task='LargeFlick', metric='moving_speed_median', kind='COMMON_ALL_AXIS_AND_THRESHOLDS')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\stress_range_uses_beta\tests\test_motion_time_association_report.py", line 508, in test_stress_figures_and_ranges_bind_all_cells
+    self.assertEqual(row['partial_r_min'], min(finite) if finite else None)
+AssertionError: 7.9774689135109424 != 0.9759330445193477
+
+======================================================================
+FAIL: test_stress_figures_and_ranges_bind_all_cells (test_motion_time_association_report.EstimableReportTests.test_stress_figures_and_ranges_bind_all_cells) (axis='rule_grid', outcome='Score', task='LargeFlick', metric='moving_speed_median', kind='AVAILABLE')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\stress_range_uses_beta\tests\test_motion_time_association_report.py", line 508, in test_stress_figures_and_ranges_bind_all_cells
+    self.assertEqual(row['partial_r_min'], min(finite) if finite else None)
+AssertionError: 7.9774689135109424 != 0.9759330445193477
+
+======================================================================
+FAIL: test_stress_figures_and_ranges_bind_all_cells (test_motion_time_association_report.EstimableReportTests.test_stress_figures_and_ranges_bind_all_cells) (axis='rule_grid', outcome='accuracy', task='LargeFlick', metric='low_speed_fraction', kind='COMMON_ALL_AXIS_AND_THRESHOLDS')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\stress_range_uses_beta\tests\test_motion_time_association_report.py", line 508, in test_stress_figures_and_ranges_bind_all_cells
+    self.assertEqual(row['partial_r_min'], min(finite) if finite else None)
+AssertionError: 47.83819340452065 != 0.9788400629459183
+
+======================================================================
+FAIL: test_stress_figures_and_ranges_bind_all_cells (test_motion_time_association_report.EstimableReportTests.test_stress_figures_and_ranges_bind_all_cells) (axis='rule_grid', outcome='accuracy', task='LargeFlick', metric='low_speed_fraction', kind='AVAILABLE')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\stress_range_uses_beta\tests\test_motion_time_association_report.py", line 508, in test_stress_figures_and_ranges_bind_all_cells
+    self.assertEqual(row['partial_r_min'], min(finite) if finite else None)
+AssertionError: 47.83819340452065 != 0.9788400629459183
+
+======================================================================
+FAIL: test_stress_figures_and_ranges_bind_all_cells (test_motion_time_association_report.EstimableReportTests.test_stress_figures_and_ranges_bind_all_cells) (axis='rule_grid', outcome='accuracy', task='LargeFlick', metric='moving_speed_median', kind='COMMON_ALL_AXIS_AND_THRESHOLDS')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\stress_range_uses_beta\tests\test_motion_time_association_report.py", line 508, in test_stress_figures_and_ranges_bind_all_cells
+    self.assertEqual(row['partial_r_min'], min(finite) if finite else None)
+AssertionError: 1.6153925457354368 != 0.9849642493371088
+
+======================================================================
+FAIL: test_stress_figures_and_ranges_bind_all_cells (test_motion_time_association_report.EstimableReportTests.test_stress_figures_and_ranges_bind_all_cells) (axis='rule_grid', outcome='accuracy', task='LargeFlick', metric='moving_speed_median', kind='AVAILABLE')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\stress_range_uses_beta\tests\test_motion_time_association_report.py", line 508, in test_stress_figures_and_ranges_bind_all_cells
+    self.assertEqual(row['partial_r_min'], min(finite) if finite else None)
+AssertionError: 1.6153925457354368 != 0.9849642493371088
+
+======================================================================
+FAIL: test_stress_figures_and_ranges_bind_all_cells (test_motion_time_association_report.EstimableReportTests.test_stress_figures_and_ranges_bind_all_cells) (axis='rule_grid', outcome='hittcount', task='LargeFlick', metric='low_speed_fraction', kind='COMMON_ALL_AXIS_AND_THRESHOLDS')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\stress_range_uses_beta\tests\test_motion_time_association_report.py", line 508, in test_stress_figures_and_ranges_bind_all_cells
+    self.assertEqual(row['partial_r_min'], min(finite) if finite else None)
+AssertionError: 11.789293896047425 != 0.7604565629712425
+
+======================================================================
+FAIL: test_stress_figures_and_ranges_bind_all_cells (test_motion_time_association_report.EstimableReportTests.test_stress_figures_and_ranges_bind_all_cells) (axis='rule_grid', outcome='hittcount', task='LargeFlick', metric='low_speed_fraction', kind='AVAILABLE')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\stress_range_uses_beta\tests\test_motion_time_association_report.py", line 508, in test_stress_figures_and_ranges_bind_all_cells
+    self.assertEqual(row['partial_r_min'], min(finite) if finite else None)
+AssertionError: 11.789293896047425 != 0.7604565629712425
+
+======================================================================
+FAIL: test_stress_figures_and_ranges_bind_all_cells (test_motion_time_association_report.EstimableReportTests.test_stress_figures_and_ranges_bind_all_cells) (axis='rule_grid', outcome='hittcount', task='LargeFlick', metric='moving_speed_median', kind='COMMON_ALL_AXIS_AND_THRESHOLDS')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\stress_range_uses_beta\tests\test_motion_time_association_report.py", line 508, in test_stress_figures_and_ranges_bind_all_cells
+    self.assertEqual(row['partial_r_min'], min(finite) if finite else None)
+AssertionError: 0.40020370962844687 != 0.770461884912483
+
+======================================================================
+FAIL: test_stress_figures_and_ranges_bind_all_cells (test_motion_time_association_report.EstimableReportTests.test_stress_figures_and_ranges_bind_all_cells) (axis='rule_grid', outcome='hittcount', task='LargeFlick', metric='moving_speed_median', kind='AVAILABLE')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\stress_range_uses_beta\tests\test_motion_time_association_report.py", line 508, in test_stress_figures_and_ranges_bind_all_cells
+    self.assertEqual(row['partial_r_min'], min(finite) if finite else None)
+AssertionError: 0.40020370962844687 != 0.770461884912483
+
+======================================================================
+FAIL: test_stress_figures_and_ranges_bind_all_cells (test_motion_time_association_report.EstimableReportTests.test_stress_figures_and_ranges_bind_all_cells) (axis='marker_subset', outcome='Score', task='LargeFlick', metric='low_speed_fraction', kind='COMMON_ALL_AXIS_AND_THRESHOLDS')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\stress_range_uses_beta\tests\test_motion_time_association_report.py", line 508, in test_stress_figures_and_ranges_bind_all_cells
+    self.assertEqual(row['partial_r_min'], min(finite) if finite else None)
+AssertionError: 237.5902645861027 != 0.9693809574055111
+
+======================================================================
+FAIL: test_stress_figures_and_ranges_bind_all_cells (test_motion_time_association_report.EstimableReportTests.test_stress_figures_and_ranges_bind_all_cells) (axis='marker_subset', outcome='Score', task='LargeFlick', metric='low_speed_fraction', kind='AVAILABLE')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\stress_range_uses_beta\tests\test_motion_time_association_report.py", line 508, in test_stress_figures_and_ranges_bind_all_cells
+    self.assertEqual(row['partial_r_min'], min(finite) if finite else None)
+AssertionError: 237.5902645861027 != 0.9693809574055111
+
+======================================================================
+FAIL: test_stress_figures_and_ranges_bind_all_cells (test_motion_time_association_report.EstimableReportTests.test_stress_figures_and_ranges_bind_all_cells) (axis='marker_subset', outcome='Score', task='LargeFlick', metric='moving_speed_median', kind='COMMON_ALL_AXIS_AND_THRESHOLDS')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\stress_range_uses_beta\tests\test_motion_time_association_report.py", line 508, in test_stress_figures_and_ranges_bind_all_cells
+    self.assertEqual(row['partial_r_min'], min(finite) if finite else None)
+AssertionError: 8.014225061091944 != 0.9759330445193477
+
+======================================================================
+FAIL: test_stress_figures_and_ranges_bind_all_cells (test_motion_time_association_report.EstimableReportTests.test_stress_figures_and_ranges_bind_all_cells) (axis='marker_subset', outcome='Score', task='LargeFlick', metric='moving_speed_median', kind='AVAILABLE')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\stress_range_uses_beta\tests\test_motion_time_association_report.py", line 508, in test_stress_figures_and_ranges_bind_all_cells
+    self.assertEqual(row['partial_r_min'], min(finite) if finite else None)
+AssertionError: 8.014225061091944 != 0.9759330445193477
+
+======================================================================
+FAIL: test_stress_figures_and_ranges_bind_all_cells (test_motion_time_association_report.EstimableReportTests.test_stress_figures_and_ranges_bind_all_cells) (axis='marker_subset', outcome='accuracy', task='LargeFlick', metric='low_speed_fraction', kind='COMMON_ALL_AXIS_AND_THRESHOLDS')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\stress_range_uses_beta\tests\test_motion_time_association_report.py", line 508, in test_stress_figures_and_ranges_bind_all_cells
+    self.assertEqual(row['partial_r_min'], min(finite) if finite else None)
+AssertionError: 48.366076815906496 != 0.9788400629459183
+
+======================================================================
+FAIL: test_stress_figures_and_ranges_bind_all_cells (test_motion_time_association_report.EstimableReportTests.test_stress_figures_and_ranges_bind_all_cells) (axis='marker_subset', outcome='accuracy', task='LargeFlick', metric='low_speed_fraction', kind='AVAILABLE')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\stress_range_uses_beta\tests\test_motion_time_association_report.py", line 508, in test_stress_figures_and_ranges_bind_all_cells
+    self.assertEqual(row['partial_r_min'], min(finite) if finite else None)
+AssertionError: 48.366076815906496 != 0.9788400629459183
+
+======================================================================
+FAIL: test_stress_figures_and_ranges_bind_all_cells (test_motion_time_association_report.EstimableReportTests.test_stress_figures_and_ranges_bind_all_cells) (axis='marker_subset', outcome='accuracy', task='LargeFlick', metric='moving_speed_median', kind='COMMON_ALL_AXIS_AND_THRESHOLDS')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\stress_range_uses_beta\tests\test_motion_time_association_report.py", line 508, in test_stress_figures_and_ranges_bind_all_cells
+    self.assertEqual(row['partial_r_min'], min(finite) if finite else None)
+AssertionError: 1.6306703007771652 != 0.9849642493371088
+
+======================================================================
+FAIL: test_stress_figures_and_ranges_bind_all_cells (test_motion_time_association_report.EstimableReportTests.test_stress_figures_and_ranges_bind_all_cells) (axis='marker_subset', outcome='accuracy', task='LargeFlick', metric='moving_speed_median', kind='AVAILABLE')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\stress_range_uses_beta\tests\test_motion_time_association_report.py", line 508, in test_stress_figures_and_ranges_bind_all_cells
+    self.assertEqual(row['partial_r_min'], min(finite) if finite else None)
+AssertionError: 1.6306703007771652 != 0.9849642493371088
+
+======================================================================
+FAIL: test_stress_figures_and_ranges_bind_all_cells (test_motion_time_association_report.EstimableReportTests.test_stress_figures_and_ranges_bind_all_cells) (axis='marker_subset', outcome='hittcount', task='LargeFlick', metric='low_speed_fraction', kind='COMMON_ALL_AXIS_AND_THRESHOLDS')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\stress_range_uses_beta\tests\test_motion_time_association_report.py", line 508, in test_stress_figures_and_ranges_bind_all_cells
+    self.assertEqual(row['partial_r_min'], min(finite) if finite else None)
+AssertionError: 11.789293896047425 != 0.7604565629712425
+
+======================================================================
+FAIL: test_stress_figures_and_ranges_bind_all_cells (test_motion_time_association_report.EstimableReportTests.test_stress_figures_and_ranges_bind_all_cells) (axis='marker_subset', outcome='hittcount', task='LargeFlick', metric='low_speed_fraction', kind='AVAILABLE')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\stress_range_uses_beta\tests\test_motion_time_association_report.py", line 508, in test_stress_figures_and_ranges_bind_all_cells
+    self.assertEqual(row['partial_r_min'], min(finite) if finite else None)
+AssertionError: 11.789293896047425 != 0.7604565629712425
+
+======================================================================
+FAIL: test_stress_figures_and_ranges_bind_all_cells (test_motion_time_association_report.EstimableReportTests.test_stress_figures_and_ranges_bind_all_cells) (axis='marker_subset', outcome='hittcount', task='LargeFlick', metric='moving_speed_median', kind='COMMON_ALL_AXIS_AND_THRESHOLDS')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\stress_range_uses_beta\tests\test_motion_time_association_report.py", line 508, in test_stress_figures_and_ranges_bind_all_cells
+    self.assertEqual(row['partial_r_min'], min(finite) if finite else None)
+AssertionError: 0.40020370962844687 != 0.770461884912483
+
+======================================================================
+FAIL: test_stress_figures_and_ranges_bind_all_cells (test_motion_time_association_report.EstimableReportTests.test_stress_figures_and_ranges_bind_all_cells) (axis='marker_subset', outcome='hittcount', task='LargeFlick', metric='moving_speed_median', kind='AVAILABLE')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\stress_range_uses_beta\tests\test_motion_time_association_report.py", line 508, in test_stress_figures_and_ranges_bind_all_cells
+    self.assertEqual(row['partial_r_min'], min(finite) if finite else None)
+AssertionError: 0.40020370962844687 != 0.770461884912483
+
+======================================================================
+FAIL: test_stress_figures_and_ranges_bind_all_cells (test_motion_time_association_report.EstimableReportTests.test_stress_figures_and_ranges_bind_all_cells) (axis='filter', outcome='Score', task='LargeFlick', metric='low_speed_fraction', kind='COMMON_ALL_AXIS_AND_THRESHOLDS')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\stress_range_uses_beta\tests\test_motion_time_association_report.py", line 508, in test_stress_figures_and_ranges_bind_all_cells
+    self.assertEqual(row['partial_r_min'], min(finite) if finite else None)
+AssertionError: 237.5902645861027 != 0.9693809574055111
+
+======================================================================
+FAIL: test_stress_figures_and_ranges_bind_all_cells (test_motion_time_association_report.EstimableReportTests.test_stress_figures_and_ranges_bind_all_cells) (axis='filter', outcome='Score', task='LargeFlick', metric='low_speed_fraction', kind='AVAILABLE')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\stress_range_uses_beta\tests\test_motion_time_association_report.py", line 508, in test_stress_figures_and_ranges_bind_all_cells
+    self.assertEqual(row['partial_r_min'], min(finite) if finite else None)
+AssertionError: 237.5902645861027 != 0.9693809574055111
+
+======================================================================
+FAIL: test_stress_figures_and_ranges_bind_all_cells (test_motion_time_association_report.EstimableReportTests.test_stress_figures_and_ranges_bind_all_cells) (axis='filter', outcome='Score', task='LargeFlick', metric='moving_speed_median', kind='AVAILABLE')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\stress_range_uses_beta\tests\test_motion_time_association_report.py", line 508, in test_stress_figures_and_ranges_bind_all_cells
+    self.assertEqual(row['partial_r_min'], min(finite) if finite else None)
+AssertionError: 8.014225061091944 != 0.9759330445193477
+
+======================================================================
+FAIL: test_stress_figures_and_ranges_bind_all_cells (test_motion_time_association_report.EstimableReportTests.test_stress_figures_and_ranges_bind_all_cells) (axis='filter', outcome='accuracy', task='LargeFlick', metric='low_speed_fraction', kind='COMMON_ALL_AXIS_AND_THRESHOLDS')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\stress_range_uses_beta\tests\test_motion_time_association_report.py", line 508, in test_stress_figures_and_ranges_bind_all_cells
+    self.assertEqual(row['partial_r_min'], min(finite) if finite else None)
+AssertionError: 48.366076815906496 != 0.9788400629459183
+
+======================================================================
+FAIL: test_stress_figures_and_ranges_bind_all_cells (test_motion_time_association_report.EstimableReportTests.test_stress_figures_and_ranges_bind_all_cells) (axis='filter', outcome='accuracy', task='LargeFlick', metric='low_speed_fraction', kind='AVAILABLE')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\stress_range_uses_beta\tests\test_motion_time_association_report.py", line 508, in test_stress_figures_and_ranges_bind_all_cells
+    self.assertEqual(row['partial_r_min'], min(finite) if finite else None)
+AssertionError: 48.366076815906496 != 0.9788400629459183
+
+======================================================================
+FAIL: test_stress_figures_and_ranges_bind_all_cells (test_motion_time_association_report.EstimableReportTests.test_stress_figures_and_ranges_bind_all_cells) (axis='filter', outcome='accuracy', task='LargeFlick', metric='moving_speed_median', kind='AVAILABLE')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\stress_range_uses_beta\tests\test_motion_time_association_report.py", line 508, in test_stress_figures_and_ranges_bind_all_cells
+    self.assertEqual(row['partial_r_min'], min(finite) if finite else None)
+AssertionError: 1.6306703007771652 != 0.9849642493371088
+
+======================================================================
+FAIL: test_stress_figures_and_ranges_bind_all_cells (test_motion_time_association_report.EstimableReportTests.test_stress_figures_and_ranges_bind_all_cells) (axis='filter', outcome='hittcount', task='LargeFlick', metric='low_speed_fraction', kind='COMMON_ALL_AXIS_AND_THRESHOLDS')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\stress_range_uses_beta\tests\test_motion_time_association_report.py", line 508, in test_stress_figures_and_ranges_bind_all_cells
+    self.assertEqual(row['partial_r_min'], min(finite) if finite else None)
+AssertionError: 11.789293896047425 != 0.7604565629712425
+
+======================================================================
+FAIL: test_stress_figures_and_ranges_bind_all_cells (test_motion_time_association_report.EstimableReportTests.test_stress_figures_and_ranges_bind_all_cells) (axis='filter', outcome='hittcount', task='LargeFlick', metric='low_speed_fraction', kind='AVAILABLE')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\stress_range_uses_beta\tests\test_motion_time_association_report.py", line 508, in test_stress_figures_and_ranges_bind_all_cells
+    self.assertEqual(row['partial_r_min'], min(finite) if finite else None)
+AssertionError: 11.789293896047425 != 0.7604565629712425
+
+======================================================================
+FAIL: test_stress_figures_and_ranges_bind_all_cells (test_motion_time_association_report.EstimableReportTests.test_stress_figures_and_ranges_bind_all_cells) (axis='filter', outcome='hittcount', task='LargeFlick', metric='moving_speed_median', kind='AVAILABLE')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\stress_range_uses_beta\tests\test_motion_time_association_report.py", line 508, in test_stress_figures_and_ranges_bind_all_cells
+    self.assertEqual(row['partial_r_min'], min(finite) if finite else None)
+AssertionError: 0.40020370962844687 != 0.770461884912483
+
+----------------------------------------------------------------------
+Ran 33 tests in 86.908s
+
+FAILED (failures=33)
+
+== checks.py ==
+{"checks": 10, "passed": 8, "assertion_failures": ["K5 stress scenario range min/median/max, baseline line and same-ID count", "K6 stress figure median and same-axis baseline bound to hand values"], "errors": [], "details": [{"check": "K5 stress scenario range min/median/max, baseline line and same-ID count", "passed": false, "error": false, "detail": "{'task': 'LargeFlick', 'outcome': 'Score', 'metric': 'low_speed_fraction', 'scenario_axis': 'rule_grid', 'threshold_mm_s': 1, 'set_kind': 'AVAILABLE', 'configured_scenarios': 16, 'estimated_scenarios': 14, 'partial_r_min': 0.0, 'partial_r_median': 8.5, 'partial_r_max': 15.0, 'baseline_scenario_id': 'min_0.1_gap_0.05', 'baseline_partial_r': 0.25, 'scenarios_with_baseline_recording_ids': 8, 'n_observations_min': 20, 'n_observations_max': 35, 'n_subjects_min': 6, 'n_subjects_max': 6, 'reason_counts"}, {"check": "K6 stress figure median and same-axis baseline bound to hand values", "passed": false, "error": false, "detail": "[8.5, nan, nan, nan, nan, nan]"}]}

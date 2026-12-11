@@ -1,0 +1,404 @@
+{
+  "utc": "2026-12-10T13:45:55+00:00",
+  "status": "PASS",
+  "data": "SYNTHETIC_ONLY",
+  "python": "3.12.10",
+  "source_sha256": {
+    "tools/motion_time_association_validate.py": "7eb8acfd02478384f3c9f1f864b3b56792246a35d6bcde974d94866026f2d402",
+    "tools/reproduction_io.py": "8c7c7323bfd05746f12aee19be1f330ea3a9558faf8dc82247a0411e5deb7149",
+    "verification/motion_time_association/validation/validator_checks.py": "9948b5848cf333b15c6f44c2b2bbdc58e872eb3368f605a639108347821aad11",
+    "verification/motion_time_association/validation/io_checks.py": "ba0defe6d6b7b9ed331b211ed9db838c8e43889b45623e90dc12664e6bfd3ae6",
+    "verification/motion_time_association/validation/inputs.py": "78230cf1dbec82eeead12be0a8f329955afed62e8c48e3f2a775cb7012de4853",
+    "verification/motion_time_association/validation/checks.py": "5ca068d215941dc457358065b084a158921a560a169836e9a7c55f1555850c30",
+    "verification/motion_time_association/validation/cohort_checks.py": "2714bb472a78fd698fe0b9352fb4e39834eed4ada79adc16e0a3c6be8ee0547e",
+    "verification/motion_time_association/validation/engineering.py": "3d50d5ed0890acd41fc50fac942078d07719cc58ef70531c5667953546059ac2",
+    "tests/test_motion_time_association_validation.py": "e37090c9f44efc8a49f5b36a857fc3ff20fed5bf1abbcc83b63630b42545a54f",
+    "tools/motion_time_association_models.py": "01e3c57d342b555d2d2e09c833e6aa4e1ec4d0da90a9f3e70fdd8665bd83660d",
+    "tools/motion_time_association_sources.py": "75101b104c80b8ab70e49369ed252a301115cf1d29fc858d8874b9b0fc6ca02a",
+    "tools/motion_time_association_io.py": "60a5c20d9ce5ffa06f3b661c27b3e5f307668bba38ff347a1b701a9ee8aa0348"
+  },
+  "source_sha256_after": {
+    "tools/motion_time_association_validate.py": "7eb8acfd02478384f3c9f1f864b3b56792246a35d6bcde974d94866026f2d402",
+    "tools/reproduction_io.py": "8c7c7323bfd05746f12aee19be1f330ea3a9558faf8dc82247a0411e5deb7149",
+    "verification/motion_time_association/validation/validator_checks.py": "9948b5848cf333b15c6f44c2b2bbdc58e872eb3368f605a639108347821aad11",
+    "verification/motion_time_association/validation/io_checks.py": "ba0defe6d6b7b9ed331b211ed9db838c8e43889b45623e90dc12664e6bfd3ae6",
+    "verification/motion_time_association/validation/inputs.py": "78230cf1dbec82eeead12be0a8f329955afed62e8c48e3f2a775cb7012de4853",
+    "verification/motion_time_association/validation/checks.py": "5ca068d215941dc457358065b084a158921a560a169836e9a7c55f1555850c30",
+    "verification/motion_time_association/validation/cohort_checks.py": "2714bb472a78fd698fe0b9352fb4e39834eed4ada79adc16e0a3c6be8ee0547e",
+    "verification/motion_time_association/validation/engineering.py": "3d50d5ed0890acd41fc50fac942078d07719cc58ef70531c5667953546059ac2",
+    "tests/test_motion_time_association_validation.py": "e37090c9f44efc8a49f5b36a857fc3ff20fed5bf1abbcc83b63630b42545a54f",
+    "tools/motion_time_association_models.py": "01e3c57d342b555d2d2e09c833e6aa4e1ec4d0da90a9f3e70fdd8665bd83660d",
+    "tools/motion_time_association_sources.py": "75101b104c80b8ab70e49369ed252a301115cf1d29fc858d8874b9b0fc6ca02a",
+    "tools/motion_time_association_io.py": "60a5c20d9ce5ffa06f3b661c27b3e5f307668bba38ff347a1b701a9ee8aa0348"
+  },
+  "summary": {
+    "mutants": 11,
+    "core_M0_clean": true,
+    "core_killed_by_assertion": 11,
+    "core_errors": 0,
+    "repo_M0_clean": true,
+    "repo_killed_by_assertion": 11,
+    "repo_errors": 0,
+    "empty_assertion_messages": [],
+    "sources_unchanged_during_run": true
+  },
+  "results": [
+    {
+      "mutant": "M0",
+      "pass_count": 14,
+      "assertion_failures": 0,
+      "errors": 0,
+      "exit_code": 0,
+      "killed_by_assertion": false,
+      "repo_tests": {
+        "tests": 10,
+        "assertion_failures": 0,
+        "errors": 0,
+        "exit_code": 0
+      },
+      "detail": {
+        "passed": [
+          "independent_model_report_M0",
+          "reject_report_beta",
+          "reject_report_partial_r",
+          "reject_report_covariance",
+          "reject_report_membership",
+          "reject_report_family",
+          "reject_nested_stress_inference",
+          "literal_formula_cache_and_GridShot_recapture_duplicate",
+          "reject_normalized_value",
+          "reject_normalized_pointer",
+          "reject_normalized_mother",
+          "sensitivity_M0_and_wrong_delta_rejected",
+          "presentation_M0_and_wrong_facts_rejected",
+          "broken_report_link_rejected"
+        ],
+        "assertion_failures": [],
+        "errors": []
+      }
+    },
+    {
+      "mutant": "skip_beta_comparison",
+      "pass_count": 1,
+      "assertion_failures": 1,
+      "errors": 0,
+      "exit_code": 1,
+      "killed_by_assertion": true,
+      "repo_tests": {
+        "tests": 10,
+        "assertion_failures": 1,
+        "errors": 0,
+        "exit_code": 1
+      },
+      "detail": {
+        "passed": [
+          "independent_model_report_M0"
+        ],
+        "assertion_failures": [
+          "VALIDATOR_ACCEPTED_beta"
+        ],
+        "errors": []
+      }
+    },
+    {
+      "mutant": "skip_covariance_comparison",
+      "pass_count": 3,
+      "assertion_failures": 1,
+      "errors": 0,
+      "exit_code": 1,
+      "killed_by_assertion": true,
+      "repo_tests": {
+        "tests": 10,
+        "assertion_failures": 1,
+        "errors": 0,
+        "exit_code": 1
+      },
+      "detail": {
+        "passed": [
+          "independent_model_report_M0",
+          "reject_report_beta",
+          "reject_report_partial_r"
+        ],
+        "assertion_failures": [
+          "VALIDATOR_ACCEPTED_covariance"
+        ],
+        "errors": []
+      }
+    },
+    {
+      "mutant": "skip_recording_membership",
+      "pass_count": 4,
+      "assertion_failures": 1,
+      "errors": 0,
+      "exit_code": 1,
+      "killed_by_assertion": true,
+      "repo_tests": {
+        "tests": 10,
+        "assertion_failures": 1,
+        "errors": 0,
+        "exit_code": 1
+      },
+      "detail": {
+        "passed": [
+          "independent_model_report_M0",
+          "reject_report_beta",
+          "reject_report_partial_r",
+          "reject_report_covariance"
+        ],
+        "assertion_failures": [
+          "VALIDATOR_ACCEPTED_membership"
+        ],
+        "errors": []
+      }
+    },
+    {
+      "mutant": "allow_stress_inference",
+      "pass_count": 6,
+      "assertion_failures": 1,
+      "errors": 0,
+      "exit_code": 1,
+      "killed_by_assertion": true,
+      "repo_tests": {
+        "tests": 10,
+        "assertion_failures": 1,
+        "errors": 0,
+        "exit_code": 1
+      },
+      "detail": {
+        "passed": [
+          "independent_model_report_M0",
+          "reject_report_beta",
+          "reject_report_partial_r",
+          "reject_report_covariance",
+          "reject_report_membership",
+          "reject_report_family"
+        ],
+        "assertion_failures": [
+          "VALIDATOR_ACCEPTED_STRESS_INFERENCE"
+        ],
+        "errors": []
+      }
+    },
+    {
+      "mutant": "formula_cache_as_score",
+      "pass_count": 7,
+      "assertion_failures": 1,
+      "errors": 0,
+      "exit_code": 1,
+      "killed_by_assertion": true,
+      "repo_tests": {
+        "tests": 10,
+        "assertion_failures": 2,
+        "errors": 0,
+        "exit_code": 1
+      },
+      "detail": {
+        "passed": [
+          "independent_model_report_M0",
+          "reject_report_beta",
+          "reject_report_partial_r",
+          "reject_report_covariance",
+          "reject_report_membership",
+          "reject_report_family",
+          "reject_nested_stress_inference"
+        ],
+        "assertion_failures": [
+          "VALIDATOR_FORMULA_CACHE_USED_AS_SCORE"
+        ],
+        "errors": []
+      }
+    },
+    {
+      "mutant": "GridShot_uses_capture",
+      "pass_count": 7,
+      "assertion_failures": 1,
+      "errors": 0,
+      "exit_code": 1,
+      "killed_by_assertion": true,
+      "repo_tests": {
+        "tests": 10,
+        "assertion_failures": 2,
+        "errors": 0,
+        "exit_code": 1
+      },
+      "detail": {
+        "passed": [
+          "independent_model_report_M0",
+          "reject_report_beta",
+          "reject_report_partial_r",
+          "reject_report_covariance",
+          "reject_report_membership",
+          "reject_report_family",
+          "reject_nested_stress_inference"
+        ],
+        "assertion_failures": [
+          "VALIDATOR_GRIDSHOT_RECAPTURE_NOT_PAIRED_BY_STAGING"
+        ],
+        "errors": []
+      }
+    },
+    {
+      "mutant": "ignore_normalized_value",
+      "pass_count": 8,
+      "assertion_failures": 1,
+      "errors": 0,
+      "exit_code": 1,
+      "killed_by_assertion": true,
+      "repo_tests": {
+        "tests": 10,
+        "assertion_failures": 1,
+        "errors": 0,
+        "exit_code": 1
+      },
+      "detail": {
+        "passed": [
+          "independent_model_report_M0",
+          "reject_report_beta",
+          "reject_report_partial_r",
+          "reject_report_covariance",
+          "reject_report_membership",
+          "reject_report_family",
+          "reject_nested_stress_inference",
+          "literal_formula_cache_and_GridShot_recapture_duplicate"
+        ],
+        "assertion_failures": [
+          "VALIDATOR_ACCEPTED_value"
+        ],
+        "errors": []
+      }
+    },
+    {
+      "mutant": "ignore_source_pointer",
+      "pass_count": 9,
+      "assertion_failures": 1,
+      "errors": 0,
+      "exit_code": 1,
+      "killed_by_assertion": true,
+      "repo_tests": {
+        "tests": 10,
+        "assertion_failures": 1,
+        "errors": 0,
+        "exit_code": 1
+      },
+      "detail": {
+        "passed": [
+          "independent_model_report_M0",
+          "reject_report_beta",
+          "reject_report_partial_r",
+          "reject_report_covariance",
+          "reject_report_membership",
+          "reject_report_family",
+          "reject_nested_stress_inference",
+          "literal_formula_cache_and_GridShot_recapture_duplicate",
+          "reject_normalized_value"
+        ],
+        "assertion_failures": [
+          "VALIDATOR_ACCEPTED_pointer"
+        ],
+        "errors": []
+      }
+    },
+    {
+      "mutant": "skip_sensitivity_delta",
+      "pass_count": 11,
+      "assertion_failures": 1,
+      "errors": 0,
+      "exit_code": 1,
+      "killed_by_assertion": true,
+      "repo_tests": {
+        "tests": 10,
+        "assertion_failures": 1,
+        "errors": 0,
+        "exit_code": 1
+      },
+      "detail": {
+        "passed": [
+          "independent_model_report_M0",
+          "reject_report_beta",
+          "reject_report_partial_r",
+          "reject_report_covariance",
+          "reject_report_membership",
+          "reject_report_family",
+          "reject_nested_stress_inference",
+          "literal_formula_cache_and_GridShot_recapture_duplicate",
+          "reject_normalized_value",
+          "reject_normalized_pointer",
+          "reject_normalized_mother"
+        ],
+        "assertion_failures": [
+          "VALIDATOR_ACCEPTED_SENSITIVITY_DELTA"
+        ],
+        "errors": []
+      }
+    },
+    {
+      "mutant": "skip_report_total",
+      "pass_count": 12,
+      "assertion_failures": 1,
+      "errors": 0,
+      "exit_code": 1,
+      "killed_by_assertion": true,
+      "repo_tests": {
+        "tests": 10,
+        "assertion_failures": 1,
+        "errors": 0,
+        "exit_code": 1
+      },
+      "detail": {
+        "passed": [
+          "independent_model_report_M0",
+          "reject_report_beta",
+          "reject_report_partial_r",
+          "reject_report_covariance",
+          "reject_report_membership",
+          "reject_report_family",
+          "reject_nested_stress_inference",
+          "literal_formula_cache_and_GridShot_recapture_duplicate",
+          "reject_normalized_value",
+          "reject_normalized_pointer",
+          "reject_normalized_mother",
+          "sensitivity_M0_and_wrong_delta_rejected"
+        ],
+        "assertion_failures": [
+          "VALIDATOR_ACCEPTED_REPORT_COUNT"
+        ],
+        "errors": []
+      }
+    },
+    {
+      "mutant": "skip_report_links",
+      "pass_count": 13,
+      "assertion_failures": 1,
+      "errors": 0,
+      "exit_code": 1,
+      "killed_by_assertion": true,
+      "repo_tests": {
+        "tests": 10,
+        "assertion_failures": 1,
+        "errors": 0,
+        "exit_code": 1
+      },
+      "detail": {
+        "passed": [
+          "independent_model_report_M0",
+          "reject_report_beta",
+          "reject_report_partial_r",
+          "reject_report_covariance",
+          "reject_report_membership",
+          "reject_report_family",
+          "reject_nested_stress_inference",
+          "literal_formula_cache_and_GridShot_recapture_duplicate",
+          "reject_normalized_value",
+          "reject_normalized_pointer",
+          "reject_normalized_mother",
+          "sensitivity_M0_and_wrong_delta_rejected",
+          "presentation_M0_and_wrong_facts_rejected"
+        ],
+        "assertion_failures": [
+          "VALIDATOR_ACCEPTED_REPORT_LINK"
+        ],
+        "errors": []
+      }
+    }
+  ]
+}

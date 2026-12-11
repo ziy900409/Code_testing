@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "<string>", line 3, in <module>
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_io_mutation_8pqqw7_d\unit\tests\test_motion_time_association_io.py", line 22, in <module>
+    import motion_time_association_io as io
+  File "C:\Users\Hsin.YH.Yang\AppData\Local\Temp\association_io_mutation_8pqqw7_d\unit\tools\motion_time_association_io.py", line 95
+    for name,digest in b['files'].items():
+    ^^^
+IndentationError: expected an indented block after 'for' statement on line 94

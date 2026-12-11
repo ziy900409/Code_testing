@@ -1,0 +1,166 @@
+== unittest ==
+RESULT_JSON={"tests": 33, "assertion_failures": 6, "errors": 0}
+.............FFFFFF...................
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.EstimableReportTests.test_baseline_figures_bind_all_cells) (outcome='Score', field='beta', task='LargeFlick', metric='low_speed_fraction')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\ci_95_instead_of_simultaneous\tests\test_motion_time_association_report.py", line 460, in test_baseline_figures_bind_all_cells
+    np.testing.assert_allclose(actual, sorted(expected_segments), rtol=1e-12, atol=1e-12)
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 1504, in assert_allclose
+    assert_array_compare(compare, actual, desired, err_msg=str(err_msg),
+  File "C:\Users\Hsin.YH.Yang\AppData\Local\Programs\Python\Python312\Lib\contextlib.py", line 81, in inner
+    return func(*args, **kwds)
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 797, in assert_array_compare
+    raise AssertionError(msg)
+AssertionError: 
+Not equal to tolerance rtol=1e-12, atol=1e-12
+
+Mismatched elements: 24 / 36 (66.7%)
+Max absolute difference: 48.38456948
+Max relative difference: 0.29520089
+ x: array([[-4.000000e-02,  2.192364e+02,  2.559441e+02],
+       [ 4.000000e-02,  2.192364e+02,  2.559441e+02],
+       [ 9.600000e-01,  2.177841e+02,  2.576686e+02],...
+ y: array([[-4.000000e-02,  1.870563e+02,  2.881242e+02],
+       [ 4.000000e-02,  1.870563e+02,  2.881242e+02],
+       [ 9.600000e-01,  1.828191e+02,  2.926336e+02],...
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.EstimableReportTests.test_baseline_figures_bind_all_cells) (outcome='Score', field='beta', task='LargeFlick', metric='moving_speed_median')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\ci_95_instead_of_simultaneous\tests\test_motion_time_association_report.py", line 460, in test_baseline_figures_bind_all_cells
+    np.testing.assert_allclose(actual, sorted(expected_segments), rtol=1e-12, atol=1e-12)
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 1504, in assert_allclose
+    assert_array_compare(compare, actual, desired, err_msg=str(err_msg),
+  File "C:\Users\Hsin.YH.Yang\AppData\Local\Programs\Python\Python312\Lib\contextlib.py", line 81, in inner
+    return func(*args, **kwds)
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 797, in assert_array_compare
+    raise AssertionError(msg)
+AssertionError: 
+Not equal to tolerance rtol=1e-12, atol=1e-12
+
+Mismatched elements: 24 / 36 (66.7%)
+Max absolute difference: 1.45836816
+Max relative difference: 0.25226521
+ x: array([[-0.04    ,  7.49043 ,  8.541768],
+       [ 0.04    ,  7.466652,  8.562139],
+       [ 0.96    ,  7.448377,  8.59406 ],...
+ y: array([[-0.04    ,  6.568768,  9.463431],
+       [ 0.04    ,  6.506286,  9.522504],
+       [ 0.96    ,  6.444008,  9.598429],...
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.EstimableReportTests.test_baseline_figures_bind_all_cells) (outcome='accuracy', field='beta', task='LargeFlick', metric='low_speed_fraction')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\ci_95_instead_of_simultaneous\tests\test_motion_time_association_report.py", line 460, in test_baseline_figures_bind_all_cells
+    np.testing.assert_allclose(actual, sorted(expected_segments), rtol=1e-12, atol=1e-12)
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 1504, in assert_allclose
+    assert_array_compare(compare, actual, desired, err_msg=str(err_msg),
+  File "C:\Users\Hsin.YH.Yang\AppData\Local\Programs\Python\Python312\Lib\contextlib.py", line 81, in inner
+    return func(*args, **kwds)
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 797, in assert_array_compare
+    raise AssertionError(msg)
+AssertionError: 
+Not equal to tolerance rtol=1e-12, atol=1e-12
+
+Mismatched elements: 24 / 36 (66.7%)
+Max absolute difference: 7.63143098
+Max relative difference: 0.20498903
+ x: array([[-4.000000e-02,  4.535205e+01,  5.138010e+01],
+       [ 4.000000e-02,  4.535205e+01,  5.138010e+01],
+       [ 9.600000e-01,  4.544469e+01,  5.135428e+01],...
+ y: array([[-4.000000e-02,  3.942343e+01,  5.730872e+01],
+       [ 4.000000e-02,  3.942343e+01,  5.730872e+01],
+       [ 9.600000e-01,  3.963258e+01,  5.716639e+01],...
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.EstimableReportTests.test_baseline_figures_bind_all_cells) (outcome='accuracy', field='beta', task='LargeFlick', metric='moving_speed_median')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\ci_95_instead_of_simultaneous\tests\test_motion_time_association_report.py", line 460, in test_baseline_figures_bind_all_cells
+    np.testing.assert_allclose(actual, sorted(expected_segments), rtol=1e-12, atol=1e-12)
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 1504, in assert_allclose
+    assert_array_compare(compare, actual, desired, err_msg=str(err_msg),
+  File "C:\Users\Hsin.YH.Yang\AppData\Local\Programs\Python\Python312\Lib\contextlib.py", line 81, in inner
+    return func(*args, **kwds)
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 797, in assert_array_compare
+    raise AssertionError(msg)
+AssertionError: 
+Not equal to tolerance rtol=1e-12, atol=1e-12
+
+Mismatched elements: 24 / 36 (66.7%)
+Max absolute difference: 0.22082069
+Max relative difference: 0.16912058
+ x: array([[-0.04    ,  1.546688,  1.714907],
+       [ 0.04    ,  1.546314,  1.715026],
+       [ 0.96    ,  1.549889,  1.713527],...
+ y: array([[-0.04    ,  1.381243,  1.880352],
+       [ 0.04    ,  1.380385,  1.880955],
+       [ 0.96    ,  1.38895 ,  1.874465],...
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.EstimableReportTests.test_baseline_figures_bind_all_cells) (outcome='hittcount', field='beta', task='LargeFlick', metric='low_speed_fraction')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\ci_95_instead_of_simultaneous\tests\test_motion_time_association_report.py", line 460, in test_baseline_figures_bind_all_cells
+    np.testing.assert_allclose(actual, sorted(expected_segments), rtol=1e-12, atol=1e-12)
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 1504, in assert_allclose
+    assert_array_compare(compare, actual, desired, err_msg=str(err_msg),
+  File "C:\Users\Hsin.YH.Yang\AppData\Local\Programs\Python\Python312\Lib\contextlib.py", line 81, in inner
+    return func(*args, **kwds)
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 797, in assert_array_compare
+    raise AssertionError(msg)
+AssertionError: 
+Not equal to tolerance rtol=1e-12, atol=1e-12
+
+Mismatched elements: 24 / 36 (66.7%)
+Max absolute difference: 6.04055501
+Max relative difference: 1.89043604
+ x: array([[-0.04    ,  9.365715, 14.212873],
+       [ 0.04    ,  9.365715, 14.212873],
+       [ 0.96    ,  9.248369, 14.37557 ],...
+ y: array([[-0.04    ,  4.59851 , 18.980077],
+       [ 0.04    ,  4.59851 , 18.980077],
+       [ 0.96    ,  4.205741, 19.418199],...
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.EstimableReportTests.test_baseline_figures_bind_all_cells) (outcome='hittcount', field='beta', task='LargeFlick', metric='moving_speed_median')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\ci_95_instead_of_simultaneous\tests\test_motion_time_association_report.py", line 460, in test_baseline_figures_bind_all_cells
+    np.testing.assert_allclose(actual, sorted(expected_segments), rtol=1e-12, atol=1e-12)
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 1504, in assert_allclose
+    assert_array_compare(compare, actual, desired, err_msg=str(err_msg),
+  File "C:\Users\Hsin.YH.Yang\AppData\Local\Programs\Python\Python312\Lib\contextlib.py", line 81, in inner
+    return func(*args, **kwds)
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 797, in assert_array_compare
+    raise AssertionError(msg)
+AssertionError: 
+Not equal to tolerance rtol=1e-12, atol=1e-12
+
+Mismatched elements: 24 / 36 (66.7%)
+Max absolute difference: 0.19805974
+Max relative difference: 1.7457895
+ x: array([[-0.04    ,  0.31467 ,  0.484793],
+       [ 0.04    ,  0.31904 ,  0.481367],
+       [ 0.96    ,  0.311527,  0.487854],...
+ y: array([[-0.04    ,  0.147353,  0.65211 ],
+       [ 0.04    ,  0.159391,  0.641017],
+       [ 0.96    ,  0.138108,  0.661272],...
+
+----------------------------------------------------------------------
+Ran 33 tests in 87.072s
+
+FAILED (failures=6)
+
+== checks.py ==
+{"checks": 10, "passed": 9, "assertion_failures": ["K2 stored asymmetric simultaneous CI drawn exactly (no recomputed symmetric CI)"], "errors": [], "details": [{"check": "K2 stored asymmetric simultaneous CI drawn exactly (no recomputed symmetric CI)", "passed": false, "error": false, "detail": "[]"}]}

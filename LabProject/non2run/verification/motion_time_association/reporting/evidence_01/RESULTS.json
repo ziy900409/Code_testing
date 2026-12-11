@@ -1,0 +1,435 @@
+{
+  "utc": "2026-12-10T10:29:46+00:00",
+  "status": "PASS",
+  "scope": "PURE_SYNTHETIC_REPORT_PRESENTATION_ENGINEERING",
+  "method_status": "PROVISIONAL",
+  "researcher_status_judge": null,
+  "source": "tools/motion_time_association_report.py",
+  "source_sha256": "cb2c4988e134fa35c0c25bfcf6a8f3e48409c7e4a8624eb8514d7020aaf7109d",
+  "test_sha256": "262122bbe54849ea21ad51c7f37dcafa93a2ffbfba0bc9e59c20d45ef5229c15",
+  "checks_sha256": "c842e3e50fae8065f65fc8ccee506bd7242c8cd09b5071590fb374a964ac8d5c",
+  "mutants": 16,
+  "assertion_kills": 16,
+  "mutants_with_errors": [
+    "facts_count_only_estimated",
+    "last_threshold_dropped"
+  ],
+  "survivors": [],
+  "kill_rule": "A column kills only with assertion_failures>0 and errors==0; exit codes and crashes are not kills.",
+  "records": [
+    {
+      "name": "M0",
+      "unittest": {
+        "exit_code": 0,
+        "tests": 33,
+        "assertion_failures": 0,
+        "errors": 0
+      },
+      "checks": {
+        "exit_code": 0,
+        "checks": 10,
+        "passed": 10,
+        "assertion_failures": 0,
+        "errors": 0,
+        "failed": [],
+        "errored": []
+      },
+      "killed_by_unittest_assertions": false,
+      "killed_by_checks_assertions": false,
+      "assertion_killed": false,
+      "had_errors": false
+    },
+    {
+      "name": "ci_95_instead_of_simultaneous",
+      "unittest": {
+        "exit_code": 1,
+        "tests": 33,
+        "assertion_failures": 6,
+        "errors": 0
+      },
+      "checks": {
+        "exit_code": 1,
+        "checks": 10,
+        "passed": 9,
+        "assertion_failures": 1,
+        "errors": 0,
+        "failed": [
+          "K2 stored asymmetric simultaneous CI drawn exactly (no recomputed symmetric CI)"
+        ],
+        "errored": []
+      },
+      "killed_by_unittest_assertions": true,
+      "killed_by_checks_assertions": true,
+      "assertion_killed": true,
+      "had_errors": false
+    },
+    {
+      "name": "none_effect_plotted_as_zero",
+      "unittest": {
+        "exit_code": 1,
+        "tests": 33,
+        "assertion_failures": 109,
+        "errors": 0
+      },
+      "checks": {
+        "exit_code": 1,
+        "checks": 10,
+        "passed": 9,
+        "assertion_failures": 1,
+        "errors": 0,
+        "failed": [
+          "K4 n/G table, reason code and None gap"
+        ],
+        "errored": []
+      },
+      "killed_by_unittest_assertions": true,
+      "killed_by_checks_assertions": true,
+      "assertion_killed": true,
+      "had_errors": false
+    },
+    {
+      "name": "partial_r_gets_interval",
+      "unittest": {
+        "exit_code": 1,
+        "tests": 33,
+        "assertion_failures": 7,
+        "errors": 0
+      },
+      "checks": {
+        "exit_code": 1,
+        "checks": 10,
+        "passed": 9,
+        "assertion_failures": 1,
+        "errors": 0,
+        "failed": [
+          "K3 partial_r point estimates only"
+        ],
+        "errored": []
+      },
+      "killed_by_unittest_assertions": true,
+      "killed_by_checks_assertions": true,
+      "assertion_killed": true,
+      "had_errors": false
+    },
+    {
+      "name": "common_available_swapped",
+      "unittest": {
+        "exit_code": 1,
+        "tests": 33,
+        "assertion_failures": 12,
+        "errors": 0
+      },
+      "checks": {
+        "exit_code": 1,
+        "checks": 10,
+        "passed": 7,
+        "assertion_failures": 3,
+        "errors": 0,
+        "failed": [
+          "K1 beta series equal hand values for both cohorts at six T",
+          "K2 stored asymmetric simultaneous CI drawn exactly (no recomputed symmetric CI)",
+          "K3 partial_r point estimates only"
+        ],
+        "errored": []
+      },
+      "killed_by_unittest_assertions": true,
+      "killed_by_checks_assertions": true,
+      "assertion_killed": true,
+      "had_errors": false
+    },
+    {
+      "name": "stress_none_counted_as_zero_r",
+      "unittest": {
+        "exit_code": 1,
+        "tests": 33,
+        "assertion_failures": 330,
+        "errors": 0
+      },
+      "checks": {
+        "exit_code": 1,
+        "checks": 10,
+        "passed": 8,
+        "assertion_failures": 2,
+        "errors": 0,
+        "failed": [
+          "K5 stress scenario range min/median/max, baseline line and same-ID count",
+          "K6 stress figure median and same-axis baseline bound to hand values"
+        ],
+        "errored": []
+      },
+      "killed_by_unittest_assertions": true,
+      "killed_by_checks_assertions": true,
+      "assertion_killed": true,
+      "had_errors": false
+    },
+    {
+      "name": "stress_range_uses_beta",
+      "unittest": {
+        "exit_code": 1,
+        "tests": 33,
+        "assertion_failures": 33,
+        "errors": 0
+      },
+      "checks": {
+        "exit_code": 1,
+        "checks": 10,
+        "passed": 8,
+        "assertion_failures": 2,
+        "errors": 0,
+        "failed": [
+          "K5 stress scenario range min/median/max, baseline line and same-ID count",
+          "K6 stress figure median and same-axis baseline bound to hand values"
+        ],
+        "errored": []
+      },
+      "killed_by_unittest_assertions": true,
+      "killed_by_checks_assertions": true,
+      "assertion_killed": true,
+      "had_errors": false
+    },
+    {
+      "name": "stress_wrong_rule_grid_baseline",
+      "unittest": {
+        "exit_code": 1,
+        "tests": 33,
+        "assertion_failures": 80,
+        "errors": 0
+      },
+      "checks": {
+        "exit_code": 1,
+        "checks": 10,
+        "passed": 8,
+        "assertion_failures": 2,
+        "errors": 0,
+        "failed": [
+          "K5 stress scenario range min/median/max, baseline line and same-ID count",
+          "K6 stress figure median and same-axis baseline bound to hand values"
+        ],
+        "errored": []
+      },
+      "killed_by_unittest_assertions": true,
+      "killed_by_checks_assertions": true,
+      "assertion_killed": true,
+      "had_errors": false
+    },
+    {
+      "name": "facts_count_only_estimated",
+      "unittest": {
+        "exit_code": 1,
+        "tests": 33,
+        "assertion_failures": 4,
+        "errors": 0
+      },
+      "checks": {
+        "exit_code": 1,
+        "checks": 10,
+        "passed": 8,
+        "assertion_failures": 1,
+        "errors": 1,
+        "failed": [
+          "K9 independent presentation_oracle"
+        ],
+        "errored": [
+          "K7 facts counts by hand"
+        ]
+      },
+      "killed_by_unittest_assertions": true,
+      "killed_by_checks_assertions": false,
+      "assertion_killed": true,
+      "had_errors": true
+    },
+    {
+      "name": "report_facts_diverges",
+      "unittest": {
+        "exit_code": 1,
+        "tests": 33,
+        "assertion_failures": 4,
+        "errors": 0
+      },
+      "checks": {
+        "exit_code": 1,
+        "checks": 10,
+        "passed": 8,
+        "assertion_failures": 2,
+        "errors": 0,
+        "failed": [
+          "K7 facts counts by hand",
+          "K9 independent presentation_oracle"
+        ],
+        "errored": []
+      },
+      "killed_by_unittest_assertions": true,
+      "killed_by_checks_assertions": true,
+      "assertion_killed": true,
+      "had_errors": false
+    },
+    {
+      "name": "n_and_G_swapped_in_table",
+      "unittest": {
+        "exit_code": 1,
+        "tests": 33,
+        "assertion_failures": 24,
+        "errors": 0
+      },
+      "checks": {
+        "exit_code": 1,
+        "checks": 10,
+        "passed": 9,
+        "assertion_failures": 1,
+        "errors": 0,
+        "failed": [
+          "K4 n/G table, reason code and None gap"
+        ],
+        "errored": []
+      },
+      "killed_by_unittest_assertions": true,
+      "killed_by_checks_assertions": true,
+      "assertion_killed": true,
+      "had_errors": false
+    },
+    {
+      "name": "nonestimable_effect_guard_removed",
+      "unittest": {
+        "exit_code": 1,
+        "tests": 33,
+        "assertion_failures": 2,
+        "errors": 0
+      },
+      "checks": {
+        "exit_code": 0,
+        "checks": 10,
+        "passed": 10,
+        "assertion_failures": 0,
+        "errors": 0,
+        "failed": [],
+        "errored": []
+      },
+      "killed_by_unittest_assertions": true,
+      "killed_by_checks_assertions": false,
+      "assertion_killed": true,
+      "had_errors": false
+    },
+    {
+      "name": "links_not_filtered_to_existing",
+      "unittest": {
+        "exit_code": 1,
+        "tests": 33,
+        "assertion_failures": 14,
+        "errors": 0
+      },
+      "checks": {
+        "exit_code": 1,
+        "checks": 10,
+        "passed": 9,
+        "assertion_failures": 1,
+        "errors": 0,
+        "failed": [
+          "K9 independent presentation_oracle"
+        ],
+        "errored": []
+      },
+      "killed_by_unittest_assertions": true,
+      "killed_by_checks_assertions": true,
+      "assertion_killed": true,
+      "had_errors": false
+    },
+    {
+      "name": "stress_source_table_misnamed",
+      "unittest": {
+        "exit_code": 1,
+        "tests": 33,
+        "assertion_failures": 56,
+        "errors": 0
+      },
+      "checks": {
+        "exit_code": 1,
+        "checks": 10,
+        "passed": 9,
+        "assertion_failures": 1,
+        "errors": 0,
+        "failed": [
+          "K9 independent presentation_oracle"
+        ],
+        "errored": []
+      },
+      "killed_by_unittest_assertions": true,
+      "killed_by_checks_assertions": true,
+      "assertion_killed": true,
+      "had_errors": false
+    },
+    {
+      "name": "last_threshold_dropped",
+      "unittest": {
+        "exit_code": 1,
+        "tests": 33,
+        "assertion_failures": 82,
+        "errors": 0
+      },
+      "checks": {
+        "exit_code": 1,
+        "checks": 10,
+        "passed": 6,
+        "assertion_failures": 3,
+        "errors": 1,
+        "failed": [
+          "K1 beta series equal hand values for both cohorts at six T",
+          "K2 stored asymmetric simultaneous CI drawn exactly (no recomputed symmetric CI)",
+          "K3 partial_r point estimates only"
+        ],
+        "errored": [
+          "K4 n/G table, reason code and None gap"
+        ]
+      },
+      "killed_by_unittest_assertions": true,
+      "killed_by_checks_assertions": false,
+      "assertion_killed": true,
+      "had_errors": true
+    },
+    {
+      "name": "count_table_layout_regression",
+      "unittest": {
+        "exit_code": 1,
+        "tests": 33,
+        "assertion_failures": 12,
+        "errors": 0
+      },
+      "checks": {
+        "exit_code": 0,
+        "checks": 10,
+        "passed": 10,
+        "assertion_failures": 0,
+        "errors": 0,
+        "failed": [],
+        "errored": []
+      },
+      "killed_by_unittest_assertions": true,
+      "killed_by_checks_assertions": false,
+      "assertion_killed": true,
+      "had_errors": false
+    },
+    {
+      "name": "reason_codes_omitted_from_cells",
+      "unittest": {
+        "exit_code": 1,
+        "tests": 33,
+        "assertion_failures": 68,
+        "errors": 0
+      },
+      "checks": {
+        "exit_code": 1,
+        "checks": 10,
+        "passed": 9,
+        "assertion_failures": 1,
+        "errors": 0,
+        "failed": [
+          "K4 n/G table, reason code and None gap"
+        ],
+        "errored": []
+      },
+      "killed_by_unittest_assertions": true,
+      "killed_by_checks_assertions": true,
+      "assertion_killed": true,
+      "had_errors": false
+    }
+  ]
+}

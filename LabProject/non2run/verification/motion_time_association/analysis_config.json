@@ -1,0 +1,324 @@
+{
+  "schema_version": 1,
+  "status": "FROZEN_BEFORE_REAL_ASSOCIATION_FITS",
+  "base_commit": "8e6cace7d86d5efcc8c3f41e5cb92752782775c0",
+  "spec_sha256": "8b2966898ac75b8cd82fa485b4f1628c69463195f91449ee794cf732b349f05d",
+  "authorization": {
+    "scope": "USER_AUTHORIZED_EXPLORATORY_ONLY",
+    "source": "User instruction 2026-12-10: implement recommended exploratory associations with sub-agents and complete audit trail",
+    "old_gates_unchanged": true,
+    "independent_measurement_validated": false
+  },
+  "input": {
+    "entry": {
+      "role": "robustness_final",
+      "path": "6.Reproducibility/motion_time_robustness_final_20261209_01",
+      "seal_sha256": "9ee695ea7ad6741a339322656fd3299bd44867c206fbf204c622b617a9a1ebc0",
+      "status": "PASS_FINAL_READING_DELIVERY_METHOD_PROVISIONAL"
+    },
+    "require_fixed_seals_pass_and_validator_pointers": true,
+    "score_package_revision_policy": "ALLOW_ONLY_IF_ALL_VERIFIED_CELLS_IDENTICAL",
+    "raw_motion_hash_recheck": true,
+    "parse_or_refilter_c3d": false,
+    "score_grain": "recording_trial",
+    "capture_is_chronology": false,
+    "score_duration_confirmed": false
+  },
+  "tasks": {
+    "LargeFlick": 20,
+    "SmallFlick": 20,
+    "SmallTrack": 20,
+    "GridShot": 150
+  },
+  "conditions": [
+    "B",
+    "I",
+    "DA",
+    "HS"
+  ],
+  "metrics": [
+    "low_speed_fraction",
+    "moving_speed_median"
+  ],
+  "endpoints": {
+    "LargeFlick": [
+      "Score",
+      "accuracy",
+      "hittcount"
+    ],
+    "SmallFlick": [
+      "Score",
+      "accuracy",
+      "hittcount"
+    ],
+    "SmallTrack": [
+      "Score",
+      "accuracy"
+    ],
+    "GridShot": [
+      "Score",
+      "accuracy"
+    ]
+  },
+  "thresholds_mm_s": [
+    1,
+    2,
+    5,
+    10,
+    20,
+    50
+  ],
+  "primary_threshold_mm_s": null,
+  "baseline": {
+    "minimum_move_s": 0.1,
+    "merge_low_gap_s": 0.05,
+    "filter": {
+      "order": 2,
+      "cutoff_hz": 12.468827930174562,
+      "padtype": "odd",
+      "padlen": 9
+    },
+    "markers": [
+      1,
+      2,
+      3
+    ]
+  },
+  "axes": {
+    "baseline": [
+      {
+        "id": "baseline",
+        "minimum_move_s": 0.1,
+        "merge_low_gap_s": 0.05
+      }
+    ],
+    "rule_grid": [
+      {
+        "id": "min_0_gap_0",
+        "minimum_move_s": 0,
+        "merge_low_gap_s": 0
+      },
+      {
+        "id": "min_0_gap_0.025",
+        "minimum_move_s": 0,
+        "merge_low_gap_s": 0.025
+      },
+      {
+        "id": "min_0_gap_0.05",
+        "minimum_move_s": 0,
+        "merge_low_gap_s": 0.05
+      },
+      {
+        "id": "min_0_gap_0.1",
+        "minimum_move_s": 0,
+        "merge_low_gap_s": 0.1
+      },
+      {
+        "id": "min_0.05_gap_0",
+        "minimum_move_s": 0.05,
+        "merge_low_gap_s": 0
+      },
+      {
+        "id": "min_0.05_gap_0.025",
+        "minimum_move_s": 0.05,
+        "merge_low_gap_s": 0.025
+      },
+      {
+        "id": "min_0.05_gap_0.05",
+        "minimum_move_s": 0.05,
+        "merge_low_gap_s": 0.05
+      },
+      {
+        "id": "min_0.05_gap_0.1",
+        "minimum_move_s": 0.05,
+        "merge_low_gap_s": 0.1
+      },
+      {
+        "id": "min_0.1_gap_0",
+        "minimum_move_s": 0.1,
+        "merge_low_gap_s": 0
+      },
+      {
+        "id": "min_0.1_gap_0.025",
+        "minimum_move_s": 0.1,
+        "merge_low_gap_s": 0.025
+      },
+      {
+        "id": "min_0.1_gap_0.05",
+        "minimum_move_s": 0.1,
+        "merge_low_gap_s": 0.05
+      },
+      {
+        "id": "min_0.1_gap_0.1",
+        "minimum_move_s": 0.1,
+        "merge_low_gap_s": 0.1
+      },
+      {
+        "id": "min_0.2_gap_0",
+        "minimum_move_s": 0.2,
+        "merge_low_gap_s": 0
+      },
+      {
+        "id": "min_0.2_gap_0.025",
+        "minimum_move_s": 0.2,
+        "merge_low_gap_s": 0.025
+      },
+      {
+        "id": "min_0.2_gap_0.05",
+        "minimum_move_s": 0.2,
+        "merge_low_gap_s": 0.05
+      },
+      {
+        "id": "min_0.2_gap_0.1",
+        "minimum_move_s": 0.2,
+        "merge_low_gap_s": 0.1
+      }
+    ],
+    "marker_subset": [
+      {
+        "id": "baseline",
+        "marker_subset": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "id": "markers_1_2",
+        "marker_subset": [
+          1,
+          2
+        ]
+      },
+      {
+        "id": "markers_1_3",
+        "marker_subset": [
+          1,
+          3
+        ]
+      },
+      {
+        "id": "markers_2_3",
+        "marker_subset": [
+          2,
+          3
+        ]
+      }
+    ],
+    "filter": [
+      {
+        "id": "baseline",
+        "order": 2,
+        "cutoff_hz": 12.468827930174562,
+        "padtype": "odd",
+        "padlen": 9
+      },
+      {
+        "id": "cutoff_6",
+        "order": 2,
+        "cutoff_hz": 6,
+        "padtype": "odd",
+        "padlen": 9
+      },
+      {
+        "id": "cutoff_20",
+        "order": 2,
+        "cutoff_hz": 20,
+        "padtype": "odd",
+        "padlen": 9
+      },
+      {
+        "id": "pad_even",
+        "order": 2,
+        "cutoff_hz": 12.468827930174562,
+        "padtype": "even",
+        "padlen": 9
+      },
+      {
+        "id": "pad_constant",
+        "order": 2,
+        "cutoff_hz": 12.468827930174562,
+        "padtype": "constant",
+        "padlen": 9
+      },
+      {
+        "id": "padlen_21",
+        "order": 2,
+        "cutoff_hz": 12.468827930174562,
+        "padtype": "odd",
+        "padlen": 21
+      }
+    ]
+  },
+  "cohorts": {
+    "available": "AVAILABLE",
+    "baseline_common": "COMMON_ALL_THRESHOLDS",
+    "stress_common": "COMMON_ALL_AXIS_AND_THRESHOLDS",
+    "common_domain": "TASK_ENDPOINT_METRIC_WITH_ALL_CONFIGURED_SCENARIOS_AND_THRESHOLDS_PER_AXIS",
+    "retain_original_unavailable_and_empty_cells": true
+  },
+  "model": {
+    "kernel": "performance_motion.fit_association",
+    "reuse_without_modification": true,
+    "minimum_people": 6,
+    "subject_policy": "AT_LEAST_TWO_ROWS_WITH_B_AND_NON_B",
+    "subject_fixed_effects": true,
+    "within_person_centering": true,
+    "condition_adjusted": true,
+    "cluster": "subject",
+    "covariance": "CR1",
+    "solver": "SVD_ROW_MAJOR",
+    "df": "G_MINUS_ONE",
+    "max_vif": 20,
+    "maximum_scaled_condition": 100000000.0,
+    "endpoint_partial_variation_relative_gate": 1e-10,
+    "partial_r": "NORMALIZED_DOT_OF_NUISANCE_RESIDUALS",
+    "partial_r_ci": false,
+    "noninferiority_margin": null
+  },
+  "families": {
+    "Score": 96,
+    "auxiliary": 144,
+    "scope": "ALL_BASELINE_TASK_METRIC_ENDPOINT_THRESHOLD_COHORT_CELLS",
+    "nonestimable_do_not_shrink": true
+  },
+  "stress": {
+    "role": "DESCRIPTIVE_STRESS",
+    "inferential": false,
+    "axes": [
+      "rule_grid",
+      "marker_subset",
+      "filter"
+    ],
+    "full_cross_axis_factorial": false,
+    "baseline_reference_in_each_axis": true
+  },
+  "engineering_tolerance": {
+    "coefficient_rtol": 1e-09,
+    "coefficient_atol": 1e-09,
+    "covariance_rtol": 1e-09,
+    "covariance_atol": 1e-08,
+    "partial_r_atol": 1e-09,
+    "partial_r_domain_roundoff": 1e-10,
+    "ids_and_counts": "EXACT"
+  },
+  "judgement": {
+    "method_status": "PROVISIONAL",
+    "researcher_status_judge": null,
+    "retention_final_judgement": null,
+    "independent_reference_status": "NOT_ESTABLISHED",
+    "score_gate": "USER_AUTHORIZED_EXPLORATORY_ONLY",
+    "automatic_threshold_or_subset_selection": false
+  },
+  "prohibited": [
+    "old_gate_changes",
+    "frame_or_segment_pseudoreplication",
+    "time_bin_performance_models",
+    "condition_contrasts",
+    "M2_reconstruction",
+    "old_heading_or_angle_main_reanalysis",
+    "outcome_based_threshold_or_exclusion_selection",
+    "automatic_outlier_removal_or_model_switch",
+    "outcome_rates_from_motion_window"
+  ]
+}

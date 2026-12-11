@@ -1,0 +1,50 @@
+== unittest ==
+RESULT_JSON={"tests": 33, "assertion_failures": 4, "errors": 0}
+....F...F........F.....F.........
+======================================================================
+FAIL: test_facts_recomputed_from_models_and_identical_files (test_motion_time_association_report.AllNonestimableReportTests.test_facts_recomputed_from_models_and_identical_files)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\facts_count_only_estimated\tests\test_motion_time_association_report.py", line 311, in test_facts_recomputed_from_models_and_identical_files
+    self.assertEqual(actual, expected)
+AssertionError: {'tot[71 chars]s': [], 'estimated_counts_by_role': {'BASELINE[404 chars]alse} != {'tot[71 chars]s': [{'scenario_axis': 'baseline', 'task': 'Gr[13438 chars]alse}
+Diff is 22048 characters long. Set self.maxDiff to None to see it.
+
+======================================================================
+FAIL: test_presentation_oracle_passes (test_motion_time_association_report.AllNonestimableReportTests.test_presentation_oracle_passes)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\facts_count_only_estimated\tests\test_motion_time_association_report.py", line 530, in test_presentation_oracle_passes
+    presentation_oracle(self.s['out'], self.s['models'])
+  File "C:\Users\Hsin.YH.Yang\AppData\Local\Temp\association_report_mutation_6r9vqil9\facts_count_only_estimated\tools\motion_time_association_validate.py", line 367, in presentation_oracle
+    assert len(actual) == len(facts['counts']) and actual == expected
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+
+======================================================================
+FAIL: test_facts_recomputed_from_models_and_identical_files (test_motion_time_association_report.EstimableReportTests.test_facts_recomputed_from_models_and_identical_files)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\facts_count_only_estimated\tests\test_motion_time_association_report.py", line 311, in test_facts_recomputed_from_models_and_identical_files
+    self.assertEqual(actual, expected)
+AssertionError: {'tot[269 chars]k': 'LargeFlick', 'outcome': 'hittcount', 'met[4042 chars]alse} != {'tot[269 chars]k': 'GridShot', 'outcome': 'accuracy', 'metric[13631 chars]alse}
+Diff is 30008 characters long. Set self.maxDiff to None to see it.
+
+======================================================================
+FAIL: test_presentation_oracle_passes (test_motion_time_association_report.EstimableReportTests.test_presentation_oracle_passes)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\facts_count_only_estimated\tests\test_motion_time_association_report.py", line 530, in test_presentation_oracle_passes
+    presentation_oracle(self.s['out'], self.s['models'])
+  File "C:\Users\Hsin.YH.Yang\AppData\Local\Temp\association_report_mutation_6r9vqil9\facts_count_only_estimated\tools\motion_time_association_validate.py", line 367, in presentation_oracle
+    assert len(actual) == len(facts['counts']) and actual == expected
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+
+----------------------------------------------------------------------
+Ran 33 tests in 73.456s
+
+FAILED (failures=4)
+
+== checks.py ==
+{"checks": 10, "passed": 8, "assertion_failures": ["K9 independent presentation_oracle"], "errors": ["K7 facts counts by hand"], "details": [{"check": "K7 facts counts by hand", "passed": false, "error": true, "detail": "KeyError: ('rule_grid', 'LargeFlick', 'Score', 'low_speed_fraction', 96, 'NOT_ESTIMABLE') | n k7\n    assert counts[('rule_grid', 'LargeFlick', 'Score', 'low_speed_fraction', 96, 'NOT_ESTIMABLE')] == 178\n           ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nKeyError: ('rule_grid', 'LargeFlick', 'Score', 'low_speed_fraction', 96, 'NOT_ESTIMABLE')\n"}, {"check": "K9 independent presentation_oracle", "passed": false, "error": false, "detail": ""}]}

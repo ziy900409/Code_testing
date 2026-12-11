@@ -1,0 +1,72 @@
+== unittest ==
+RESULT_JSON={"tests": 33, "assertion_failures": 7, "errors": 0}
+.............FFFFFF........F..........
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.EstimableReportTests.test_baseline_figures_bind_all_cells) (outcome='Score', field='partial_r', task='LargeFlick', metric='low_speed_fraction')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\partial_r_gets_interval\tests\test_motion_time_association_report.py", line 462, in test_baseline_figures_bind_all_cells
+    self.assertEqual(ax['line_collections'], 0)
+AssertionError: 12 != 0
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.EstimableReportTests.test_baseline_figures_bind_all_cells) (outcome='Score', field='partial_r', task='LargeFlick', metric='moving_speed_median')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\partial_r_gets_interval\tests\test_motion_time_association_report.py", line 462, in test_baseline_figures_bind_all_cells
+    self.assertEqual(ax['line_collections'], 0)
+AssertionError: 12 != 0
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.EstimableReportTests.test_baseline_figures_bind_all_cells) (outcome='accuracy', field='partial_r', task='LargeFlick', metric='low_speed_fraction')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\partial_r_gets_interval\tests\test_motion_time_association_report.py", line 462, in test_baseline_figures_bind_all_cells
+    self.assertEqual(ax['line_collections'], 0)
+AssertionError: 12 != 0
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.EstimableReportTests.test_baseline_figures_bind_all_cells) (outcome='accuracy', field='partial_r', task='LargeFlick', metric='moving_speed_median')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\partial_r_gets_interval\tests\test_motion_time_association_report.py", line 462, in test_baseline_figures_bind_all_cells
+    self.assertEqual(ax['line_collections'], 0)
+AssertionError: 12 != 0
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.EstimableReportTests.test_baseline_figures_bind_all_cells) (outcome='hittcount', field='partial_r', task='LargeFlick', metric='low_speed_fraction')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\partial_r_gets_interval\tests\test_motion_time_association_report.py", line 462, in test_baseline_figures_bind_all_cells
+    self.assertEqual(ax['line_collections'], 0)
+AssertionError: 12 != 0
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.EstimableReportTests.test_baseline_figures_bind_all_cells) (outcome='hittcount', field='partial_r', task='LargeFlick', metric='moving_speed_median')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\partial_r_gets_interval\tests\test_motion_time_association_report.py", line 462, in test_baseline_figures_bind_all_cells
+    self.assertEqual(ax['line_collections'], 0)
+AssertionError: 12 != 0
+
+======================================================================
+FAIL: test_partial_r_point_estimate_drawn_without_interval (test_motion_time_association_report.EstimableReportTests.test_partial_r_point_estimate_drawn_without_interval)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\partial_r_gets_interval\tests\test_motion_time_association_report.py", line 592, in test_partial_r_point_estimate_drawn_without_interval
+    self.assertEqual(ax['segments'], [])
+AssertionError: Lists differ: [[[-0.04, 187.05629641016844], [-0.04, 288[641 chars]55]]] != []
+
+First list contains 12 additional elements.
+First extra element 0:
+[[-0.04, 187.05629641016844], [-0.04, 288.12423276203697]]
+
+Diff is 729 characters long. Set self.maxDiff to None to see it.
+
+----------------------------------------------------------------------
+Ran 33 tests in 86.929s
+
+FAILED (failures=7)
+
+== checks.py ==
+{"checks": 10, "passed": 9, "assertion_failures": ["K3 partial_r point estimates only"], "errors": [], "details": [{"check": "K3 partial_r point estimates only", "passed": false, "error": false, "detail": "partial_r must not have interval"}]}

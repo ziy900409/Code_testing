@@ -1,0 +1,15 @@
+RESULT_JSON={"tests": 15, "assertion_failures": 1, "errors": 0}
+F..............
+======================================================================
+FAIL: test_duplicate_roles_are_rejected_only_in_consumed_scope (test_motion_time_association_sources.SourceTests.test_duplicate_roles_are_rejected_only_in_consumed_scope)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_sources_mutation_2v0frsh7\unit\tests\test_motion_time_association_sources.py", line 123, in test_duplicate_roles_are_rejected_only_in_consumed_scope
+    with self.assertRaisesRegex(ValueError, 'AMBIGUOUS'):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+----------------------------------------------------------------------
+Ran 15 tests in 5.381s
+
+FAILED (failures=1)

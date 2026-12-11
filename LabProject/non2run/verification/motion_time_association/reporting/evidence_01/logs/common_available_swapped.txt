@@ -1,0 +1,208 @@
+== unittest ==
+RESULT_JSON={"tests": 33, "assertion_failures": 12, "errors": 0}
+FFFFFF............FFFFFF...................
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.AllNonestimableReportTests.test_baseline_figures_bind_all_cells) (outcome='Score', field='beta', task='LargeFlick', metric='moving_speed_median')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\common_available_swapped\tests\test_motion_time_association_report.py", line 470, in test_baseline_figures_bind_all_cells
+    self.assertEqual(table[f'{row_number},{column}'], text)
+AssertionError: '5/2 R1' != '2/1 R1'
+- 5/2 R1
++ 2/1 R1
+
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.AllNonestimableReportTests.test_baseline_figures_bind_all_cells) (outcome='Score', field='partial_r', task='LargeFlick', metric='moving_speed_median')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\common_available_swapped\tests\test_motion_time_association_report.py", line 470, in test_baseline_figures_bind_all_cells
+    self.assertEqual(table[f'{row_number},{column}'], text)
+AssertionError: '5/2 R1' != '2/1 R1'
+- 5/2 R1
++ 2/1 R1
+
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.AllNonestimableReportTests.test_baseline_figures_bind_all_cells) (outcome='accuracy', field='beta', task='LargeFlick', metric='moving_speed_median')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\common_available_swapped\tests\test_motion_time_association_report.py", line 470, in test_baseline_figures_bind_all_cells
+    self.assertEqual(table[f'{row_number},{column}'], text)
+AssertionError: '6/2 R1' != '3/1 R1'
+- 6/2 R1
++ 3/1 R1
+
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.AllNonestimableReportTests.test_baseline_figures_bind_all_cells) (outcome='accuracy', field='partial_r', task='LargeFlick', metric='moving_speed_median')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\common_available_swapped\tests\test_motion_time_association_report.py", line 470, in test_baseline_figures_bind_all_cells
+    self.assertEqual(table[f'{row_number},{column}'], text)
+AssertionError: '6/2 R1' != '3/1 R1'
+- 6/2 R1
++ 3/1 R1
+
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.AllNonestimableReportTests.test_baseline_figures_bind_all_cells) (outcome='hittcount', field='beta', task='LargeFlick', metric='moving_speed_median')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\common_available_swapped\tests\test_motion_time_association_report.py", line 470, in test_baseline_figures_bind_all_cells
+    self.assertEqual(table[f'{row_number},{column}'], text)
+AssertionError: '6/2 R1' != '3/1 R1'
+- 6/2 R1
++ 3/1 R1
+
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.AllNonestimableReportTests.test_baseline_figures_bind_all_cells) (outcome='hittcount', field='partial_r', task='LargeFlick', metric='moving_speed_median')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\common_available_swapped\tests\test_motion_time_association_report.py", line 470, in test_baseline_figures_bind_all_cells
+    self.assertEqual(table[f'{row_number},{column}'], text)
+AssertionError: '6/2 R1' != '3/1 R1'
+- 6/2 R1
++ 3/1 R1
+
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.EstimableReportTests.test_baseline_figures_bind_all_cells) (outcome='Score', field='beta', task='LargeFlick', metric='moving_speed_median')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\common_available_swapped\tests\test_motion_time_association_report.py", line 449, in test_baseline_figures_bind_all_cells
+    np.testing.assert_array_equal(series[letter]['y'], nan_list(sets[kind], field))
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 920, in assert_array_equal
+    assert_array_compare(operator.__eq__, x, y, err_msg=err_msg,
+  File "C:\Users\Hsin.YH.Yang\AppData\Local\Programs\Python\Python312\Lib\contextlib.py", line 81, in inner
+    return func(*args, **kwds)
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 797, in assert_array_compare
+    raise AssertionError(msg)
+AssertionError: 
+Arrays are not equal
+
+Mismatched elements: 5 / 6 (83.3%)
+Max absolute difference: 0.01107796
+Max relative difference: 0.00137272
+ x: array([8.014395, 8.016293, 8.02904 , 8.046003, 8.058994, 8.071238])
+ y: array([8.016099, 8.021218, 8.037186, 8.056433, 8.070072, 8.071238])
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.EstimableReportTests.test_baseline_figures_bind_all_cells) (outcome='Score', field='partial_r', task='LargeFlick', metric='moving_speed_median')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\common_available_swapped\tests\test_motion_time_association_report.py", line 449, in test_baseline_figures_bind_all_cells
+    np.testing.assert_array_equal(series[letter]['y'], nan_list(sets[kind], field))
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 920, in assert_array_equal
+    assert_array_compare(operator.__eq__, x, y, err_msg=err_msg,
+  File "C:\Users\Hsin.YH.Yang\AppData\Local\Programs\Python\Python312\Lib\contextlib.py", line 81, in inner
+    return func(*args, **kwds)
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 797, in assert_array_compare
+    raise AssertionError(msg)
+AssertionError: 
+Arrays are not equal
+
+Mismatched elements: 5 / 6 (83.3%)
+Max absolute difference: 0.00139942
+Max relative difference: 0.00142303
+ x: array([0.975933, 0.976506, 0.978044, 0.980074, 0.982009, 0.984642])
+ y: array([0.976491, 0.977374, 0.979196, 0.981419, 0.983409, 0.984642])
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.EstimableReportTests.test_baseline_figures_bind_all_cells) (outcome='accuracy', field='beta', task='LargeFlick', metric='moving_speed_median')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\common_available_swapped\tests\test_motion_time_association_report.py", line 449, in test_baseline_figures_bind_all_cells
+    np.testing.assert_array_equal(series[letter]['y'], nan_list(sets[kind], field))
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 920, in assert_array_equal
+    assert_array_compare(operator.__eq__, x, y, err_msg=err_msg,
+  File "C:\Users\Hsin.YH.Yang\AppData\Local\Programs\Python\Python312\Lib\contextlib.py", line 81, in inner
+    return func(*args, **kwds)
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 797, in assert_array_compare
+    raise AssertionError(msg)
+AssertionError: 
+Arrays are not equal
+
+Mismatched elements: 5 / 6 (83.3%)
+Max absolute difference: 0.00134351
+Max relative difference: 0.00081942
+ x: array([1.63067 , 1.631218, 1.633595, 1.636472, 1.638236, 1.638783])
+ y: array([1.630797, 1.631708, 1.634516, 1.63772 , 1.639579, 1.638783])
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.EstimableReportTests.test_baseline_figures_bind_all_cells) (outcome='accuracy', field='partial_r', task='LargeFlick', metric='moving_speed_median')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\common_available_swapped\tests\test_motion_time_association_report.py", line 449, in test_baseline_figures_bind_all_cells
+    np.testing.assert_array_equal(series[letter]['y'], nan_list(sets[kind], field))
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 920, in assert_array_equal
+    assert_array_compare(operator.__eq__, x, y, err_msg=err_msg,
+  File "C:\Users\Hsin.YH.Yang\AppData\Local\Programs\Python\Python312\Lib\contextlib.py", line 81, in inner
+    return func(*args, **kwds)
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 797, in assert_array_compare
+    raise AssertionError(msg)
+AssertionError: 
+Arrays are not equal
+
+Mismatched elements: 5 / 6 (83.3%)
+Max absolute difference: 0.00050665
+Max relative difference: 0.00051141
+ x: array([0.984964, 0.98564 , 0.987061, 0.988763, 0.990185, 0.991309])
+ y: array([0.985042, 0.985853, 0.987425, 0.989238, 0.990691, 0.991309])
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.EstimableReportTests.test_baseline_figures_bind_all_cells) (outcome='hittcount', field='beta', task='LargeFlick', metric='moving_speed_median')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\common_available_swapped\tests\test_motion_time_association_report.py", line 449, in test_baseline_figures_bind_all_cells
+    np.testing.assert_array_equal(series[letter]['y'], nan_list(sets[kind], field))
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 920, in assert_array_equal
+    assert_array_compare(operator.__eq__, x, y, err_msg=err_msg,
+  File "C:\Users\Hsin.YH.Yang\AppData\Local\Programs\Python\Python312\Lib\contextlib.py", line 81, in inner
+    return func(*args, **kwds)
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 797, in assert_array_compare
+    raise AssertionError(msg)
+AssertionError: 
+Arrays are not equal
+
+Mismatched elements: 5 / 6 (83.3%)
+Max absolute difference: 0.00174894
+Max relative difference: 0.00428304
+ x: array([0.400204, 0.400743, 0.402911, 0.406239, 0.410091, 0.4122  ])
+ y: array([0.399732, 0.39969 , 0.401449, 0.404546, 0.408342, 0.4122  ])
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.EstimableReportTests.test_baseline_figures_bind_all_cells) (outcome='hittcount', field='partial_r', task='LargeFlick', metric='moving_speed_median')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\common_available_swapped\tests\test_motion_time_association_report.py", line 449, in test_baseline_figures_bind_all_cells
+    np.testing.assert_array_equal(series[letter]['y'], nan_list(sets[kind], field))
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 920, in assert_array_equal
+    assert_array_compare(operator.__eq__, x, y, err_msg=err_msg,
+  File "C:\Users\Hsin.YH.Yang\AppData\Local\Programs\Python\Python312\Lib\contextlib.py", line 81, in inner
+    return func(*args, **kwds)
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 797, in assert_array_compare
+    raise AssertionError(msg)
+AssertionError: 
+Arrays are not equal
+
+Mismatched elements: 5 / 6 (83.3%)
+Max absolute difference: 0.00808504
+Max relative difference: 0.01038478
+ x: array([0.770462, 0.77177 , 0.775933, 0.782313, 0.790016, 0.804003])
+ y: array([0.778547, 0.778673, 0.782   , 0.787935, 0.795594, 0.804003])
+
+----------------------------------------------------------------------
+Ran 33 tests in 87.220s
+
+FAILED (failures=12)
+
+== checks.py ==
+{"checks": 10, "passed": 7, "assertion_failures": ["K1 beta series equal hand values for both cohorts at six T", "K2 stored asymmetric simultaneous CI drawn exactly (no recomputed symmetric CI)", "K3 partial_r point estimates only"], "errors": [], "details": [{"check": "K1 beta series equal hand values for both cohorts at six T", "passed": false, "error": false, "detail": "{'C: COMMON_ALL_THRESHOLDS': [-1.0, -2.0, -3.0, -4.0, -5.0, -6.0], '_child2': [-2.0, -2.0], '_child3': [0.0, 0.0], '_child5': [-3.0, -3.0], '_child6': [-1.0, -1.0], '_child8': [-4.0, -4.0], '_child9': [-2.0, -2.0], '_child11': [-5.0, -5.0], '_child12': [-3.0, -3.0], '_child14': [-6.0, -6.0], '_child15': [-4.0, -4.0], '_child17': [-7.0, -7.0], '_child18': [-5.0, -5.0], 'A: AVAILABLE': [10.0, 20.0, 30.0, 40.0, 50.0, 60.0], '_child21': [8.5, 8.5], '_child22': [12.5, 12.5], '_child24': [18.5, 18.5],"}, {"check": "K2 stored asymmetric simultaneous CI drawn exactly (no recomputed symmetric CI)", "passed": false, "error": false, "detail": "[(-0.04, -2.0, 0.0), (0.04, 8.5, 12.5), (0.96, -3.0, -1.0), (1.04, 18.5, 22.5), (1.96, -4.0, -2.0), (2.04, 28.5, 32.5), (2.96, -5.0, -3.0), (3.04, 38.5, 42.5), (3.96, -6.0, -4.0), (4.04, 48.5, 52.5), (4.96, -7.0, -5.0), (5.04, 58.5, 62.5)]"}, {"check": "K3 partial_r point estimates only", "passed": false, "error": false, "detail": "{'C: COMMON_ALL_THRESHOLDS': [-0.2, -0.2, -0.2, -0.2, -0.2, -0.2], 'A: AVAILABLE': [-0.2, -0.1, 0.0, 0.1, 0.2, 0.3], '_child2': [0.0, 0.0]}"}]}

@@ -1,0 +1,25 @@
+RESULT_JSON={"tests": 15, "assertion_failures": 1, "errors": 0}
+..........F....
+======================================================================
+FAIL: test_mixed_endpoint_missingness_stays_none_never_nan (test_motion_time_association_sources.SourceTests.test_mixed_endpoint_missingness_stays_none_never_nan)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_sources_mutation_2v0frsh7\unit\tests\test_motion_time_association_sources.py", line 149, in test_mixed_endpoint_missingness_stays_none_never_nan
+    self.assertEqual((len(nans), nans[:4]), (0, []))
+AssertionError: Tuples differ: (328, ['$.pairs[0].score.hittcount', '$.pa[104 chars]re']) != (0, [])
+
+First differing element 0:
+328
+0
+
++ (0, [])
+- (328,
+-  ['$.pairs[0].score.hittcount',
+-   '$.pairs[1].score.Score',
+-   '$.matched.synthetic_recording.hittcount',
+-   '$.matched.synthetic_flick_recording.Score'])
+
+----------------------------------------------------------------------
+Ran 15 tests in 3.691s
+
+FAILED (failures=1)

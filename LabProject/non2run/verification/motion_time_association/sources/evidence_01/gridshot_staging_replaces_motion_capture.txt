@@ -1,0 +1,28 @@
+RESULT_JSON={"tests": 13, "assertion_failures": 1, "errors": 1}
+.....EF......
+======================================================================
+ERROR: test_full_source_preflight_retains_motion_trial_and_score_source (test_motion_time_association_sources.SourceTests.test_full_source_preflight_retains_motion_trial_and_score_source)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_sources_mutation_7fv9b_vp\unit\tests\test_motion_time_association_sources.py", line 46, in test_full_source_preflight_retains_motion_trial_and_score_source
+    p = sut.source_preflight(self.root, self.config)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hsin.YH.Yang\AppData\Local\Temp\association_sources_mutation_7fv9b_vp\unit\tools\motion_time_association_sources.py", line 443, in source_preflight
+    rows = normalize_rows(paired['recordings'], primary, secondary, c)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hsin.YH.Yang\AppData\Local\Temp\association_sources_mutation_7fv9b_vp\unit\tools\motion_time_association_sources.py", line 324, in normalize_rows
+    raise ValueError('SOURCE_ROW_METADATA_CONFLICT:' + key)
+ValueError: SOURCE_ROW_METADATA_CONFLICT:capture_trial
+
+======================================================================
+FAIL: test_gridshot_uses_unique_staging_trial_and_missing_column (test_motion_time_association_sources.SourceTests.test_gridshot_uses_unique_staging_trial_and_missing_column)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_sources_mutation_7fv9b_vp\unit\tests\test_motion_time_association_sources.py", line 71, in test_gridshot_uses_unique_staging_trial_and_missing_column
+    self.assertEqual(p['recordings'][0]['capture_trial'], 2)
+AssertionError: 1 != 2
+
+----------------------------------------------------------------------
+Ran 13 tests in 7.510s
+
+FAILED (failures=1, errors=1)

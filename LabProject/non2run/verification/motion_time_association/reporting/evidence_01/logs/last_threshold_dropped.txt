@@ -1,0 +1,1386 @@
+== unittest ==
+RESULT_JSON={"tests": 33, "assertion_failures": 82, "errors": 0}
+FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF..........F.FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF............F......
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.AllNonestimableReportTests.test_baseline_figures_bind_all_cells) (outcome='Score', field='beta', task='LargeFlick', metric='low_speed_fraction')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\last_threshold_dropped\tests\test_motion_time_association_report.py", line 441, in test_baseline_figures_bind_all_cells
+    self.assertEqual(ax['xticklabels'], [str(t) for t in ts])
+AssertionError: Lists differ: ['1', '2', '5', '10', '20'] != ['1', '2', '5', '10', '20', '50']
+
+Second list contains 1 additional elements.
+First extra element 5:
+'50'
+
+- ['1', '2', '5', '10', '20']
++ ['1', '2', '5', '10', '20', '50']
+?                           ++++++
+
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.AllNonestimableReportTests.test_baseline_figures_bind_all_cells) (outcome='Score', field='beta', task='LargeFlick', metric='moving_speed_median')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\last_threshold_dropped\tests\test_motion_time_association_report.py", line 441, in test_baseline_figures_bind_all_cells
+    self.assertEqual(ax['xticklabels'], [str(t) for t in ts])
+AssertionError: Lists differ: ['1', '2', '5', '10', '20'] != ['1', '2', '5', '10', '20', '50']
+
+Second list contains 1 additional elements.
+First extra element 5:
+'50'
+
+- ['1', '2', '5', '10', '20']
++ ['1', '2', '5', '10', '20', '50']
+?                           ++++++
+
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.AllNonestimableReportTests.test_baseline_figures_bind_all_cells) (outcome='Score', field='beta', task='SmallFlick', metric='low_speed_fraction')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\last_threshold_dropped\tests\test_motion_time_association_report.py", line 441, in test_baseline_figures_bind_all_cells
+    self.assertEqual(ax['xticklabels'], [str(t) for t in ts])
+AssertionError: Lists differ: ['1', '2', '5', '10', '20'] != ['1', '2', '5', '10', '20', '50']
+
+Second list contains 1 additional elements.
+First extra element 5:
+'50'
+
+- ['1', '2', '5', '10', '20']
++ ['1', '2', '5', '10', '20', '50']
+?                           ++++++
+
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.AllNonestimableReportTests.test_baseline_figures_bind_all_cells) (outcome='Score', field='beta', task='SmallFlick', metric='moving_speed_median')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\last_threshold_dropped\tests\test_motion_time_association_report.py", line 441, in test_baseline_figures_bind_all_cells
+    self.assertEqual(ax['xticklabels'], [str(t) for t in ts])
+AssertionError: Lists differ: ['1', '2', '5', '10', '20'] != ['1', '2', '5', '10', '20', '50']
+
+Second list contains 1 additional elements.
+First extra element 5:
+'50'
+
+- ['1', '2', '5', '10', '20']
++ ['1', '2', '5', '10', '20', '50']
+?                           ++++++
+
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.AllNonestimableReportTests.test_baseline_figures_bind_all_cells) (outcome='Score', field='beta', task='SmallTrack', metric='low_speed_fraction')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\last_threshold_dropped\tests\test_motion_time_association_report.py", line 441, in test_baseline_figures_bind_all_cells
+    self.assertEqual(ax['xticklabels'], [str(t) for t in ts])
+AssertionError: Lists differ: ['1', '2', '5', '10', '20'] != ['1', '2', '5', '10', '20', '50']
+
+Second list contains 1 additional elements.
+First extra element 5:
+'50'
+
+- ['1', '2', '5', '10', '20']
++ ['1', '2', '5', '10', '20', '50']
+?                           ++++++
+
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.AllNonestimableReportTests.test_baseline_figures_bind_all_cells) (outcome='Score', field='beta', task='SmallTrack', metric='moving_speed_median')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\last_threshold_dropped\tests\test_motion_time_association_report.py", line 441, in test_baseline_figures_bind_all_cells
+    self.assertEqual(ax['xticklabels'], [str(t) for t in ts])
+AssertionError: Lists differ: ['1', '2', '5', '10', '20'] != ['1', '2', '5', '10', '20', '50']
+
+Second list contains 1 additional elements.
+First extra element 5:
+'50'
+
+- ['1', '2', '5', '10', '20']
++ ['1', '2', '5', '10', '20', '50']
+?                           ++++++
+
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.AllNonestimableReportTests.test_baseline_figures_bind_all_cells) (outcome='Score', field='beta', task='GridShot', metric='low_speed_fraction')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\last_threshold_dropped\tests\test_motion_time_association_report.py", line 441, in test_baseline_figures_bind_all_cells
+    self.assertEqual(ax['xticklabels'], [str(t) for t in ts])
+AssertionError: Lists differ: ['1', '2', '5', '10', '20'] != ['1', '2', '5', '10', '20', '50']
+
+Second list contains 1 additional elements.
+First extra element 5:
+'50'
+
+- ['1', '2', '5', '10', '20']
++ ['1', '2', '5', '10', '20', '50']
+?                           ++++++
+
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.AllNonestimableReportTests.test_baseline_figures_bind_all_cells) (outcome='Score', field='beta', task='GridShot', metric='moving_speed_median')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\last_threshold_dropped\tests\test_motion_time_association_report.py", line 441, in test_baseline_figures_bind_all_cells
+    self.assertEqual(ax['xticklabels'], [str(t) for t in ts])
+AssertionError: Lists differ: ['1', '2', '5', '10', '20'] != ['1', '2', '5', '10', '20', '50']
+
+Second list contains 1 additional elements.
+First extra element 5:
+'50'
+
+- ['1', '2', '5', '10', '20']
++ ['1', '2', '5', '10', '20', '50']
+?                           ++++++
+
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.AllNonestimableReportTests.test_baseline_figures_bind_all_cells) (outcome='Score', field='partial_r', task='LargeFlick', metric='low_speed_fraction')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\last_threshold_dropped\tests\test_motion_time_association_report.py", line 441, in test_baseline_figures_bind_all_cells
+    self.assertEqual(ax['xticklabels'], [str(t) for t in ts])
+AssertionError: Lists differ: ['1', '2', '5', '10', '20'] != ['1', '2', '5', '10', '20', '50']
+
+Second list contains 1 additional elements.
+First extra element 5:
+'50'
+
+- ['1', '2', '5', '10', '20']
++ ['1', '2', '5', '10', '20', '50']
+?                           ++++++
+
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.AllNonestimableReportTests.test_baseline_figures_bind_all_cells) (outcome='Score', field='partial_r', task='LargeFlick', metric='moving_speed_median')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\last_threshold_dropped\tests\test_motion_time_association_report.py", line 441, in test_baseline_figures_bind_all_cells
+    self.assertEqual(ax['xticklabels'], [str(t) for t in ts])
+AssertionError: Lists differ: ['1', '2', '5', '10', '20'] != ['1', '2', '5', '10', '20', '50']
+
+Second list contains 1 additional elements.
+First extra element 5:
+'50'
+
+- ['1', '2', '5', '10', '20']
++ ['1', '2', '5', '10', '20', '50']
+?                           ++++++
+
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.AllNonestimableReportTests.test_baseline_figures_bind_all_cells) (outcome='Score', field='partial_r', task='SmallFlick', metric='low_speed_fraction')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\last_threshold_dropped\tests\test_motion_time_association_report.py", line 441, in test_baseline_figures_bind_all_cells
+    self.assertEqual(ax['xticklabels'], [str(t) for t in ts])
+AssertionError: Lists differ: ['1', '2', '5', '10', '20'] != ['1', '2', '5', '10', '20', '50']
+
+Second list contains 1 additional elements.
+First extra element 5:
+'50'
+
+- ['1', '2', '5', '10', '20']
++ ['1', '2', '5', '10', '20', '50']
+?                           ++++++
+
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.AllNonestimableReportTests.test_baseline_figures_bind_all_cells) (outcome='Score', field='partial_r', task='SmallFlick', metric='moving_speed_median')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\last_threshold_dropped\tests\test_motion_time_association_report.py", line 441, in test_baseline_figures_bind_all_cells
+    self.assertEqual(ax['xticklabels'], [str(t) for t in ts])
+AssertionError: Lists differ: ['1', '2', '5', '10', '20'] != ['1', '2', '5', '10', '20', '50']
+
+Second list contains 1 additional elements.
+First extra element 5:
+'50'
+
+- ['1', '2', '5', '10', '20']
++ ['1', '2', '5', '10', '20', '50']
+?                           ++++++
+
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.AllNonestimableReportTests.test_baseline_figures_bind_all_cells) (outcome='Score', field='partial_r', task='SmallTrack', metric='low_speed_fraction')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\last_threshold_dropped\tests\test_motion_time_association_report.py", line 441, in test_baseline_figures_bind_all_cells
+    self.assertEqual(ax['xticklabels'], [str(t) for t in ts])
+AssertionError: Lists differ: ['1', '2', '5', '10', '20'] != ['1', '2', '5', '10', '20', '50']
+
+Second list contains 1 additional elements.
+First extra element 5:
+'50'
+
+- ['1', '2', '5', '10', '20']
++ ['1', '2', '5', '10', '20', '50']
+?                           ++++++
+
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.AllNonestimableReportTests.test_baseline_figures_bind_all_cells) (outcome='Score', field='partial_r', task='SmallTrack', metric='moving_speed_median')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\last_threshold_dropped\tests\test_motion_time_association_report.py", line 441, in test_baseline_figures_bind_all_cells
+    self.assertEqual(ax['xticklabels'], [str(t) for t in ts])
+AssertionError: Lists differ: ['1', '2', '5', '10', '20'] != ['1', '2', '5', '10', '20', '50']
+
+Second list contains 1 additional elements.
+First extra element 5:
+'50'
+
+- ['1', '2', '5', '10', '20']
++ ['1', '2', '5', '10', '20', '50']
+?                           ++++++
+
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.AllNonestimableReportTests.test_baseline_figures_bind_all_cells) (outcome='Score', field='partial_r', task='GridShot', metric='low_speed_fraction')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\last_threshold_dropped\tests\test_motion_time_association_report.py", line 441, in test_baseline_figures_bind_all_cells
+    self.assertEqual(ax['xticklabels'], [str(t) for t in ts])
+AssertionError: Lists differ: ['1', '2', '5', '10', '20'] != ['1', '2', '5', '10', '20', '50']
+
+Second list contains 1 additional elements.
+First extra element 5:
+'50'
+
+- ['1', '2', '5', '10', '20']
++ ['1', '2', '5', '10', '20', '50']
+?                           ++++++
+
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.AllNonestimableReportTests.test_baseline_figures_bind_all_cells) (outcome='Score', field='partial_r', task='GridShot', metric='moving_speed_median')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\last_threshold_dropped\tests\test_motion_time_association_report.py", line 441, in test_baseline_figures_bind_all_cells
+    self.assertEqual(ax['xticklabels'], [str(t) for t in ts])
+AssertionError: Lists differ: ['1', '2', '5', '10', '20'] != ['1', '2', '5', '10', '20', '50']
+
+Second list contains 1 additional elements.
+First extra element 5:
+'50'
+
+- ['1', '2', '5', '10', '20']
++ ['1', '2', '5', '10', '20', '50']
+?                           ++++++
+
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.AllNonestimableReportTests.test_baseline_figures_bind_all_cells) (outcome='accuracy', field='beta', task='LargeFlick', metric='low_speed_fraction')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\last_threshold_dropped\tests\test_motion_time_association_report.py", line 441, in test_baseline_figures_bind_all_cells
+    self.assertEqual(ax['xticklabels'], [str(t) for t in ts])
+AssertionError: Lists differ: ['1', '2', '5', '10', '20'] != ['1', '2', '5', '10', '20', '50']
+
+Second list contains 1 additional elements.
+First extra element 5:
+'50'
+
+- ['1', '2', '5', '10', '20']
++ ['1', '2', '5', '10', '20', '50']
+?                           ++++++
+
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.AllNonestimableReportTests.test_baseline_figures_bind_all_cells) (outcome='accuracy', field='beta', task='LargeFlick', metric='moving_speed_median')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\last_threshold_dropped\tests\test_motion_time_association_report.py", line 441, in test_baseline_figures_bind_all_cells
+    self.assertEqual(ax['xticklabels'], [str(t) for t in ts])
+AssertionError: Lists differ: ['1', '2', '5', '10', '20'] != ['1', '2', '5', '10', '20', '50']
+
+Second list contains 1 additional elements.
+First extra element 5:
+'50'
+
+- ['1', '2', '5', '10', '20']
++ ['1', '2', '5', '10', '20', '50']
+?                           ++++++
+
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.AllNonestimableReportTests.test_baseline_figures_bind_all_cells) (outcome='accuracy', field='beta', task='SmallFlick', metric='low_speed_fraction')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\last_threshold_dropped\tests\test_motion_time_association_report.py", line 441, in test_baseline_figures_bind_all_cells
+    self.assertEqual(ax['xticklabels'], [str(t) for t in ts])
+AssertionError: Lists differ: ['1', '2', '5', '10', '20'] != ['1', '2', '5', '10', '20', '50']
+
+Second list contains 1 additional elements.
+First extra element 5:
+'50'
+
+- ['1', '2', '5', '10', '20']
++ ['1', '2', '5', '10', '20', '50']
+?                           ++++++
+
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.AllNonestimableReportTests.test_baseline_figures_bind_all_cells) (outcome='accuracy', field='beta', task='SmallFlick', metric='moving_speed_median')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\last_threshold_dropped\tests\test_motion_time_association_report.py", line 441, in test_baseline_figures_bind_all_cells
+    self.assertEqual(ax['xticklabels'], [str(t) for t in ts])
+AssertionError: Lists differ: ['1', '2', '5', '10', '20'] != ['1', '2', '5', '10', '20', '50']
+
+Second list contains 1 additional elements.
+First extra element 5:
+'50'
+
+- ['1', '2', '5', '10', '20']
++ ['1', '2', '5', '10', '20', '50']
+?                           ++++++
+
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.AllNonestimableReportTests.test_baseline_figures_bind_all_cells) (outcome='accuracy', field='beta', task='SmallTrack', metric='low_speed_fraction')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\last_threshold_dropped\tests\test_motion_time_association_report.py", line 441, in test_baseline_figures_bind_all_cells
+    self.assertEqual(ax['xticklabels'], [str(t) for t in ts])
+AssertionError: Lists differ: ['1', '2', '5', '10', '20'] != ['1', '2', '5', '10', '20', '50']
+
+Second list contains 1 additional elements.
+First extra element 5:
+'50'
+
+- ['1', '2', '5', '10', '20']
++ ['1', '2', '5', '10', '20', '50']
+?                           ++++++
+
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.AllNonestimableReportTests.test_baseline_figures_bind_all_cells) (outcome='accuracy', field='beta', task='SmallTrack', metric='moving_speed_median')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\last_threshold_dropped\tests\test_motion_time_association_report.py", line 441, in test_baseline_figures_bind_all_cells
+    self.assertEqual(ax['xticklabels'], [str(t) for t in ts])
+AssertionError: Lists differ: ['1', '2', '5', '10', '20'] != ['1', '2', '5', '10', '20', '50']
+
+Second list contains 1 additional elements.
+First extra element 5:
+'50'
+
+- ['1', '2', '5', '10', '20']
++ ['1', '2', '5', '10', '20', '50']
+?                           ++++++
+
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.AllNonestimableReportTests.test_baseline_figures_bind_all_cells) (outcome='accuracy', field='beta', task='GridShot', metric='low_speed_fraction')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\last_threshold_dropped\tests\test_motion_time_association_report.py", line 441, in test_baseline_figures_bind_all_cells
+    self.assertEqual(ax['xticklabels'], [str(t) for t in ts])
+AssertionError: Lists differ: ['1', '2', '5', '10', '20'] != ['1', '2', '5', '10', '20', '50']
+
+Second list contains 1 additional elements.
+First extra element 5:
+'50'
+
+- ['1', '2', '5', '10', '20']
++ ['1', '2', '5', '10', '20', '50']
+?                           ++++++
+
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.AllNonestimableReportTests.test_baseline_figures_bind_all_cells) (outcome='accuracy', field='beta', task='GridShot', metric='moving_speed_median')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\last_threshold_dropped\tests\test_motion_time_association_report.py", line 441, in test_baseline_figures_bind_all_cells
+    self.assertEqual(ax['xticklabels'], [str(t) for t in ts])
+AssertionError: Lists differ: ['1', '2', '5', '10', '20'] != ['1', '2', '5', '10', '20', '50']
+
+Second list contains 1 additional elements.
+First extra element 5:
+'50'
+
+- ['1', '2', '5', '10', '20']
++ ['1', '2', '5', '10', '20', '50']
+?                           ++++++
+
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.AllNonestimableReportTests.test_baseline_figures_bind_all_cells) (outcome='accuracy', field='partial_r', task='LargeFlick', metric='low_speed_fraction')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\last_threshold_dropped\tests\test_motion_time_association_report.py", line 441, in test_baseline_figures_bind_all_cells
+    self.assertEqual(ax['xticklabels'], [str(t) for t in ts])
+AssertionError: Lists differ: ['1', '2', '5', '10', '20'] != ['1', '2', '5', '10', '20', '50']
+
+Second list contains 1 additional elements.
+First extra element 5:
+'50'
+
+- ['1', '2', '5', '10', '20']
++ ['1', '2', '5', '10', '20', '50']
+?                           ++++++
+
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.AllNonestimableReportTests.test_baseline_figures_bind_all_cells) (outcome='accuracy', field='partial_r', task='LargeFlick', metric='moving_speed_median')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\last_threshold_dropped\tests\test_motion_time_association_report.py", line 441, in test_baseline_figures_bind_all_cells
+    self.assertEqual(ax['xticklabels'], [str(t) for t in ts])
+AssertionError: Lists differ: ['1', '2', '5', '10', '20'] != ['1', '2', '5', '10', '20', '50']
+
+Second list contains 1 additional elements.
+First extra element 5:
+'50'
+
+- ['1', '2', '5', '10', '20']
++ ['1', '2', '5', '10', '20', '50']
+?                           ++++++
+
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.AllNonestimableReportTests.test_baseline_figures_bind_all_cells) (outcome='accuracy', field='partial_r', task='SmallFlick', metric='low_speed_fraction')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\last_threshold_dropped\tests\test_motion_time_association_report.py", line 441, in test_baseline_figures_bind_all_cells
+    self.assertEqual(ax['xticklabels'], [str(t) for t in ts])
+AssertionError: Lists differ: ['1', '2', '5', '10', '20'] != ['1', '2', '5', '10', '20', '50']
+
+Second list contains 1 additional elements.
+First extra element 5:
+'50'
+
+- ['1', '2', '5', '10', '20']
++ ['1', '2', '5', '10', '20', '50']
+?                           ++++++
+
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.AllNonestimableReportTests.test_baseline_figures_bind_all_cells) (outcome='accuracy', field='partial_r', task='SmallFlick', metric='moving_speed_median')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\last_threshold_dropped\tests\test_motion_time_association_report.py", line 441, in test_baseline_figures_bind_all_cells
+    self.assertEqual(ax['xticklabels'], [str(t) for t in ts])
+AssertionError: Lists differ: ['1', '2', '5', '10', '20'] != ['1', '2', '5', '10', '20', '50']
+
+Second list contains 1 additional elements.
+First extra element 5:
+'50'
+
+- ['1', '2', '5', '10', '20']
++ ['1', '2', '5', '10', '20', '50']
+?                           ++++++
+
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.AllNonestimableReportTests.test_baseline_figures_bind_all_cells) (outcome='accuracy', field='partial_r', task='SmallTrack', metric='low_speed_fraction')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\last_threshold_dropped\tests\test_motion_time_association_report.py", line 441, in test_baseline_figures_bind_all_cells
+    self.assertEqual(ax['xticklabels'], [str(t) for t in ts])
+AssertionError: Lists differ: ['1', '2', '5', '10', '20'] != ['1', '2', '5', '10', '20', '50']
+
+Second list contains 1 additional elements.
+First extra element 5:
+'50'
+
+- ['1', '2', '5', '10', '20']
++ ['1', '2', '5', '10', '20', '50']
+?                           ++++++
+
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.AllNonestimableReportTests.test_baseline_figures_bind_all_cells) (outcome='accuracy', field='partial_r', task='SmallTrack', metric='moving_speed_median')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\last_threshold_dropped\tests\test_motion_time_association_report.py", line 441, in test_baseline_figures_bind_all_cells
+    self.assertEqual(ax['xticklabels'], [str(t) for t in ts])
+AssertionError: Lists differ: ['1', '2', '5', '10', '20'] != ['1', '2', '5', '10', '20', '50']
+
+Second list contains 1 additional elements.
+First extra element 5:
+'50'
+
+- ['1', '2', '5', '10', '20']
++ ['1', '2', '5', '10', '20', '50']
+?                           ++++++
+
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.AllNonestimableReportTests.test_baseline_figures_bind_all_cells) (outcome='accuracy', field='partial_r', task='GridShot', metric='low_speed_fraction')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\last_threshold_dropped\tests\test_motion_time_association_report.py", line 441, in test_baseline_figures_bind_all_cells
+    self.assertEqual(ax['xticklabels'], [str(t) for t in ts])
+AssertionError: Lists differ: ['1', '2', '5', '10', '20'] != ['1', '2', '5', '10', '20', '50']
+
+Second list contains 1 additional elements.
+First extra element 5:
+'50'
+
+- ['1', '2', '5', '10', '20']
++ ['1', '2', '5', '10', '20', '50']
+?                           ++++++
+
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.AllNonestimableReportTests.test_baseline_figures_bind_all_cells) (outcome='accuracy', field='partial_r', task='GridShot', metric='moving_speed_median')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\last_threshold_dropped\tests\test_motion_time_association_report.py", line 441, in test_baseline_figures_bind_all_cells
+    self.assertEqual(ax['xticklabels'], [str(t) for t in ts])
+AssertionError: Lists differ: ['1', '2', '5', '10', '20'] != ['1', '2', '5', '10', '20', '50']
+
+Second list contains 1 additional elements.
+First extra element 5:
+'50'
+
+- ['1', '2', '5', '10', '20']
++ ['1', '2', '5', '10', '20', '50']
+?                           ++++++
+
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.AllNonestimableReportTests.test_baseline_figures_bind_all_cells) (outcome='hittcount', field='beta', task='LargeFlick', metric='low_speed_fraction')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\last_threshold_dropped\tests\test_motion_time_association_report.py", line 441, in test_baseline_figures_bind_all_cells
+    self.assertEqual(ax['xticklabels'], [str(t) for t in ts])
+AssertionError: Lists differ: ['1', '2', '5', '10', '20'] != ['1', '2', '5', '10', '20', '50']
+
+Second list contains 1 additional elements.
+First extra element 5:
+'50'
+
+- ['1', '2', '5', '10', '20']
++ ['1', '2', '5', '10', '20', '50']
+?                           ++++++
+
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.AllNonestimableReportTests.test_baseline_figures_bind_all_cells) (outcome='hittcount', field='beta', task='LargeFlick', metric='moving_speed_median')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\last_threshold_dropped\tests\test_motion_time_association_report.py", line 441, in test_baseline_figures_bind_all_cells
+    self.assertEqual(ax['xticklabels'], [str(t) for t in ts])
+AssertionError: Lists differ: ['1', '2', '5', '10', '20'] != ['1', '2', '5', '10', '20', '50']
+
+Second list contains 1 additional elements.
+First extra element 5:
+'50'
+
+- ['1', '2', '5', '10', '20']
++ ['1', '2', '5', '10', '20', '50']
+?                           ++++++
+
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.AllNonestimableReportTests.test_baseline_figures_bind_all_cells) (outcome='hittcount', field='beta', task='SmallFlick', metric='low_speed_fraction')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\last_threshold_dropped\tests\test_motion_time_association_report.py", line 441, in test_baseline_figures_bind_all_cells
+    self.assertEqual(ax['xticklabels'], [str(t) for t in ts])
+AssertionError: Lists differ: ['1', '2', '5', '10', '20'] != ['1', '2', '5', '10', '20', '50']
+
+Second list contains 1 additional elements.
+First extra element 5:
+'50'
+
+- ['1', '2', '5', '10', '20']
++ ['1', '2', '5', '10', '20', '50']
+?                           ++++++
+
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.AllNonestimableReportTests.test_baseline_figures_bind_all_cells) (outcome='hittcount', field='beta', task='SmallFlick', metric='moving_speed_median')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\last_threshold_dropped\tests\test_motion_time_association_report.py", line 441, in test_baseline_figures_bind_all_cells
+    self.assertEqual(ax['xticklabels'], [str(t) for t in ts])
+AssertionError: Lists differ: ['1', '2', '5', '10', '20'] != ['1', '2', '5', '10', '20', '50']
+
+Second list contains 1 additional elements.
+First extra element 5:
+'50'
+
+- ['1', '2', '5', '10', '20']
++ ['1', '2', '5', '10', '20', '50']
+?                           ++++++
+
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.AllNonestimableReportTests.test_baseline_figures_bind_all_cells) (outcome='hittcount', field='partial_r', task='LargeFlick', metric='low_speed_fraction')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\last_threshold_dropped\tests\test_motion_time_association_report.py", line 441, in test_baseline_figures_bind_all_cells
+    self.assertEqual(ax['xticklabels'], [str(t) for t in ts])
+AssertionError: Lists differ: ['1', '2', '5', '10', '20'] != ['1', '2', '5', '10', '20', '50']
+
+Second list contains 1 additional elements.
+First extra element 5:
+'50'
+
+- ['1', '2', '5', '10', '20']
++ ['1', '2', '5', '10', '20', '50']
+?                           ++++++
+
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.AllNonestimableReportTests.test_baseline_figures_bind_all_cells) (outcome='hittcount', field='partial_r', task='LargeFlick', metric='moving_speed_median')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\last_threshold_dropped\tests\test_motion_time_association_report.py", line 441, in test_baseline_figures_bind_all_cells
+    self.assertEqual(ax['xticklabels'], [str(t) for t in ts])
+AssertionError: Lists differ: ['1', '2', '5', '10', '20'] != ['1', '2', '5', '10', '20', '50']
+
+Second list contains 1 additional elements.
+First extra element 5:
+'50'
+
+- ['1', '2', '5', '10', '20']
++ ['1', '2', '5', '10', '20', '50']
+?                           ++++++
+
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.AllNonestimableReportTests.test_baseline_figures_bind_all_cells) (outcome='hittcount', field='partial_r', task='SmallFlick', metric='low_speed_fraction')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\last_threshold_dropped\tests\test_motion_time_association_report.py", line 441, in test_baseline_figures_bind_all_cells
+    self.assertEqual(ax['xticklabels'], [str(t) for t in ts])
+AssertionError: Lists differ: ['1', '2', '5', '10', '20'] != ['1', '2', '5', '10', '20', '50']
+
+Second list contains 1 additional elements.
+First extra element 5:
+'50'
+
+- ['1', '2', '5', '10', '20']
++ ['1', '2', '5', '10', '20', '50']
+?                           ++++++
+
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.AllNonestimableReportTests.test_baseline_figures_bind_all_cells) (outcome='hittcount', field='partial_r', task='SmallFlick', metric='moving_speed_median')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\last_threshold_dropped\tests\test_motion_time_association_report.py", line 441, in test_baseline_figures_bind_all_cells
+    self.assertEqual(ax['xticklabels'], [str(t) for t in ts])
+AssertionError: Lists differ: ['1', '2', '5', '10', '20'] != ['1', '2', '5', '10', '20', '50']
+
+Second list contains 1 additional elements.
+First extra element 5:
+'50'
+
+- ['1', '2', '5', '10', '20']
++ ['1', '2', '5', '10', '20', '50']
+?                           ++++++
+
+
+======================================================================
+FAIL: test_stress_figures_and_ranges_bind_all_cells (test_motion_time_association_report.AllNonestimableReportTests.test_stress_figures_and_ranges_bind_all_cells)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\last_threshold_dropped\tests\test_motion_time_association_report.py", line 482, in test_stress_figures_and_ranges_bind_all_cells
+    self.assertEqual(len(ranges), 3*(4*2+4*2+2*2)*6*2)
+AssertionError: 600 != 720
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.EstimableReportTests.test_baseline_figures_bind_all_cells) (outcome='Score', field='beta', task='LargeFlick', metric='low_speed_fraction')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\last_threshold_dropped\tests\test_motion_time_association_report.py", line 441, in test_baseline_figures_bind_all_cells
+    self.assertEqual(ax['xticklabels'], [str(t) for t in ts])
+AssertionError: Lists differ: ['1', '2', '5', '10', '20'] != ['1', '2', '5', '10', '20', '50']
+
+Second list contains 1 additional elements.
+First extra element 5:
+'50'
+
+- ['1', '2', '5', '10', '20']
++ ['1', '2', '5', '10', '20', '50']
+?                           ++++++
+
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.EstimableReportTests.test_baseline_figures_bind_all_cells) (outcome='Score', field='beta', task='LargeFlick', metric='moving_speed_median')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\last_threshold_dropped\tests\test_motion_time_association_report.py", line 441, in test_baseline_figures_bind_all_cells
+    self.assertEqual(ax['xticklabels'], [str(t) for t in ts])
+AssertionError: Lists differ: ['1', '2', '5', '10', '20'] != ['1', '2', '5', '10', '20', '50']
+
+Second list contains 1 additional elements.
+First extra element 5:
+'50'
+
+- ['1', '2', '5', '10', '20']
++ ['1', '2', '5', '10', '20', '50']
+?                           ++++++
+
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.EstimableReportTests.test_baseline_figures_bind_all_cells) (outcome='Score', field='beta', task='SmallFlick', metric='low_speed_fraction')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\last_threshold_dropped\tests\test_motion_time_association_report.py", line 441, in test_baseline_figures_bind_all_cells
+    self.assertEqual(ax['xticklabels'], [str(t) for t in ts])
+AssertionError: Lists differ: ['1', '2', '5', '10', '20'] != ['1', '2', '5', '10', '20', '50']
+
+Second list contains 1 additional elements.
+First extra element 5:
+'50'
+
+- ['1', '2', '5', '10', '20']
++ ['1', '2', '5', '10', '20', '50']
+?                           ++++++
+
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.EstimableReportTests.test_baseline_figures_bind_all_cells) (outcome='Score', field='beta', task='SmallFlick', metric='moving_speed_median')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\last_threshold_dropped\tests\test_motion_time_association_report.py", line 441, in test_baseline_figures_bind_all_cells
+    self.assertEqual(ax['xticklabels'], [str(t) for t in ts])
+AssertionError: Lists differ: ['1', '2', '5', '10', '20'] != ['1', '2', '5', '10', '20', '50']
+
+Second list contains 1 additional elements.
+First extra element 5:
+'50'
+
+- ['1', '2', '5', '10', '20']
++ ['1', '2', '5', '10', '20', '50']
+?                           ++++++
+
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.EstimableReportTests.test_baseline_figures_bind_all_cells) (outcome='Score', field='beta', task='SmallTrack', metric='low_speed_fraction')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\last_threshold_dropped\tests\test_motion_time_association_report.py", line 441, in test_baseline_figures_bind_all_cells
+    self.assertEqual(ax['xticklabels'], [str(t) for t in ts])
+AssertionError: Lists differ: ['1', '2', '5', '10', '20'] != ['1', '2', '5', '10', '20', '50']
+
+Second list contains 1 additional elements.
+First extra element 5:
+'50'
+
+- ['1', '2', '5', '10', '20']
++ ['1', '2', '5', '10', '20', '50']
+?                           ++++++
+
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.EstimableReportTests.test_baseline_figures_bind_all_cells) (outcome='Score', field='beta', task='SmallTrack', metric='moving_speed_median')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\last_threshold_dropped\tests\test_motion_time_association_report.py", line 441, in test_baseline_figures_bind_all_cells
+    self.assertEqual(ax['xticklabels'], [str(t) for t in ts])
+AssertionError: Lists differ: ['1', '2', '5', '10', '20'] != ['1', '2', '5', '10', '20', '50']
+
+Second list contains 1 additional elements.
+First extra element 5:
+'50'
+
+- ['1', '2', '5', '10', '20']
++ ['1', '2', '5', '10', '20', '50']
+?                           ++++++
+
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.EstimableReportTests.test_baseline_figures_bind_all_cells) (outcome='Score', field='beta', task='GridShot', metric='low_speed_fraction')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\last_threshold_dropped\tests\test_motion_time_association_report.py", line 441, in test_baseline_figures_bind_all_cells
+    self.assertEqual(ax['xticklabels'], [str(t) for t in ts])
+AssertionError: Lists differ: ['1', '2', '5', '10', '20'] != ['1', '2', '5', '10', '20', '50']
+
+Second list contains 1 additional elements.
+First extra element 5:
+'50'
+
+- ['1', '2', '5', '10', '20']
++ ['1', '2', '5', '10', '20', '50']
+?                           ++++++
+
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.EstimableReportTests.test_baseline_figures_bind_all_cells) (outcome='Score', field='beta', task='GridShot', metric='moving_speed_median')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\last_threshold_dropped\tests\test_motion_time_association_report.py", line 441, in test_baseline_figures_bind_all_cells
+    self.assertEqual(ax['xticklabels'], [str(t) for t in ts])
+AssertionError: Lists differ: ['1', '2', '5', '10', '20'] != ['1', '2', '5', '10', '20', '50']
+
+Second list contains 1 additional elements.
+First extra element 5:
+'50'
+
+- ['1', '2', '5', '10', '20']
++ ['1', '2', '5', '10', '20', '50']
+?                           ++++++
+
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.EstimableReportTests.test_baseline_figures_bind_all_cells) (outcome='Score', field='partial_r', task='LargeFlick', metric='low_speed_fraction')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\last_threshold_dropped\tests\test_motion_time_association_report.py", line 441, in test_baseline_figures_bind_all_cells
+    self.assertEqual(ax['xticklabels'], [str(t) for t in ts])
+AssertionError: Lists differ: ['1', '2', '5', '10', '20'] != ['1', '2', '5', '10', '20', '50']
+
+Second list contains 1 additional elements.
+First extra element 5:
+'50'
+
+- ['1', '2', '5', '10', '20']
++ ['1', '2', '5', '10', '20', '50']
+?                           ++++++
+
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.EstimableReportTests.test_baseline_figures_bind_all_cells) (outcome='Score', field='partial_r', task='LargeFlick', metric='moving_speed_median')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\last_threshold_dropped\tests\test_motion_time_association_report.py", line 441, in test_baseline_figures_bind_all_cells
+    self.assertEqual(ax['xticklabels'], [str(t) for t in ts])
+AssertionError: Lists differ: ['1', '2', '5', '10', '20'] != ['1', '2', '5', '10', '20', '50']
+
+Second list contains 1 additional elements.
+First extra element 5:
+'50'
+
+- ['1', '2', '5', '10', '20']
++ ['1', '2', '5', '10', '20', '50']
+?                           ++++++
+
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.EstimableReportTests.test_baseline_figures_bind_all_cells) (outcome='Score', field='partial_r', task='SmallFlick', metric='low_speed_fraction')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\last_threshold_dropped\tests\test_motion_time_association_report.py", line 441, in test_baseline_figures_bind_all_cells
+    self.assertEqual(ax['xticklabels'], [str(t) for t in ts])
+AssertionError: Lists differ: ['1', '2', '5', '10', '20'] != ['1', '2', '5', '10', '20', '50']
+
+Second list contains 1 additional elements.
+First extra element 5:
+'50'
+
+- ['1', '2', '5', '10', '20']
++ ['1', '2', '5', '10', '20', '50']
+?                           ++++++
+
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.EstimableReportTests.test_baseline_figures_bind_all_cells) (outcome='Score', field='partial_r', task='SmallFlick', metric='moving_speed_median')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\last_threshold_dropped\tests\test_motion_time_association_report.py", line 441, in test_baseline_figures_bind_all_cells
+    self.assertEqual(ax['xticklabels'], [str(t) for t in ts])
+AssertionError: Lists differ: ['1', '2', '5', '10', '20'] != ['1', '2', '5', '10', '20', '50']
+
+Second list contains 1 additional elements.
+First extra element 5:
+'50'
+
+- ['1', '2', '5', '10', '20']
++ ['1', '2', '5', '10', '20', '50']
+?                           ++++++
+
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.EstimableReportTests.test_baseline_figures_bind_all_cells) (outcome='Score', field='partial_r', task='SmallTrack', metric='low_speed_fraction')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\last_threshold_dropped\tests\test_motion_time_association_report.py", line 441, in test_baseline_figures_bind_all_cells
+    self.assertEqual(ax['xticklabels'], [str(t) for t in ts])
+AssertionError: Lists differ: ['1', '2', '5', '10', '20'] != ['1', '2', '5', '10', '20', '50']
+
+Second list contains 1 additional elements.
+First extra element 5:
+'50'
+
+- ['1', '2', '5', '10', '20']
++ ['1', '2', '5', '10', '20', '50']
+?                           ++++++
+
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.EstimableReportTests.test_baseline_figures_bind_all_cells) (outcome='Score', field='partial_r', task='SmallTrack', metric='moving_speed_median')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\last_threshold_dropped\tests\test_motion_time_association_report.py", line 441, in test_baseline_figures_bind_all_cells
+    self.assertEqual(ax['xticklabels'], [str(t) for t in ts])
+AssertionError: Lists differ: ['1', '2', '5', '10', '20'] != ['1', '2', '5', '10', '20', '50']
+
+Second list contains 1 additional elements.
+First extra element 5:
+'50'
+
+- ['1', '2', '5', '10', '20']
++ ['1', '2', '5', '10', '20', '50']
+?                           ++++++
+
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.EstimableReportTests.test_baseline_figures_bind_all_cells) (outcome='Score', field='partial_r', task='GridShot', metric='low_speed_fraction')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\last_threshold_dropped\tests\test_motion_time_association_report.py", line 441, in test_baseline_figures_bind_all_cells
+    self.assertEqual(ax['xticklabels'], [str(t) for t in ts])
+AssertionError: Lists differ: ['1', '2', '5', '10', '20'] != ['1', '2', '5', '10', '20', '50']
+
+Second list contains 1 additional elements.
+First extra element 5:
+'50'
+
+- ['1', '2', '5', '10', '20']
++ ['1', '2', '5', '10', '20', '50']
+?                           ++++++
+
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.EstimableReportTests.test_baseline_figures_bind_all_cells) (outcome='Score', field='partial_r', task='GridShot', metric='moving_speed_median')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\last_threshold_dropped\tests\test_motion_time_association_report.py", line 441, in test_baseline_figures_bind_all_cells
+    self.assertEqual(ax['xticklabels'], [str(t) for t in ts])
+AssertionError: Lists differ: ['1', '2', '5', '10', '20'] != ['1', '2', '5', '10', '20', '50']
+
+Second list contains 1 additional elements.
+First extra element 5:
+'50'
+
+- ['1', '2', '5', '10', '20']
++ ['1', '2', '5', '10', '20', '50']
+?                           ++++++
+
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.EstimableReportTests.test_baseline_figures_bind_all_cells) (outcome='accuracy', field='beta', task='LargeFlick', metric='low_speed_fraction')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\last_threshold_dropped\tests\test_motion_time_association_report.py", line 441, in test_baseline_figures_bind_all_cells
+    self.assertEqual(ax['xticklabels'], [str(t) for t in ts])
+AssertionError: Lists differ: ['1', '2', '5', '10', '20'] != ['1', '2', '5', '10', '20', '50']
+
+Second list contains 1 additional elements.
+First extra element 5:
+'50'
+
+- ['1', '2', '5', '10', '20']
++ ['1', '2', '5', '10', '20', '50']
+?                           ++++++
+
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.EstimableReportTests.test_baseline_figures_bind_all_cells) (outcome='accuracy', field='beta', task='LargeFlick', metric='moving_speed_median')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\last_threshold_dropped\tests\test_motion_time_association_report.py", line 441, in test_baseline_figures_bind_all_cells
+    self.assertEqual(ax['xticklabels'], [str(t) for t in ts])
+AssertionError: Lists differ: ['1', '2', '5', '10', '20'] != ['1', '2', '5', '10', '20', '50']
+
+Second list contains 1 additional elements.
+First extra element 5:
+'50'
+
+- ['1', '2', '5', '10', '20']
++ ['1', '2', '5', '10', '20', '50']
+?                           ++++++
+
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.EstimableReportTests.test_baseline_figures_bind_all_cells) (outcome='accuracy', field='beta', task='SmallFlick', metric='low_speed_fraction')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\last_threshold_dropped\tests\test_motion_time_association_report.py", line 441, in test_baseline_figures_bind_all_cells
+    self.assertEqual(ax['xticklabels'], [str(t) for t in ts])
+AssertionError: Lists differ: ['1', '2', '5', '10', '20'] != ['1', '2', '5', '10', '20', '50']
+
+Second list contains 1 additional elements.
+First extra element 5:
+'50'
+
+- ['1', '2', '5', '10', '20']
++ ['1', '2', '5', '10', '20', '50']
+?                           ++++++
+
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.EstimableReportTests.test_baseline_figures_bind_all_cells) (outcome='accuracy', field='beta', task='SmallFlick', metric='moving_speed_median')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\last_threshold_dropped\tests\test_motion_time_association_report.py", line 441, in test_baseline_figures_bind_all_cells
+    self.assertEqual(ax['xticklabels'], [str(t) for t in ts])
+AssertionError: Lists differ: ['1', '2', '5', '10', '20'] != ['1', '2', '5', '10', '20', '50']
+
+Second list contains 1 additional elements.
+First extra element 5:
+'50'
+
+- ['1', '2', '5', '10', '20']
++ ['1', '2', '5', '10', '20', '50']
+?                           ++++++
+
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.EstimableReportTests.test_baseline_figures_bind_all_cells) (outcome='accuracy', field='beta', task='SmallTrack', metric='low_speed_fraction')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\last_threshold_dropped\tests\test_motion_time_association_report.py", line 441, in test_baseline_figures_bind_all_cells
+    self.assertEqual(ax['xticklabels'], [str(t) for t in ts])
+AssertionError: Lists differ: ['1', '2', '5', '10', '20'] != ['1', '2', '5', '10', '20', '50']
+
+Second list contains 1 additional elements.
+First extra element 5:
+'50'
+
+- ['1', '2', '5', '10', '20']
++ ['1', '2', '5', '10', '20', '50']
+?                           ++++++
+
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.EstimableReportTests.test_baseline_figures_bind_all_cells) (outcome='accuracy', field='beta', task='SmallTrack', metric='moving_speed_median')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\last_threshold_dropped\tests\test_motion_time_association_report.py", line 441, in test_baseline_figures_bind_all_cells
+    self.assertEqual(ax['xticklabels'], [str(t) for t in ts])
+AssertionError: Lists differ: ['1', '2', '5', '10', '20'] != ['1', '2', '5', '10', '20', '50']
+
+Second list contains 1 additional elements.
+First extra element 5:
+'50'
+
+- ['1', '2', '5', '10', '20']
++ ['1', '2', '5', '10', '20', '50']
+?                           ++++++
+
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.EstimableReportTests.test_baseline_figures_bind_all_cells) (outcome='accuracy', field='beta', task='GridShot', metric='low_speed_fraction')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\last_threshold_dropped\tests\test_motion_time_association_report.py", line 441, in test_baseline_figures_bind_all_cells
+    self.assertEqual(ax['xticklabels'], [str(t) for t in ts])
+AssertionError: Lists differ: ['1', '2', '5', '10', '20'] != ['1', '2', '5', '10', '20', '50']
+
+Second list contains 1 additional elements.
+First extra element 5:
+'50'
+
+- ['1', '2', '5', '10', '20']
++ ['1', '2', '5', '10', '20', '50']
+?                           ++++++
+
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.EstimableReportTests.test_baseline_figures_bind_all_cells) (outcome='accuracy', field='beta', task='GridShot', metric='moving_speed_median')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\last_threshold_dropped\tests\test_motion_time_association_report.py", line 441, in test_baseline_figures_bind_all_cells
+    self.assertEqual(ax['xticklabels'], [str(t) for t in ts])
+AssertionError: Lists differ: ['1', '2', '5', '10', '20'] != ['1', '2', '5', '10', '20', '50']
+
+Second list contains 1 additional elements.
+First extra element 5:
+'50'
+
+- ['1', '2', '5', '10', '20']
++ ['1', '2', '5', '10', '20', '50']
+?                           ++++++
+
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.EstimableReportTests.test_baseline_figures_bind_all_cells) (outcome='accuracy', field='partial_r', task='LargeFlick', metric='low_speed_fraction')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\last_threshold_dropped\tests\test_motion_time_association_report.py", line 441, in test_baseline_figures_bind_all_cells
+    self.assertEqual(ax['xticklabels'], [str(t) for t in ts])
+AssertionError: Lists differ: ['1', '2', '5', '10', '20'] != ['1', '2', '5', '10', '20', '50']
+
+Second list contains 1 additional elements.
+First extra element 5:
+'50'
+
+- ['1', '2', '5', '10', '20']
++ ['1', '2', '5', '10', '20', '50']
+?                           ++++++
+
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.EstimableReportTests.test_baseline_figures_bind_all_cells) (outcome='accuracy', field='partial_r', task='LargeFlick', metric='moving_speed_median')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\last_threshold_dropped\tests\test_motion_time_association_report.py", line 441, in test_baseline_figures_bind_all_cells
+    self.assertEqual(ax['xticklabels'], [str(t) for t in ts])
+AssertionError: Lists differ: ['1', '2', '5', '10', '20'] != ['1', '2', '5', '10', '20', '50']
+
+Second list contains 1 additional elements.
+First extra element 5:
+'50'
+
+- ['1', '2', '5', '10', '20']
++ ['1', '2', '5', '10', '20', '50']
+?                           ++++++
+
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.EstimableReportTests.test_baseline_figures_bind_all_cells) (outcome='accuracy', field='partial_r', task='SmallFlick', metric='low_speed_fraction')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\last_threshold_dropped\tests\test_motion_time_association_report.py", line 441, in test_baseline_figures_bind_all_cells
+    self.assertEqual(ax['xticklabels'], [str(t) for t in ts])
+AssertionError: Lists differ: ['1', '2', '5', '10', '20'] != ['1', '2', '5', '10', '20', '50']
+
+Second list contains 1 additional elements.
+First extra element 5:
+'50'
+
+- ['1', '2', '5', '10', '20']
++ ['1', '2', '5', '10', '20', '50']
+?                           ++++++
+
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.EstimableReportTests.test_baseline_figures_bind_all_cells) (outcome='accuracy', field='partial_r', task='SmallFlick', metric='moving_speed_median')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\last_threshold_dropped\tests\test_motion_time_association_report.py", line 441, in test_baseline_figures_bind_all_cells
+    self.assertEqual(ax['xticklabels'], [str(t) for t in ts])
+AssertionError: Lists differ: ['1', '2', '5', '10', '20'] != ['1', '2', '5', '10', '20', '50']
+
+Second list contains 1 additional elements.
+First extra element 5:
+'50'
+
+- ['1', '2', '5', '10', '20']
++ ['1', '2', '5', '10', '20', '50']
+?                           ++++++
+
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.EstimableReportTests.test_baseline_figures_bind_all_cells) (outcome='accuracy', field='partial_r', task='SmallTrack', metric='low_speed_fraction')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\last_threshold_dropped\tests\test_motion_time_association_report.py", line 441, in test_baseline_figures_bind_all_cells
+    self.assertEqual(ax['xticklabels'], [str(t) for t in ts])
+AssertionError: Lists differ: ['1', '2', '5', '10', '20'] != ['1', '2', '5', '10', '20', '50']
+
+Second list contains 1 additional elements.
+First extra element 5:
+'50'
+
+- ['1', '2', '5', '10', '20']
++ ['1', '2', '5', '10', '20', '50']
+?                           ++++++
+
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.EstimableReportTests.test_baseline_figures_bind_all_cells) (outcome='accuracy', field='partial_r', task='SmallTrack', metric='moving_speed_median')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\last_threshold_dropped\tests\test_motion_time_association_report.py", line 441, in test_baseline_figures_bind_all_cells
+    self.assertEqual(ax['xticklabels'], [str(t) for t in ts])
+AssertionError: Lists differ: ['1', '2', '5', '10', '20'] != ['1', '2', '5', '10', '20', '50']
+
+Second list contains 1 additional elements.
+First extra element 5:
+'50'
+
+- ['1', '2', '5', '10', '20']
++ ['1', '2', '5', '10', '20', '50']
+?                           ++++++
+
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.EstimableReportTests.test_baseline_figures_bind_all_cells) (outcome='accuracy', field='partial_r', task='GridShot', metric='low_speed_fraction')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\last_threshold_dropped\tests\test_motion_time_association_report.py", line 441, in test_baseline_figures_bind_all_cells
+    self.assertEqual(ax['xticklabels'], [str(t) for t in ts])
+AssertionError: Lists differ: ['1', '2', '5', '10', '20'] != ['1', '2', '5', '10', '20', '50']
+
+Second list contains 1 additional elements.
+First extra element 5:
+'50'
+
+- ['1', '2', '5', '10', '20']
++ ['1', '2', '5', '10', '20', '50']
+?                           ++++++
+
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.EstimableReportTests.test_baseline_figures_bind_all_cells) (outcome='accuracy', field='partial_r', task='GridShot', metric='moving_speed_median')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\last_threshold_dropped\tests\test_motion_time_association_report.py", line 441, in test_baseline_figures_bind_all_cells
+    self.assertEqual(ax['xticklabels'], [str(t) for t in ts])
+AssertionError: Lists differ: ['1', '2', '5', '10', '20'] != ['1', '2', '5', '10', '20', '50']
+
+Second list contains 1 additional elements.
+First extra element 5:
+'50'
+
+- ['1', '2', '5', '10', '20']
++ ['1', '2', '5', '10', '20', '50']
+?                           ++++++
+
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.EstimableReportTests.test_baseline_figures_bind_all_cells) (outcome='hittcount', field='beta', task='LargeFlick', metric='low_speed_fraction')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\last_threshold_dropped\tests\test_motion_time_association_report.py", line 441, in test_baseline_figures_bind_all_cells
+    self.assertEqual(ax['xticklabels'], [str(t) for t in ts])
+AssertionError: Lists differ: ['1', '2', '5', '10', '20'] != ['1', '2', '5', '10', '20', '50']
+
+Second list contains 1 additional elements.
+First extra element 5:
+'50'
+
+- ['1', '2', '5', '10', '20']
++ ['1', '2', '5', '10', '20', '50']
+?                           ++++++
+
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.EstimableReportTests.test_baseline_figures_bind_all_cells) (outcome='hittcount', field='beta', task='LargeFlick', metric='moving_speed_median')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\last_threshold_dropped\tests\test_motion_time_association_report.py", line 441, in test_baseline_figures_bind_all_cells
+    self.assertEqual(ax['xticklabels'], [str(t) for t in ts])
+AssertionError: Lists differ: ['1', '2', '5', '10', '20'] != ['1', '2', '5', '10', '20', '50']
+
+Second list contains 1 additional elements.
+First extra element 5:
+'50'
+
+- ['1', '2', '5', '10', '20']
++ ['1', '2', '5', '10', '20', '50']
+?                           ++++++
+
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.EstimableReportTests.test_baseline_figures_bind_all_cells) (outcome='hittcount', field='beta', task='SmallFlick', metric='low_speed_fraction')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\last_threshold_dropped\tests\test_motion_time_association_report.py", line 441, in test_baseline_figures_bind_all_cells
+    self.assertEqual(ax['xticklabels'], [str(t) for t in ts])
+AssertionError: Lists differ: ['1', '2', '5', '10', '20'] != ['1', '2', '5', '10', '20', '50']
+
+Second list contains 1 additional elements.
+First extra element 5:
+'50'
+
+- ['1', '2', '5', '10', '20']
++ ['1', '2', '5', '10', '20', '50']
+?                           ++++++
+
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.EstimableReportTests.test_baseline_figures_bind_all_cells) (outcome='hittcount', field='beta', task='SmallFlick', metric='moving_speed_median')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\last_threshold_dropped\tests\test_motion_time_association_report.py", line 441, in test_baseline_figures_bind_all_cells
+    self.assertEqual(ax['xticklabels'], [str(t) for t in ts])
+AssertionError: Lists differ: ['1', '2', '5', '10', '20'] != ['1', '2', '5', '10', '20', '50']
+
+Second list contains 1 additional elements.
+First extra element 5:
+'50'
+
+- ['1', '2', '5', '10', '20']
++ ['1', '2', '5', '10', '20', '50']
+?                           ++++++
+
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.EstimableReportTests.test_baseline_figures_bind_all_cells) (outcome='hittcount', field='partial_r', task='LargeFlick', metric='low_speed_fraction')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\last_threshold_dropped\tests\test_motion_time_association_report.py", line 441, in test_baseline_figures_bind_all_cells
+    self.assertEqual(ax['xticklabels'], [str(t) for t in ts])
+AssertionError: Lists differ: ['1', '2', '5', '10', '20'] != ['1', '2', '5', '10', '20', '50']
+
+Second list contains 1 additional elements.
+First extra element 5:
+'50'
+
+- ['1', '2', '5', '10', '20']
++ ['1', '2', '5', '10', '20', '50']
+?                           ++++++
+
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.EstimableReportTests.test_baseline_figures_bind_all_cells) (outcome='hittcount', field='partial_r', task='LargeFlick', metric='moving_speed_median')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\last_threshold_dropped\tests\test_motion_time_association_report.py", line 441, in test_baseline_figures_bind_all_cells
+    self.assertEqual(ax['xticklabels'], [str(t) for t in ts])
+AssertionError: Lists differ: ['1', '2', '5', '10', '20'] != ['1', '2', '5', '10', '20', '50']
+
+Second list contains 1 additional elements.
+First extra element 5:
+'50'
+
+- ['1', '2', '5', '10', '20']
++ ['1', '2', '5', '10', '20', '50']
+?                           ++++++
+
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.EstimableReportTests.test_baseline_figures_bind_all_cells) (outcome='hittcount', field='partial_r', task='SmallFlick', metric='low_speed_fraction')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\last_threshold_dropped\tests\test_motion_time_association_report.py", line 441, in test_baseline_figures_bind_all_cells
+    self.assertEqual(ax['xticklabels'], [str(t) for t in ts])
+AssertionError: Lists differ: ['1', '2', '5', '10', '20'] != ['1', '2', '5', '10', '20', '50']
+
+Second list contains 1 additional elements.
+First extra element 5:
+'50'
+
+- ['1', '2', '5', '10', '20']
++ ['1', '2', '5', '10', '20', '50']
+?                           ++++++
+
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.EstimableReportTests.test_baseline_figures_bind_all_cells) (outcome='hittcount', field='partial_r', task='SmallFlick', metric='moving_speed_median')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\last_threshold_dropped\tests\test_motion_time_association_report.py", line 441, in test_baseline_figures_bind_all_cells
+    self.assertEqual(ax['xticklabels'], [str(t) for t in ts])
+AssertionError: Lists differ: ['1', '2', '5', '10', '20'] != ['1', '2', '5', '10', '20', '50']
+
+Second list contains 1 additional elements.
+First extra element 5:
+'50'
+
+- ['1', '2', '5', '10', '20']
++ ['1', '2', '5', '10', '20', '50']
+?                           ++++++
+
+
+======================================================================
+FAIL: test_stress_figures_and_ranges_bind_all_cells (test_motion_time_association_report.EstimableReportTests.test_stress_figures_and_ranges_bind_all_cells)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\last_threshold_dropped\tests\test_motion_time_association_report.py", line 482, in test_stress_figures_and_ranges_bind_all_cells
+    self.assertEqual(len(ranges), 3*(4*2+4*2+2*2)*6*2)
+AssertionError: 600 != 720
+
+----------------------------------------------------------------------
+Ran 33 tests in 68.640s
+
+FAILED (failures=82)
+
+== checks.py ==
+{"checks": 10, "passed": 6, "assertion_failures": ["K1 beta series equal hand values for both cohorts at six T", "K2 stored asymmetric simultaneous CI drawn exactly (no recomputed symmetric CI)", "K3 partial_r point estimates only"], "errors": ["K4 n/G table, reason code and None gap"], "details": [{"check": "K1 beta series equal hand values for both cohorts at six T", "passed": false, "error": false, "detail": "{'C: COMMON_ALL_THRESHOLDS': [10.0, 20.0, 30.0, 40.0, 50.0], '_child2': [8.5, 8.5], '_child3': [12.5, 12.5], '_child5': [18.5, 18.5], '_child6': [22.5, 22.5], '_child8': [28.5, 28.5], '_child9': [32.5, 32.5], '_child11': [38.5, 38.5], '_child12': [42.5, 42.5], '_child14': [48.5, 48.5], '_child15': [52.5, 52.5], 'A: AVAILABLE': [-1.0, -2.0, -3.0, -4.0, -5.0], '_child18': [-2.0, -2.0], '_child19': [0.0, 0.0], '_child21': [-3.0, -3.0], '_child22': [-1.0, -1.0], '_child24': [-4.0, -4.0], '_child25':"}, {"check": "K2 stored asymmetric simultaneous CI drawn exactly (no recomputed symmetric CI)", "passed": false, "error": false, "detail": "[(-0.04, 8.5, 12.5), (0.04, -2.0, 0.0), (0.96, 18.5, 22.5), (1.04, -3.0, -1.0), (1.96, 28.5, 32.5), (2.04, -4.0, -2.0), (2.96, 38.5, 42.5), (3.04, -5.0, -3.0), (3.96, 48.5, 52.5), (4.04, -6.0, -4.0)]"}, {"check": "K3 partial_r point estimates only", "passed": false, "error": false, "detail": "{'C: COMMON_ALL_THRESHOLDS': [-0.2, -0.1, 0.0, 0.1, 0.2], 'A: AVAILABLE': [-0.2, -0.2, -0.2, -0.2, -0.2], '_child2': [0.0, 0.0]}"}, {"check": "K4 n/G table, reason code and None gap", "passed": false, "error": true, "detail": "KeyError: '1,5' | ta\\Local\\Temp\\association_report_mutation_6r9vqil9\\last_threshold_dropped\\verification\\motion_time_association\\reporting\\checks.py\", line 150, in k4\n    assert [ax['table'][f'1,{i}'] for i in range(6)] == [f'{12+i}/6' for i in range(6)], ax['table']\n            ~~~~~~~~~~~^^^^^^^^^^\nKeyError: '1,5'\n"}]}

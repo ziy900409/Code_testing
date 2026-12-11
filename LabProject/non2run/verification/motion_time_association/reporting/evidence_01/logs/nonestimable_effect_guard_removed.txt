@@ -1,0 +1,28 @@
+== unittest ==
+RESULT_JSON={"tests": 33, "assertion_failures": 2, "errors": 0}
+...............................FF.
+======================================================================
+FAIL: test_nonestimable_zero_effect_rejected (test_motion_time_association_report.ReportGuardTests.test_nonestimable_zero_effect_rejected) (field='beta')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\nonestimable_effect_guard_removed\tests\test_motion_time_association_report.py", line 627, in test_nonestimable_zero_effect_rejected
+    with self.subTest(field=field), self.assertRaisesRegex(ValueError, 'NONESTIMABLE_REPORT_EFFECT_MUST_BE_NULL'):
+                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_nonestimable_zero_effect_rejected (test_motion_time_association_report.ReportGuardTests.test_nonestimable_zero_effect_rejected) (field='partial_r')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\nonestimable_effect_guard_removed\tests\test_motion_time_association_report.py", line 627, in test_nonestimable_zero_effect_rejected
+    with self.subTest(field=field), self.assertRaisesRegex(ValueError, 'NONESTIMABLE_REPORT_EFFECT_MUST_BE_NULL'):
+                                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+----------------------------------------------------------------------
+Ran 33 tests in 114.765s
+
+FAILED (failures=2)
+
+== checks.py ==
+{"checks": 10, "passed": 10, "assertion_failures": [], "errors": [], "details": []}

@@ -1,0 +1,536 @@
+== unittest ==
+RESULT_JSON={"tests": 33, "assertion_failures": 56, "errors": 0}
+...FFFFFFFFF..FFFFFFFFFFFFFFFFFF.F.......FFFFFFFFF...FFFFFFFFFFFFFFFFFF..F.........
+======================================================================
+FAIL: test_exactly_fifteen_figures_manifest_and_files (test_motion_time_association_report.AllNonestimableReportTests.test_exactly_fifteen_figures_manifest_and_files) (figure='stress_rule_grid_Score')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\stress_source_table_misnamed\tests\test_motion_time_association_report.py", line 337, in test_exactly_fifteen_figures_manifest_and_files
+    self.assertEqual(figure['source_table'],
+AssertionError: 'sensitivity_table.csv' != 'sensitivity.csv'
+- sensitivity_table.csv
+?            ------
++ sensitivity.csv
+
+
+======================================================================
+FAIL: test_exactly_fifteen_figures_manifest_and_files (test_motion_time_association_report.AllNonestimableReportTests.test_exactly_fifteen_figures_manifest_and_files) (figure='stress_rule_grid_accuracy')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\stress_source_table_misnamed\tests\test_motion_time_association_report.py", line 337, in test_exactly_fifteen_figures_manifest_and_files
+    self.assertEqual(figure['source_table'],
+AssertionError: 'sensitivity_table.csv' != 'sensitivity.csv'
+- sensitivity_table.csv
+?            ------
++ sensitivity.csv
+
+
+======================================================================
+FAIL: test_exactly_fifteen_figures_manifest_and_files (test_motion_time_association_report.AllNonestimableReportTests.test_exactly_fifteen_figures_manifest_and_files) (figure='stress_rule_grid_hittcount')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\stress_source_table_misnamed\tests\test_motion_time_association_report.py", line 337, in test_exactly_fifteen_figures_manifest_and_files
+    self.assertEqual(figure['source_table'],
+AssertionError: 'sensitivity_table.csv' != 'sensitivity.csv'
+- sensitivity_table.csv
+?            ------
++ sensitivity.csv
+
+
+======================================================================
+FAIL: test_exactly_fifteen_figures_manifest_and_files (test_motion_time_association_report.AllNonestimableReportTests.test_exactly_fifteen_figures_manifest_and_files) (figure='stress_marker_subset_Score')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\stress_source_table_misnamed\tests\test_motion_time_association_report.py", line 337, in test_exactly_fifteen_figures_manifest_and_files
+    self.assertEqual(figure['source_table'],
+AssertionError: 'sensitivity_table.csv' != 'sensitivity.csv'
+- sensitivity_table.csv
+?            ------
++ sensitivity.csv
+
+
+======================================================================
+FAIL: test_exactly_fifteen_figures_manifest_and_files (test_motion_time_association_report.AllNonestimableReportTests.test_exactly_fifteen_figures_manifest_and_files) (figure='stress_marker_subset_accuracy')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\stress_source_table_misnamed\tests\test_motion_time_association_report.py", line 337, in test_exactly_fifteen_figures_manifest_and_files
+    self.assertEqual(figure['source_table'],
+AssertionError: 'sensitivity_table.csv' != 'sensitivity.csv'
+- sensitivity_table.csv
+?            ------
++ sensitivity.csv
+
+
+======================================================================
+FAIL: test_exactly_fifteen_figures_manifest_and_files (test_motion_time_association_report.AllNonestimableReportTests.test_exactly_fifteen_figures_manifest_and_files) (figure='stress_marker_subset_hittcount')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\stress_source_table_misnamed\tests\test_motion_time_association_report.py", line 337, in test_exactly_fifteen_figures_manifest_and_files
+    self.assertEqual(figure['source_table'],
+AssertionError: 'sensitivity_table.csv' != 'sensitivity.csv'
+- sensitivity_table.csv
+?            ------
++ sensitivity.csv
+
+
+======================================================================
+FAIL: test_exactly_fifteen_figures_manifest_and_files (test_motion_time_association_report.AllNonestimableReportTests.test_exactly_fifteen_figures_manifest_and_files) (figure='stress_filter_Score')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\stress_source_table_misnamed\tests\test_motion_time_association_report.py", line 337, in test_exactly_fifteen_figures_manifest_and_files
+    self.assertEqual(figure['source_table'],
+AssertionError: 'sensitivity_table.csv' != 'sensitivity.csv'
+- sensitivity_table.csv
+?            ------
++ sensitivity.csv
+
+
+======================================================================
+FAIL: test_exactly_fifteen_figures_manifest_and_files (test_motion_time_association_report.AllNonestimableReportTests.test_exactly_fifteen_figures_manifest_and_files) (figure='stress_filter_accuracy')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\stress_source_table_misnamed\tests\test_motion_time_association_report.py", line 337, in test_exactly_fifteen_figures_manifest_and_files
+    self.assertEqual(figure['source_table'],
+AssertionError: 'sensitivity_table.csv' != 'sensitivity.csv'
+- sensitivity_table.csv
+?            ------
++ sensitivity.csv
+
+
+======================================================================
+FAIL: test_exactly_fifteen_figures_manifest_and_files (test_motion_time_association_report.AllNonestimableReportTests.test_exactly_fifteen_figures_manifest_and_files) (figure='stress_filter_hittcount')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\stress_source_table_misnamed\tests\test_motion_time_association_report.py", line 337, in test_exactly_fifteen_figures_manifest_and_files
+    self.assertEqual(figure['source_table'],
+AssertionError: 'sensitivity_table.csv' != 'sensitivity.csv'
+- sensitivity_table.csv
+?            ------
++ sensitivity.csv
+
+
+======================================================================
+FAIL: test_local_links_exist (test_motion_time_association_report.AllNonestimableReportTests.test_local_links_exist) (link='sensitivity_table.csv')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\stress_source_table_misnamed\tests\test_motion_time_association_report.py", line 371, in test_local_links_exist
+    self.assertTrue((out/link.split('#')[0]).is_file(), link)
+AssertionError: False is not true : sensitivity_table.csv
+
+======================================================================
+FAIL: test_local_links_exist (test_motion_time_association_report.AllNonestimableReportTests.test_local_links_exist) (link='sensitivity_table.csv')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\stress_source_table_misnamed\tests\test_motion_time_association_report.py", line 371, in test_local_links_exist
+    self.assertTrue((out/link.split('#')[0]).is_file(), link)
+AssertionError: False is not true : sensitivity_table.csv
+
+======================================================================
+FAIL: test_local_links_exist (test_motion_time_association_report.AllNonestimableReportTests.test_local_links_exist) (link='sensitivity_table.csv')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\stress_source_table_misnamed\tests\test_motion_time_association_report.py", line 371, in test_local_links_exist
+    self.assertTrue((out/link.split('#')[0]).is_file(), link)
+AssertionError: False is not true : sensitivity_table.csv
+
+======================================================================
+FAIL: test_local_links_exist (test_motion_time_association_report.AllNonestimableReportTests.test_local_links_exist) (link='sensitivity_table.csv')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\stress_source_table_misnamed\tests\test_motion_time_association_report.py", line 371, in test_local_links_exist
+    self.assertTrue((out/link.split('#')[0]).is_file(), link)
+AssertionError: False is not true : sensitivity_table.csv
+
+======================================================================
+FAIL: test_local_links_exist (test_motion_time_association_report.AllNonestimableReportTests.test_local_links_exist) (link='sensitivity_table.csv')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\stress_source_table_misnamed\tests\test_motion_time_association_report.py", line 371, in test_local_links_exist
+    self.assertTrue((out/link.split('#')[0]).is_file(), link)
+AssertionError: False is not true : sensitivity_table.csv
+
+======================================================================
+FAIL: test_local_links_exist (test_motion_time_association_report.AllNonestimableReportTests.test_local_links_exist) (link='sensitivity_table.csv')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\stress_source_table_misnamed\tests\test_motion_time_association_report.py", line 371, in test_local_links_exist
+    self.assertTrue((out/link.split('#')[0]).is_file(), link)
+AssertionError: False is not true : sensitivity_table.csv
+
+======================================================================
+FAIL: test_local_links_exist (test_motion_time_association_report.AllNonestimableReportTests.test_local_links_exist) (link='sensitivity_table.csv')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\stress_source_table_misnamed\tests\test_motion_time_association_report.py", line 371, in test_local_links_exist
+    self.assertTrue((out/link.split('#')[0]).is_file(), link)
+AssertionError: False is not true : sensitivity_table.csv
+
+======================================================================
+FAIL: test_local_links_exist (test_motion_time_association_report.AllNonestimableReportTests.test_local_links_exist) (link='sensitivity_table.csv')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\stress_source_table_misnamed\tests\test_motion_time_association_report.py", line 371, in test_local_links_exist
+    self.assertTrue((out/link.split('#')[0]).is_file(), link)
+AssertionError: False is not true : sensitivity_table.csv
+
+======================================================================
+FAIL: test_local_links_exist (test_motion_time_association_report.AllNonestimableReportTests.test_local_links_exist) (link='sensitivity_table.csv')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\stress_source_table_misnamed\tests\test_motion_time_association_report.py", line 371, in test_local_links_exist
+    self.assertTrue((out/link.split('#')[0]).is_file(), link)
+AssertionError: False is not true : sensitivity_table.csv
+
+======================================================================
+FAIL: test_local_links_exist (test_motion_time_association_report.AllNonestimableReportTests.test_local_links_exist) (link='sensitivity_table.csv')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\stress_source_table_misnamed\tests\test_motion_time_association_report.py", line 371, in test_local_links_exist
+    self.assertTrue((out/link.split('#')[0]).is_file(), link)
+AssertionError: False is not true : sensitivity_table.csv
+
+======================================================================
+FAIL: test_local_links_exist (test_motion_time_association_report.AllNonestimableReportTests.test_local_links_exist) (link='sensitivity_table.csv')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\stress_source_table_misnamed\tests\test_motion_time_association_report.py", line 371, in test_local_links_exist
+    self.assertTrue((out/link.split('#')[0]).is_file(), link)
+AssertionError: False is not true : sensitivity_table.csv
+
+======================================================================
+FAIL: test_local_links_exist (test_motion_time_association_report.AllNonestimableReportTests.test_local_links_exist) (link='sensitivity_table.csv')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\stress_source_table_misnamed\tests\test_motion_time_association_report.py", line 371, in test_local_links_exist
+    self.assertTrue((out/link.split('#')[0]).is_file(), link)
+AssertionError: False is not true : sensitivity_table.csv
+
+======================================================================
+FAIL: test_local_links_exist (test_motion_time_association_report.AllNonestimableReportTests.test_local_links_exist) (link='sensitivity_table.csv')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\stress_source_table_misnamed\tests\test_motion_time_association_report.py", line 371, in test_local_links_exist
+    self.assertTrue((out/link.split('#')[0]).is_file(), link)
+AssertionError: False is not true : sensitivity_table.csv
+
+======================================================================
+FAIL: test_local_links_exist (test_motion_time_association_report.AllNonestimableReportTests.test_local_links_exist) (link='sensitivity_table.csv')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\stress_source_table_misnamed\tests\test_motion_time_association_report.py", line 371, in test_local_links_exist
+    self.assertTrue((out/link.split('#')[0]).is_file(), link)
+AssertionError: False is not true : sensitivity_table.csv
+
+======================================================================
+FAIL: test_local_links_exist (test_motion_time_association_report.AllNonestimableReportTests.test_local_links_exist) (link='sensitivity_table.csv')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\stress_source_table_misnamed\tests\test_motion_time_association_report.py", line 371, in test_local_links_exist
+    self.assertTrue((out/link.split('#')[0]).is_file(), link)
+AssertionError: False is not true : sensitivity_table.csv
+
+======================================================================
+FAIL: test_local_links_exist (test_motion_time_association_report.AllNonestimableReportTests.test_local_links_exist) (link='sensitivity_table.csv')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\stress_source_table_misnamed\tests\test_motion_time_association_report.py", line 371, in test_local_links_exist
+    self.assertTrue((out/link.split('#')[0]).is_file(), link)
+AssertionError: False is not true : sensitivity_table.csv
+
+======================================================================
+FAIL: test_local_links_exist (test_motion_time_association_report.AllNonestimableReportTests.test_local_links_exist) (link='sensitivity_table.csv')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\stress_source_table_misnamed\tests\test_motion_time_association_report.py", line 371, in test_local_links_exist
+    self.assertTrue((out/link.split('#')[0]).is_file(), link)
+AssertionError: False is not true : sensitivity_table.csv
+
+======================================================================
+FAIL: test_local_links_exist (test_motion_time_association_report.AllNonestimableReportTests.test_local_links_exist) (link='sensitivity_table.csv')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\stress_source_table_misnamed\tests\test_motion_time_association_report.py", line 371, in test_local_links_exist
+    self.assertTrue((out/link.split('#')[0]).is_file(), link)
+AssertionError: False is not true : sensitivity_table.csv
+
+======================================================================
+FAIL: test_presentation_oracle_passes (test_motion_time_association_report.AllNonestimableReportTests.test_presentation_oracle_passes)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\stress_source_table_misnamed\tests\test_motion_time_association_report.py", line 530, in test_presentation_oracle_passes
+    presentation_oracle(self.s['out'], self.s['models'])
+  File "C:\Users\Hsin.YH.Yang\AppData\Local\Temp\association_report_mutation_6r9vqil9\stress_source_table_misnamed\tools\motion_time_association_validate.py", line 378, in presentation_oracle
+    assert source(report,figure['source_table']).is_file()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+
+======================================================================
+FAIL: test_exactly_fifteen_figures_manifest_and_files (test_motion_time_association_report.EstimableReportTests.test_exactly_fifteen_figures_manifest_and_files) (figure='stress_rule_grid_Score')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\stress_source_table_misnamed\tests\test_motion_time_association_report.py", line 337, in test_exactly_fifteen_figures_manifest_and_files
+    self.assertEqual(figure['source_table'],
+AssertionError: 'sensitivity_table.csv' != 'sensitivity.csv'
+- sensitivity_table.csv
+?            ------
++ sensitivity.csv
+
+
+======================================================================
+FAIL: test_exactly_fifteen_figures_manifest_and_files (test_motion_time_association_report.EstimableReportTests.test_exactly_fifteen_figures_manifest_and_files) (figure='stress_rule_grid_accuracy')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\stress_source_table_misnamed\tests\test_motion_time_association_report.py", line 337, in test_exactly_fifteen_figures_manifest_and_files
+    self.assertEqual(figure['source_table'],
+AssertionError: 'sensitivity_table.csv' != 'sensitivity.csv'
+- sensitivity_table.csv
+?            ------
++ sensitivity.csv
+
+
+======================================================================
+FAIL: test_exactly_fifteen_figures_manifest_and_files (test_motion_time_association_report.EstimableReportTests.test_exactly_fifteen_figures_manifest_and_files) (figure='stress_rule_grid_hittcount')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\stress_source_table_misnamed\tests\test_motion_time_association_report.py", line 337, in test_exactly_fifteen_figures_manifest_and_files
+    self.assertEqual(figure['source_table'],
+AssertionError: 'sensitivity_table.csv' != 'sensitivity.csv'
+- sensitivity_table.csv
+?            ------
++ sensitivity.csv
+
+
+======================================================================
+FAIL: test_exactly_fifteen_figures_manifest_and_files (test_motion_time_association_report.EstimableReportTests.test_exactly_fifteen_figures_manifest_and_files) (figure='stress_marker_subset_Score')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\stress_source_table_misnamed\tests\test_motion_time_association_report.py", line 337, in test_exactly_fifteen_figures_manifest_and_files
+    self.assertEqual(figure['source_table'],
+AssertionError: 'sensitivity_table.csv' != 'sensitivity.csv'
+- sensitivity_table.csv
+?            ------
++ sensitivity.csv
+
+
+======================================================================
+FAIL: test_exactly_fifteen_figures_manifest_and_files (test_motion_time_association_report.EstimableReportTests.test_exactly_fifteen_figures_manifest_and_files) (figure='stress_marker_subset_accuracy')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\stress_source_table_misnamed\tests\test_motion_time_association_report.py", line 337, in test_exactly_fifteen_figures_manifest_and_files
+    self.assertEqual(figure['source_table'],
+AssertionError: 'sensitivity_table.csv' != 'sensitivity.csv'
+- sensitivity_table.csv
+?            ------
++ sensitivity.csv
+
+
+======================================================================
+FAIL: test_exactly_fifteen_figures_manifest_and_files (test_motion_time_association_report.EstimableReportTests.test_exactly_fifteen_figures_manifest_and_files) (figure='stress_marker_subset_hittcount')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\stress_source_table_misnamed\tests\test_motion_time_association_report.py", line 337, in test_exactly_fifteen_figures_manifest_and_files
+    self.assertEqual(figure['source_table'],
+AssertionError: 'sensitivity_table.csv' != 'sensitivity.csv'
+- sensitivity_table.csv
+?            ------
++ sensitivity.csv
+
+
+======================================================================
+FAIL: test_exactly_fifteen_figures_manifest_and_files (test_motion_time_association_report.EstimableReportTests.test_exactly_fifteen_figures_manifest_and_files) (figure='stress_filter_Score')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\stress_source_table_misnamed\tests\test_motion_time_association_report.py", line 337, in test_exactly_fifteen_figures_manifest_and_files
+    self.assertEqual(figure['source_table'],
+AssertionError: 'sensitivity_table.csv' != 'sensitivity.csv'
+- sensitivity_table.csv
+?            ------
++ sensitivity.csv
+
+
+======================================================================
+FAIL: test_exactly_fifteen_figures_manifest_and_files (test_motion_time_association_report.EstimableReportTests.test_exactly_fifteen_figures_manifest_and_files) (figure='stress_filter_accuracy')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\stress_source_table_misnamed\tests\test_motion_time_association_report.py", line 337, in test_exactly_fifteen_figures_manifest_and_files
+    self.assertEqual(figure['source_table'],
+AssertionError: 'sensitivity_table.csv' != 'sensitivity.csv'
+- sensitivity_table.csv
+?            ------
++ sensitivity.csv
+
+
+======================================================================
+FAIL: test_exactly_fifteen_figures_manifest_and_files (test_motion_time_association_report.EstimableReportTests.test_exactly_fifteen_figures_manifest_and_files) (figure='stress_filter_hittcount')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\stress_source_table_misnamed\tests\test_motion_time_association_report.py", line 337, in test_exactly_fifteen_figures_manifest_and_files
+    self.assertEqual(figure['source_table'],
+AssertionError: 'sensitivity_table.csv' != 'sensitivity.csv'
+- sensitivity_table.csv
+?            ------
++ sensitivity.csv
+
+
+======================================================================
+FAIL: test_local_links_exist (test_motion_time_association_report.EstimableReportTests.test_local_links_exist) (link='sensitivity_table.csv')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\stress_source_table_misnamed\tests\test_motion_time_association_report.py", line 371, in test_local_links_exist
+    self.assertTrue((out/link.split('#')[0]).is_file(), link)
+AssertionError: False is not true : sensitivity_table.csv
+
+======================================================================
+FAIL: test_local_links_exist (test_motion_time_association_report.EstimableReportTests.test_local_links_exist) (link='sensitivity_table.csv')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\stress_source_table_misnamed\tests\test_motion_time_association_report.py", line 371, in test_local_links_exist
+    self.assertTrue((out/link.split('#')[0]).is_file(), link)
+AssertionError: False is not true : sensitivity_table.csv
+
+======================================================================
+FAIL: test_local_links_exist (test_motion_time_association_report.EstimableReportTests.test_local_links_exist) (link='sensitivity_table.csv')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\stress_source_table_misnamed\tests\test_motion_time_association_report.py", line 371, in test_local_links_exist
+    self.assertTrue((out/link.split('#')[0]).is_file(), link)
+AssertionError: False is not true : sensitivity_table.csv
+
+======================================================================
+FAIL: test_local_links_exist (test_motion_time_association_report.EstimableReportTests.test_local_links_exist) (link='sensitivity_table.csv')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\stress_source_table_misnamed\tests\test_motion_time_association_report.py", line 371, in test_local_links_exist
+    self.assertTrue((out/link.split('#')[0]).is_file(), link)
+AssertionError: False is not true : sensitivity_table.csv
+
+======================================================================
+FAIL: test_local_links_exist (test_motion_time_association_report.EstimableReportTests.test_local_links_exist) (link='sensitivity_table.csv')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\stress_source_table_misnamed\tests\test_motion_time_association_report.py", line 371, in test_local_links_exist
+    self.assertTrue((out/link.split('#')[0]).is_file(), link)
+AssertionError: False is not true : sensitivity_table.csv
+
+======================================================================
+FAIL: test_local_links_exist (test_motion_time_association_report.EstimableReportTests.test_local_links_exist) (link='sensitivity_table.csv')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\stress_source_table_misnamed\tests\test_motion_time_association_report.py", line 371, in test_local_links_exist
+    self.assertTrue((out/link.split('#')[0]).is_file(), link)
+AssertionError: False is not true : sensitivity_table.csv
+
+======================================================================
+FAIL: test_local_links_exist (test_motion_time_association_report.EstimableReportTests.test_local_links_exist) (link='sensitivity_table.csv')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\stress_source_table_misnamed\tests\test_motion_time_association_report.py", line 371, in test_local_links_exist
+    self.assertTrue((out/link.split('#')[0]).is_file(), link)
+AssertionError: False is not true : sensitivity_table.csv
+
+======================================================================
+FAIL: test_local_links_exist (test_motion_time_association_report.EstimableReportTests.test_local_links_exist) (link='sensitivity_table.csv')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\stress_source_table_misnamed\tests\test_motion_time_association_report.py", line 371, in test_local_links_exist
+    self.assertTrue((out/link.split('#')[0]).is_file(), link)
+AssertionError: False is not true : sensitivity_table.csv
+
+======================================================================
+FAIL: test_local_links_exist (test_motion_time_association_report.EstimableReportTests.test_local_links_exist) (link='sensitivity_table.csv')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\stress_source_table_misnamed\tests\test_motion_time_association_report.py", line 371, in test_local_links_exist
+    self.assertTrue((out/link.split('#')[0]).is_file(), link)
+AssertionError: False is not true : sensitivity_table.csv
+
+======================================================================
+FAIL: test_local_links_exist (test_motion_time_association_report.EstimableReportTests.test_local_links_exist) (link='sensitivity_table.csv')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\stress_source_table_misnamed\tests\test_motion_time_association_report.py", line 371, in test_local_links_exist
+    self.assertTrue((out/link.split('#')[0]).is_file(), link)
+AssertionError: False is not true : sensitivity_table.csv
+
+======================================================================
+FAIL: test_local_links_exist (test_motion_time_association_report.EstimableReportTests.test_local_links_exist) (link='sensitivity_table.csv')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\stress_source_table_misnamed\tests\test_motion_time_association_report.py", line 371, in test_local_links_exist
+    self.assertTrue((out/link.split('#')[0]).is_file(), link)
+AssertionError: False is not true : sensitivity_table.csv
+
+======================================================================
+FAIL: test_local_links_exist (test_motion_time_association_report.EstimableReportTests.test_local_links_exist) (link='sensitivity_table.csv')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\stress_source_table_misnamed\tests\test_motion_time_association_report.py", line 371, in test_local_links_exist
+    self.assertTrue((out/link.split('#')[0]).is_file(), link)
+AssertionError: False is not true : sensitivity_table.csv
+
+======================================================================
+FAIL: test_local_links_exist (test_motion_time_association_report.EstimableReportTests.test_local_links_exist) (link='sensitivity_table.csv')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\stress_source_table_misnamed\tests\test_motion_time_association_report.py", line 371, in test_local_links_exist
+    self.assertTrue((out/link.split('#')[0]).is_file(), link)
+AssertionError: False is not true : sensitivity_table.csv
+
+======================================================================
+FAIL: test_local_links_exist (test_motion_time_association_report.EstimableReportTests.test_local_links_exist) (link='sensitivity_table.csv')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\stress_source_table_misnamed\tests\test_motion_time_association_report.py", line 371, in test_local_links_exist
+    self.assertTrue((out/link.split('#')[0]).is_file(), link)
+AssertionError: False is not true : sensitivity_table.csv
+
+======================================================================
+FAIL: test_local_links_exist (test_motion_time_association_report.EstimableReportTests.test_local_links_exist) (link='sensitivity_table.csv')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\stress_source_table_misnamed\tests\test_motion_time_association_report.py", line 371, in test_local_links_exist
+    self.assertTrue((out/link.split('#')[0]).is_file(), link)
+AssertionError: False is not true : sensitivity_table.csv
+
+======================================================================
+FAIL: test_local_links_exist (test_motion_time_association_report.EstimableReportTests.test_local_links_exist) (link='sensitivity_table.csv')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\stress_source_table_misnamed\tests\test_motion_time_association_report.py", line 371, in test_local_links_exist
+    self.assertTrue((out/link.split('#')[0]).is_file(), link)
+AssertionError: False is not true : sensitivity_table.csv
+
+======================================================================
+FAIL: test_local_links_exist (test_motion_time_association_report.EstimableReportTests.test_local_links_exist) (link='sensitivity_table.csv')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\stress_source_table_misnamed\tests\test_motion_time_association_report.py", line 371, in test_local_links_exist
+    self.assertTrue((out/link.split('#')[0]).is_file(), link)
+AssertionError: False is not true : sensitivity_table.csv
+
+======================================================================
+FAIL: test_local_links_exist (test_motion_time_association_report.EstimableReportTests.test_local_links_exist) (link='sensitivity_table.csv')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\stress_source_table_misnamed\tests\test_motion_time_association_report.py", line 371, in test_local_links_exist
+    self.assertTrue((out/link.split('#')[0]).is_file(), link)
+AssertionError: False is not true : sensitivity_table.csv
+
+======================================================================
+FAIL: test_presentation_oracle_passes (test_motion_time_association_report.EstimableReportTests.test_presentation_oracle_passes)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\stress_source_table_misnamed\tests\test_motion_time_association_report.py", line 530, in test_presentation_oracle_passes
+    presentation_oracle(self.s['out'], self.s['models'])
+  File "C:\Users\Hsin.YH.Yang\AppData\Local\Temp\association_report_mutation_6r9vqil9\stress_source_table_misnamed\tools\motion_time_association_validate.py", line 378, in presentation_oracle
+    assert source(report,figure['source_table']).is_file()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+
+----------------------------------------------------------------------
+Ran 33 tests in 66.483s
+
+FAILED (failures=56)
+
+== checks.py ==
+{"checks": 10, "passed": 9, "assertion_failures": ["K9 independent presentation_oracle"], "errors": [], "details": [{"check": "K9 independent presentation_oracle", "passed": false, "error": false, "detail": ""}]}

@@ -1,0 +1,93 @@
+{
+  "status": "FAIL_SYNTHETIC_SMOKE",
+  "scenarios": {
+    "single_task_estimable": {
+      "status": "PASS_SYNTHETIC_CHAIN",
+      "steps": [
+        {
+          "step": "preflight",
+          "expected_exit": 0,
+          "exit_code": 0,
+          "stdout_tail": "FIXED_REFERENCE_GRAPH_VERIFIED\nFRESH_CELLS_HASHES_AND_CAPTURE_PAIRING_VERIFIED\nCOMPLETE_MOTHER_AND_SCENARIO_COVERAGE_VERIFIED\nPASS_MOTION_TIME_ASSOCIATION_PREFLIGHT 02e2ebcbe5c0fe8d1cc1e8717c0c92d36df45bd0b0e7318ad948f5f87db4fc79\n",
+          "stderr_tail": "",
+          "passed": true,
+          "status": "PASS_MOTION_TIME_ASSOCIATION_PREFLIGHT",
+          "seal_sha256": "02e2ebcbe5c0fe8d1cc1e8717c0c92d36df45bd0b0e7318ad948f5f87db4fc79",
+          "run_ps1": true
+        },
+        {
+          "step": "analyze_wrong_seal",
+          "expected_exit": 2,
+          "exit_code": 2,
+          "stdout_tail": "INCOMPLETE_SEE_NEW_STAGE\n",
+          "stderr_tail": "",
+          "passed": true,
+          "failure_tail": "otion_time_association_run.py\", line 68, in analyze\n    pre, manifest, rows = preflight_input(root, a, c)\n                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\tools\\motion_time_association_run.py\", line 48, in preflight_input\n    verify_archive(pre, a.preflight_seal)\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\tools\\reproduction_io.py\", line 125, in verify_archive\n    raise ReproductionError('SEAL_HASH_MISMATCH')\nreproduction_io.ReproductionError: SEAL_HASH_MISMATCH\n"
+        },
+        {
+          "step": "analyze",
+          "expected_exit": 0,
+          "exit_code": 0,
+          "stdout_tail": "MOTION_TIME_ASSOCIATION_ANALYSIS_COMPLETE acab076c3d94172662a611e10eb2b76fbdad2a85a33ce74545f1dcb2ad44d396\n",
+          "stderr_tail": "",
+          "passed": true,
+          "status": "MOTION_TIME_ASSOCIATION_ANALYSIS_COMPLETE",
+          "seal_sha256": "acab076c3d94172662a611e10eb2b76fbdad2a85a33ce74545f1dcb2ad44d396",
+          "run_ps1": true,
+          "counts": {
+            "rows": 4050,
+            "cohort_cells": 6480,
+            "models": 6480,
+            "baseline_models": 240,
+            "stress_models": 6240,
+            "estimated": 1377,
+            "estimated_baseline": 51,
+            "diagnostics": 32907,
+            "sensitivity": 6240
+          }
+        },
+        {
+          "step": "validate",
+          "expected_exit": 0,
+          "exit_code": 0,
+          "stdout_tail": "PASS_MOTION_TIME_ASSOCIATION_POSTSEAL 2da950d58af2705d3650bc24403d258f4314f0ad2dfd90b9e00b4d17ff9dc178\n",
+          "stderr_tail": "",
+          "passed": true,
+          "status": "PASS_MOTION_TIME_ASSOCIATION_POSTSEAL",
+          "seal_sha256": "2da950d58af2705d3650bc24403d258f4314f0ad2dfd90b9e00b4d17ff9dc178",
+          "run_ps1": true,
+          "checks": 6486,
+          "failures": 0,
+          "errors": 0
+        }
+      ],
+      "fixture": {
+        "people": 6,
+        "gridshot": false,
+        "missing_score": false,
+        "recordings": 25
+      }
+    },
+    "mixed_endpoint_missingness": {
+      "status": "FAIL_SYNTHETIC_CHAIN",
+      "steps": [
+        {
+          "step": "preflight",
+          "expected_exit": 0,
+          "exit_code": 2,
+          "stdout_tail": "INCOMPLETE_SEE_NEW_STAGE\n",
+          "stderr_tail": "",
+          "passed": false,
+          "archive_error": "ReproductionError: INCOMPLETE_ARCHIVE",
+          "failure_tail": "ing\\LabProject\\non2run\\tools\\motion_time_association_io.py\", line 96, in check_engineering\n    check_sources(r['sources']);return r\n    ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\tools\\motion_time_association_io.py\", line 89, in check_sources\n    if sha(UNIT.parents[1]/name)!=digest:raise ValueError('PRIOR_SOURCE_OR_EVIDENCE_CHANGED:'+name)\n                                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nValueError: PRIOR_SOURCE_OR_EVIDENCE_CHANGED:LabProject/non2run/NAVIGATION_HANDOFF.md\n"
+        }
+      ],
+      "fixture": {
+        "people": 6,
+        "gridshot": true,
+        "missing_score": true,
+        "recordings": 26
+      }
+    }
+  }
+}

@@ -1,0 +1,274 @@
+== unittest ==
+RESULT_JSON={"tests": 33, "assertion_failures": 24, "errors": 0}
+FFFFFFFFFFFF............FFFFFFFFFFFF...................
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.AllNonestimableReportTests.test_baseline_figures_bind_all_cells) (outcome='Score', field='beta', task='LargeFlick', metric='low_speed_fraction')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\n_and_G_swapped_in_table\tests\test_motion_time_association_report.py", line 470, in test_baseline_figures_bind_all_cells
+    self.assertEqual(table[f'{row_number},{column}'], text)
+AssertionError: '2/5 R1' != '5/2 R1'
+- 2/5 R1
++ 5/2 R1
+
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.AllNonestimableReportTests.test_baseline_figures_bind_all_cells) (outcome='Score', field='beta', task='LargeFlick', metric='moving_speed_median')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\n_and_G_swapped_in_table\tests\test_motion_time_association_report.py", line 470, in test_baseline_figures_bind_all_cells
+    self.assertEqual(table[f'{row_number},{column}'], text)
+AssertionError: '1/2 R1' != '2/1 R1'
+- 1/2 R1
++ 2/1 R1
+
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.AllNonestimableReportTests.test_baseline_figures_bind_all_cells) (outcome='Score', field='partial_r', task='LargeFlick', metric='low_speed_fraction')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\n_and_G_swapped_in_table\tests\test_motion_time_association_report.py", line 470, in test_baseline_figures_bind_all_cells
+    self.assertEqual(table[f'{row_number},{column}'], text)
+AssertionError: '2/5 R1' != '5/2 R1'
+- 2/5 R1
++ 5/2 R1
+
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.AllNonestimableReportTests.test_baseline_figures_bind_all_cells) (outcome='Score', field='partial_r', task='LargeFlick', metric='moving_speed_median')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\n_and_G_swapped_in_table\tests\test_motion_time_association_report.py", line 470, in test_baseline_figures_bind_all_cells
+    self.assertEqual(table[f'{row_number},{column}'], text)
+AssertionError: '1/2 R1' != '2/1 R1'
+- 1/2 R1
++ 2/1 R1
+
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.AllNonestimableReportTests.test_baseline_figures_bind_all_cells) (outcome='accuracy', field='beta', task='LargeFlick', metric='low_speed_fraction')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\n_and_G_swapped_in_table\tests\test_motion_time_association_report.py", line 470, in test_baseline_figures_bind_all_cells
+    self.assertEqual(table[f'{row_number},{column}'], text)
+AssertionError: '2/6 R1' != '6/2 R1'
+- 2/6 R1
++ 6/2 R1
+
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.AllNonestimableReportTests.test_baseline_figures_bind_all_cells) (outcome='accuracy', field='beta', task='LargeFlick', metric='moving_speed_median')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\n_and_G_swapped_in_table\tests\test_motion_time_association_report.py", line 470, in test_baseline_figures_bind_all_cells
+    self.assertEqual(table[f'{row_number},{column}'], text)
+AssertionError: '1/3 R1' != '3/1 R1'
+- 1/3 R1
++ 3/1 R1
+
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.AllNonestimableReportTests.test_baseline_figures_bind_all_cells) (outcome='accuracy', field='partial_r', task='LargeFlick', metric='low_speed_fraction')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\n_and_G_swapped_in_table\tests\test_motion_time_association_report.py", line 470, in test_baseline_figures_bind_all_cells
+    self.assertEqual(table[f'{row_number},{column}'], text)
+AssertionError: '2/6 R1' != '6/2 R1'
+- 2/6 R1
++ 6/2 R1
+
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.AllNonestimableReportTests.test_baseline_figures_bind_all_cells) (outcome='accuracy', field='partial_r', task='LargeFlick', metric='moving_speed_median')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\n_and_G_swapped_in_table\tests\test_motion_time_association_report.py", line 470, in test_baseline_figures_bind_all_cells
+    self.assertEqual(table[f'{row_number},{column}'], text)
+AssertionError: '1/3 R1' != '3/1 R1'
+- 1/3 R1
++ 3/1 R1
+
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.AllNonestimableReportTests.test_baseline_figures_bind_all_cells) (outcome='hittcount', field='beta', task='LargeFlick', metric='low_speed_fraction')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\n_and_G_swapped_in_table\tests\test_motion_time_association_report.py", line 470, in test_baseline_figures_bind_all_cells
+    self.assertEqual(table[f'{row_number},{column}'], text)
+AssertionError: '2/6 R1' != '6/2 R1'
+- 2/6 R1
++ 6/2 R1
+
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.AllNonestimableReportTests.test_baseline_figures_bind_all_cells) (outcome='hittcount', field='beta', task='LargeFlick', metric='moving_speed_median')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\n_and_G_swapped_in_table\tests\test_motion_time_association_report.py", line 470, in test_baseline_figures_bind_all_cells
+    self.assertEqual(table[f'{row_number},{column}'], text)
+AssertionError: '1/3 R1' != '3/1 R1'
+- 1/3 R1
++ 3/1 R1
+
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.AllNonestimableReportTests.test_baseline_figures_bind_all_cells) (outcome='hittcount', field='partial_r', task='LargeFlick', metric='low_speed_fraction')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\n_and_G_swapped_in_table\tests\test_motion_time_association_report.py", line 470, in test_baseline_figures_bind_all_cells
+    self.assertEqual(table[f'{row_number},{column}'], text)
+AssertionError: '2/6 R1' != '6/2 R1'
+- 2/6 R1
++ 6/2 R1
+
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.AllNonestimableReportTests.test_baseline_figures_bind_all_cells) (outcome='hittcount', field='partial_r', task='LargeFlick', metric='moving_speed_median')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\n_and_G_swapped_in_table\tests\test_motion_time_association_report.py", line 470, in test_baseline_figures_bind_all_cells
+    self.assertEqual(table[f'{row_number},{column}'], text)
+AssertionError: '1/3 R1' != '3/1 R1'
+- 1/3 R1
++ 3/1 R1
+
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.EstimableReportTests.test_baseline_figures_bind_all_cells) (outcome='Score', field='beta', task='LargeFlick', metric='low_speed_fraction')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\n_and_G_swapped_in_table\tests\test_motion_time_association_report.py", line 470, in test_baseline_figures_bind_all_cells
+    self.assertEqual(table[f'{row_number},{column}'], text)
+AssertionError: '7/56' != '56/7'
+- 7/56
++ 56/7
+
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.EstimableReportTests.test_baseline_figures_bind_all_cells) (outcome='Score', field='beta', task='LargeFlick', metric='moving_speed_median')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\n_and_G_swapped_in_table\tests\test_motion_time_association_report.py", line 470, in test_baseline_figures_bind_all_cells
+    self.assertEqual(table[f'{row_number},{column}'], text)
+AssertionError: '7/55' != '55/7'
+- 7/55
++ 55/7
+
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.EstimableReportTests.test_baseline_figures_bind_all_cells) (outcome='Score', field='partial_r', task='LargeFlick', metric='low_speed_fraction')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\n_and_G_swapped_in_table\tests\test_motion_time_association_report.py", line 470, in test_baseline_figures_bind_all_cells
+    self.assertEqual(table[f'{row_number},{column}'], text)
+AssertionError: '7/56' != '56/7'
+- 7/56
++ 56/7
+
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.EstimableReportTests.test_baseline_figures_bind_all_cells) (outcome='Score', field='partial_r', task='LargeFlick', metric='moving_speed_median')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\n_and_G_swapped_in_table\tests\test_motion_time_association_report.py", line 470, in test_baseline_figures_bind_all_cells
+    self.assertEqual(table[f'{row_number},{column}'], text)
+AssertionError: '7/55' != '55/7'
+- 7/55
++ 55/7
+
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.EstimableReportTests.test_baseline_figures_bind_all_cells) (outcome='accuracy', field='beta', task='LargeFlick', metric='low_speed_fraction')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\n_and_G_swapped_in_table\tests\test_motion_time_association_report.py", line 470, in test_baseline_figures_bind_all_cells
+    self.assertEqual(table[f'{row_number},{column}'], text)
+AssertionError: '7/56' != '56/7'
+- 7/56
++ 56/7
+
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.EstimableReportTests.test_baseline_figures_bind_all_cells) (outcome='accuracy', field='beta', task='LargeFlick', metric='moving_speed_median')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\n_and_G_swapped_in_table\tests\test_motion_time_association_report.py", line 470, in test_baseline_figures_bind_all_cells
+    self.assertEqual(table[f'{row_number},{column}'], text)
+AssertionError: '7/55' != '55/7'
+- 7/55
++ 55/7
+
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.EstimableReportTests.test_baseline_figures_bind_all_cells) (outcome='accuracy', field='partial_r', task='LargeFlick', metric='low_speed_fraction')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\n_and_G_swapped_in_table\tests\test_motion_time_association_report.py", line 470, in test_baseline_figures_bind_all_cells
+    self.assertEqual(table[f'{row_number},{column}'], text)
+AssertionError: '7/56' != '56/7'
+- 7/56
++ 56/7
+
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.EstimableReportTests.test_baseline_figures_bind_all_cells) (outcome='accuracy', field='partial_r', task='LargeFlick', metric='moving_speed_median')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\n_and_G_swapped_in_table\tests\test_motion_time_association_report.py", line 470, in test_baseline_figures_bind_all_cells
+    self.assertEqual(table[f'{row_number},{column}'], text)
+AssertionError: '7/55' != '55/7'
+- 7/55
++ 55/7
+
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.EstimableReportTests.test_baseline_figures_bind_all_cells) (outcome='hittcount', field='beta', task='LargeFlick', metric='low_speed_fraction')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\n_and_G_swapped_in_table\tests\test_motion_time_association_report.py", line 470, in test_baseline_figures_bind_all_cells
+    self.assertEqual(table[f'{row_number},{column}'], text)
+AssertionError: '7/56' != '56/7'
+- 7/56
++ 56/7
+
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.EstimableReportTests.test_baseline_figures_bind_all_cells) (outcome='hittcount', field='beta', task='LargeFlick', metric='moving_speed_median')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\n_and_G_swapped_in_table\tests\test_motion_time_association_report.py", line 470, in test_baseline_figures_bind_all_cells
+    self.assertEqual(table[f'{row_number},{column}'], text)
+AssertionError: '7/55' != '55/7'
+- 7/55
++ 55/7
+
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.EstimableReportTests.test_baseline_figures_bind_all_cells) (outcome='hittcount', field='partial_r', task='LargeFlick', metric='low_speed_fraction')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\n_and_G_swapped_in_table\tests\test_motion_time_association_report.py", line 470, in test_baseline_figures_bind_all_cells
+    self.assertEqual(table[f'{row_number},{column}'], text)
+AssertionError: '7/56' != '56/7'
+- 7/56
++ 56/7
+
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.EstimableReportTests.test_baseline_figures_bind_all_cells) (outcome='hittcount', field='partial_r', task='LargeFlick', metric='moving_speed_median')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\n_and_G_swapped_in_table\tests\test_motion_time_association_report.py", line 470, in test_baseline_figures_bind_all_cells
+    self.assertEqual(table[f'{row_number},{column}'], text)
+AssertionError: '7/55' != '55/7'
+- 7/55
++ 55/7
+
+
+----------------------------------------------------------------------
+Ran 33 tests in 75.576s
+
+FAILED (failures=24)
+
+== checks.py ==
+{"checks": 10, "passed": 9, "assertion_failures": ["K4 n/G table, reason code and None gap"], "errors": [], "details": [{"check": "K4 n/G table, reason code and None gap", "passed": false, "error": false, "detail": "{'1,0': '6/12', '1,1': '6/13', '1,2': '6/14', '1,3': '6/15', '1,4': '6/16', '1,5': '6/17', '2,0': '6/12', '2,1': '6/13', '2,2': '6/14', '2,3': '6/15', '2,4': '6/16', '2,5': '6/17', '0,0': '1', '0,1': '2', '0,2': '5', '0,3': '10', '0,4': '20', '0,5': '50', '1,-1': 'C n/G', '2,-1': 'A n/G'}"}]}

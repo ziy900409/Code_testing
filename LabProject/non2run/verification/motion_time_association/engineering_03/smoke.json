@@ -1,0 +1,139 @@
+{
+  "status": "PASS_SYNTHETIC_SMOKE",
+  "scenarios": {
+    "single_task_estimable": {
+      "status": "PASS_SYNTHETIC_CHAIN",
+      "steps": [
+        {
+          "step": "preflight",
+          "expected_exit": 0,
+          "exit_code": 0,
+          "stdout_tail": "FIXED_REFERENCE_GRAPH_VERIFIED\nFRESH_CELLS_HASHES_AND_CAPTURE_PAIRING_VERIFIED\nCOMPLETE_MOTHER_AND_SCENARIO_COVERAGE_VERIFIED\nPASS_MOTION_TIME_ASSOCIATION_PREFLIGHT ba7acce6551a156f43efe44e4630b96b60005aebca7bcef4fd174e873c8ef4f8\n",
+          "stderr_tail": "",
+          "passed": true,
+          "status": "PASS_MOTION_TIME_ASSOCIATION_PREFLIGHT",
+          "seal_sha256": "ba7acce6551a156f43efe44e4630b96b60005aebca7bcef4fd174e873c8ef4f8",
+          "run_ps1": true
+        },
+        {
+          "step": "analyze_wrong_seal",
+          "expected_exit": 2,
+          "exit_code": 2,
+          "stdout_tail": "INCOMPLETE_SEE_NEW_STAGE\n",
+          "stderr_tail": "",
+          "passed": true,
+          "failure_tail": "otion_time_association_run.py\", line 68, in analyze\n    pre, manifest, rows = preflight_input(root, a, c)\n                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\tools\\motion_time_association_run.py\", line 48, in preflight_input\n    verify_archive(pre, a.preflight_seal)\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\tools\\reproduction_io.py\", line 125, in verify_archive\n    raise ReproductionError('SEAL_HASH_MISMATCH')\nreproduction_io.ReproductionError: SEAL_HASH_MISMATCH\n"
+        },
+        {
+          "step": "analyze",
+          "expected_exit": 0,
+          "exit_code": 0,
+          "stdout_tail": "MOTION_TIME_ASSOCIATION_ANALYSIS_COMPLETE e22d05d525c1922ff47cdf9c4f9a9da0f91a1d05d2e758d95aca7e1f826f200f\n",
+          "stderr_tail": "",
+          "passed": true,
+          "status": "MOTION_TIME_ASSOCIATION_ANALYSIS_COMPLETE",
+          "seal_sha256": "e22d05d525c1922ff47cdf9c4f9a9da0f91a1d05d2e758d95aca7e1f826f200f",
+          "run_ps1": true,
+          "counts": {
+            "rows": 4050,
+            "cohort_cells": 6480,
+            "models": 6480,
+            "baseline_models": 240,
+            "stress_models": 6240,
+            "estimated": 1377,
+            "estimated_baseline": 51,
+            "diagnostics": 32907,
+            "sensitivity": 6240
+          }
+        },
+        {
+          "step": "validate",
+          "expected_exit": 0,
+          "exit_code": 0,
+          "stdout_tail": "PASS_MOTION_TIME_ASSOCIATION_POSTSEAL 7027bcfbb7fc4470efe597eb62274f104b2c89ddd8ee262a1270271bd7a684bd\n",
+          "stderr_tail": "",
+          "passed": true,
+          "status": "PASS_MOTION_TIME_ASSOCIATION_POSTSEAL",
+          "seal_sha256": "7027bcfbb7fc4470efe597eb62274f104b2c89ddd8ee262a1270271bd7a684bd",
+          "run_ps1": true,
+          "checks": 6486,
+          "failures": 0,
+          "errors": 0
+        }
+      ],
+      "fixture": {
+        "people": 6,
+        "gridshot": false,
+        "missing_score": false,
+        "recordings": 25
+      }
+    },
+    "mixed_endpoint_missingness": {
+      "status": "PASS_SYNTHETIC_CHAIN",
+      "steps": [
+        {
+          "step": "preflight",
+          "expected_exit": 0,
+          "exit_code": 0,
+          "stdout_tail": "FIXED_REFERENCE_GRAPH_VERIFIED\nFRESH_CELLS_HASHES_AND_CAPTURE_PAIRING_VERIFIED\nCOMPLETE_MOTHER_AND_SCENARIO_COVERAGE_VERIFIED\nPASS_MOTION_TIME_ASSOCIATION_PREFLIGHT 5b7e3b4b393cb02cb585c6a3e46979cf6806481afc93cf0f6dd7bb01aaa6665e\n",
+          "stderr_tail": "",
+          "passed": true,
+          "status": "PASS_MOTION_TIME_ASSOCIATION_PREFLIGHT",
+          "seal_sha256": "5b7e3b4b393cb02cb585c6a3e46979cf6806481afc93cf0f6dd7bb01aaa6665e",
+          "run_ps1": true
+        },
+        {
+          "step": "analyze_wrong_seal",
+          "expected_exit": 2,
+          "exit_code": 2,
+          "stdout_tail": "INCOMPLETE_SEE_NEW_STAGE\n",
+          "stderr_tail": "",
+          "passed": true,
+          "failure_tail": "otion_time_association_run.py\", line 68, in analyze\n    pre, manifest, rows = preflight_input(root, a, c)\n                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\tools\\motion_time_association_run.py\", line 48, in preflight_input\n    verify_archive(pre, a.preflight_seal)\n  File \"C:\\Users\\Hsin.YH.Yang\\BenQ\\03_external\\gitgit\\Code_testing\\LabProject\\non2run\\tools\\reproduction_io.py\", line 125, in verify_archive\n    raise ReproductionError('SEAL_HASH_MISMATCH')\nreproduction_io.ReproductionError: SEAL_HASH_MISMATCH\n"
+        },
+        {
+          "step": "analyze",
+          "expected_exit": 0,
+          "exit_code": 0,
+          "stdout_tail": "MOTION_TIME_ASSOCIATION_ANALYSIS_COMPLETE 133941ffe2fcbe14f3af45c9467fd19e4972726a20b16a2d7c2b661ea59468c4\n",
+          "stderr_tail": "",
+          "passed": true,
+          "status": "MOTION_TIME_ASSOCIATION_ANALYSIS_COMPLETE",
+          "seal_sha256": "133941ffe2fcbe14f3af45c9467fd19e4972726a20b16a2d7c2b661ea59468c4",
+          "run_ps1": true,
+          "counts": {
+            "rows": 4212,
+            "cohort_cells": 6480,
+            "models": 6480,
+            "baseline_models": 240,
+            "stress_models": 6240,
+            "estimated": 1377,
+            "estimated_baseline": 51,
+            "diagnostics": 32448,
+            "sensitivity": 6240
+          }
+        },
+        {
+          "step": "validate",
+          "expected_exit": 0,
+          "exit_code": 0,
+          "stdout_tail": "PASS_MOTION_TIME_ASSOCIATION_POSTSEAL 5fb2a47970f55b53525ef5a8c216927d0df4ba1456faeb643502505e3639b84f\n",
+          "stderr_tail": "",
+          "passed": true,
+          "status": "PASS_MOTION_TIME_ASSOCIATION_POSTSEAL",
+          "seal_sha256": "5fb2a47970f55b53525ef5a8c216927d0df4ba1456faeb643502505e3639b84f",
+          "run_ps1": true,
+          "checks": 6486,
+          "failures": 0,
+          "errors": 0
+        }
+      ],
+      "fixture": {
+        "people": 6,
+        "gridshot": true,
+        "missing_score": true,
+        "recordings": 26
+      }
+    }
+  }
+}

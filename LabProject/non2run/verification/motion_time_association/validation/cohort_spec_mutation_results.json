@@ -1,0 +1,214 @@
+[
+  {
+    "mutant": "M0",
+    "repo_tests": "NOT_APPLICABLE_SPEC_REFERENCE",
+    "assertion_failures": 0,
+    "errors": 0,
+    "exit_code": 0,
+    "pass_count": 13,
+    "killed_by_assertion": false,
+    "detail": {
+      "passed": [
+        "separate_metric_endpoint_None_and_COMMON6T_AVAILABLE",
+        "axis_times_threshold_common_and_no_cross_axis_collapse_fixed_empty_cells",
+        "reject_duplicate",
+        "reject_endpoint_conflict",
+        "reject_identity_conflict",
+        "reject_accuracy_range",
+        "reject_negative_count",
+        "reject_fraction_bool",
+        "reject_numeric_string",
+        "normalization_preserves_median_None_original_mother_and_unsupported_sixT",
+        "normalize_reject_missing_computable",
+        "normalize_reject_duplicate",
+        "normalize_reject_metadata_conflict"
+      ],
+      "assertion_failures": [],
+      "errors": []
+    }
+  },
+  {
+    "mutant": "common_uses_available",
+    "repo_tests": "NOT_APPLICABLE_SPEC_REFERENCE",
+    "assertion_failures": 1,
+    "errors": 0,
+    "exit_code": 1,
+    "pass_count": 4,
+    "killed_by_assertion": true,
+    "detail": {
+      "passed": [
+        "normalization_preserves_median_None_original_mother_and_unsupported_sixT",
+        "normalize_reject_missing_computable",
+        "normalize_reject_duplicate",
+        "normalize_reject_metadata_conflict"
+      ],
+      "assertion_failures": [
+        ""
+      ],
+      "errors": []
+    }
+  },
+  {
+    "mutant": "common_requires_both_metrics",
+    "repo_tests": "NOT_APPLICABLE_SPEC_REFERENCE",
+    "assertion_failures": 1,
+    "errors": 0,
+    "exit_code": 1,
+    "pass_count": 4,
+    "killed_by_assertion": true,
+    "detail": {
+      "passed": [
+        "normalization_preserves_median_None_original_mother_and_unsupported_sixT",
+        "normalize_reject_missing_computable",
+        "normalize_reject_duplicate",
+        "normalize_reject_metadata_conflict"
+      ],
+      "assertion_failures": [
+        ""
+      ],
+      "errors": []
+    }
+  },
+  {
+    "mutant": "common_omits_other_scenarios",
+    "repo_tests": "NOT_APPLICABLE_SPEC_REFERENCE",
+    "assertion_failures": 1,
+    "errors": 0,
+    "exit_code": 1,
+    "pass_count": 5,
+    "killed_by_assertion": true,
+    "detail": {
+      "passed": [
+        "separate_metric_endpoint_None_and_COMMON6T_AVAILABLE",
+        "normalization_preserves_median_None_original_mother_and_unsupported_sixT",
+        "normalize_reject_missing_computable",
+        "normalize_reject_duplicate",
+        "normalize_reject_metadata_conflict"
+      ],
+      "assertion_failures": [
+        ""
+      ],
+      "errors": []
+    }
+  },
+  {
+    "mutant": "drop_B_person_gate",
+    "repo_tests": "NOT_APPLICABLE_SPEC_REFERENCE",
+    "assertion_failures": 1,
+    "errors": 0,
+    "exit_code": 1,
+    "pass_count": 4,
+    "killed_by_assertion": true,
+    "detail": {
+      "passed": [
+        "normalization_preserves_median_None_original_mother_and_unsupported_sixT",
+        "normalize_reject_missing_computable",
+        "normalize_reject_duplicate",
+        "normalize_reject_metadata_conflict"
+      ],
+      "assertion_failures": [
+        ""
+      ],
+      "errors": []
+    }
+  },
+  {
+    "mutant": "missing_becomes_zero",
+    "repo_tests": "NOT_APPLICABLE_SPEC_REFERENCE",
+    "assertion_failures": 1,
+    "errors": 0,
+    "exit_code": 1,
+    "pass_count": 4,
+    "killed_by_assertion": true,
+    "detail": {
+      "passed": [
+        "normalization_preserves_median_None_original_mother_and_unsupported_sixT",
+        "normalize_reject_missing_computable",
+        "normalize_reject_duplicate",
+        "normalize_reject_metadata_conflict"
+      ],
+      "assertion_failures": [
+        ""
+      ],
+      "errors": []
+    }
+  },
+  {
+    "mutant": "normalize_None_zero",
+    "repo_tests": "NOT_APPLICABLE_SPEC_REFERENCE",
+    "assertion_failures": 1,
+    "errors": 0,
+    "exit_code": 1,
+    "pass_count": 9,
+    "killed_by_assertion": true,
+    "detail": {
+      "passed": [
+        "separate_metric_endpoint_None_and_COMMON6T_AVAILABLE",
+        "axis_times_threshold_common_and_no_cross_axis_collapse_fixed_empty_cells",
+        "reject_duplicate",
+        "reject_endpoint_conflict",
+        "reject_identity_conflict",
+        "reject_accuracy_range",
+        "reject_negative_count",
+        "reject_fraction_bool",
+        "reject_numeric_string"
+      ],
+      "assertion_failures": [
+        ""
+      ],
+      "errors": []
+    }
+  },
+  {
+    "mutant": "normalize_omit_invalid_mother",
+    "repo_tests": "NOT_APPLICABLE_SPEC_REFERENCE",
+    "assertion_failures": 1,
+    "errors": 0,
+    "exit_code": 1,
+    "pass_count": 9,
+    "killed_by_assertion": true,
+    "detail": {
+      "passed": [
+        "separate_metric_endpoint_None_and_COMMON6T_AVAILABLE",
+        "axis_times_threshold_common_and_no_cross_axis_collapse_fixed_empty_cells",
+        "reject_duplicate",
+        "reject_endpoint_conflict",
+        "reject_identity_conflict",
+        "reject_accuracy_range",
+        "reject_negative_count",
+        "reject_fraction_bool",
+        "reject_numeric_string"
+      ],
+      "assertion_failures": [
+        ""
+      ],
+      "errors": []
+    }
+  },
+  {
+    "mutant": "normalize_steal_marker_baseline",
+    "repo_tests": "NOT_APPLICABLE_SPEC_REFERENCE",
+    "assertion_failures": 1,
+    "errors": 0,
+    "exit_code": 1,
+    "pass_count": 9,
+    "killed_by_assertion": true,
+    "detail": {
+      "passed": [
+        "separate_metric_endpoint_None_and_COMMON6T_AVAILABLE",
+        "axis_times_threshold_common_and_no_cross_axis_collapse_fixed_empty_cells",
+        "reject_duplicate",
+        "reject_endpoint_conflict",
+        "reject_identity_conflict",
+        "reject_accuracy_range",
+        "reject_negative_count",
+        "reject_fraction_bool",
+        "reject_numeric_string"
+      ],
+      "assertion_failures": [
+        ""
+      ],
+      "errors": []
+    }
+  }
+]

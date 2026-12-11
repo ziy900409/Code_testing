@@ -1,0 +1,132 @@
+{
+  "status": "PASS_MOTION_TIME_ASSOCIATION_ENGINEERING",
+  "blockers": [],
+  "sources": {
+    "tests/test_motion_time_association_engineering.py": "80c7183a4a4d0e13844cbf353c867da998fe56007aa151522c71e597ad60b2a7",
+    "tests/test_motion_time_association_io.py": "a03b281af4e3d91c72fad5d1bf4da8dd6952426625142806f4b2efc77b556218",
+    "tests/test_motion_time_association_models.py": "3574262f1fc54c8c365709836536f034edfd31918f18900b759395263ea55ac5",
+    "tests/test_motion_time_association_report.py": "262122bbe54849ea21ad51c7f37dcafa93a2ffbfba0bc9e59c20d45ef5229c15",
+    "tests/test_motion_time_association_run.py": "9ba40f4d99d9b552ea907d1d1db0b609e81e06b0d6c7c9728e11ea70cc5ec1b6",
+    "tests/test_motion_time_association_sources.py": "ec3a10ab7d12670591952db4e0e36280cb273f04623cd2dfeb4aa5d9a87c7a2d",
+    "tests/test_motion_time_association_validation.py": "e37090c9f44efc8a49f5b36a857fc3ff20fed5bf1abbcc83b63630b42545a54f",
+    "tools/angle_emg_score.py": "e794ae5b7aa5c34b2c1d2cf019af7d3b10454f2f2855d2912ce187a401107d15",
+    "tools/asymmetry_exploration.py": "2f367cbfd6da4b11bce66b7e2d1f8dfd0b3861351ceaa4f3b707b95b8007aa2d",
+    "tools/asymmetry_exploration_run.py": "eeee2ee932b79f5f4be1ef2d89d902463d9dfe72ad92adcc38659872b4f08603",
+    "tools/cortex_staging_exploration.py": "ddb493421e59efa3771c5765d5fef98a13ae8fa55a5705db554fe5f920265f41",
+    "tools/motion_time_association_engineering.py": "c666a7883343d4f349cc734885d459b122a695b7bea789ae7ef337bcc9d144cd",
+    "tools/motion_time_association_io.py": "c671b4e36526cef65d0852254f9819fcf643c473619b7bde26a09dabac210d7e",
+    "tools/motion_time_association_models.py": "01e3c57d342b555d2d2e09c833e6aa4e1ec4d0da90a9f3e70fdd8665bd83660d",
+    "tools/motion_time_association_report.py": "cb2c4988e134fa35c0c25bfcf6a8f3e48409c7e4a8624eb8514d7020aaf7109d",
+    "tools/motion_time_association_run.py": "8c96b819ff0be5bdaf9e7345e9da31f6ddc1fc527aaf5bd4a0fb6a1949fbc27f",
+    "tools/motion_time_association_sources.py": "75101b104c80b8ab70e49369ed252a301115cf1d29fc858d8874b9b0fc6ca02a",
+    "tools/motion_time_association_validate.py": "7eb8acfd02478384f3c9f1f864b3b56792246a35d6bcde974d94866026f2d402",
+    "tools/motion_time_robustness_io.py": "12bef06558596cdd62e4ca2e7cd958786dc7909e6e498cfcc7bddb42cf372fad",
+    "tools/performance_motion.py": "939ea4578dcaa19bf55d44c915340092949cff694c890020790496827b07d613",
+    "tools/performance_motion_sources.py": "22da9558f89abbb69f661133447f2b5721bba3a18867886685eca3817651463a",
+    "tools/reproduction_io.py": "8c7c7323bfd05746f12aee19be1f330ea3a9558faf8dc82247a0411e5deb7149",
+    "verification/motion_time_association/analysis_config.json": "2454c1420f6dde12dcd7b7f1c208e2a868549109af774b8d86f5c779f994d011",
+    "verification/motion_time_association/BASELINE.json": "5d60fd966ebdf9828c48504b4a4db77e57171cdc2e701af2a849039de0cb34cd",
+    "verification/motion_time_association/entry/inputs.py": "53dd83b9bffa15f21cd24054f52d682e4d15c1f0937298b4cdc5dd6e2f8ce77c",
+    "verification/motion_time_association/entry/mutation.py": "b17e551667f2ddd4f7a0ea678142dfc1933158b3845e764bee482947bc7dd8e2",
+    "verification/motion_time_association/entry/SPEC.md": "88d02dae126ba2ffb765f6fd99ede36b2f0062cb19c48285614b2938240e66a2",
+    "verification/motion_time_association/io/mutation.py": "d2e0d96381c1738524e04dda209d36fbb748a389d2d0067f312f51c3e32bd84a",
+    "verification/motion_time_association/io/SPEC.md": "c9c6453c2faaec4621f7aa56d00736fc966a416847286a5677cb2c066f851374",
+    "verification/motion_time_association/models/engineering.py": "21ee278ef5de14b8b06fbc9e7a1ffde836074a9383c1dfbf98ee19862b4c3f6b",
+    "verification/motion_time_association/models/impact.py": "a6d36f6f3562fd46feb60099bb35d35a6a8a24fe31cd581a1af9e6689f7aa55e",
+    "verification/motion_time_association/models/inputs.py": "aabcb9ccfce79ed47f9144ca67b9bf658222d7d2ef0611238880d3edd8653595",
+    "verification/motion_time_association/models/SPEC_PROPOSAL.md": "a4fd57cd0783f4b00be78fbfc5d73598c86abfc37b177b2e273285f830f4fdbe",
+    "verification/motion_time_association/models/trace_inputs.py": "c1e97f992951e21be292758aa1aa57b35618a7133c8aa932bd9d05e994837b36",
+    "verification/motion_time_association/models/write_verify.py": "d299dfac5e1f6cb050dcf6d5adea04e3782624c8a084d59750d7556ed2c9eb68",
+    "verification/motion_time_association/reporting/checks.py": "c842e3e50fae8065f65fc8ccee506bd7242c8cd09b5071590fb374a964ac8d5c",
+    "verification/motion_time_association/reporting/mutation.py": "1021cee3adb7a17ef58264c1604b31a08a8d332eb66f49c1443d9e74df755272",
+    "verification/motion_time_association/reporting/SPEC.md": "96c3d5a39062ac7679f143704c89630c2ee2f752327e1e772f0a2ec33c62edef",
+    "verification/motion_time_association/sources/checks.py": "67d26ccd8260671e07a7a017505444903235d65b8632b10fce2969d6f9865711",
+    "verification/motion_time_association/sources/inputs.py": "1ae00087f849d6b49b27f41c9ec43f1a70e5632d1afb4df2e4bd7ebd37e916df",
+    "verification/motion_time_association/sources/mutation.py": "4b9c279a18bcd9c8d0d49d7aceb25c0fd61ab8319e7c52fc4937538060565b78",
+    "verification/motion_time_association/sources/SPEC.md": "c4c25e7ed81e340e9bbf2288d57078628601732742a23c37fbca4e25e195aeee",
+    "verification/motion_time_association/sources/SPEC_PROPOSAL.md": "e21f587050849f085217caad80ef67693dddebd301e5c8aadd2703a4a194e889",
+    "verification/motion_time_association/SPEC.md": "8b2966898ac75b8cd82fa485b4f1628c69463195f91449ee794cf732b349f05d",
+    "verification/motion_time_association/validation/checks.py": "5ca068d215941dc457358065b084a158921a560a169836e9a7c55f1555850c30",
+    "verification/motion_time_association/validation/cohort_checks.py": "2714bb472a78fd698fe0b9352fb4e39834eed4ada79adc16e0a3c6be8ee0547e",
+    "verification/motion_time_association/validation/engineering.py": "3d50d5ed0890acd41fc50fac942078d07719cc58ef70531c5667953546059ac2",
+    "verification/motion_time_association/validation/inputs.py": "78230cf1dbec82eeead12be0a8f329955afed62e8c48e3f2a775cb7012de4853",
+    "verification/motion_time_association/validation/io_checks.py": "ba0defe6d6b7b9ed331b211ed9db838c8e43889b45623e90dc12664e6bfd3ae6",
+    "verification/motion_time_association/validation/SPEC.md": "a88f3d879cd90b5e406c6b24005f772905fa8933486316dc55b67d322f036880",
+    "verification/motion_time_association/validation/validator_checks.py": "9948b5848cf333b15c6f44c2b2bbdc58e872eb3368f605a639108347821aad11"
+  },
+  "units": {
+    "models": {
+      "status": "PASS_FRESH"
+    },
+    "sources": {
+      "status": "PASS_FRESH"
+    },
+    "validation": {
+      "status": "PASS_FRESH"
+    },
+    "io": {
+      "status": "PASS_FRESH"
+    },
+    "report": {
+      "status": "PASS_FRESH"
+    }
+  },
+  "evidence": {
+    "models": "PASS_CURRENT_SOURCE_SHA",
+    "sources": "PASS_CURRENT_SOURCE_SHA",
+    "validation": "PASS_CURRENT_SOURCE_SHA",
+    "entry": "PASS_CURRENT_SOURCE_SHA"
+  },
+  "smoke": "PASS_SYNTHETIC_SMOKE",
+  "baseline_guard": {
+    "status": "PASS_HISTORICAL_BYTES_UNCHANGED",
+    "head": "8e6cace7d86d5efcc8c3f41e5cb92752782775c0",
+    "files": 1370,
+    "guarded_files": 1365,
+    "exclusion_decision": "D016",
+    "unguarded_navigation": [
+      {
+        "path": "LabProject/non2run/README.md",
+        "present": true,
+        "unchanged_from_base": false,
+        "base_sha256": "d3ada78747cd16f5c56d86af39193fd12ac0823b9c79c62b12559f8c709824b9",
+        "current_sha256": "fa829ad66a5344f362cbb82da509d312f56e58a0d9af8a4cf03dfd5c3148afeb"
+      },
+      {
+        "path": "LabProject/non2run/PROGRESS.md",
+        "present": true,
+        "unchanged_from_base": false,
+        "base_sha256": "041253c7ddb6db3da97699f837b4769b01dd6d93f2a6dc91d4409a21830fd28a",
+        "current_sha256": "04933b62a8687418874286c6d94daf68e6a663b27ae6b82c8247b423bb5dc9bd"
+      },
+      {
+        "path": "LabProject/non2run/READINESS.md",
+        "present": true,
+        "unchanged_from_base": false,
+        "base_sha256": "bfb14248ca6f81f35e9ab0ef5a5545693832058bf9b39e463d3f48ab78e766c1",
+        "current_sha256": "b66fdf49b0ae11a0ebbb3f209f3f053207ee2dfe962d4b8d238cfa2040d835c2"
+      },
+      {
+        "path": "LabProject/non2run/NAVIGATION_HANDOFF.md",
+        "present": true,
+        "unchanged_from_base": false,
+        "base_sha256": "c18b8be67a7adc413599006558b58356563dbbde46306bf42304d53b9390105e",
+        "current_sha256": "468a7ed66b691250b32ffbcfa3c1d2a2407ffa2363887fd6fb32675ddd72d652"
+      },
+      {
+        "path": "LabProject/non2run/ARCHIVE_NAVIGATION.md",
+        "present": true,
+        "unchanged_from_base": true,
+        "base_sha256": "290f17097dcdba1e67d799de147c24b2965ad5f2077465b9d7b3a5851430cf9e",
+        "current_sha256": "290f17097dcdba1e67d799de147c24b2965ad5f2077465b9d7b3a5851430cf9e"
+      }
+    ],
+    "manifest_sha256": "5d60fd966ebdf9828c48504b4a4db77e57171cdc2e701af2a849039de0cb34cd"
+  },
+  "method_status": "PROVISIONAL",
+  "researcher_status_judge": null,
+  "retention_final_judgement": null,
+  "independent_measurement_validated": false,
+  "independent_reference_status": "NOT_ESTABLISHED",
+  "score_gate": "USER_AUTHORIZED_EXPLORATORY_ONLY"
+}

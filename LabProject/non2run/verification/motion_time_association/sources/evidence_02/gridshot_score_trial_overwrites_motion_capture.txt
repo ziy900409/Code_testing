@@ -1,0 +1,14 @@
+RESULT_JSON={"tests": 13, "assertion_failures": 1, "errors": 0}
+.....F.......
+======================================================================
+FAIL: test_full_source_preflight_retains_motion_trial_and_score_source (test_motion_time_association_sources.SourceTests.test_full_source_preflight_retains_motion_trial_and_score_source)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_sources_mutation_6j990sid\unit\tests\test_motion_time_association_sources.py", line 49, in test_full_source_preflight_retains_motion_trial_and_score_source
+    self.assertTrue(all(r['capture_trial'] == 2 and r['Score'] == 120 for r in p['rows']))
+AssertionError: False is not true
+
+----------------------------------------------------------------------
+Ran 13 tests in 10.655s
+
+FAILED (failures=1)

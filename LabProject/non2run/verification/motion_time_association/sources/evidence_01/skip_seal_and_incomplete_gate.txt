@@ -1,0 +1,24 @@
+RESULT_JSON={"tests": 13, "assertion_failures": 2, "errors": 0}
+..F....F.....
+======================================================================
+FAIL: test_entry_seal_mismatch_is_rejected (test_motion_time_association_sources.SourceTests.test_entry_seal_mismatch_is_rejected)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_sources_mutation_7fv9b_vp\unit\tests\test_motion_time_association_sources.py", line 37, in test_entry_seal_mismatch_is_rejected
+    with self.assertRaisesRegex(ValueError, 'SEAL_HASH_MISMATCH'):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_incomplete_archive_is_never_accepted (test_motion_time_association_sources.SourceTests.test_incomplete_archive_is_never_accepted)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_sources_mutation_7fv9b_vp\unit\tests\test_motion_time_association_sources.py", line 42, in test_incomplete_archive_is_never_accepted
+    with self.assertRaisesRegex(ValueError, 'INCOMPLETE_ARCHIVE'):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+----------------------------------------------------------------------
+Ran 13 tests in 9.077s
+
+FAILED (failures=2)

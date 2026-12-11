@@ -1,0 +1,970 @@
+== unittest ==
+RESULT_JSON={"tests": 33, "assertion_failures": 80, "errors": 0}
+...........FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF..............FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF......
+======================================================================
+FAIL: test_stress_figures_and_ranges_bind_all_cells (test_motion_time_association_report.AllNonestimableReportTests.test_stress_figures_and_ranges_bind_all_cells) (axis='rule_grid', outcome='Score', task='LargeFlick', metric='low_speed_fraction', kind='COMMON_ALL_AXIS_AND_THRESHOLDS')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\stress_wrong_rule_grid_baseline\tests\test_motion_time_association_report.py", line 512, in test_stress_figures_and_ranges_bind_all_cells
+    self.assertEqual(row['baseline_scenario_id'], baseline_id)
+AssertionError: 'min_0_gap_0' != 'min_0.1_gap_0.05'
+- min_0_gap_0
++ min_0.1_gap_0.05
+?      ++      +++
+
+
+======================================================================
+FAIL: test_stress_figures_and_ranges_bind_all_cells (test_motion_time_association_report.AllNonestimableReportTests.test_stress_figures_and_ranges_bind_all_cells) (axis='rule_grid', outcome='Score', task='LargeFlick', metric='low_speed_fraction', kind='AVAILABLE')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\stress_wrong_rule_grid_baseline\tests\test_motion_time_association_report.py", line 512, in test_stress_figures_and_ranges_bind_all_cells
+    self.assertEqual(row['baseline_scenario_id'], baseline_id)
+AssertionError: 'min_0_gap_0' != 'min_0.1_gap_0.05'
+- min_0_gap_0
++ min_0.1_gap_0.05
+?      ++      +++
+
+
+======================================================================
+FAIL: test_stress_figures_and_ranges_bind_all_cells (test_motion_time_association_report.AllNonestimableReportTests.test_stress_figures_and_ranges_bind_all_cells) (axis='rule_grid', outcome='Score', task='LargeFlick', metric='moving_speed_median', kind='COMMON_ALL_AXIS_AND_THRESHOLDS')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\stress_wrong_rule_grid_baseline\tests\test_motion_time_association_report.py", line 512, in test_stress_figures_and_ranges_bind_all_cells
+    self.assertEqual(row['baseline_scenario_id'], baseline_id)
+AssertionError: 'min_0_gap_0' != 'min_0.1_gap_0.05'
+- min_0_gap_0
++ min_0.1_gap_0.05
+?      ++      +++
+
+
+======================================================================
+FAIL: test_stress_figures_and_ranges_bind_all_cells (test_motion_time_association_report.AllNonestimableReportTests.test_stress_figures_and_ranges_bind_all_cells) (axis='rule_grid', outcome='Score', task='LargeFlick', metric='moving_speed_median', kind='AVAILABLE')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\stress_wrong_rule_grid_baseline\tests\test_motion_time_association_report.py", line 512, in test_stress_figures_and_ranges_bind_all_cells
+    self.assertEqual(row['baseline_scenario_id'], baseline_id)
+AssertionError: 'min_0_gap_0' != 'min_0.1_gap_0.05'
+- min_0_gap_0
++ min_0.1_gap_0.05
+?      ++      +++
+
+
+======================================================================
+FAIL: test_stress_figures_and_ranges_bind_all_cells (test_motion_time_association_report.AllNonestimableReportTests.test_stress_figures_and_ranges_bind_all_cells) (axis='rule_grid', outcome='Score', task='SmallFlick', metric='low_speed_fraction', kind='COMMON_ALL_AXIS_AND_THRESHOLDS')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\stress_wrong_rule_grid_baseline\tests\test_motion_time_association_report.py", line 512, in test_stress_figures_and_ranges_bind_all_cells
+    self.assertEqual(row['baseline_scenario_id'], baseline_id)
+AssertionError: 'min_0_gap_0' != 'min_0.1_gap_0.05'
+- min_0_gap_0
++ min_0.1_gap_0.05
+?      ++      +++
+
+
+======================================================================
+FAIL: test_stress_figures_and_ranges_bind_all_cells (test_motion_time_association_report.AllNonestimableReportTests.test_stress_figures_and_ranges_bind_all_cells) (axis='rule_grid', outcome='Score', task='SmallFlick', metric='low_speed_fraction', kind='AVAILABLE')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\stress_wrong_rule_grid_baseline\tests\test_motion_time_association_report.py", line 512, in test_stress_figures_and_ranges_bind_all_cells
+    self.assertEqual(row['baseline_scenario_id'], baseline_id)
+AssertionError: 'min_0_gap_0' != 'min_0.1_gap_0.05'
+- min_0_gap_0
++ min_0.1_gap_0.05
+?      ++      +++
+
+
+======================================================================
+FAIL: test_stress_figures_and_ranges_bind_all_cells (test_motion_time_association_report.AllNonestimableReportTests.test_stress_figures_and_ranges_bind_all_cells) (axis='rule_grid', outcome='Score', task='SmallFlick', metric='moving_speed_median', kind='COMMON_ALL_AXIS_AND_THRESHOLDS')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\stress_wrong_rule_grid_baseline\tests\test_motion_time_association_report.py", line 512, in test_stress_figures_and_ranges_bind_all_cells
+    self.assertEqual(row['baseline_scenario_id'], baseline_id)
+AssertionError: 'min_0_gap_0' != 'min_0.1_gap_0.05'
+- min_0_gap_0
++ min_0.1_gap_0.05
+?      ++      +++
+
+
+======================================================================
+FAIL: test_stress_figures_and_ranges_bind_all_cells (test_motion_time_association_report.AllNonestimableReportTests.test_stress_figures_and_ranges_bind_all_cells) (axis='rule_grid', outcome='Score', task='SmallFlick', metric='moving_speed_median', kind='AVAILABLE')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\stress_wrong_rule_grid_baseline\tests\test_motion_time_association_report.py", line 512, in test_stress_figures_and_ranges_bind_all_cells
+    self.assertEqual(row['baseline_scenario_id'], baseline_id)
+AssertionError: 'min_0_gap_0' != 'min_0.1_gap_0.05'
+- min_0_gap_0
++ min_0.1_gap_0.05
+?      ++      +++
+
+
+======================================================================
+FAIL: test_stress_figures_and_ranges_bind_all_cells (test_motion_time_association_report.AllNonestimableReportTests.test_stress_figures_and_ranges_bind_all_cells) (axis='rule_grid', outcome='Score', task='SmallTrack', metric='low_speed_fraction', kind='COMMON_ALL_AXIS_AND_THRESHOLDS')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\stress_wrong_rule_grid_baseline\tests\test_motion_time_association_report.py", line 512, in test_stress_figures_and_ranges_bind_all_cells
+    self.assertEqual(row['baseline_scenario_id'], baseline_id)
+AssertionError: 'min_0_gap_0' != 'min_0.1_gap_0.05'
+- min_0_gap_0
++ min_0.1_gap_0.05
+?      ++      +++
+
+
+======================================================================
+FAIL: test_stress_figures_and_ranges_bind_all_cells (test_motion_time_association_report.AllNonestimableReportTests.test_stress_figures_and_ranges_bind_all_cells) (axis='rule_grid', outcome='Score', task='SmallTrack', metric='low_speed_fraction', kind='AVAILABLE')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\stress_wrong_rule_grid_baseline\tests\test_motion_time_association_report.py", line 512, in test_stress_figures_and_ranges_bind_all_cells
+    self.assertEqual(row['baseline_scenario_id'], baseline_id)
+AssertionError: 'min_0_gap_0' != 'min_0.1_gap_0.05'
+- min_0_gap_0
++ min_0.1_gap_0.05
+?      ++      +++
+
+
+======================================================================
+FAIL: test_stress_figures_and_ranges_bind_all_cells (test_motion_time_association_report.AllNonestimableReportTests.test_stress_figures_and_ranges_bind_all_cells) (axis='rule_grid', outcome='Score', task='SmallTrack', metric='moving_speed_median', kind='COMMON_ALL_AXIS_AND_THRESHOLDS')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\stress_wrong_rule_grid_baseline\tests\test_motion_time_association_report.py", line 512, in test_stress_figures_and_ranges_bind_all_cells
+    self.assertEqual(row['baseline_scenario_id'], baseline_id)
+AssertionError: 'min_0_gap_0' != 'min_0.1_gap_0.05'
+- min_0_gap_0
++ min_0.1_gap_0.05
+?      ++      +++
+
+
+======================================================================
+FAIL: test_stress_figures_and_ranges_bind_all_cells (test_motion_time_association_report.AllNonestimableReportTests.test_stress_figures_and_ranges_bind_all_cells) (axis='rule_grid', outcome='Score', task='SmallTrack', metric='moving_speed_median', kind='AVAILABLE')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\stress_wrong_rule_grid_baseline\tests\test_motion_time_association_report.py", line 512, in test_stress_figures_and_ranges_bind_all_cells
+    self.assertEqual(row['baseline_scenario_id'], baseline_id)
+AssertionError: 'min_0_gap_0' != 'min_0.1_gap_0.05'
+- min_0_gap_0
++ min_0.1_gap_0.05
+?      ++      +++
+
+
+======================================================================
+FAIL: test_stress_figures_and_ranges_bind_all_cells (test_motion_time_association_report.AllNonestimableReportTests.test_stress_figures_and_ranges_bind_all_cells) (axis='rule_grid', outcome='Score', task='GridShot', metric='low_speed_fraction', kind='COMMON_ALL_AXIS_AND_THRESHOLDS')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\stress_wrong_rule_grid_baseline\tests\test_motion_time_association_report.py", line 512, in test_stress_figures_and_ranges_bind_all_cells
+    self.assertEqual(row['baseline_scenario_id'], baseline_id)
+AssertionError: 'min_0_gap_0' != 'min_0.1_gap_0.05'
+- min_0_gap_0
++ min_0.1_gap_0.05
+?      ++      +++
+
+
+======================================================================
+FAIL: test_stress_figures_and_ranges_bind_all_cells (test_motion_time_association_report.AllNonestimableReportTests.test_stress_figures_and_ranges_bind_all_cells) (axis='rule_grid', outcome='Score', task='GridShot', metric='low_speed_fraction', kind='AVAILABLE')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\stress_wrong_rule_grid_baseline\tests\test_motion_time_association_report.py", line 512, in test_stress_figures_and_ranges_bind_all_cells
+    self.assertEqual(row['baseline_scenario_id'], baseline_id)
+AssertionError: 'min_0_gap_0' != 'min_0.1_gap_0.05'
+- min_0_gap_0
++ min_0.1_gap_0.05
+?      ++      +++
+
+
+======================================================================
+FAIL: test_stress_figures_and_ranges_bind_all_cells (test_motion_time_association_report.AllNonestimableReportTests.test_stress_figures_and_ranges_bind_all_cells) (axis='rule_grid', outcome='Score', task='GridShot', metric='moving_speed_median', kind='COMMON_ALL_AXIS_AND_THRESHOLDS')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\stress_wrong_rule_grid_baseline\tests\test_motion_time_association_report.py", line 512, in test_stress_figures_and_ranges_bind_all_cells
+    self.assertEqual(row['baseline_scenario_id'], baseline_id)
+AssertionError: 'min_0_gap_0' != 'min_0.1_gap_0.05'
+- min_0_gap_0
++ min_0.1_gap_0.05
+?      ++      +++
+
+
+======================================================================
+FAIL: test_stress_figures_and_ranges_bind_all_cells (test_motion_time_association_report.AllNonestimableReportTests.test_stress_figures_and_ranges_bind_all_cells) (axis='rule_grid', outcome='Score', task='GridShot', metric='moving_speed_median', kind='AVAILABLE')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\stress_wrong_rule_grid_baseline\tests\test_motion_time_association_report.py", line 512, in test_stress_figures_and_ranges_bind_all_cells
+    self.assertEqual(row['baseline_scenario_id'], baseline_id)
+AssertionError: 'min_0_gap_0' != 'min_0.1_gap_0.05'
+- min_0_gap_0
++ min_0.1_gap_0.05
+?      ++      +++
+
+
+======================================================================
+FAIL: test_stress_figures_and_ranges_bind_all_cells (test_motion_time_association_report.AllNonestimableReportTests.test_stress_figures_and_ranges_bind_all_cells) (axis='rule_grid', outcome='accuracy', task='LargeFlick', metric='low_speed_fraction', kind='COMMON_ALL_AXIS_AND_THRESHOLDS')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\stress_wrong_rule_grid_baseline\tests\test_motion_time_association_report.py", line 512, in test_stress_figures_and_ranges_bind_all_cells
+    self.assertEqual(row['baseline_scenario_id'], baseline_id)
+AssertionError: 'min_0_gap_0' != 'min_0.1_gap_0.05'
+- min_0_gap_0
++ min_0.1_gap_0.05
+?      ++      +++
+
+
+======================================================================
+FAIL: test_stress_figures_and_ranges_bind_all_cells (test_motion_time_association_report.AllNonestimableReportTests.test_stress_figures_and_ranges_bind_all_cells) (axis='rule_grid', outcome='accuracy', task='LargeFlick', metric='low_speed_fraction', kind='AVAILABLE')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\stress_wrong_rule_grid_baseline\tests\test_motion_time_association_report.py", line 512, in test_stress_figures_and_ranges_bind_all_cells
+    self.assertEqual(row['baseline_scenario_id'], baseline_id)
+AssertionError: 'min_0_gap_0' != 'min_0.1_gap_0.05'
+- min_0_gap_0
++ min_0.1_gap_0.05
+?      ++      +++
+
+
+======================================================================
+FAIL: test_stress_figures_and_ranges_bind_all_cells (test_motion_time_association_report.AllNonestimableReportTests.test_stress_figures_and_ranges_bind_all_cells) (axis='rule_grid', outcome='accuracy', task='LargeFlick', metric='moving_speed_median', kind='COMMON_ALL_AXIS_AND_THRESHOLDS')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\stress_wrong_rule_grid_baseline\tests\test_motion_time_association_report.py", line 512, in test_stress_figures_and_ranges_bind_all_cells
+    self.assertEqual(row['baseline_scenario_id'], baseline_id)
+AssertionError: 'min_0_gap_0' != 'min_0.1_gap_0.05'
+- min_0_gap_0
++ min_0.1_gap_0.05
+?      ++      +++
+
+
+======================================================================
+FAIL: test_stress_figures_and_ranges_bind_all_cells (test_motion_time_association_report.AllNonestimableReportTests.test_stress_figures_and_ranges_bind_all_cells) (axis='rule_grid', outcome='accuracy', task='LargeFlick', metric='moving_speed_median', kind='AVAILABLE')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\stress_wrong_rule_grid_baseline\tests\test_motion_time_association_report.py", line 512, in test_stress_figures_and_ranges_bind_all_cells
+    self.assertEqual(row['baseline_scenario_id'], baseline_id)
+AssertionError: 'min_0_gap_0' != 'min_0.1_gap_0.05'
+- min_0_gap_0
++ min_0.1_gap_0.05
+?      ++      +++
+
+
+======================================================================
+FAIL: test_stress_figures_and_ranges_bind_all_cells (test_motion_time_association_report.AllNonestimableReportTests.test_stress_figures_and_ranges_bind_all_cells) (axis='rule_grid', outcome='accuracy', task='SmallFlick', metric='low_speed_fraction', kind='COMMON_ALL_AXIS_AND_THRESHOLDS')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\stress_wrong_rule_grid_baseline\tests\test_motion_time_association_report.py", line 512, in test_stress_figures_and_ranges_bind_all_cells
+    self.assertEqual(row['baseline_scenario_id'], baseline_id)
+AssertionError: 'min_0_gap_0' != 'min_0.1_gap_0.05'
+- min_0_gap_0
++ min_0.1_gap_0.05
+?      ++      +++
+
+
+======================================================================
+FAIL: test_stress_figures_and_ranges_bind_all_cells (test_motion_time_association_report.AllNonestimableReportTests.test_stress_figures_and_ranges_bind_all_cells) (axis='rule_grid', outcome='accuracy', task='SmallFlick', metric='low_speed_fraction', kind='AVAILABLE')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\stress_wrong_rule_grid_baseline\tests\test_motion_time_association_report.py", line 512, in test_stress_figures_and_ranges_bind_all_cells
+    self.assertEqual(row['baseline_scenario_id'], baseline_id)
+AssertionError: 'min_0_gap_0' != 'min_0.1_gap_0.05'
+- min_0_gap_0
++ min_0.1_gap_0.05
+?      ++      +++
+
+
+======================================================================
+FAIL: test_stress_figures_and_ranges_bind_all_cells (test_motion_time_association_report.AllNonestimableReportTests.test_stress_figures_and_ranges_bind_all_cells) (axis='rule_grid', outcome='accuracy', task='SmallFlick', metric='moving_speed_median', kind='COMMON_ALL_AXIS_AND_THRESHOLDS')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\stress_wrong_rule_grid_baseline\tests\test_motion_time_association_report.py", line 512, in test_stress_figures_and_ranges_bind_all_cells
+    self.assertEqual(row['baseline_scenario_id'], baseline_id)
+AssertionError: 'min_0_gap_0' != 'min_0.1_gap_0.05'
+- min_0_gap_0
++ min_0.1_gap_0.05
+?      ++      +++
+
+
+======================================================================
+FAIL: test_stress_figures_and_ranges_bind_all_cells (test_motion_time_association_report.AllNonestimableReportTests.test_stress_figures_and_ranges_bind_all_cells) (axis='rule_grid', outcome='accuracy', task='SmallFlick', metric='moving_speed_median', kind='AVAILABLE')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\stress_wrong_rule_grid_baseline\tests\test_motion_time_association_report.py", line 512, in test_stress_figures_and_ranges_bind_all_cells
+    self.assertEqual(row['baseline_scenario_id'], baseline_id)
+AssertionError: 'min_0_gap_0' != 'min_0.1_gap_0.05'
+- min_0_gap_0
++ min_0.1_gap_0.05
+?      ++      +++
+
+
+======================================================================
+FAIL: test_stress_figures_and_ranges_bind_all_cells (test_motion_time_association_report.AllNonestimableReportTests.test_stress_figures_and_ranges_bind_all_cells) (axis='rule_grid', outcome='accuracy', task='SmallTrack', metric='low_speed_fraction', kind='COMMON_ALL_AXIS_AND_THRESHOLDS')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\stress_wrong_rule_grid_baseline\tests\test_motion_time_association_report.py", line 512, in test_stress_figures_and_ranges_bind_all_cells
+    self.assertEqual(row['baseline_scenario_id'], baseline_id)
+AssertionError: 'min_0_gap_0' != 'min_0.1_gap_0.05'
+- min_0_gap_0
++ min_0.1_gap_0.05
+?      ++      +++
+
+
+======================================================================
+FAIL: test_stress_figures_and_ranges_bind_all_cells (test_motion_time_association_report.AllNonestimableReportTests.test_stress_figures_and_ranges_bind_all_cells) (axis='rule_grid', outcome='accuracy', task='SmallTrack', metric='low_speed_fraction', kind='AVAILABLE')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\stress_wrong_rule_grid_baseline\tests\test_motion_time_association_report.py", line 512, in test_stress_figures_and_ranges_bind_all_cells
+    self.assertEqual(row['baseline_scenario_id'], baseline_id)
+AssertionError: 'min_0_gap_0' != 'min_0.1_gap_0.05'
+- min_0_gap_0
++ min_0.1_gap_0.05
+?      ++      +++
+
+
+======================================================================
+FAIL: test_stress_figures_and_ranges_bind_all_cells (test_motion_time_association_report.AllNonestimableReportTests.test_stress_figures_and_ranges_bind_all_cells) (axis='rule_grid', outcome='accuracy', task='SmallTrack', metric='moving_speed_median', kind='COMMON_ALL_AXIS_AND_THRESHOLDS')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\stress_wrong_rule_grid_baseline\tests\test_motion_time_association_report.py", line 512, in test_stress_figures_and_ranges_bind_all_cells
+    self.assertEqual(row['baseline_scenario_id'], baseline_id)
+AssertionError: 'min_0_gap_0' != 'min_0.1_gap_0.05'
+- min_0_gap_0
++ min_0.1_gap_0.05
+?      ++      +++
+
+
+======================================================================
+FAIL: test_stress_figures_and_ranges_bind_all_cells (test_motion_time_association_report.AllNonestimableReportTests.test_stress_figures_and_ranges_bind_all_cells) (axis='rule_grid', outcome='accuracy', task='SmallTrack', metric='moving_speed_median', kind='AVAILABLE')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\stress_wrong_rule_grid_baseline\tests\test_motion_time_association_report.py", line 512, in test_stress_figures_and_ranges_bind_all_cells
+    self.assertEqual(row['baseline_scenario_id'], baseline_id)
+AssertionError: 'min_0_gap_0' != 'min_0.1_gap_0.05'
+- min_0_gap_0
++ min_0.1_gap_0.05
+?      ++      +++
+
+
+======================================================================
+FAIL: test_stress_figures_and_ranges_bind_all_cells (test_motion_time_association_report.AllNonestimableReportTests.test_stress_figures_and_ranges_bind_all_cells) (axis='rule_grid', outcome='accuracy', task='GridShot', metric='low_speed_fraction', kind='COMMON_ALL_AXIS_AND_THRESHOLDS')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\stress_wrong_rule_grid_baseline\tests\test_motion_time_association_report.py", line 512, in test_stress_figures_and_ranges_bind_all_cells
+    self.assertEqual(row['baseline_scenario_id'], baseline_id)
+AssertionError: 'min_0_gap_0' != 'min_0.1_gap_0.05'
+- min_0_gap_0
++ min_0.1_gap_0.05
+?      ++      +++
+
+
+======================================================================
+FAIL: test_stress_figures_and_ranges_bind_all_cells (test_motion_time_association_report.AllNonestimableReportTests.test_stress_figures_and_ranges_bind_all_cells) (axis='rule_grid', outcome='accuracy', task='GridShot', metric='low_speed_fraction', kind='AVAILABLE')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\stress_wrong_rule_grid_baseline\tests\test_motion_time_association_report.py", line 512, in test_stress_figures_and_ranges_bind_all_cells
+    self.assertEqual(row['baseline_scenario_id'], baseline_id)
+AssertionError: 'min_0_gap_0' != 'min_0.1_gap_0.05'
+- min_0_gap_0
++ min_0.1_gap_0.05
+?      ++      +++
+
+
+======================================================================
+FAIL: test_stress_figures_and_ranges_bind_all_cells (test_motion_time_association_report.AllNonestimableReportTests.test_stress_figures_and_ranges_bind_all_cells) (axis='rule_grid', outcome='accuracy', task='GridShot', metric='moving_speed_median', kind='COMMON_ALL_AXIS_AND_THRESHOLDS')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\stress_wrong_rule_grid_baseline\tests\test_motion_time_association_report.py", line 512, in test_stress_figures_and_ranges_bind_all_cells
+    self.assertEqual(row['baseline_scenario_id'], baseline_id)
+AssertionError: 'min_0_gap_0' != 'min_0.1_gap_0.05'
+- min_0_gap_0
++ min_0.1_gap_0.05
+?      ++      +++
+
+
+======================================================================
+FAIL: test_stress_figures_and_ranges_bind_all_cells (test_motion_time_association_report.AllNonestimableReportTests.test_stress_figures_and_ranges_bind_all_cells) (axis='rule_grid', outcome='accuracy', task='GridShot', metric='moving_speed_median', kind='AVAILABLE')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\stress_wrong_rule_grid_baseline\tests\test_motion_time_association_report.py", line 512, in test_stress_figures_and_ranges_bind_all_cells
+    self.assertEqual(row['baseline_scenario_id'], baseline_id)
+AssertionError: 'min_0_gap_0' != 'min_0.1_gap_0.05'
+- min_0_gap_0
++ min_0.1_gap_0.05
+?      ++      +++
+
+
+======================================================================
+FAIL: test_stress_figures_and_ranges_bind_all_cells (test_motion_time_association_report.AllNonestimableReportTests.test_stress_figures_and_ranges_bind_all_cells) (axis='rule_grid', outcome='hittcount', task='LargeFlick', metric='low_speed_fraction', kind='COMMON_ALL_AXIS_AND_THRESHOLDS')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\stress_wrong_rule_grid_baseline\tests\test_motion_time_association_report.py", line 512, in test_stress_figures_and_ranges_bind_all_cells
+    self.assertEqual(row['baseline_scenario_id'], baseline_id)
+AssertionError: 'min_0_gap_0' != 'min_0.1_gap_0.05'
+- min_0_gap_0
++ min_0.1_gap_0.05
+?      ++      +++
+
+
+======================================================================
+FAIL: test_stress_figures_and_ranges_bind_all_cells (test_motion_time_association_report.AllNonestimableReportTests.test_stress_figures_and_ranges_bind_all_cells) (axis='rule_grid', outcome='hittcount', task='LargeFlick', metric='low_speed_fraction', kind='AVAILABLE')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\stress_wrong_rule_grid_baseline\tests\test_motion_time_association_report.py", line 512, in test_stress_figures_and_ranges_bind_all_cells
+    self.assertEqual(row['baseline_scenario_id'], baseline_id)
+AssertionError: 'min_0_gap_0' != 'min_0.1_gap_0.05'
+- min_0_gap_0
++ min_0.1_gap_0.05
+?      ++      +++
+
+
+======================================================================
+FAIL: test_stress_figures_and_ranges_bind_all_cells (test_motion_time_association_report.AllNonestimableReportTests.test_stress_figures_and_ranges_bind_all_cells) (axis='rule_grid', outcome='hittcount', task='LargeFlick', metric='moving_speed_median', kind='COMMON_ALL_AXIS_AND_THRESHOLDS')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\stress_wrong_rule_grid_baseline\tests\test_motion_time_association_report.py", line 512, in test_stress_figures_and_ranges_bind_all_cells
+    self.assertEqual(row['baseline_scenario_id'], baseline_id)
+AssertionError: 'min_0_gap_0' != 'min_0.1_gap_0.05'
+- min_0_gap_0
++ min_0.1_gap_0.05
+?      ++      +++
+
+
+======================================================================
+FAIL: test_stress_figures_and_ranges_bind_all_cells (test_motion_time_association_report.AllNonestimableReportTests.test_stress_figures_and_ranges_bind_all_cells) (axis='rule_grid', outcome='hittcount', task='LargeFlick', metric='moving_speed_median', kind='AVAILABLE')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\stress_wrong_rule_grid_baseline\tests\test_motion_time_association_report.py", line 512, in test_stress_figures_and_ranges_bind_all_cells
+    self.assertEqual(row['baseline_scenario_id'], baseline_id)
+AssertionError: 'min_0_gap_0' != 'min_0.1_gap_0.05'
+- min_0_gap_0
++ min_0.1_gap_0.05
+?      ++      +++
+
+
+======================================================================
+FAIL: test_stress_figures_and_ranges_bind_all_cells (test_motion_time_association_report.AllNonestimableReportTests.test_stress_figures_and_ranges_bind_all_cells) (axis='rule_grid', outcome='hittcount', task='SmallFlick', metric='low_speed_fraction', kind='COMMON_ALL_AXIS_AND_THRESHOLDS')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\stress_wrong_rule_grid_baseline\tests\test_motion_time_association_report.py", line 512, in test_stress_figures_and_ranges_bind_all_cells
+    self.assertEqual(row['baseline_scenario_id'], baseline_id)
+AssertionError: 'min_0_gap_0' != 'min_0.1_gap_0.05'
+- min_0_gap_0
++ min_0.1_gap_0.05
+?      ++      +++
+
+
+======================================================================
+FAIL: test_stress_figures_and_ranges_bind_all_cells (test_motion_time_association_report.AllNonestimableReportTests.test_stress_figures_and_ranges_bind_all_cells) (axis='rule_grid', outcome='hittcount', task='SmallFlick', metric='low_speed_fraction', kind='AVAILABLE')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\stress_wrong_rule_grid_baseline\tests\test_motion_time_association_report.py", line 512, in test_stress_figures_and_ranges_bind_all_cells
+    self.assertEqual(row['baseline_scenario_id'], baseline_id)
+AssertionError: 'min_0_gap_0' != 'min_0.1_gap_0.05'
+- min_0_gap_0
++ min_0.1_gap_0.05
+?      ++      +++
+
+
+======================================================================
+FAIL: test_stress_figures_and_ranges_bind_all_cells (test_motion_time_association_report.AllNonestimableReportTests.test_stress_figures_and_ranges_bind_all_cells) (axis='rule_grid', outcome='hittcount', task='SmallFlick', metric='moving_speed_median', kind='COMMON_ALL_AXIS_AND_THRESHOLDS')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\stress_wrong_rule_grid_baseline\tests\test_motion_time_association_report.py", line 512, in test_stress_figures_and_ranges_bind_all_cells
+    self.assertEqual(row['baseline_scenario_id'], baseline_id)
+AssertionError: 'min_0_gap_0' != 'min_0.1_gap_0.05'
+- min_0_gap_0
++ min_0.1_gap_0.05
+?      ++      +++
+
+
+======================================================================
+FAIL: test_stress_figures_and_ranges_bind_all_cells (test_motion_time_association_report.AllNonestimableReportTests.test_stress_figures_and_ranges_bind_all_cells) (axis='rule_grid', outcome='hittcount', task='SmallFlick', metric='moving_speed_median', kind='AVAILABLE')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\stress_wrong_rule_grid_baseline\tests\test_motion_time_association_report.py", line 512, in test_stress_figures_and_ranges_bind_all_cells
+    self.assertEqual(row['baseline_scenario_id'], baseline_id)
+AssertionError: 'min_0_gap_0' != 'min_0.1_gap_0.05'
+- min_0_gap_0
++ min_0.1_gap_0.05
+?      ++      +++
+
+
+======================================================================
+FAIL: test_stress_figures_and_ranges_bind_all_cells (test_motion_time_association_report.EstimableReportTests.test_stress_figures_and_ranges_bind_all_cells) (axis='rule_grid', outcome='Score', task='LargeFlick', metric='low_speed_fraction', kind='COMMON_ALL_AXIS_AND_THRESHOLDS')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\stress_wrong_rule_grid_baseline\tests\test_motion_time_association_report.py", line 512, in test_stress_figures_and_ranges_bind_all_cells
+    self.assertEqual(row['baseline_scenario_id'], baseline_id)
+AssertionError: 'min_0_gap_0' != 'min_0.1_gap_0.05'
+- min_0_gap_0
++ min_0.1_gap_0.05
+?      ++      +++
+
+
+======================================================================
+FAIL: test_stress_figures_and_ranges_bind_all_cells (test_motion_time_association_report.EstimableReportTests.test_stress_figures_and_ranges_bind_all_cells) (axis='rule_grid', outcome='Score', task='LargeFlick', metric='low_speed_fraction', kind='AVAILABLE')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\stress_wrong_rule_grid_baseline\tests\test_motion_time_association_report.py", line 512, in test_stress_figures_and_ranges_bind_all_cells
+    self.assertEqual(row['baseline_scenario_id'], baseline_id)
+AssertionError: 'min_0_gap_0' != 'min_0.1_gap_0.05'
+- min_0_gap_0
++ min_0.1_gap_0.05
+?      ++      +++
+
+
+======================================================================
+FAIL: test_stress_figures_and_ranges_bind_all_cells (test_motion_time_association_report.EstimableReportTests.test_stress_figures_and_ranges_bind_all_cells) (axis='rule_grid', outcome='Score', task='LargeFlick', metric='moving_speed_median', kind='COMMON_ALL_AXIS_AND_THRESHOLDS')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\stress_wrong_rule_grid_baseline\tests\test_motion_time_association_report.py", line 512, in test_stress_figures_and_ranges_bind_all_cells
+    self.assertEqual(row['baseline_scenario_id'], baseline_id)
+AssertionError: 'min_0_gap_0' != 'min_0.1_gap_0.05'
+- min_0_gap_0
++ min_0.1_gap_0.05
+?      ++      +++
+
+
+======================================================================
+FAIL: test_stress_figures_and_ranges_bind_all_cells (test_motion_time_association_report.EstimableReportTests.test_stress_figures_and_ranges_bind_all_cells) (axis='rule_grid', outcome='Score', task='LargeFlick', metric='moving_speed_median', kind='AVAILABLE')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\stress_wrong_rule_grid_baseline\tests\test_motion_time_association_report.py", line 512, in test_stress_figures_and_ranges_bind_all_cells
+    self.assertEqual(row['baseline_scenario_id'], baseline_id)
+AssertionError: 'min_0_gap_0' != 'min_0.1_gap_0.05'
+- min_0_gap_0
++ min_0.1_gap_0.05
+?      ++      +++
+
+
+======================================================================
+FAIL: test_stress_figures_and_ranges_bind_all_cells (test_motion_time_association_report.EstimableReportTests.test_stress_figures_and_ranges_bind_all_cells) (axis='rule_grid', outcome='Score', task='SmallFlick', metric='low_speed_fraction', kind='COMMON_ALL_AXIS_AND_THRESHOLDS')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\stress_wrong_rule_grid_baseline\tests\test_motion_time_association_report.py", line 512, in test_stress_figures_and_ranges_bind_all_cells
+    self.assertEqual(row['baseline_scenario_id'], baseline_id)
+AssertionError: 'min_0_gap_0' != 'min_0.1_gap_0.05'
+- min_0_gap_0
++ min_0.1_gap_0.05
+?      ++      +++
+
+
+======================================================================
+FAIL: test_stress_figures_and_ranges_bind_all_cells (test_motion_time_association_report.EstimableReportTests.test_stress_figures_and_ranges_bind_all_cells) (axis='rule_grid', outcome='Score', task='SmallFlick', metric='low_speed_fraction', kind='AVAILABLE')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\stress_wrong_rule_grid_baseline\tests\test_motion_time_association_report.py", line 512, in test_stress_figures_and_ranges_bind_all_cells
+    self.assertEqual(row['baseline_scenario_id'], baseline_id)
+AssertionError: 'min_0_gap_0' != 'min_0.1_gap_0.05'
+- min_0_gap_0
++ min_0.1_gap_0.05
+?      ++      +++
+
+
+======================================================================
+FAIL: test_stress_figures_and_ranges_bind_all_cells (test_motion_time_association_report.EstimableReportTests.test_stress_figures_and_ranges_bind_all_cells) (axis='rule_grid', outcome='Score', task='SmallFlick', metric='moving_speed_median', kind='COMMON_ALL_AXIS_AND_THRESHOLDS')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\stress_wrong_rule_grid_baseline\tests\test_motion_time_association_report.py", line 512, in test_stress_figures_and_ranges_bind_all_cells
+    self.assertEqual(row['baseline_scenario_id'], baseline_id)
+AssertionError: 'min_0_gap_0' != 'min_0.1_gap_0.05'
+- min_0_gap_0
++ min_0.1_gap_0.05
+?      ++      +++
+
+
+======================================================================
+FAIL: test_stress_figures_and_ranges_bind_all_cells (test_motion_time_association_report.EstimableReportTests.test_stress_figures_and_ranges_bind_all_cells) (axis='rule_grid', outcome='Score', task='SmallFlick', metric='moving_speed_median', kind='AVAILABLE')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\stress_wrong_rule_grid_baseline\tests\test_motion_time_association_report.py", line 512, in test_stress_figures_and_ranges_bind_all_cells
+    self.assertEqual(row['baseline_scenario_id'], baseline_id)
+AssertionError: 'min_0_gap_0' != 'min_0.1_gap_0.05'
+- min_0_gap_0
++ min_0.1_gap_0.05
+?      ++      +++
+
+
+======================================================================
+FAIL: test_stress_figures_and_ranges_bind_all_cells (test_motion_time_association_report.EstimableReportTests.test_stress_figures_and_ranges_bind_all_cells) (axis='rule_grid', outcome='Score', task='SmallTrack', metric='low_speed_fraction', kind='COMMON_ALL_AXIS_AND_THRESHOLDS')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\stress_wrong_rule_grid_baseline\tests\test_motion_time_association_report.py", line 512, in test_stress_figures_and_ranges_bind_all_cells
+    self.assertEqual(row['baseline_scenario_id'], baseline_id)
+AssertionError: 'min_0_gap_0' != 'min_0.1_gap_0.05'
+- min_0_gap_0
++ min_0.1_gap_0.05
+?      ++      +++
+
+
+======================================================================
+FAIL: test_stress_figures_and_ranges_bind_all_cells (test_motion_time_association_report.EstimableReportTests.test_stress_figures_and_ranges_bind_all_cells) (axis='rule_grid', outcome='Score', task='SmallTrack', metric='low_speed_fraction', kind='AVAILABLE')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\stress_wrong_rule_grid_baseline\tests\test_motion_time_association_report.py", line 512, in test_stress_figures_and_ranges_bind_all_cells
+    self.assertEqual(row['baseline_scenario_id'], baseline_id)
+AssertionError: 'min_0_gap_0' != 'min_0.1_gap_0.05'
+- min_0_gap_0
++ min_0.1_gap_0.05
+?      ++      +++
+
+
+======================================================================
+FAIL: test_stress_figures_and_ranges_bind_all_cells (test_motion_time_association_report.EstimableReportTests.test_stress_figures_and_ranges_bind_all_cells) (axis='rule_grid', outcome='Score', task='SmallTrack', metric='moving_speed_median', kind='COMMON_ALL_AXIS_AND_THRESHOLDS')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\stress_wrong_rule_grid_baseline\tests\test_motion_time_association_report.py", line 512, in test_stress_figures_and_ranges_bind_all_cells
+    self.assertEqual(row['baseline_scenario_id'], baseline_id)
+AssertionError: 'min_0_gap_0' != 'min_0.1_gap_0.05'
+- min_0_gap_0
++ min_0.1_gap_0.05
+?      ++      +++
+
+
+======================================================================
+FAIL: test_stress_figures_and_ranges_bind_all_cells (test_motion_time_association_report.EstimableReportTests.test_stress_figures_and_ranges_bind_all_cells) (axis='rule_grid', outcome='Score', task='SmallTrack', metric='moving_speed_median', kind='AVAILABLE')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\stress_wrong_rule_grid_baseline\tests\test_motion_time_association_report.py", line 512, in test_stress_figures_and_ranges_bind_all_cells
+    self.assertEqual(row['baseline_scenario_id'], baseline_id)
+AssertionError: 'min_0_gap_0' != 'min_0.1_gap_0.05'
+- min_0_gap_0
++ min_0.1_gap_0.05
+?      ++      +++
+
+
+======================================================================
+FAIL: test_stress_figures_and_ranges_bind_all_cells (test_motion_time_association_report.EstimableReportTests.test_stress_figures_and_ranges_bind_all_cells) (axis='rule_grid', outcome='Score', task='GridShot', metric='low_speed_fraction', kind='COMMON_ALL_AXIS_AND_THRESHOLDS')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\stress_wrong_rule_grid_baseline\tests\test_motion_time_association_report.py", line 512, in test_stress_figures_and_ranges_bind_all_cells
+    self.assertEqual(row['baseline_scenario_id'], baseline_id)
+AssertionError: 'min_0_gap_0' != 'min_0.1_gap_0.05'
+- min_0_gap_0
++ min_0.1_gap_0.05
+?      ++      +++
+
+
+======================================================================
+FAIL: test_stress_figures_and_ranges_bind_all_cells (test_motion_time_association_report.EstimableReportTests.test_stress_figures_and_ranges_bind_all_cells) (axis='rule_grid', outcome='Score', task='GridShot', metric='low_speed_fraction', kind='AVAILABLE')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\stress_wrong_rule_grid_baseline\tests\test_motion_time_association_report.py", line 512, in test_stress_figures_and_ranges_bind_all_cells
+    self.assertEqual(row['baseline_scenario_id'], baseline_id)
+AssertionError: 'min_0_gap_0' != 'min_0.1_gap_0.05'
+- min_0_gap_0
++ min_0.1_gap_0.05
+?      ++      +++
+
+
+======================================================================
+FAIL: test_stress_figures_and_ranges_bind_all_cells (test_motion_time_association_report.EstimableReportTests.test_stress_figures_and_ranges_bind_all_cells) (axis='rule_grid', outcome='Score', task='GridShot', metric='moving_speed_median', kind='COMMON_ALL_AXIS_AND_THRESHOLDS')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\stress_wrong_rule_grid_baseline\tests\test_motion_time_association_report.py", line 512, in test_stress_figures_and_ranges_bind_all_cells
+    self.assertEqual(row['baseline_scenario_id'], baseline_id)
+AssertionError: 'min_0_gap_0' != 'min_0.1_gap_0.05'
+- min_0_gap_0
++ min_0.1_gap_0.05
+?      ++      +++
+
+
+======================================================================
+FAIL: test_stress_figures_and_ranges_bind_all_cells (test_motion_time_association_report.EstimableReportTests.test_stress_figures_and_ranges_bind_all_cells) (axis='rule_grid', outcome='Score', task='GridShot', metric='moving_speed_median', kind='AVAILABLE')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\stress_wrong_rule_grid_baseline\tests\test_motion_time_association_report.py", line 512, in test_stress_figures_and_ranges_bind_all_cells
+    self.assertEqual(row['baseline_scenario_id'], baseline_id)
+AssertionError: 'min_0_gap_0' != 'min_0.1_gap_0.05'
+- min_0_gap_0
++ min_0.1_gap_0.05
+?      ++      +++
+
+
+======================================================================
+FAIL: test_stress_figures_and_ranges_bind_all_cells (test_motion_time_association_report.EstimableReportTests.test_stress_figures_and_ranges_bind_all_cells) (axis='rule_grid', outcome='accuracy', task='LargeFlick', metric='low_speed_fraction', kind='COMMON_ALL_AXIS_AND_THRESHOLDS')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\stress_wrong_rule_grid_baseline\tests\test_motion_time_association_report.py", line 512, in test_stress_figures_and_ranges_bind_all_cells
+    self.assertEqual(row['baseline_scenario_id'], baseline_id)
+AssertionError: 'min_0_gap_0' != 'min_0.1_gap_0.05'
+- min_0_gap_0
++ min_0.1_gap_0.05
+?      ++      +++
+
+
+======================================================================
+FAIL: test_stress_figures_and_ranges_bind_all_cells (test_motion_time_association_report.EstimableReportTests.test_stress_figures_and_ranges_bind_all_cells) (axis='rule_grid', outcome='accuracy', task='LargeFlick', metric='low_speed_fraction', kind='AVAILABLE')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\stress_wrong_rule_grid_baseline\tests\test_motion_time_association_report.py", line 512, in test_stress_figures_and_ranges_bind_all_cells
+    self.assertEqual(row['baseline_scenario_id'], baseline_id)
+AssertionError: 'min_0_gap_0' != 'min_0.1_gap_0.05'
+- min_0_gap_0
++ min_0.1_gap_0.05
+?      ++      +++
+
+
+======================================================================
+FAIL: test_stress_figures_and_ranges_bind_all_cells (test_motion_time_association_report.EstimableReportTests.test_stress_figures_and_ranges_bind_all_cells) (axis='rule_grid', outcome='accuracy', task='LargeFlick', metric='moving_speed_median', kind='COMMON_ALL_AXIS_AND_THRESHOLDS')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\stress_wrong_rule_grid_baseline\tests\test_motion_time_association_report.py", line 512, in test_stress_figures_and_ranges_bind_all_cells
+    self.assertEqual(row['baseline_scenario_id'], baseline_id)
+AssertionError: 'min_0_gap_0' != 'min_0.1_gap_0.05'
+- min_0_gap_0
++ min_0.1_gap_0.05
+?      ++      +++
+
+
+======================================================================
+FAIL: test_stress_figures_and_ranges_bind_all_cells (test_motion_time_association_report.EstimableReportTests.test_stress_figures_and_ranges_bind_all_cells) (axis='rule_grid', outcome='accuracy', task='LargeFlick', metric='moving_speed_median', kind='AVAILABLE')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\stress_wrong_rule_grid_baseline\tests\test_motion_time_association_report.py", line 512, in test_stress_figures_and_ranges_bind_all_cells
+    self.assertEqual(row['baseline_scenario_id'], baseline_id)
+AssertionError: 'min_0_gap_0' != 'min_0.1_gap_0.05'
+- min_0_gap_0
++ min_0.1_gap_0.05
+?      ++      +++
+
+
+======================================================================
+FAIL: test_stress_figures_and_ranges_bind_all_cells (test_motion_time_association_report.EstimableReportTests.test_stress_figures_and_ranges_bind_all_cells) (axis='rule_grid', outcome='accuracy', task='SmallFlick', metric='low_speed_fraction', kind='COMMON_ALL_AXIS_AND_THRESHOLDS')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\stress_wrong_rule_grid_baseline\tests\test_motion_time_association_report.py", line 512, in test_stress_figures_and_ranges_bind_all_cells
+    self.assertEqual(row['baseline_scenario_id'], baseline_id)
+AssertionError: 'min_0_gap_0' != 'min_0.1_gap_0.05'
+- min_0_gap_0
++ min_0.1_gap_0.05
+?      ++      +++
+
+
+======================================================================
+FAIL: test_stress_figures_and_ranges_bind_all_cells (test_motion_time_association_report.EstimableReportTests.test_stress_figures_and_ranges_bind_all_cells) (axis='rule_grid', outcome='accuracy', task='SmallFlick', metric='low_speed_fraction', kind='AVAILABLE')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\stress_wrong_rule_grid_baseline\tests\test_motion_time_association_report.py", line 512, in test_stress_figures_and_ranges_bind_all_cells
+    self.assertEqual(row['baseline_scenario_id'], baseline_id)
+AssertionError: 'min_0_gap_0' != 'min_0.1_gap_0.05'
+- min_0_gap_0
++ min_0.1_gap_0.05
+?      ++      +++
+
+
+======================================================================
+FAIL: test_stress_figures_and_ranges_bind_all_cells (test_motion_time_association_report.EstimableReportTests.test_stress_figures_and_ranges_bind_all_cells) (axis='rule_grid', outcome='accuracy', task='SmallFlick', metric='moving_speed_median', kind='COMMON_ALL_AXIS_AND_THRESHOLDS')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\stress_wrong_rule_grid_baseline\tests\test_motion_time_association_report.py", line 512, in test_stress_figures_and_ranges_bind_all_cells
+    self.assertEqual(row['baseline_scenario_id'], baseline_id)
+AssertionError: 'min_0_gap_0' != 'min_0.1_gap_0.05'
+- min_0_gap_0
++ min_0.1_gap_0.05
+?      ++      +++
+
+
+======================================================================
+FAIL: test_stress_figures_and_ranges_bind_all_cells (test_motion_time_association_report.EstimableReportTests.test_stress_figures_and_ranges_bind_all_cells) (axis='rule_grid', outcome='accuracy', task='SmallFlick', metric='moving_speed_median', kind='AVAILABLE')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\stress_wrong_rule_grid_baseline\tests\test_motion_time_association_report.py", line 512, in test_stress_figures_and_ranges_bind_all_cells
+    self.assertEqual(row['baseline_scenario_id'], baseline_id)
+AssertionError: 'min_0_gap_0' != 'min_0.1_gap_0.05'
+- min_0_gap_0
++ min_0.1_gap_0.05
+?      ++      +++
+
+
+======================================================================
+FAIL: test_stress_figures_and_ranges_bind_all_cells (test_motion_time_association_report.EstimableReportTests.test_stress_figures_and_ranges_bind_all_cells) (axis='rule_grid', outcome='accuracy', task='SmallTrack', metric='low_speed_fraction', kind='COMMON_ALL_AXIS_AND_THRESHOLDS')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\stress_wrong_rule_grid_baseline\tests\test_motion_time_association_report.py", line 512, in test_stress_figures_and_ranges_bind_all_cells
+    self.assertEqual(row['baseline_scenario_id'], baseline_id)
+AssertionError: 'min_0_gap_0' != 'min_0.1_gap_0.05'
+- min_0_gap_0
++ min_0.1_gap_0.05
+?      ++      +++
+
+
+======================================================================
+FAIL: test_stress_figures_and_ranges_bind_all_cells (test_motion_time_association_report.EstimableReportTests.test_stress_figures_and_ranges_bind_all_cells) (axis='rule_grid', outcome='accuracy', task='SmallTrack', metric='low_speed_fraction', kind='AVAILABLE')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\stress_wrong_rule_grid_baseline\tests\test_motion_time_association_report.py", line 512, in test_stress_figures_and_ranges_bind_all_cells
+    self.assertEqual(row['baseline_scenario_id'], baseline_id)
+AssertionError: 'min_0_gap_0' != 'min_0.1_gap_0.05'
+- min_0_gap_0
++ min_0.1_gap_0.05
+?      ++      +++
+
+
+======================================================================
+FAIL: test_stress_figures_and_ranges_bind_all_cells (test_motion_time_association_report.EstimableReportTests.test_stress_figures_and_ranges_bind_all_cells) (axis='rule_grid', outcome='accuracy', task='SmallTrack', metric='moving_speed_median', kind='COMMON_ALL_AXIS_AND_THRESHOLDS')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\stress_wrong_rule_grid_baseline\tests\test_motion_time_association_report.py", line 512, in test_stress_figures_and_ranges_bind_all_cells
+    self.assertEqual(row['baseline_scenario_id'], baseline_id)
+AssertionError: 'min_0_gap_0' != 'min_0.1_gap_0.05'
+- min_0_gap_0
++ min_0.1_gap_0.05
+?      ++      +++
+
+
+======================================================================
+FAIL: test_stress_figures_and_ranges_bind_all_cells (test_motion_time_association_report.EstimableReportTests.test_stress_figures_and_ranges_bind_all_cells) (axis='rule_grid', outcome='accuracy', task='SmallTrack', metric='moving_speed_median', kind='AVAILABLE')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\stress_wrong_rule_grid_baseline\tests\test_motion_time_association_report.py", line 512, in test_stress_figures_and_ranges_bind_all_cells
+    self.assertEqual(row['baseline_scenario_id'], baseline_id)
+AssertionError: 'min_0_gap_0' != 'min_0.1_gap_0.05'
+- min_0_gap_0
++ min_0.1_gap_0.05
+?      ++      +++
+
+
+======================================================================
+FAIL: test_stress_figures_and_ranges_bind_all_cells (test_motion_time_association_report.EstimableReportTests.test_stress_figures_and_ranges_bind_all_cells) (axis='rule_grid', outcome='accuracy', task='GridShot', metric='low_speed_fraction', kind='COMMON_ALL_AXIS_AND_THRESHOLDS')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\stress_wrong_rule_grid_baseline\tests\test_motion_time_association_report.py", line 512, in test_stress_figures_and_ranges_bind_all_cells
+    self.assertEqual(row['baseline_scenario_id'], baseline_id)
+AssertionError: 'min_0_gap_0' != 'min_0.1_gap_0.05'
+- min_0_gap_0
++ min_0.1_gap_0.05
+?      ++      +++
+
+
+======================================================================
+FAIL: test_stress_figures_and_ranges_bind_all_cells (test_motion_time_association_report.EstimableReportTests.test_stress_figures_and_ranges_bind_all_cells) (axis='rule_grid', outcome='accuracy', task='GridShot', metric='low_speed_fraction', kind='AVAILABLE')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\stress_wrong_rule_grid_baseline\tests\test_motion_time_association_report.py", line 512, in test_stress_figures_and_ranges_bind_all_cells
+    self.assertEqual(row['baseline_scenario_id'], baseline_id)
+AssertionError: 'min_0_gap_0' != 'min_0.1_gap_0.05'
+- min_0_gap_0
++ min_0.1_gap_0.05
+?      ++      +++
+
+
+======================================================================
+FAIL: test_stress_figures_and_ranges_bind_all_cells (test_motion_time_association_report.EstimableReportTests.test_stress_figures_and_ranges_bind_all_cells) (axis='rule_grid', outcome='accuracy', task='GridShot', metric='moving_speed_median', kind='COMMON_ALL_AXIS_AND_THRESHOLDS')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\stress_wrong_rule_grid_baseline\tests\test_motion_time_association_report.py", line 512, in test_stress_figures_and_ranges_bind_all_cells
+    self.assertEqual(row['baseline_scenario_id'], baseline_id)
+AssertionError: 'min_0_gap_0' != 'min_0.1_gap_0.05'
+- min_0_gap_0
++ min_0.1_gap_0.05
+?      ++      +++
+
+
+======================================================================
+FAIL: test_stress_figures_and_ranges_bind_all_cells (test_motion_time_association_report.EstimableReportTests.test_stress_figures_and_ranges_bind_all_cells) (axis='rule_grid', outcome='accuracy', task='GridShot', metric='moving_speed_median', kind='AVAILABLE')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\stress_wrong_rule_grid_baseline\tests\test_motion_time_association_report.py", line 512, in test_stress_figures_and_ranges_bind_all_cells
+    self.assertEqual(row['baseline_scenario_id'], baseline_id)
+AssertionError: 'min_0_gap_0' != 'min_0.1_gap_0.05'
+- min_0_gap_0
++ min_0.1_gap_0.05
+?      ++      +++
+
+
+======================================================================
+FAIL: test_stress_figures_and_ranges_bind_all_cells (test_motion_time_association_report.EstimableReportTests.test_stress_figures_and_ranges_bind_all_cells) (axis='rule_grid', outcome='hittcount', task='LargeFlick', metric='low_speed_fraction', kind='COMMON_ALL_AXIS_AND_THRESHOLDS')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\stress_wrong_rule_grid_baseline\tests\test_motion_time_association_report.py", line 512, in test_stress_figures_and_ranges_bind_all_cells
+    self.assertEqual(row['baseline_scenario_id'], baseline_id)
+AssertionError: 'min_0_gap_0' != 'min_0.1_gap_0.05'
+- min_0_gap_0
++ min_0.1_gap_0.05
+?      ++      +++
+
+
+======================================================================
+FAIL: test_stress_figures_and_ranges_bind_all_cells (test_motion_time_association_report.EstimableReportTests.test_stress_figures_and_ranges_bind_all_cells) (axis='rule_grid', outcome='hittcount', task='LargeFlick', metric='low_speed_fraction', kind='AVAILABLE')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\stress_wrong_rule_grid_baseline\tests\test_motion_time_association_report.py", line 512, in test_stress_figures_and_ranges_bind_all_cells
+    self.assertEqual(row['baseline_scenario_id'], baseline_id)
+AssertionError: 'min_0_gap_0' != 'min_0.1_gap_0.05'
+- min_0_gap_0
++ min_0.1_gap_0.05
+?      ++      +++
+
+
+======================================================================
+FAIL: test_stress_figures_and_ranges_bind_all_cells (test_motion_time_association_report.EstimableReportTests.test_stress_figures_and_ranges_bind_all_cells) (axis='rule_grid', outcome='hittcount', task='LargeFlick', metric='moving_speed_median', kind='COMMON_ALL_AXIS_AND_THRESHOLDS')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\stress_wrong_rule_grid_baseline\tests\test_motion_time_association_report.py", line 512, in test_stress_figures_and_ranges_bind_all_cells
+    self.assertEqual(row['baseline_scenario_id'], baseline_id)
+AssertionError: 'min_0_gap_0' != 'min_0.1_gap_0.05'
+- min_0_gap_0
++ min_0.1_gap_0.05
+?      ++      +++
+
+
+======================================================================
+FAIL: test_stress_figures_and_ranges_bind_all_cells (test_motion_time_association_report.EstimableReportTests.test_stress_figures_and_ranges_bind_all_cells) (axis='rule_grid', outcome='hittcount', task='LargeFlick', metric='moving_speed_median', kind='AVAILABLE')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\stress_wrong_rule_grid_baseline\tests\test_motion_time_association_report.py", line 512, in test_stress_figures_and_ranges_bind_all_cells
+    self.assertEqual(row['baseline_scenario_id'], baseline_id)
+AssertionError: 'min_0_gap_0' != 'min_0.1_gap_0.05'
+- min_0_gap_0
++ min_0.1_gap_0.05
+?      ++      +++
+
+
+======================================================================
+FAIL: test_stress_figures_and_ranges_bind_all_cells (test_motion_time_association_report.EstimableReportTests.test_stress_figures_and_ranges_bind_all_cells) (axis='rule_grid', outcome='hittcount', task='SmallFlick', metric='low_speed_fraction', kind='COMMON_ALL_AXIS_AND_THRESHOLDS')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\stress_wrong_rule_grid_baseline\tests\test_motion_time_association_report.py", line 512, in test_stress_figures_and_ranges_bind_all_cells
+    self.assertEqual(row['baseline_scenario_id'], baseline_id)
+AssertionError: 'min_0_gap_0' != 'min_0.1_gap_0.05'
+- min_0_gap_0
++ min_0.1_gap_0.05
+?      ++      +++
+
+
+======================================================================
+FAIL: test_stress_figures_and_ranges_bind_all_cells (test_motion_time_association_report.EstimableReportTests.test_stress_figures_and_ranges_bind_all_cells) (axis='rule_grid', outcome='hittcount', task='SmallFlick', metric='low_speed_fraction', kind='AVAILABLE')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\stress_wrong_rule_grid_baseline\tests\test_motion_time_association_report.py", line 512, in test_stress_figures_and_ranges_bind_all_cells
+    self.assertEqual(row['baseline_scenario_id'], baseline_id)
+AssertionError: 'min_0_gap_0' != 'min_0.1_gap_0.05'
+- min_0_gap_0
++ min_0.1_gap_0.05
+?      ++      +++
+
+
+======================================================================
+FAIL: test_stress_figures_and_ranges_bind_all_cells (test_motion_time_association_report.EstimableReportTests.test_stress_figures_and_ranges_bind_all_cells) (axis='rule_grid', outcome='hittcount', task='SmallFlick', metric='moving_speed_median', kind='COMMON_ALL_AXIS_AND_THRESHOLDS')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\stress_wrong_rule_grid_baseline\tests\test_motion_time_association_report.py", line 512, in test_stress_figures_and_ranges_bind_all_cells
+    self.assertEqual(row['baseline_scenario_id'], baseline_id)
+AssertionError: 'min_0_gap_0' != 'min_0.1_gap_0.05'
+- min_0_gap_0
++ min_0.1_gap_0.05
+?      ++      +++
+
+
+======================================================================
+FAIL: test_stress_figures_and_ranges_bind_all_cells (test_motion_time_association_report.EstimableReportTests.test_stress_figures_and_ranges_bind_all_cells) (axis='rule_grid', outcome='hittcount', task='SmallFlick', metric='moving_speed_median', kind='AVAILABLE')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\stress_wrong_rule_grid_baseline\tests\test_motion_time_association_report.py", line 512, in test_stress_figures_and_ranges_bind_all_cells
+    self.assertEqual(row['baseline_scenario_id'], baseline_id)
+AssertionError: 'min_0_gap_0' != 'min_0.1_gap_0.05'
+- min_0_gap_0
++ min_0.1_gap_0.05
+?      ++      +++
+
+
+----------------------------------------------------------------------
+Ran 33 tests in 75.109s
+
+FAILED (failures=80)
+
+== checks.py ==
+{"checks": 10, "passed": 8, "assertion_failures": ["K5 stress scenario range min/median/max, baseline line and same-ID count", "K6 stress figure median and same-axis baseline bound to hand values"], "errors": [], "details": [{"check": "K5 stress scenario range min/median/max, baseline line and same-ID count", "passed": false, "error": false, "detail": "{'task': 'LargeFlick', 'outcome': 'Score', 'metric': 'low_speed_fraction', 'scenario_axis': 'rule_grid', 'threshold_mm_s': 1, 'set_kind': 'AVAILABLE', 'configured_scenarios': 16, 'estimated_scenarios': 14, 'partial_r_min': -0.25, 'partial_r_median': 0.175, 'partial_r_max': 0.5, 'baseline_scenario_id': 'min_0_gap_0', 'baseline_partial_r': -0.25, 'scenarios_with_baseline_recording_ids': 8, 'n_observations_min': 20, 'n_observations_max': 35, 'n_subjects_min': 6, 'n_subjects_max': 6, 'reason_counts'"}, {"check": "K6 stress figure median and same-axis baseline bound to hand values", "passed": false, "error": false, "detail": "[-0.25, nan, nan, nan, nan, nan]"}]}

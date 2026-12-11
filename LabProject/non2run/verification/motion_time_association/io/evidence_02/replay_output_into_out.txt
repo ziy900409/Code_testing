@@ -1,0 +1,45 @@
+RESULT_JSON={"tests": 30, "assertion_failures": 1, "errors": 0, "expected_failures": 1, "unexpected_successes": 0, "failed": ["ReplayChecks.test_R1_run_ps1_quoting_known_answer"], "errored": [], "module_file": "C:\\Users\\Hsin.YH.Yang\\AppData\\Local\\Temp\\association_io_mutation_8pqqw7_d\\unit\\tools\\motion_time_association_io.py"}
+test_A0_independent_fixture_accepted_and_extended (test_motion_time_association_io.AuditChecks.test_A0_independent_fixture_accepted_and_extended) ... ok
+test_A1_hash_chain_known_answer (test_motion_time_association_io.AuditChecks.test_A1_hash_chain_known_answer) ... ok
+test_A2_changed_line_without_rehash (test_motion_time_association_io.AuditChecks.test_A2_changed_line_without_rehash) ... ok
+test_A3_changed_line_with_rehash_breaks_previous_link (test_motion_time_association_io.AuditChecks.test_A3_changed_line_with_rehash_breaks_previous_link) ... ok
+test_A4_renumbered_last_line_with_rehash (test_motion_time_association_io.AuditChecks.test_A4_renumbered_last_line_with_rehash) ... ok
+test_A5_nonfinite_detail_not_appended (test_motion_time_association_io.AuditChecks.test_A5_nonfinite_detail_not_appended) ... ok
+test_A6_private_recording_id_blocked_only_inside_public_unit (test_motion_time_association_io.AuditChecks.test_A6_private_recording_id_blocked_only_inside_public_unit) ... ok
+test_A7_real_public_unit_path_rejected_before_any_write (test_motion_time_association_io.AuditChecks.test_A7_real_public_unit_path_rejected_before_any_write) ... ok
+test_S4_exclusion_list_known_answer (test_motion_time_association_io.BaselineExclusionChecks.test_S4_exclusion_list_known_answer) ... ok
+test_S5_navigation_doc_change_accepted_and_reported (test_motion_time_association_io.BaselineExclusionChecks.test_S5_navigation_doc_change_accepted_and_reported) ... ok
+test_S6_every_other_baseline_file_still_rejected (test_motion_time_association_io.BaselineExclusionChecks.test_S6_every_other_baseline_file_still_rejected) ... ok
+test_S7_exclusion_entry_missing_from_baseline_rejected (test_motion_time_association_io.BaselineExclusionChecks.test_S7_exclusion_entry_missing_from_baseline_rejected) ... ok
+test_C1_C2_frozen_config_and_reformatted_copy (test_motion_time_association_io.ConfigurationChecks.test_C1_C2_frozen_config_and_reformatted_copy) ... ok
+test_C3_only_input_entry_may_differ (test_motion_time_association_io.ConfigurationChecks.test_C3_only_input_entry_may_differ) ... ok
+test_C4_any_other_policy_change_rejected (test_motion_time_association_io.ConfigurationChecks.test_C4_any_other_policy_change_rejected) ... ok
+test_C5_promotion_on_real_frozen_policy_rejected_by_equality_first (test_motion_time_association_io.ConfigurationChecks.test_C5_promotion_on_real_frozen_policy_rejected_by_equality_first) ... ok
+test_C6_promotion_guard_is_independent_defence (test_motion_time_association_io.ConfigurationChecks.test_C6_promotion_guard_is_independent_defence) ... ok
+test_C7_frozen_source_bytes_pinned (test_motion_time_association_io.ConfigurationChecks.test_C7_frozen_source_bytes_pinned) ... ok
+test_E1_E2_E3_engineering_run_acceptance (test_motion_time_association_io.EngineeringChecks.test_E1_E2_E3_engineering_run_acceptance) ... ok
+test_E4_archive_integrity (test_motion_time_association_io.EngineeringChecks.test_E4_archive_integrity) ... ok
+test_J1_numpy_path_nested_known_answer (test_motion_time_association_io.JsonableChecks.test_J1_numpy_path_nested_known_answer) ... ok
+test_J2_nonfinite_raises (test_motion_time_association_io.JsonableChecks.test_J2_nonfinite_raises) ... ok
+test_S1_real_manifest_contents (test_motion_time_association_io.ManifestChecks.test_S1_real_manifest_contents) ... ok
+test_S2_synthetic_manifest_python_exclusions (test_motion_time_association_io.ManifestChecks.test_S2_synthetic_manifest_python_exclusions) ... ok
+test_S2b_spec_markdown_under_pipeline_or_scratch_excluded (test_motion_time_association_io.ManifestChecks.test_S2b_spec_markdown_under_pipeline_or_scratch_excluded) ... expected failure
+test_S2c_spec_markdown_under_evidence_excluded (test_motion_time_association_io.ManifestChecks.test_S2c_spec_markdown_under_evidence_excluded) ... ok
+test_S3_check_sources_detects_changes (test_motion_time_association_io.ManifestChecks.test_S3_check_sources_detects_changes) ... ok
+test_R1_run_ps1_quoting_known_answer (test_motion_time_association_io.ReplayChecks.test_R1_run_ps1_quoting_known_answer) ... FAIL
+test_N1_snapshot_known_sha_and_alias (test_motion_time_association_io.SnapshotChecks.test_N1_snapshot_known_sha_and_alias) ... ok
+test_N2_unchanged_detects_bytes_and_metadata (test_motion_time_association_io.SnapshotChecks.test_N2_unchanged_detects_bytes_and_metadata) ... ok
+
+======================================================================
+FAIL: test_R1_run_ps1_quoting_known_answer (test_motion_time_association_io.ReplayChecks.test_R1_run_ps1_quoting_known_answer)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_io_mutation_8pqqw7_d\unit\tests\test_motion_time_association_io.py", line 435, in test_R1_run_ps1_quoting_known_answer
+    self.assertEqual(text,expected)
+AssertionError: "# Fr[640 chars]\association_io_replay_m6izr2da\\out''stage'\n" != "# Fr[640 chars]\association_io_replay_m6izr2da\\out''stage_REPLAY_NEW_NAME'\n"
+Diff is 1861 characters long. Set self.maxDiff to None to see it.
+
+----------------------------------------------------------------------
+Ran 30 tests in 1.215s
+
+FAILED (failures=1, expected failures=1)

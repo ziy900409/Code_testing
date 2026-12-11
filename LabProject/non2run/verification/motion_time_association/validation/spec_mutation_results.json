@@ -1,0 +1,187 @@
+[
+  {
+    "mutant": "M0",
+    "repo_tests": "NOT_APPLICABLE_SPEC_REFERENCE",
+    "assertion_failures": 0,
+    "errors": 0,
+    "exit_code": 0,
+    "pass_count": 9,
+    "killed_by_assertion": false,
+    "detail": {
+      "passed": [
+        "hand_slope_partial_r_and_condition_confounding",
+        "independent_statsmodels_full_CR1_t_Bonferroni_scale_1",
+        "independent_statsmodels_full_CR1_t_Bonferroni_scale_1000",
+        "independent_statsmodels_full_CR1_t_Bonferroni_scale_100000",
+        "nonestimable_one_group",
+        "nonestimable_five_groups",
+        "nonestimable_no_x",
+        "nonestimable_no_adjusted_y",
+        "nonestimable_rank"
+      ],
+      "assertion_failures": [],
+      "errors": [],
+      "exit_code": 0
+    }
+  },
+  {
+    "mutant": "no_center",
+    "repo_tests": "NOT_APPLICABLE_SPEC_REFERENCE",
+    "assertion_failures": 1,
+    "errors": 0,
+    "exit_code": 1,
+    "pass_count": 1,
+    "killed_by_assertion": true,
+    "detail": {
+      "passed": [
+        "hand_slope_partial_r_and_condition_confounding"
+      ],
+      "assertion_failures": [
+        "\nNot equal to tolerance rtol=1e-09, atol=1e-09\n\nMismatched elements: 6 / 10 (60%)\nMax absolute difference: 100.\nMax relative difference: 0.2\n x: array([ 996., -120., -240., -360., -480., -600.,   -1.,   -2.,   -3.,\n          2.])\n y: array([ 1.009e+03, -1.000e+02, -2.000e+02, -3.000e+02, -4.000e+02,\n       -5.000e+02, -1.000e+00, -2.000e+00, -3.000e+00,  2.000e+00])"
+      ],
+      "errors": [],
+      "exit_code": 1
+    }
+  },
+  {
+    "mutant": "no_conditions",
+    "repo_tests": "NOT_APPLICABLE_SPEC_REFERENCE",
+    "assertion_failures": 1,
+    "errors": 0,
+    "exit_code": 1,
+    "pass_count": 0,
+    "killed_by_assertion": true,
+    "detail": {
+      "passed": [],
+      "assertion_failures": [
+        "\nNot equal to tolerance rtol=1e-09, atol=1e-09\n\nMismatched elements: 1 / 1 (100%)\nMax absolute difference: 0.31468531\nMax relative difference: 0.15734266\n x: array(1.685315)\n y: array(2.)"
+      ],
+      "errors": [],
+      "exit_code": 1
+    }
+  },
+  {
+    "mutant": "no_CR1",
+    "repo_tests": "NOT_APPLICABLE_SPEC_REFERENCE",
+    "assertion_failures": 1,
+    "errors": 0,
+    "exit_code": 1,
+    "pass_count": 1,
+    "killed_by_assertion": true,
+    "detail": {
+      "passed": [
+        "hand_slope_partial_r_and_condition_confounding"
+      ],
+      "assertion_failures": [
+        "\nNot equal to tolerance rtol=1e-09, atol=1e-08\n\nMismatched elements: 25 / 100 (25%)\nMax absolute difference: 0.14733871\nMax relative difference: 0.27230047\n x: array([[ 9.843750e-02,  5.261597e-14,  2.847326e-14,  3.632846e-14,\n         8.254515e-14,  1.173568e-13, -6.562500e-02, -1.312500e-01,\n        -1.968750e-01,  2.187500e-02],...\n y: array([[ 1.352722e-01,  7.230452e-14,  3.912776e-14,  4.992233e-14,\n         1.134330e-13,  1.612710e-13, -9.018145e-02, -1.803629e-01,\n        -2.705444e-01,  3.006048e-02],..."
+      ],
+      "errors": [],
+      "exit_code": 1
+    }
+  },
+  {
+    "mutant": "row_clusters",
+    "repo_tests": "NOT_APPLICABLE_SPEC_REFERENCE",
+    "assertion_failures": 1,
+    "errors": 0,
+    "exit_code": 1,
+    "pass_count": 1,
+    "killed_by_assertion": true,
+    "detail": {
+      "passed": [
+        "hand_slope_partial_r_and_condition_confounding"
+      ],
+      "assertion_failures": [
+        "\nNot equal to tolerance rtol=1e-09, atol=1e-08\n\nMismatched elements: 100 / 100 (100%)\nMax absolute difference: 2.15384427\nMax relative difference: 9.27509343e+24\n x: array([[ 0.860193, -0.216626, -0.199449, -0.182272, -0.165094, -0.147917,\n        -0.523308, -0.892444, -1.261579,  0.123045],\n       [-0.216626,  0.464554,  0.233804,  0.233804,  0.233804,  0.233804,...\n y: array([[ 1.352722e-01,  7.230452e-14,  3.912776e-14,  4.992233e-14,\n         1.134330e-13,  1.612710e-13, -9.018145e-02, -1.803629e-01,\n        -2.705444e-01,  3.006048e-02],..."
+      ],
+      "errors": [],
+      "exit_code": 1
+    }
+  },
+  {
+    "mutant": "normal_df",
+    "repo_tests": "NOT_APPLICABLE_SPEC_REFERENCE",
+    "assertion_failures": 1,
+    "errors": 0,
+    "exit_code": 1,
+    "pass_count": 1,
+    "killed_by_assertion": true,
+    "detail": {
+      "passed": [
+        "hand_slope_partial_r_and_condition_confounding"
+      ],
+      "assertion_failures": [
+        "\nNot equal to tolerance rtol=1e-09, atol=1e-12\n\nMismatched elements: 1 / 1 (100%)\nMax absolute difference: 2.12506816e-06\nMax relative difference: 1.\n x: array(3.064951e-132)\n y: array(2.125068e-06)"
+      ],
+      "errors": [],
+      "exit_code": 1
+    }
+  },
+  {
+    "mutant": "shrunken_family",
+    "repo_tests": "NOT_APPLICABLE_SPEC_REFERENCE",
+    "assertion_failures": 1,
+    "errors": 0,
+    "exit_code": 1,
+    "pass_count": 1,
+    "killed_by_assertion": true,
+    "detail": {
+      "passed": [
+        "hand_slope_partial_r_and_condition_confounding"
+      ],
+      "assertion_failures": [
+        "\nNot equal to tolerance rtol=1e-09, atol=1e-12\n\nMismatched elements: 1 / 1 (100%)\nMax absolute difference: 0.00018701\nMax relative difference: 0.91666667\n x: array(1.700055e-05)\n y: array(0.000204)"
+      ],
+      "errors": [],
+      "exit_code": 1
+    }
+  },
+  {
+    "mutant": "five_groups",
+    "repo_tests": "NOT_APPLICABLE_SPEC_REFERENCE",
+    "assertion_failures": 1,
+    "errors": 0,
+    "exit_code": 1,
+    "pass_count": 5,
+    "killed_by_assertion": true,
+    "detail": {
+      "passed": [
+        "hand_slope_partial_r_and_condition_confounding",
+        "independent_statsmodels_full_CR1_t_Bonferroni_scale_1",
+        "independent_statsmodels_full_CR1_t_Bonferroni_scale_1000",
+        "independent_statsmodels_full_CR1_t_Bonferroni_scale_100000",
+        "nonestimable_one_group"
+      ],
+      "assertion_failures": [
+        "('five_groups', {'status': 'ESTIMATED', 'family': 96, 'n_subjects': 5, 'n_observations': 60, 'method_judge': 'PROVISIONAL', 'coefficients': {'intercept': {'estimate': 1009.0000000000014, 'se': 1.827407089257164e-12, 'p': 6.455469104735082e-59, 'p_bonferroni': 6.197250340545678e-57, 'simultaneous_ci_low': 1008.9999999999827, 'simultaneous_ci_high': 1009.00000000002}, 'subject_synthetic_1': {'estimate': -100.00000000000027, 'se': 2.3849859616096172e-12, 'p': 1.9413085112844003e-54, 'p_bonferroni': 1.8636561708330244e-52, 'simultaneous_ci_low': -100.0000000000246, 'simultaneous_ci_high': -99.99999999997594}, 'subject_synthetic_2': {'estimate': -200.00000000000068, 'se': 2.0803370957931253e-12, 'p': 7.023702709340937e-56, 'p_bonferroni': 6.7427546009673e-54, 'simultaneous_ci_low': -200.00000000002188, 'simultaneous_ci_high': -199.99999999997948}, 'subject_synthetic_3': {'estimate': -300.0, 'se': 2.5778630713813117e-12, 'p': 3.2711888118128945e-56, 'p_bonferroni': 3.1403412593403785e-54, 'simultaneous_ci_low': -300.00000000002626, 'simultaneous_ci_high': -299.99999999997374}, 'subject_synthetic_4': {'estimate': -400.00000000000057, 'se': 2.1556211868784694e-12, 'p': 5.0605889049488275e-57, 'p_bonferroni': 4.858165348750874e-55, 'simultaneous_ci_low': -400.00000000002257, 'simultaneous_ci_high': -399.99999999997857}, 'condition_I': {'estimate': -0.9999999999996589, 'se': 1.222787820239024e-13, 'p': 1.3413918621401468e-51, 'p_bonferroni': 1.2877361876545409e-49, 'simultaneous_ci_low': -1.000000000000906, 'simultaneous_ci_high': -0.9999999999984119}, 'condition_DA': {'estimate': -1.999999999999638, 'se': 6.113939101172937e-14, 'p': 5.239811961405548e-54, 'p_bonferroni': 5.030219482949326e-52, 'simultaneous_ci_low': -2.0000000000002616, 'simultaneous_ci_high': -1.9999999999990146}, 'condition_HS': {'estimate': -3.000000000000057, 'se': 2.245480030794937e-13, 'p': 1.8832285101749723e-52, 'p_bonferroni': 1.8078993697679736e-50, 'simultaneous_ci_low': -3.000000000002347, 'simultaneous_ci_high': -2.9999999999977667}, 'moving_speed_median_W': {'estimate': 1.9999999999998503, 'se': 6.113939101198433e-14, 'p': 5.239811961490725e-54, 'p_bonferroni': 5.030219483031096e-52, 'simultaneous_ci_low': 1.9999999999992268, 'simultaneous_ci_high': 2.000000000000474}}, 'covariance': [[3.3394166698673404e-24, -3.32048253422677e-24, -3.326427032529077e-24, -3.32268900739572e-24, -3.328373920619337e-24, 1.0092667859968875e-25, 5.046333929986721e-26, -1.8507377771186649e-25, -5.046333929983348e-26], [-3.3204825342267726e-24, 5.688158037074951e-24, 3.322689007395758e-24, 3.3226890073957436e-24, 3.322689007395747e-24, -1.557510472218172e-26, -7.787552361102713e-27, 1.45367644073265e-26, 7.787552361087772e-27], [-3.326427032529093e-24, 3.322689007395758e-24, 4.327802432132975e-24, 3.322689007395753e-24, 3.322689007395757e-24, -4.485630159984074e-26, -2.242815079990563e-26, 8.223655293305477e-26, 2.2428150799920237e-26], [-3.322689007395733e-24, 3.3226890073957436e-24, 3.3226890073957524e-24, 6.645378014791489e-24, 3.322689007395741e-24, -1.5541105336299152e-38, -2.574773732319408e-38, -3.097003738607116e-38, 4.365996899136234e-39], [-3.328373920619362e-24, 3.32268900739575e-24, 3.322689007395759e-24, 3.322689007395743e-24, 4.646702701319341e-24, -3.6757247144311693e-26, -1.8378623572141503e-26, 7.787552361085448e-26, 1.837862357215671e-26], [1.0092667859968675e-25, -1.5575104722177278e-26, -4.485630159984669e-26, -1.64716484072513e-38, -3.675724714432091e-26, 1.4952100533249037e-26, 7.476050266577839e-27, -2.741218431109935e-26, -7.476050266629598e-27], [5.04633392998125e-26, -7.787552361087755e-27, -2.242815079990757e-26, -1.7295364950148183e-38, -1.8378623572148428e-26, 7.476050266624154e-27, 3.738025133285135e-27, -1.370609215554317e-26, -3.7380251333120104e-27], [-1.850737777118176e-25, 1.4536764407328468e-26, 8.223655293302918e-26, -4.50260033885215e-38, 7.787552361082278e-26, -2.7412184311123654e-26, -1.3706092155677697e-26, 5.042180568698831e-26, 1.3706092155535335e-26], [-5.046333929984185e-26, 7.787552361088636e-27, 2.2428150799924387e-26, 7.00527016955167e-39, 1.8378623572161176e-26, -7.476050266625847e-27, -3.738025133295958e-27, 1.370609215553985e-26, 3.73802513331631e-27]], 'design_columns': ['intercept', 'subject_synthetic_1', 'subject_synthetic_2', 'subject_synthetic_3', 'subject_synthetic_4', 'condition_I', 'condition_DA', 'condition_HS', 'moving_speed_median_W'], 'clusters_df': 4, 'partial_r': 0.7559289460184545})"
+      ],
+      "errors": [],
+      "exit_code": 1
+    }
+  },
+  {
+    "mutant": "no_adjusted_y_gate",
+    "repo_tests": "NOT_APPLICABLE_SPEC_REFERENCE",
+    "assertion_failures": 1,
+    "errors": 0,
+    "exit_code": 1,
+    "pass_count": 7,
+    "killed_by_assertion": true,
+    "detail": {
+      "passed": [
+        "hand_slope_partial_r_and_condition_confounding",
+        "independent_statsmodels_full_CR1_t_Bonferroni_scale_1",
+        "independent_statsmodels_full_CR1_t_Bonferroni_scale_1000",
+        "independent_statsmodels_full_CR1_t_Bonferroni_scale_100000",
+        "nonestimable_one_group",
+        "nonestimable_five_groups",
+        "nonestimable_no_x"
+      ],
+      "assertion_failures": [
+        "('no_adjusted_y', {'status': 'ESTIMATED', 'family': 96, 'n_subjects': 6, 'n_observations': 72, 'method_judge': 'PROVISIONAL', 'coefficients': {'intercept': {'estimate': 999.9999999999989, 'se': 8.703919644883233e-13, 'p': 9.481525697564863e-75, 'p_bonferroni': 9.102264669662269e-73, 'simultaneous_ci_low': 999.9999999999919, 'simultaneous_ci_high': 1000.0000000000058}, 'subject_synthetic_1': {'estimate': -99.99999999999955, 'se': 7.46162932198369e-13, 'p': 4.390077769626747e-70, 'p_bonferroni': 4.214474658841678e-68, 'simultaneous_ci_low': -100.00000000000544, 'simultaneous_ci_high': -99.99999999999365}, 'subject_synthetic_2': {'estimate': -199.99999999999994, 'se': 1.0208954013058359e-12, 'p': 6.577488856431503e-71, 'p_bonferroni': 6.314389302174243e-69, 'simultaneous_ci_low': -200.00000000000801, 'simultaneous_ci_high': -199.99999999999187}, 'subject_synthetic_3': {'estimate': -299.9999999999997, 'se': 8.3619221809127e-13, 'p': 3.193215258206708e-72, 'p_bonferroni': 3.06548664787844e-70, 'simultaneous_ci_low': -300.0000000000063, 'simultaneous_ci_high': -299.9999999999931}, 'subject_synthetic_4': {'estimate': -400.0000000000001, 'se': 1.119106640053859e-12, 'p': 3.2535783382848847e-72, 'p_bonferroni': 3.1234352047534897e-70, 'simultaneous_ci_low': -400.000000000009, 'simultaneous_ci_high': -399.99999999999125}, 'subject_synthetic_5': {'estimate': -500.00000000000045, 'se': 1.4622376015904598e-12, 'p': 4.060164019723632e-72, 'p_bonferroni': 3.8977574589346865e-70, 'simultaneous_ci_low': -500.000000000012, 'simultaneous_ci_high': -499.9999999999889}, 'condition_I': {'estimate': 5.000000000000568, 'se': 2.8829453612507085e-13, 'p': 1.209583622019735e-65, 'p_bonferroni': 1.1612002771389457e-63, 'simultaneous_ci_low': 4.999999999998289, 'simultaneous_ci_high': 5.0000000000028475}, 'condition_DA': {'estimate': 10.00000000000082, 'se': 4.1634803158757326e-13, 'p': 2.3745780033400246e-66, 'p_bonferroni': 2.2795948832064235e-64, 'simultaneous_ci_low': 9.999999999997529, 'simultaneous_ci_high': 10.000000000004112}, 'condition_HS': {'estimate': 15.00000000000071, 'se': 3.600919628722431e-13, 'p': 1.5132640239176377e-67, 'p_bonferroni': 1.4527334629609322e-65, 'simultaneous_ci_low': 14.999999999997863, 'simultaneous_ci_high': 15.000000000003558}, 'moving_speed_median_W': {'estimate': -4.529709940470639e-14, 'se': 2.471681671665221e-14, 'p': 0.12633741986034236, 'p_bonferroni': 1.0, 'simultaneous_ci_low': -2.4071941346998526e-13, 'simultaneous_ci_high': 1.5012521466057246e-13}}, 'covariance': [[7.575821718458427e-25, -5.822906096737661e-25, -5.211137102036992e-25, -5.615796801656694e-25, -5.058194853361816e-25, -4.90094853434841e-25, -1.6485520873294395e-25, -2.3902429783813208e-25, -2.106194678679743e-25, 1.4573132486223817e-26], [-5.822906096737657e-25, 5.567591213868678e-25, 5.211137102037028e-25, 5.211137102037026e-25, 5.211137102037028e-25, 5.211137102037019e-25, 6.512379621006869e-26, 9.472552176009965e-26, 8.48582799100879e-26, -5.920345110006015e-27], [-5.21113710203702e-25, 5.211137102037029e-25, 1.0422274204074036e-24, 5.211137102037018e-25, 5.211137102037025e-25, 5.211137102037013e-25, -5.479534897711558e-40, 6.473808016581551e-40, -2.2345286359706883e-40, -3.153976539287701e-41], [-5.615796801656698e-25, 5.21113710203702e-25, 5.211137102037011e-25, 6.992174255963979e-25, 5.2111371020370145e-25, 5.211137102037011e-25, 4.01473402772293e-26, 6.031351580818677e-26, 6.140302376245767e-26, -4.501929094066914e-27], [-5.058194853361849e-25, 5.21113710203703e-25, 5.211137102037025e-25, 5.211137102037021e-25, 1.2523996718126376e-24, 5.211137102037038e-25, -1.6280949052518828e-26, -2.368138044002709e-26, -2.1214569977526658e-26, 1.480086277501908e-27], [-4.9009485343484385e-25, 5.211137102037013e-25, 5.211137102037008e-25, 5.211137102037013e-25, 5.211137102037033e-25, 2.13813880350502e-24, -4.1856120441361863e-26, -5.649509877977674e-26, -2.5724207854292552e-26, 8.094221830094624e-28], [-1.6485520873294503e-25, 6.512379621007038e-26, -3.775488994075741e-40, 4.014734027723032e-26, -1.6280949052520065e-26, -4.185612044136304e-26, 8.311373955956978e-26, 1.200227487062075e-25, 1.035304505281261e-25, -7.085013695557617e-27], [-2.390242978381255e-25, 9.472552176009768e-26, -3.859323716827989e-39, 6.03135158081845e-26, -2.368138044003428e-26, -5.649509877978472e-26, 1.2002274870620338e-25, 1.7334568340684691e-25, 1.496321830389202e-25, -1.0243687404963874e-26], [-2.1061946786796834e-25, 8.48582799100872e-26, -5.3001302448999136e-39, 6.140302376245661e-26, -2.1214569977534633e-26, -2.5724207854300498e-26, 1.0353045052812076e-25, 1.4963218303892403e-25, 1.2966622172518488e-25, -8.895292831840414e-27], [1.457313248622687e-26, -5.92034511000623e-27, 2.405442906879495e-40, -4.5019290940671385e-27, 1.480086277502356e-27, 8.09422183009714e-28, -7.085013695559303e-27, -1.0243687404968086e-26, -8.89529283184622e-27, 6.109210286045781e-28]], 'design_columns': ['intercept', 'subject_synthetic_1', 'subject_synthetic_2', 'subject_synthetic_3', 'subject_synthetic_4', 'subject_synthetic_5', 'condition_I', 'condition_DA', 'condition_HS', 'moving_speed_median_W'], 'clusters_df': 5, 'partial_r': -2.2014707735496935e-16})"
+      ],
+      "errors": [],
+      "exit_code": 1
+    }
+  }
+]

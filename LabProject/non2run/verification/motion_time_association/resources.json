@@ -1,0 +1,9 @@
+{
+  "utc": "2026-12-10T08:32:34.196230+00:00",
+  "cpu_logical": 28,
+  "ram_total_bytes": 34049155072,
+  "ram_available_bytes": 6742089728,
+  "disk_free_bytes": 534280523776,
+  "method": "Windows GlobalMemoryStatusEx; psutil absent, no installation",
+  "strategy": "CPU, stream source tables, bounded per-model memory; no GPU or dependency changes"
+}

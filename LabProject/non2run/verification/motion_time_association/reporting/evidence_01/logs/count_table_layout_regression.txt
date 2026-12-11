@@ -1,0 +1,258 @@
+== unittest ==
+RESULT_JSON={"tests": 33, "assertion_failures": 12, "errors": 0}
+.......FFFFFF.............FFFFFF...........
+======================================================================
+FAIL: test_no_text_overlap_or_clipping (test_motion_time_association_report.AllNonestimableReportTests.test_no_text_overlap_or_clipping) (figure='baseline_Score_beta')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\count_table_layout_regression\tests\test_motion_time_association_report.py", line 352, in test_no_text_overlap_or_clipping
+    self.assertEqual(snapshot['problems'], [])
+AssertionError: Lists differ: ['AXES_LABEL_OVERLAP:0:xlabel|table', 'AXE[249 chars]ble'] != []
+
+First list contains 8 additional elements.
+First extra element 0:
+'AXES_LABEL_OVERLAP:0:xlabel|table'
+
++ []
+- ['AXES_LABEL_OVERLAP:0:xlabel|table',
+-  'AXES_LABEL_OVERLAP:1:xlabel|table',
+-  'AXES_LABEL_OVERLAP:2:xlabel|table',
+-  'AXES_LABEL_OVERLAP:3:xlabel|table',
+-  'AXES_LABEL_OVERLAP:4:xlabel|table',
+-  'AXES_LABEL_OVERLAP:5:xlabel|table',
+-  'AXES_LABEL_OVERLAP:6:xlabel|table',
+-  'AXES_LABEL_OVERLAP:7:xlabel|table']
+
+======================================================================
+FAIL: test_no_text_overlap_or_clipping (test_motion_time_association_report.AllNonestimableReportTests.test_no_text_overlap_or_clipping) (figure='baseline_Score_partial_r')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\count_table_layout_regression\tests\test_motion_time_association_report.py", line 352, in test_no_text_overlap_or_clipping
+    self.assertEqual(snapshot['problems'], [])
+AssertionError: Lists differ: ['AXES_LABEL_OVERLAP:0:xlabel|table', 'AXE[249 chars]ble'] != []
+
+First list contains 8 additional elements.
+First extra element 0:
+'AXES_LABEL_OVERLAP:0:xlabel|table'
+
++ []
+- ['AXES_LABEL_OVERLAP:0:xlabel|table',
+-  'AXES_LABEL_OVERLAP:1:xlabel|table',
+-  'AXES_LABEL_OVERLAP:2:xlabel|table',
+-  'AXES_LABEL_OVERLAP:3:xlabel|table',
+-  'AXES_LABEL_OVERLAP:4:xlabel|table',
+-  'AXES_LABEL_OVERLAP:5:xlabel|table',
+-  'AXES_LABEL_OVERLAP:6:xlabel|table',
+-  'AXES_LABEL_OVERLAP:7:xlabel|table']
+
+======================================================================
+FAIL: test_no_text_overlap_or_clipping (test_motion_time_association_report.AllNonestimableReportTests.test_no_text_overlap_or_clipping) (figure='baseline_accuracy_beta')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\count_table_layout_regression\tests\test_motion_time_association_report.py", line 352, in test_no_text_overlap_or_clipping
+    self.assertEqual(snapshot['problems'], [])
+AssertionError: Lists differ: ['AXES_LABEL_OVERLAP:0:xlabel|table', 'AXE[249 chars]ble'] != []
+
+First list contains 8 additional elements.
+First extra element 0:
+'AXES_LABEL_OVERLAP:0:xlabel|table'
+
++ []
+- ['AXES_LABEL_OVERLAP:0:xlabel|table',
+-  'AXES_LABEL_OVERLAP:1:xlabel|table',
+-  'AXES_LABEL_OVERLAP:2:xlabel|table',
+-  'AXES_LABEL_OVERLAP:3:xlabel|table',
+-  'AXES_LABEL_OVERLAP:4:xlabel|table',
+-  'AXES_LABEL_OVERLAP:5:xlabel|table',
+-  'AXES_LABEL_OVERLAP:6:xlabel|table',
+-  'AXES_LABEL_OVERLAP:7:xlabel|table']
+
+======================================================================
+FAIL: test_no_text_overlap_or_clipping (test_motion_time_association_report.AllNonestimableReportTests.test_no_text_overlap_or_clipping) (figure='baseline_accuracy_partial_r')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\count_table_layout_regression\tests\test_motion_time_association_report.py", line 352, in test_no_text_overlap_or_clipping
+    self.assertEqual(snapshot['problems'], [])
+AssertionError: Lists differ: ['AXES_LABEL_OVERLAP:0:xlabel|table', 'AXE[249 chars]ble'] != []
+
+First list contains 8 additional elements.
+First extra element 0:
+'AXES_LABEL_OVERLAP:0:xlabel|table'
+
++ []
+- ['AXES_LABEL_OVERLAP:0:xlabel|table',
+-  'AXES_LABEL_OVERLAP:1:xlabel|table',
+-  'AXES_LABEL_OVERLAP:2:xlabel|table',
+-  'AXES_LABEL_OVERLAP:3:xlabel|table',
+-  'AXES_LABEL_OVERLAP:4:xlabel|table',
+-  'AXES_LABEL_OVERLAP:5:xlabel|table',
+-  'AXES_LABEL_OVERLAP:6:xlabel|table',
+-  'AXES_LABEL_OVERLAP:7:xlabel|table']
+
+======================================================================
+FAIL: test_no_text_overlap_or_clipping (test_motion_time_association_report.AllNonestimableReportTests.test_no_text_overlap_or_clipping) (figure='baseline_hittcount_beta')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\count_table_layout_regression\tests\test_motion_time_association_report.py", line 352, in test_no_text_overlap_or_clipping
+    self.assertEqual(snapshot['problems'], [])
+AssertionError: Lists differ: ['AXES_LABEL_OVERLAP:0:xlabel|table', 'AXE[101 chars]ble'] != []
+
+First list contains 4 additional elements.
+First extra element 0:
+'AXES_LABEL_OVERLAP:0:xlabel|table'
+
++ []
+- ['AXES_LABEL_OVERLAP:0:xlabel|table',
+-  'AXES_LABEL_OVERLAP:1:xlabel|table',
+-  'AXES_LABEL_OVERLAP:2:xlabel|table',
+-  'AXES_LABEL_OVERLAP:3:xlabel|table']
+
+======================================================================
+FAIL: test_no_text_overlap_or_clipping (test_motion_time_association_report.AllNonestimableReportTests.test_no_text_overlap_or_clipping) (figure='baseline_hittcount_partial_r')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\count_table_layout_regression\tests\test_motion_time_association_report.py", line 352, in test_no_text_overlap_or_clipping
+    self.assertEqual(snapshot['problems'], [])
+AssertionError: Lists differ: ['AXES_LABEL_OVERLAP:0:xlabel|table', 'AXE[101 chars]ble'] != []
+
+First list contains 4 additional elements.
+First extra element 0:
+'AXES_LABEL_OVERLAP:0:xlabel|table'
+
++ []
+- ['AXES_LABEL_OVERLAP:0:xlabel|table',
+-  'AXES_LABEL_OVERLAP:1:xlabel|table',
+-  'AXES_LABEL_OVERLAP:2:xlabel|table',
+-  'AXES_LABEL_OVERLAP:3:xlabel|table']
+
+======================================================================
+FAIL: test_no_text_overlap_or_clipping (test_motion_time_association_report.EstimableReportTests.test_no_text_overlap_or_clipping) (figure='baseline_Score_beta')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\count_table_layout_regression\tests\test_motion_time_association_report.py", line 352, in test_no_text_overlap_or_clipping
+    self.assertEqual(snapshot['problems'], [])
+AssertionError: Lists differ: ['AXES_LABEL_OVERLAP:0:xlabel|table', 'AXE[249 chars]ble'] != []
+
+First list contains 8 additional elements.
+First extra element 0:
+'AXES_LABEL_OVERLAP:0:xlabel|table'
+
++ []
+- ['AXES_LABEL_OVERLAP:0:xlabel|table',
+-  'AXES_LABEL_OVERLAP:1:xlabel|table',
+-  'AXES_LABEL_OVERLAP:2:xlabel|table',
+-  'AXES_LABEL_OVERLAP:3:xlabel|table',
+-  'AXES_LABEL_OVERLAP:4:xlabel|table',
+-  'AXES_LABEL_OVERLAP:5:xlabel|table',
+-  'AXES_LABEL_OVERLAP:6:xlabel|table',
+-  'AXES_LABEL_OVERLAP:7:xlabel|table']
+
+======================================================================
+FAIL: test_no_text_overlap_or_clipping (test_motion_time_association_report.EstimableReportTests.test_no_text_overlap_or_clipping) (figure='baseline_Score_partial_r')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\count_table_layout_regression\tests\test_motion_time_association_report.py", line 352, in test_no_text_overlap_or_clipping
+    self.assertEqual(snapshot['problems'], [])
+AssertionError: Lists differ: ['AXES_LABEL_OVERLAP:0:xlabel|table', 'AXE[249 chars]ble'] != []
+
+First list contains 8 additional elements.
+First extra element 0:
+'AXES_LABEL_OVERLAP:0:xlabel|table'
+
++ []
+- ['AXES_LABEL_OVERLAP:0:xlabel|table',
+-  'AXES_LABEL_OVERLAP:1:xlabel|table',
+-  'AXES_LABEL_OVERLAP:2:xlabel|table',
+-  'AXES_LABEL_OVERLAP:3:xlabel|table',
+-  'AXES_LABEL_OVERLAP:4:xlabel|table',
+-  'AXES_LABEL_OVERLAP:5:xlabel|table',
+-  'AXES_LABEL_OVERLAP:6:xlabel|table',
+-  'AXES_LABEL_OVERLAP:7:xlabel|table']
+
+======================================================================
+FAIL: test_no_text_overlap_or_clipping (test_motion_time_association_report.EstimableReportTests.test_no_text_overlap_or_clipping) (figure='baseline_accuracy_beta')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\count_table_layout_regression\tests\test_motion_time_association_report.py", line 352, in test_no_text_overlap_or_clipping
+    self.assertEqual(snapshot['problems'], [])
+AssertionError: Lists differ: ['AXES_LABEL_OVERLAP:0:xlabel|table', 'AXE[249 chars]ble'] != []
+
+First list contains 8 additional elements.
+First extra element 0:
+'AXES_LABEL_OVERLAP:0:xlabel|table'
+
++ []
+- ['AXES_LABEL_OVERLAP:0:xlabel|table',
+-  'AXES_LABEL_OVERLAP:1:xlabel|table',
+-  'AXES_LABEL_OVERLAP:2:xlabel|table',
+-  'AXES_LABEL_OVERLAP:3:xlabel|table',
+-  'AXES_LABEL_OVERLAP:4:xlabel|table',
+-  'AXES_LABEL_OVERLAP:5:xlabel|table',
+-  'AXES_LABEL_OVERLAP:6:xlabel|table',
+-  'AXES_LABEL_OVERLAP:7:xlabel|table']
+
+======================================================================
+FAIL: test_no_text_overlap_or_clipping (test_motion_time_association_report.EstimableReportTests.test_no_text_overlap_or_clipping) (figure='baseline_accuracy_partial_r')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\count_table_layout_regression\tests\test_motion_time_association_report.py", line 352, in test_no_text_overlap_or_clipping
+    self.assertEqual(snapshot['problems'], [])
+AssertionError: Lists differ: ['AXES_LABEL_OVERLAP:0:xlabel|table', 'AXE[249 chars]ble'] != []
+
+First list contains 8 additional elements.
+First extra element 0:
+'AXES_LABEL_OVERLAP:0:xlabel|table'
+
++ []
+- ['AXES_LABEL_OVERLAP:0:xlabel|table',
+-  'AXES_LABEL_OVERLAP:1:xlabel|table',
+-  'AXES_LABEL_OVERLAP:2:xlabel|table',
+-  'AXES_LABEL_OVERLAP:3:xlabel|table',
+-  'AXES_LABEL_OVERLAP:4:xlabel|table',
+-  'AXES_LABEL_OVERLAP:5:xlabel|table',
+-  'AXES_LABEL_OVERLAP:6:xlabel|table',
+-  'AXES_LABEL_OVERLAP:7:xlabel|table']
+
+======================================================================
+FAIL: test_no_text_overlap_or_clipping (test_motion_time_association_report.EstimableReportTests.test_no_text_overlap_or_clipping) (figure='baseline_hittcount_beta')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\count_table_layout_regression\tests\test_motion_time_association_report.py", line 352, in test_no_text_overlap_or_clipping
+    self.assertEqual(snapshot['problems'], [])
+AssertionError: Lists differ: ['AXES_LABEL_OVERLAP:0:xlabel|table', 'AXE[101 chars]ble'] != []
+
+First list contains 4 additional elements.
+First extra element 0:
+'AXES_LABEL_OVERLAP:0:xlabel|table'
+
++ []
+- ['AXES_LABEL_OVERLAP:0:xlabel|table',
+-  'AXES_LABEL_OVERLAP:1:xlabel|table',
+-  'AXES_LABEL_OVERLAP:2:xlabel|table',
+-  'AXES_LABEL_OVERLAP:3:xlabel|table']
+
+======================================================================
+FAIL: test_no_text_overlap_or_clipping (test_motion_time_association_report.EstimableReportTests.test_no_text_overlap_or_clipping) (figure='baseline_hittcount_partial_r')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\count_table_layout_regression\tests\test_motion_time_association_report.py", line 352, in test_no_text_overlap_or_clipping
+    self.assertEqual(snapshot['problems'], [])
+AssertionError: Lists differ: ['AXES_LABEL_OVERLAP:0:xlabel|table', 'AXE[101 chars]ble'] != []
+
+First list contains 4 additional elements.
+First extra element 0:
+'AXES_LABEL_OVERLAP:0:xlabel|table'
+
++ []
+- ['AXES_LABEL_OVERLAP:0:xlabel|table',
+-  'AXES_LABEL_OVERLAP:1:xlabel|table',
+-  'AXES_LABEL_OVERLAP:2:xlabel|table',
+-  'AXES_LABEL_OVERLAP:3:xlabel|table']
+
+----------------------------------------------------------------------
+Ran 33 tests in 71.261s
+
+FAILED (failures=12)
+
+== checks.py ==
+{"checks": 10, "passed": 10, "assertion_failures": [], "errors": [], "details": []}

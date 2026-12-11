@@ -1,0 +1,15 @@
+RESULT_JSON={"tests": 14, "assertion_failures": 1, "errors": 0}
+.............F
+======================================================================
+FAIL: test_validators_require_exact_report_and_passed_checks (test_motion_time_association_sources.SourceTests.test_validators_require_exact_report_and_passed_checks) (fault='empty')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_sources_mutation_tl1va1jy\unit\tests\test_motion_time_association_sources.py", line 66, in test_validators_require_exact_report_and_passed_checks
+    with self.assertRaisesRegex(ValueError, 'VALIDATOR_REPORT_POINTER|UPSTREAM_CHECKS'):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+----------------------------------------------------------------------
+Ran 14 tests in 6.431s
+
+FAILED (failures=1)

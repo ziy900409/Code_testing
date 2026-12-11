@@ -1,0 +1,333 @@
+{
+  "utc": "2026-12-10T13:41:00.522649+00:00",
+  "status": "PASS",
+  "scope": "PURE_SYNTHETIC_ENTRY_TESTS",
+  "source_sha256": {
+    "tools/motion_time_association_run.py": "8c96b819ff0be5bdaf9e7345e9da31f6ddc1fc527aaf5bd4a0fb6a1949fbc27f",
+    "tools/motion_time_association_engineering.py": "1cf1d30c10dc5404388409b7bd774f7571b15fe888840705d7be59bbb249cf73",
+    "tests/test_motion_time_association_run.py": "0912aa0b9f30c52a4727bb4b9228f06594f12b546b27267a9302c6e98d2e96f7",
+    "tests/test_motion_time_association_engineering.py": "ea8463eb8f4d66f84dd11cecdf99aff7e125ed1ee4c2b1135d2be56c8eb4b63b"
+  },
+  "tests": [
+    "test_motion_time_association_run",
+    "test_motion_time_association_engineering"
+  ],
+  "rows": [
+    {
+      "mutant": "M0",
+      "target": null,
+      "tests": {
+        "tests": 25,
+        "assertion_failures": 0,
+        "errors": 0,
+        "expected_failures": 1,
+        "unexpected_successes": 0,
+        "skipped": 1,
+        "exit_code": 0,
+        "log_tail": "RESULT_JSON={\"tests\": 25, \"assertion_failures\": 0, \"errors\": 0, \"expected_failures\": 1, \"unexpected_successes\": 0, \"skipped\": 1}\nsx.......................\n----------------------------------------------------------------------\nRan 25 tests in 28.397s\n\nOK (skipped=1, expected failures=1)\n"
+      },
+      "classification": "baseline"
+    },
+    {
+      "mutant": "skip_engineering_gate",
+      "target": "tools/motion_time_association_run.py",
+      "tests": {
+        "tests": 25,
+        "assertion_failures": 1,
+        "errors": 0,
+        "expected_failures": 1,
+        "unexpected_successes": 0,
+        "skipped": 1,
+        "exit_code": 1,
+        "log_tail": "RESULT_JSON={\"tests\": 25, \"assertion_failures\": 1, \"errors\": 0, \"expected_failures\": 1, \"unexpected_successes\": 0, \"skipped\": 1}\nsx..F....................\n======================================================================\nFAIL: test_R3_engineering_gate_required (test_motion_time_association_run.EntryWiring.test_R3_engineering_gate_required)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"<UNIT>/tests\\test_motion_time_association_run.py\", line 128, in test_R3_engineering_gate_required\n    self.assertEqual(self.cli('preflight', 'pre_bad_gate', '--engineering', bad), 2)\nAssertionError: 0 != 2\n\n----------------------------------------------------------------------\nRan 25 tests in 24.374s\n\nFAILED (failures=1, skipped=1, expected failures=1)\n"
+      },
+      "classification": "assertion_killed"
+    },
+    {
+      "mutant": "analyze_ignores_preflight_seal",
+      "target": "tools/motion_time_association_run.py",
+      "tests": {
+        "tests": 25,
+        "assertion_failures": 1,
+        "errors": 0,
+        "expected_failures": 1,
+        "unexpected_successes": 0,
+        "skipped": 1,
+        "exit_code": 1,
+        "log_tail": "RESULT_JSON={\"tests\": 25, \"assertion_failures\": 1, \"errors\": 0, \"expected_failures\": 1, \"unexpected_successes\": 0, \"skipped\": 1}\nsx....F..................\n======================================================================\nFAIL: test_R5_analyze_rejects_wrong_preflight_seal (test_motion_time_association_run.EntryWiring.test_R5_analyze_rejects_wrong_preflight_seal)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"<UNIT>/tests\\test_motion_time_association_run.py\", line 171, in test_R5_analyze_rejects_wrong_preflight_seal\n    self.assertFalse((self.stage('ana_wrong_seal')/'models.json').exists(), 'models fitted before seal gate')\nAssertionError: True is not false : models fitted before seal gate\n\n----------------------------------------------------------------------\nRan 25 tests in 159.310s\n\nFAILED (failures=1, skipped=1, expected failures=1)\n"
+      },
+      "classification": "assertion_killed"
+    },
+    {
+      "mutant": "analyze_accepts_other_config",
+      "target": "tools/motion_time_association_run.py",
+      "tests": {
+        "tests": 25,
+        "assertion_failures": 1,
+        "errors": 0,
+        "expected_failures": 1,
+        "unexpected_successes": 0,
+        "skipped": 1,
+        "exit_code": 1,
+        "log_tail": "RESULT_JSON={\"tests\": 25, \"assertion_failures\": 1, \"errors\": 0, \"expected_failures\": 1, \"unexpected_successes\": 0, \"skipped\": 1}\nsx......F................\n======================================================================\nFAIL: test_R7_analyze_rejects_preflight_from_other_config (test_motion_time_association_run.EntryWiring.test_R7_analyze_rejects_preflight_from_other_config)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"<UNIT>/tests\\test_motion_time_association_run.py\", line 213, in test_R7_analyze_rejects_preflight_from_other_config\n    self.assertEqual(code, 2)\nAssertionError: 0 != 2\n\n----------------------------------------------------------------------\nRan 25 tests in 153.978s\n\nFAILED (failures=1, skipped=1, expected failures=1)\n"
+      },
+      "classification": "assertion_killed"
+    },
+    {
+      "mutant": "references_drop_preflight",
+      "target": "tools/motion_time_association_run.py",
+      "tests": {
+        "tests": 25,
+        "assertion_failures": 1,
+        "errors": 0,
+        "expected_failures": 1,
+        "unexpected_successes": 0,
+        "skipped": 1,
+        "exit_code": 1,
+        "log_tail": "RESULT_JSON={\"tests\": 25, \"assertion_failures\": 1, \"errors\": 0, \"expected_failures\": 1, \"unexpected_successes\": 0, \"skipped\": 1}\nsx.....F.................\n======================================================================\nFAIL: test_R6_analyze_wiring_with_stub_models_and_report (test_motion_time_association_run.EntryWiring.test_R6_analyze_wiring_with_stub_models_and_report)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"<UNIT>/tests\\test_motion_time_association_run.py\", line 185, in test_R6_analyze_wiring_with_stub_models_and_report\n    self.assertEqual(code, 0, self.why('ana_stub'))\nAssertionError: 2 != 0 : Traceback (most recent call last):\n  File \"<TMP>\\references_drop_preflight.py\", line 122, in main\n    run = analyze(root, out, a, c); options = dict(preflight=a.preflight, preflight_seal=a.preflight_seal)\n          ^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"<TMP>\\references_drop_preflight.py\", line 81, in analyze\n    raise ValueError('PREFLIGHT_REFERENCE_NOT_UNIQUE')\nValueError: PREFLIGHT_REFERENCE_NOT_UNIQUE\n\n\n----------------------------------------------------------------------\nRan 25 tests in 27.469s\n\nFAILED (failures=1, skipped=1, expected failures=1)\n"
+      },
+      "classification": "assertion_killed"
+    },
+    {
+      "mutant": "analysis_promotes_method",
+      "target": "tools/motion_time_association_run.py",
+      "tests": {
+        "tests": 25,
+        "assertion_failures": 1,
+        "errors": 0,
+        "expected_failures": 1,
+        "unexpected_successes": 0,
+        "skipped": 1,
+        "exit_code": 1,
+        "log_tail": "RESULT_JSON={\"tests\": 25, \"assertion_failures\": 1, \"errors\": 0, \"expected_failures\": 1, \"unexpected_successes\": 0, \"skipped\": 1}\nsx.....F.................\n======================================================================\nFAIL: test_R6_analyze_wiring_with_stub_models_and_report (test_motion_time_association_run.EntryWiring.test_R6_analyze_wiring_with_stub_models_and_report)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"<UNIT>/tests\\test_motion_time_association_run.py\", line 204, in test_R6_analyze_wiring_with_stub_models_and_report\n    self.assertEqual({k: r[k] for k in BOUNDARY}, BOUNDARY)\nAssertionError: {'method_status': 'VALIDATED', 'researcher_status_judge': No[127 chars]NLY'} != {'method_status': 'PROVISIONAL', 'researcher_status_judge': [129 chars]NLY'}\n  {'independent_measurement_validated': False,\n-  'method_status': 'VALIDATED',\n?                       ------\n\n+  'method_status': 'PROVISIONAL',\n?                    +++ +++++\n\n   'researcher_status_judge': None,\n   'retention_final_judgement': None,\n   'score_gate': 'USER_AUTHORIZED_EXPLORATORY_ONLY'}\n\n----------------------------------------------------------------------\nRan 25 tests in 28.837s\n\nFAILED (failures=1, skipped=1, expected failures=1)\n"
+      },
+      "classification": "assertion_killed"
+    },
+    {
+      "mutant": "failure_not_recorded",
+      "target": "tools/motion_time_association_run.py",
+      "tests": {
+        "tests": 25,
+        "assertion_failures": 3,
+        "errors": 0,
+        "expected_failures": 1,
+        "unexpected_successes": 0,
+        "skipped": 1,
+        "exit_code": 1,
+        "log_tail": "ASH_MISMATCH', self.failure('ana_wrong_seal'))\n                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"<UNIT>/tests\\test_motion_time_association_run.py\", line 105, in failure\n    self.assertTrue(p.is_file(), 'failure.txt absent')\nAssertionError: False is not true : failure.txt absent\n\n======================================================================\nFAIL: test_R7_analyze_rejects_preflight_from_other_config (test_motion_time_association_run.EntryWiring.test_R7_analyze_rejects_preflight_from_other_config)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"<UNIT>/tests\\test_motion_time_association_run.py\", line 214, in test_R7_analyze_rejects_preflight_from_other_config\n    self.assertIn('PREFLIGHT_CONFIG_OR_STATUS_CONFLICT', self.failure('ana_other_config'))\n                                                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"<UNIT>/tests\\test_motion_time_association_run.py\", line 105, in failure\n    self.assertTrue(p.is_file(), 'failure.txt absent')\nAssertionError: False is not true : failure.txt absent\n\n----------------------------------------------------------------------\nRan 25 tests in 29.266s\n\nFAILED (failures=3, skipped=1, expected failures=1)\n"
+      },
+      "classification": "assertion_killed"
+    },
+    {
+      "mutant": "validate_fail_exit_zero",
+      "target": "tools/motion_time_association_run.py",
+      "tests": {
+        "tests": 25,
+        "assertion_failures": 1,
+        "errors": 0,
+        "expected_failures": 1,
+        "unexpected_successes": 0,
+        "skipped": 1,
+        "exit_code": 1,
+        "log_tail": "RESULT_JSON={\"tests\": 25, \"assertion_failures\": 1, \"errors\": 0, \"expected_failures\": 1, \"unexpected_successes\": 0, \"skipped\": 1}\nsx.......F...............\n======================================================================\nFAIL: test_R8_validate_exit_reflects_sealed_status (test_motion_time_association_run.EntryWiring.test_R8_validate_exit_reflects_sealed_status) (status='FAIL_MOTION_TIME_ASSOCIATION_POSTSEAL')\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"<UNIT>/tests\\test_motion_time_association_run.py\", line 225, in test_R8_validate_exit_reflects_sealed_status\n    self.assertEqual(code, expected)\nAssertionError: 0 != 1\n\n----------------------------------------------------------------------\nRan 25 tests in 28.720s\n\nFAILED (failures=1, skipped=1, expected failures=1)\n"
+      },
+      "classification": "assertion_killed"
+    },
+    {
+      "mutant": "cohorts_store_rows",
+      "target": "tools/motion_time_association_run.py",
+      "tests": {
+        "tests": 25,
+        "assertion_failures": 1,
+        "errors": 0,
+        "expected_failures": 1,
+        "unexpected_successes": 0,
+        "skipped": 1,
+        "exit_code": 1,
+        "log_tail": "RESULT_JSON={\"tests\": 25, \"assertion_failures\": 1, \"errors\": 0, \"expected_failures\": 1, \"unexpected_successes\": 0, \"skipped\": 1}\nsx.....F.................\n======================================================================\nFAIL: test_R6_analyze_wiring_with_stub_models_and_report (test_motion_time_association_run.EntryWiring.test_R6_analyze_wiring_with_stub_models_and_report)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"<UNIT>/tests\\test_motion_time_association_run.py\", line 197, in test_R6_analyze_wiring_with_stub_models_and_report\n    self.assertTrue(all('rows' not in cell and cell['n_rows'] == len(cell['recording_ids']) for cell in cohorts))\nAssertionError: False is not true\n\n----------------------------------------------------------------------\nRan 25 tests in 27.526s\n\nFAILED (failures=1, skipped=1, expected failures=1)\n"
+      },
+      "classification": "assertion_killed"
+    },
+    {
+      "mutant": "manifest_keeps_rows",
+      "target": "tools/motion_time_association_run.py",
+      "tests": {
+        "tests": 25,
+        "assertion_failures": 1,
+        "errors": 0,
+        "expected_failures": 1,
+        "unexpected_successes": 0,
+        "skipped": 1,
+        "exit_code": 1,
+        "log_tail": "FEASIBILITY_AUDIT_REFERENCE_INSUFFICIENT', 'audit_numeric_validation': 'PASS_INDEPENDENT_REFERENCE_AUDIT_POSTSEAL', 'performance_delivery': 'PASS_FOUR_TASK_DELIVERY', 'performance_report': 'PERFORMANCE_MOTION_EXPLORATORY_COMPLETE', 'performance_validation': 'PASS', 'performance_preflight': 'PASS_PERFORMANCE_MOTION_PREFLIGHT', 'legacy_reference': 'PASS_SECONDARY_EXPLORATORY_REPORT', 'legacy_validation': 'PASS', 'legacy_upstream_angles': 'ANGLES_AND_WORKSHEET_IDENTITY_VERIFIED_SCORE_POLICY_PENDING', 'legacy_upstream_pairing': 'EXPLORATORY_WITH_AUTHORITATIVE_CORTEX_WORKSHEET_MAPPING', 'presentation_numeric_source': 'PERFORMANCE_MOTION_EXPLORATORY_COMPLETE', 'presentation_numeric_validation': 'PASS'}, 'coverage': {'mother_recordings': 1, 'original_computable': 1, 'original_unavailable': 0, 'normalized_rows': 162, 'scenario_axes': {'baseline': 1, 'rule_grid': 16, 'marker_subset': 4, 'filter': 6}}, 'inputs_after': {'All_Score.xlsx': {'sha256': '5487f5dd9d7dff1110d4f2d4e2c2551e94b58faeda824b60ff1c7e0692e58c91', 'size': 4935, 'mtime_ns': 1796909397742071100}, 'motion.bin': {'sha256': '2b01cd43231995ee91e1a07dd65b4b6bc2c2c74a307dc882308d73ea7f1726e3', 'size': 36, 'mtime_ns': 1796909397746047000}, 'staging.xlsx': {'sha256': '6795d75ab1fd5cf798a5ea870caf7b80e93450ed41c801bb748ab0ec656e0a40', 'size': 4891, 'mtime_ns': 1796909397746047000}}}\n\n----------------------------------------------------------------------\nRan 25 tests in 28.222s\n\nFAILED (failures=1, skipped=1, expected failures=1)\n"
+      },
+      "classification": "assertion_killed"
+    },
+    {
+      "mutant": "acceptable_counts_crash",
+      "target": "tools/motion_time_association_engineering.py",
+      "tests": {
+        "tests": 25,
+        "assertion_failures": 2,
+        "errors": 0,
+        "expected_failures": 1,
+        "unexpected_successes": 0,
+        "skipped": 1,
+        "exit_code": 1,
+        "log_tail": "er_counts_crash_or_empty_run (test_motion_time_association_engineering.CheckedRunAndAcceptance.test_E2_acceptable_never_counts_crash_or_empty_run) (bad={'tests': 3, 'assertion_failures': 1, 'errors': 1, 'exit_code': 1})\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"<UNIT>/tests\\test_motion_time_association_engineering.py\", line 56, in test_E2_acceptable_never_counts_crash_or_empty_run\n    self.assertFalse(eng.acceptable(bad, mutant=True))\nAssertionError: True is not false\n\n======================================================================\nFAIL: test_E3_entry_evidence_absent_pending_stale_fatal (test_motion_time_association_engineering.EvidenceBinding.test_E3_entry_evidence_absent_pending_stale_fatal)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"<UNIT>/tests\\test_motion_time_association_engineering.py\", line 146, in test_E3_entry_evidence_absent_pending_stale_fatal\n    with self.assertRaisesRegex(ValueError, 'UNIT_EVIDENCE_NOT_PASS:entry'):\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: ValueError not raised\n\n----------------------------------------------------------------------\nRan 25 tests in 31.733s\n\nFAILED (failures=2, skipped=1, expected failures=1)\n"
+      },
+      "classification": "assertion_killed"
+    },
+    {
+      "mutant": "expected_failures_counted",
+      "target": "tools/motion_time_association_engineering.py",
+      "tests": {
+        "tests": 25,
+        "assertion_failures": 1,
+        "errors": 0,
+        "expected_failures": 1,
+        "unexpected_successes": 0,
+        "skipped": 1,
+        "exit_code": 1,
+        "log_tail": "RESULT_JSON={\"tests\": 25, \"assertion_failures\": 1, \"errors\": 0, \"expected_failures\": 1, \"unexpected_successes\": 0, \"skipped\": 1}\nsx........F..............\n======================================================================\nFAIL: test_E1_checked_run_separates_assertions_errors_and_json_checks (test_motion_time_association_engineering.CheckedRunAndAcceptance.test_E1_checked_run_separates_assertions_errors_and_json_checks)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"<UNIT>/tests\\test_motion_time_association_engineering.py\", line 43, in test_E1_checked_run_separates_assertions_errors_and_json_checks\n    self.assertEqual(pick(eng.checked_run(unittest_cmd('test_xfail.py'), d)), (2, 0, 0, 0))\nAssertionError: Tuples differ: (2, 1, 0, 0) != (2, 0, 0, 0)\n\nFirst differing element 1:\n1\n0\n\n- (2, 1, 0, 0)\n?     ---\n\n+ (2, 0, 0, 0)\n?        +++\n\n\n----------------------------------------------------------------------\nRan 25 tests in 32.397s\n\nFAILED (failures=1, skipped=1, expected failures=1)\n"
+      },
+      "classification": "assertion_killed"
+    },
+    {
+      "mutant": "sources_evidence_ignores_sha",
+      "target": "tools/motion_time_association_engineering.py",
+      "tests": {
+        "tests": 25,
+        "assertion_failures": 1,
+        "errors": 0,
+        "expected_failures": 1,
+        "unexpected_successes": 0,
+        "skipped": 1,
+        "exit_code": 1,
+        "log_tail": "RESULT_JSON={\"tests\": 25, \"assertion_failures\": 1, \"errors\": 0, \"expected_failures\": 1, \"unexpected_successes\": 0, \"skipped\": 1}\nsx..............F........\n======================================================================\nFAIL: test_E3_current_evidence_accepted_and_sha_bound (test_motion_time_association_engineering.EvidenceBinding.test_E3_current_evidence_accepted_and_sha_bound)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"<UNIT>/tests\\test_motion_time_association_engineering.py\", line 95, in test_E3_current_evidence_accepted_and_sha_bound\n    with self.assertRaisesRegex(ValueError, 'UNIT_SOURCE_CHANGED:sources'):\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: ValueError not raised\n\n----------------------------------------------------------------------\nRan 25 tests in 31.444s\n\nFAILED (failures=1, skipped=1, expected failures=1)\n"
+      },
+      "classification": "assertion_killed"
+    },
+    {
+      "mutant": "models_hash_ignored",
+      "target": "tools/motion_time_association_engineering.py",
+      "tests": {
+        "tests": 25,
+        "assertion_failures": 1,
+        "errors": 0,
+        "expected_failures": 1,
+        "unexpected_successes": 0,
+        "skipped": 1,
+        "exit_code": 1,
+        "log_tail": "RESULT_JSON={\"tests\": 25, \"assertion_failures\": 1, \"errors\": 0, \"expected_failures\": 1, \"unexpected_successes\": 0, \"skipped\": 1}\nsx..................F....\n======================================================================\nFAIL: test_E3_models_hash_and_killed_flags (test_motion_time_association_engineering.EvidenceBinding.test_E3_models_hash_and_killed_flags)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"<UNIT>/tests\\test_motion_time_association_engineering.py\", line 101, in test_E3_models_hash_and_killed_flags\n    with self.assertRaisesRegex(ValueError, 'UNIT_SOURCE_CHANGED:models:tools/motion_time_association_models.py'):\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: ValueError not raised\n\n----------------------------------------------------------------------\nRan 25 tests in 28.590s\n\nFAILED (failures=1, skipped=1, expected failures=1)\n"
+      },
+      "classification": "assertion_killed"
+    },
+    {
+      "mutant": "validation_crash_counts_as_kill",
+      "target": "tools/motion_time_association_engineering.py",
+      "tests": {
+        "tests": 25,
+        "assertion_failures": 1,
+        "errors": 0,
+        "expected_failures": 1,
+        "unexpected_successes": 0,
+        "skipped": 1,
+        "exit_code": 1,
+        "log_tail": "RESULT_JSON={\"tests\": 25, \"assertion_failures\": 1, \"errors\": 0, \"expected_failures\": 1, \"unexpected_successes\": 0, \"skipped\": 1}\nsx................F......\n======================================================================\nFAIL: test_E3_fresh_validator_rows_crash_is_not_a_kill (test_motion_time_association_engineering.EvidenceBinding.test_E3_fresh_validator_rows_crash_is_not_a_kill) (bad=[{'mutant': 'M0', 'assertion_failures': 0, 'errors': 0, 'exit_code': 0, 'killed_by_assertion': False}, {'mutant': 'm1', 'assertion_failures': 1, 'errors': 1, 'exit_code': 1, 'killed_by_assertion': True}])\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"<UNIT>/tests\\test_motion_time_association_engineering.py\", line 128, in test_E3_fresh_validator_rows_crash_is_not_a_kill\n    with self.subTest(bad=bad), self.assertRaisesRegex(ValueError, 'UNIT_EVIDENCE_NOT_PASS'):\n                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: ValueError not raised\n\n----------------------------------------------------------------------\nRan 25 tests in 29.566s\n\nFAILED (failures=1, skipped=1, expected failures=1)\n"
+      },
+      "classification": "assertion_killed"
+    },
+    {
+      "mutant": "entry_stale_tolerated",
+      "target": "tools/motion_time_association_engineering.py",
+      "tests": {
+        "tests": 25,
+        "assertion_failures": 1,
+        "errors": 0,
+        "expected_failures": 1,
+        "unexpected_successes": 0,
+        "skipped": 1,
+        "exit_code": 1,
+        "log_tail": "RESULT_JSON={\"tests\": 25, \"assertion_failures\": 1, \"errors\": 0, \"expected_failures\": 1, \"unexpected_successes\": 0, \"skipped\": 1}\nsx...............F.......\n======================================================================\nFAIL: test_E3_entry_evidence_absent_pending_stale_fatal (test_motion_time_association_engineering.EvidenceBinding.test_E3_entry_evidence_absent_pending_stale_fatal)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"<UNIT>/tests\\test_motion_time_association_engineering.py\", line 151, in test_E3_entry_evidence_absent_pending_stale_fatal\n    with self.assertRaisesRegex(ValueError, 'UNIT_SOURCE_CHANGED:entry'):\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: ValueError not raised\n\n----------------------------------------------------------------------\nRan 25 tests in 28.834s\n\nFAILED (failures=1, skipped=1, expected failures=1)\n"
+      },
+      "classification": "assertion_killed"
+    },
+    {
+      "mutant": "required_test_absence_silent",
+      "target": "tools/motion_time_association_engineering.py",
+      "tests": {
+        "tests": 25,
+        "assertion_failures": 1,
+        "errors": 0,
+        "expected_failures": 1,
+        "unexpected_successes": 0,
+        "skipped": 1,
+        "exit_code": 1,
+        "log_tail": "RESULT_JSON={\"tests\": 25, \"assertion_failures\": 1, \"errors\": 0, \"expected_failures\": 1, \"unexpected_successes\": 0, \"skipped\": 1}\nsx......................F\n======================================================================\nFAIL: test_E7_required_optional_and_failing_unit_tests (test_motion_time_association_engineering.FreshUnits.test_E7_required_optional_and_failing_unit_tests)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"<UNIT>/tests\\test_motion_time_association_engineering.py\", line 197, in test_E7_required_optional_and_failing_unit_tests\n    with self.assertRaisesRegex(ValueError, 'REQUIRED_UNIT_TEST_ABSENT'):\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: ValueError not raised\n\n----------------------------------------------------------------------\nRan 25 tests in 29.016s\n\nFAILED (failures=1, skipped=1, expected failures=1)\n"
+      },
+      "classification": "assertion_killed"
+    },
+    {
+      "mutant": "entry_uses_first_round",
+      "target": "tools/motion_time_association_engineering.py",
+      "tests": {
+        "tests": 25,
+        "assertion_failures": 1,
+        "errors": 0,
+        "expected_failures": 1,
+        "unexpected_successes": 0,
+        "skipped": 1,
+        "exit_code": 1,
+        "log_tail": "======\nFAIL: test_E3_latest_entry_round_binds_and_history_is_kept (test_motion_time_association_engineering.EvidenceBinding.test_E3_latest_entry_round_binds_and_history_is_kept)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"<UNIT>/tests\\test_motion_time_association_engineering.py\", line 166, in test_E3_latest_entry_round_binds_and_history_is_kept\n    status, ready = eng.entry_evidence(self.here, self.unit)\n                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"<TMP>\\entry_uses_first_round.py\", line 192, in entry_evidence\n    raise ValueError('UNIT_SOURCE_CHANGED:entry:'+name)\nValueError: UNIT_SOURCE_CHANGED:entry:tools/motion_time_association_run.py\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"<UNIT>/tests\\test_motion_time_association_engineering.py\", line 168, in test_E3_latest_entry_round_binds_and_history_is_kept\n    self.fail('latest round not selected: '+str(exc))\nAssertionError: latest round not selected: UNIT_SOURCE_CHANGED:entry:tools/motion_time_association_run.py\n\n----------------------------------------------------------------------\nRan 25 tests in 29.238s\n\nFAILED (failures=1, skipped=1, expected failures=1)\n"
+      },
+      "classification": "assertion_killed"
+    },
+    {
+      "mutant": "smoke_failure_passes",
+      "target": "tools/motion_time_association_engineering.py",
+      "tests": {
+        "tests": 25,
+        "assertion_failures": 2,
+        "errors": 0,
+        "expected_failures": 1,
+        "unexpected_successes": 0,
+        "skipped": 1,
+        "exit_code": 1,
+        "log_tail": "RESULT_JSON={\"tests\": 25, \"assertion_failures\": 2, \"errors\": 0, \"expected_failures\": 1, \"unexpected_successes\": 0, \"skipped\": 1}\nsx...........FF..........\n======================================================================\nFAIL: test_E4_failed_smoke_is_sealed_but_never_pass (test_motion_time_association_engineering.EngineeringStatus.test_E4_failed_smoke_is_sealed_but_never_pass)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"<UNIT>/tests\\test_motion_time_association_engineering.py\", line 244, in test_E4_failed_smoke_is_sealed_but_never_pass\n    self.assertEqual(code, 1)\nAssertionError: 0 != 1\n\n======================================================================\nFAIL: test_E4_pending_entry_evidence_blocks_pass (test_motion_time_association_engineering.EngineeringStatus.test_E4_pending_entry_evidence_blocks_pass)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"<UNIT>/tests\\test_motion_time_association_engineering.py\", line 254, in test_E4_pending_entry_evidence_blocks_pass\n    self.assertEqual(code, 1)\nAssertionError: 0 != 1\n\n----------------------------------------------------------------------\nRan 25 tests in 29.674s\n\nFAILED (failures=2, skipped=1, expected failures=1)\n"
+      },
+      "classification": "assertion_killed"
+    },
+    {
+      "mutant": "source_change_ignored",
+      "target": "tools/motion_time_association_engineering.py",
+      "tests": {
+        "tests": 25,
+        "assertion_failures": 1,
+        "errors": 0,
+        "expected_failures": 1,
+        "unexpected_successes": 0,
+        "skipped": 1,
+        "exit_code": 1,
+        "log_tail": "RESULT_JSON={\"tests\": 25, \"assertion_failures\": 1, \"errors\": 0, \"expected_failures\": 1, \"unexpected_successes\": 0, \"skipped\": 1}\nsx.............F.........\n======================================================================\nFAIL: test_E5_sources_changed_during_run_is_unsealed_failure (test_motion_time_association_engineering.EngineeringStatus.test_E5_sources_changed_during_run_is_unsealed_failure)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"<UNIT>/tests\\test_motion_time_association_engineering.py\", line 261, in test_E5_sources_changed_during_run_is_unsealed_failure\n    self.assertEqual(code, 1)\nAssertionError: 0 != 1\n\n----------------------------------------------------------------------\nRan 25 tests in 28.295s\n\nFAILED (failures=1, skipped=1, expected failures=1)\n"
+      },
+      "classification": "assertion_killed"
+    }
+  ],
+  "m0_with_e2e": {
+    "tests": 25,
+    "assertion_failures": 0,
+    "errors": 0,
+    "expected_failures": 1,
+    "unexpected_successes": 0,
+    "skipped": 0,
+    "exit_code": 0,
+    "log_tail": "RESULT_JSON={\"tests\": 25, \"assertion_failures\": 0, \"errors\": 0, \"expected_failures\": 1, \"unexpected_successes\": 0, \"skipped\": 0}\n.x.......................\n----------------------------------------------------------------------\nRan 25 tests in 303.413s\n\nOK (expected failures=1)\n"
+  },
+  "kills": 19,
+  "mutants": 19,
+  "errors_in_mutants": 0,
+  "criterion": "errors==0 and assertion_failures>0 and exit_code==1; crash/import error is never a kill",
+  "method_status": "PROVISIONAL",
+  "researcher_status_judge": null
+}

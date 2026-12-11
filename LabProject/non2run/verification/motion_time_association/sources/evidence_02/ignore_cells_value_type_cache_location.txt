@@ -1,0 +1,50 @@
+RESULT_JSON={"tests": 13, "assertion_failures": 4, "errors": 0}
+...FFFF.........
+======================================================================
+FAIL: test_every_cell_component_is_checked (test_motion_time_association_sources.SourceTests.test_every_cell_component_is_checked) (component='value')
+----------------------------------------------------------------------
+ValueError: FRESH_ENDPOINT_DIFFERS_FROM_VERIFIED_SOURCE
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_sources_mutation_6j990sid\unit\tests\test_motion_time_association_sources.py", line 85, in test_every_cell_component_is_checked
+    with self.assertRaisesRegex(ValueError, 'SCORE_CELLS_CHANGED'):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: "SCORE_CELLS_CHANGED" does not match "FRESH_ENDPOINT_DIFFERS_FROM_VERIFIED_SOURCE"
+
+======================================================================
+FAIL: test_every_cell_component_is_checked (test_motion_time_association_sources.SourceTests.test_every_cell_component_is_checked) (component='type')
+----------------------------------------------------------------------
+ValueError: FRESH_ENDPOINT_DIFFERS_FROM_VERIFIED_SOURCE
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_sources_mutation_6j990sid\unit\tests\test_motion_time_association_sources.py", line 85, in test_every_cell_component_is_checked
+    with self.assertRaisesRegex(ValueError, 'SCORE_CELLS_CHANGED'):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: "SCORE_CELLS_CHANGED" does not match "FRESH_ENDPOINT_DIFFERS_FROM_VERIFIED_SOURCE"
+
+======================================================================
+FAIL: test_every_cell_component_is_checked (test_motion_time_association_sources.SourceTests.test_every_cell_component_is_checked) (component='cache')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_sources_mutation_6j990sid\unit\tests\test_motion_time_association_sources.py", line 85, in test_every_cell_component_is_checked
+    with self.assertRaisesRegex(ValueError, 'SCORE_CELLS_CHANGED'):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_every_cell_component_is_checked (test_motion_time_association_sources.SourceTests.test_every_cell_component_is_checked) (component='cell')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_sources_mutation_6j990sid\unit\tests\test_motion_time_association_sources.py", line 85, in test_every_cell_component_is_checked
+    with self.assertRaisesRegex(ValueError, 'SCORE_CELLS_CHANGED'):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+----------------------------------------------------------------------
+Ran 13 tests in 10.022s
+
+FAILED (failures=4)

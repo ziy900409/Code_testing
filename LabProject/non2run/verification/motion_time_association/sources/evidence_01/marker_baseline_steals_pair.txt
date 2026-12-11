@@ -1,0 +1,34 @@
+RESULT_JSON={"tests": 13, "assertion_failures": 0, "errors": 2}
+.....E..E....
+======================================================================
+ERROR: test_full_source_preflight_retains_motion_trial_and_score_source (test_motion_time_association_sources.SourceTests.test_full_source_preflight_retains_motion_trial_and_score_source)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_sources_mutation_7fv9b_vp\unit\tests\test_motion_time_association_sources.py", line 46, in test_full_source_preflight_retains_motion_trial_and_score_source
+    p = sut.source_preflight(self.root, self.config)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hsin.YH.Yang\AppData\Local\Temp\association_sources_mutation_7fv9b_vp\unit\tools\motion_time_association_sources.py", line 444, in source_preflight
+    rows = normalize_rows(paired['recordings'], primary, secondary, c)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hsin.YH.Yang\AppData\Local\Temp\association_sources_mutation_7fv9b_vp\unit\tools\motion_time_association_sources.py", line 371, in normalize_rows
+    raise ValueError('MISSING_COMPUTABLE_SOURCE_ROW')
+ValueError: MISSING_COMPUTABLE_SOURCE_ROW
+
+======================================================================
+ERROR: test_independent_normalizer_known_answers (test_motion_time_association_sources.SourceTests.test_independent_normalizer_known_answers)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_sources_mutation_7fv9b_vp\unit\tests\test_motion_time_association_sources.py", line 127, in test_independent_normalizer_known_answers
+    self.assertEqual(len(list(module.check_normalize(sut.normalize_rows))), 4)
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hsin.YH.Yang\AppData\Local\Temp\association_sources_mutation_7fv9b_vp\unit\verification\motion_time_association\validation\cohort_checks.py", line 69, in check_normalize
+    result = normalize(recordings, primary, secondary, c)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hsin.YH.Yang\AppData\Local\Temp\association_sources_mutation_7fv9b_vp\unit\tools\motion_time_association_sources.py", line 371, in normalize_rows
+    raise ValueError('MISSING_COMPUTABLE_SOURCE_ROW')
+ValueError: MISSING_COMPUTABLE_SOURCE_ROW
+
+----------------------------------------------------------------------
+Ran 13 tests in 9.042s
+
+FAILED (errors=2)

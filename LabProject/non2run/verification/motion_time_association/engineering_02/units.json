@@ -1,0 +1,94 @@
+{
+  "models": {
+    "status": "PASS_FRESH",
+    "runs": {
+      "test_motion_time_association_models.py": {
+        "tests": 9,
+        "assertion_failures": 0,
+        "errors": 0,
+        "exit_code": 0,
+        "log": ".........\n----------------------------------------------------------------------\nRan 9 tests in 3.471s\n\nOK\n"
+      },
+      "verification/motion_time_association/validation/checks.py motion_time_association_models": {
+        "tests": 9,
+        "assertion_failures": 0,
+        "errors": 0,
+        "exit_code": 0,
+        "log": "PASS hand_slope_partial_r_and_condition_confounding\nPASS independent_statsmodels_full_CR1_t_Bonferroni_scale_1\nPASS independent_statsmodels_full_CR1_t_Bonferroni_scale_1000\nPASS independent_statsmodels_full_CR1_t_Bonferroni_scale_100000\nPASS nonestimable_one_group\nPASS nonestimable_five_groups\nPASS nonestimable_no_x\nPASS nonestimable_no_adjusted_y\nPASS nonestimable_rank\n{\"passed\": [\"hand_slope_partial_r_and_condition_confounding\", \"independent_statsmodels_full_CR1_t_Bonferroni_scale_1\", \"independent_statsmodels_full_CR1_t_Bonferroni_scale_1000\", \"independent_statsmodels_full_CR1_t_Bonferroni_scale_100000\", \"nonestimable_one_group\", \"nonestimable_five_groups\", \"nonestimable_no_x\", \"nonestimable_no_adjusted_y\", \"nonestimable_rank\"], \"assertion_failures\": [], \"errors\": [], \"exit_code\": 0}\n"
+      }
+    }
+  },
+  "sources": {
+    "status": "PASS_FRESH",
+    "runs": {
+      "test_motion_time_association_sources.py": {
+        "tests": 15,
+        "assertion_failures": 0,
+        "errors": 0,
+        "exit_code": 0,
+        "log": "...............\n----------------------------------------------------------------------\nRan 15 tests in 10.180s\n\nOK\n"
+      },
+      "verification/motion_time_association/sources/checks.py": {
+        "tests": 15,
+        "assertion_failures": 0,
+        "errors": 0,
+        "exit_code": 0,
+        "log": "SOURCE_CHECKS {'tests': 15, 'assertion_failures': 0, 'errors': 0}\ntest_duplicate_roles_are_rejected_only_in_consumed_scope (test_motion_time_association_sources.SourceTests.test_duplicate_roles_are_rejected_only_in_consumed_scope) ... ok\ntest_duplicate_score_keys_are_wholly_quarantined (test_motion_time_association_sources.SourceTests.test_duplicate_score_keys_are_wholly_quarantined) ... ok\ntest_entry_seal_mismatch_is_rejected (test_motion_time_association_sources.SourceTests.test_entry_seal_mismatch_is_rejected) ... ok\ntest_every_cell_component_is_checked (test_motion_time_association_sources.SourceTests.test_every_cell_component_is_checked) ... ok\ntest_formula_is_missing_even_with_cached_numeric_value (test_motion_time_association_sources.SourceTests.test_formula_is_missing_even_with_cached_numeric_value) ... ok\ntest_full_source_preflight_retains_motion_trial_and_score_source (test_motion_time_association_sources.SourceTests.test_full_source_preflight_retains_motion_trial_and_score_source) ... ok\ntest_gridshot_uses_unique_staging_trial_and_missing_column (test_motion_time_association_sources.SourceTests.test_gridshot_uses_unique_staging_trial_and_missing_column) ... ok\ntest_incomplete_archive_is_never_accepted (test_motion_time_association_sources.SourceTests.test_incomplete_archive_is_never_accepted) ... ok\ntest_independent_normalizer_known_answers (test_motion_time_association_sources.SourceTests.test_independent_normalizer_known_answers) ... ok\ntest_legacy_audit_summary_requires_each_true_field_and_figures (test_motion_time_association_sources.SourceTests.test_legacy_audit_summary_requires_each_true_field_and_figures) ... ok\ntest_mixed_endpoint_missingness_stays_none_never_nan (test_motion_time_association_sources.SourceTests.test_mixed_endpoint_missingness_stays_none_never_nan) ... ok\ntest_only_same_cells_score_packaging_revision_is_allowed (test_motion_time_association_sources.SourceTests.test_only_same_cells_score_packaging_revision_is_allowed) ... ok\ntest_scoped_sealed_graph (test_motion_time_association_sources.SourceTests.test_scoped_sealed_graph) ... ok\ntest_source_unchanged_gate_detects_raw_bytes (test_motion_time_association_sources.SourceTests.test_source_unchanged_gate_detects_raw_bytes) ... ok\ntest_validators_require_exact_report_and_passed_checks (test_motion_time_association_sources.SourceTests.test_validators_require_exact_report_and_passed_checks) ... ok\n\n----------------------------------------------------------------------\nRan 15 tests in 9.303s\n\nOK\n"
+      }
+    }
+  },
+  "validation": {
+    "status": "PASS_FRESH",
+    "runs": {
+      "test_motion_time_association_validation.py": {
+        "tests": 10,
+        "assertion_failures": 0,
+        "errors": 0,
+        "exit_code": 0,
+        "log": "..........\n----------------------------------------------------------------------\nRan 10 tests in 3.947s\n\nOK\n"
+      }
+    },
+    "fresh_mutations": {
+      "status": "PASS_FRESH_CURRENT_SOURCE",
+      "source_sha256": "7eb8acfd02478384f3c9f1f864b3b56792246a35d6bcde974d94866026f2d402",
+      "mutants": 11,
+      "killed": [
+        "skip_beta_comparison",
+        "skip_covariance_comparison",
+        "skip_recording_membership",
+        "allow_stress_inference",
+        "formula_cache_as_score",
+        "GridShot_uses_capture",
+        "ignore_normalized_value",
+        "ignore_source_pointer",
+        "skip_sensitivity_delta",
+        "skip_report_total",
+        "skip_report_links"
+      ]
+    }
+  },
+  "io": {
+    "status": "PASS_FRESH",
+    "runs": {
+      "test_motion_time_association_io.py": {
+        "tests": 26,
+        "assertion_failures": 0,
+        "errors": 0,
+        "exit_code": 0,
+        "log": "....................x.....\n----------------------------------------------------------------------\nRan 26 tests in 1.091s\n\nOK (expected failures=1)\n"
+      }
+    }
+  },
+  "report": {
+    "status": "PASS_FRESH",
+    "runs": {
+      "test_motion_time_association_report.py": {
+        "tests": 33,
+        "assertion_failures": 0,
+        "errors": 0,
+        "exit_code": 0,
+        "log": ".................................\n----------------------------------------------------------------------\nRan 33 tests in 436.115s\n\nOK\n"
+      }
+    }
+  }
+}

@@ -1,0 +1,1902 @@
+== unittest ==
+RESULT_JSON={"tests": 33, "assertion_failures": 109, "errors": 0}
+FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF.FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF..........FFFFFFFFFFFFFFFFFFFFFFFFFFFF........F..........
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.AllNonestimableReportTests.test_baseline_figures_bind_all_cells) (outcome='Score', field='beta', task='LargeFlick', metric='low_speed_fraction')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\none_effect_plotted_as_zero\tests\test_motion_time_association_report.py", line 449, in test_baseline_figures_bind_all_cells
+    np.testing.assert_array_equal(series[letter]['y'], nan_list(sets[kind], field))
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 920, in assert_array_equal
+    assert_array_compare(operator.__eq__, x, y, err_msg=err_msg,
+  File "C:\Users\Hsin.YH.Yang\AppData\Local\Programs\Python\Python312\Lib\contextlib.py", line 81, in inner
+    return func(*args, **kwds)
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 718, in assert_array_compare
+    flagged = func_assert_same_pos(x, y, func=isnan, hasval='nan')
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 688, in func_assert_same_pos
+    raise AssertionError(msg)
+AssertionError: 
+Arrays are not equal
+
+x and y nan location mismatch:
+ x: array([0., 0., 0., 0., 0., 0.])
+ y: array([nan, nan, nan, nan, nan, nan])
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.AllNonestimableReportTests.test_baseline_figures_bind_all_cells) (outcome='Score', field='beta', task='LargeFlick', metric='moving_speed_median')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\none_effect_plotted_as_zero\tests\test_motion_time_association_report.py", line 449, in test_baseline_figures_bind_all_cells
+    np.testing.assert_array_equal(series[letter]['y'], nan_list(sets[kind], field))
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 920, in assert_array_equal
+    assert_array_compare(operator.__eq__, x, y, err_msg=err_msg,
+  File "C:\Users\Hsin.YH.Yang\AppData\Local\Programs\Python\Python312\Lib\contextlib.py", line 81, in inner
+    return func(*args, **kwds)
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 718, in assert_array_compare
+    flagged = func_assert_same_pos(x, y, func=isnan, hasval='nan')
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 688, in func_assert_same_pos
+    raise AssertionError(msg)
+AssertionError: 
+Arrays are not equal
+
+x and y nan location mismatch:
+ x: array([0., 0., 0., 0., 0., 0.])
+ y: array([nan, nan, nan, nan, nan, nan])
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.AllNonestimableReportTests.test_baseline_figures_bind_all_cells) (outcome='Score', field='beta', task='SmallFlick', metric='low_speed_fraction')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\none_effect_plotted_as_zero\tests\test_motion_time_association_report.py", line 449, in test_baseline_figures_bind_all_cells
+    np.testing.assert_array_equal(series[letter]['y'], nan_list(sets[kind], field))
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 920, in assert_array_equal
+    assert_array_compare(operator.__eq__, x, y, err_msg=err_msg,
+  File "C:\Users\Hsin.YH.Yang\AppData\Local\Programs\Python\Python312\Lib\contextlib.py", line 81, in inner
+    return func(*args, **kwds)
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 718, in assert_array_compare
+    flagged = func_assert_same_pos(x, y, func=isnan, hasval='nan')
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 688, in func_assert_same_pos
+    raise AssertionError(msg)
+AssertionError: 
+Arrays are not equal
+
+x and y nan location mismatch:
+ x: array([0., 0., 0., 0., 0., 0.])
+ y: array([nan, nan, nan, nan, nan, nan])
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.AllNonestimableReportTests.test_baseline_figures_bind_all_cells) (outcome='Score', field='beta', task='SmallFlick', metric='moving_speed_median')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\none_effect_plotted_as_zero\tests\test_motion_time_association_report.py", line 449, in test_baseline_figures_bind_all_cells
+    np.testing.assert_array_equal(series[letter]['y'], nan_list(sets[kind], field))
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 920, in assert_array_equal
+    assert_array_compare(operator.__eq__, x, y, err_msg=err_msg,
+  File "C:\Users\Hsin.YH.Yang\AppData\Local\Programs\Python\Python312\Lib\contextlib.py", line 81, in inner
+    return func(*args, **kwds)
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 718, in assert_array_compare
+    flagged = func_assert_same_pos(x, y, func=isnan, hasval='nan')
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 688, in func_assert_same_pos
+    raise AssertionError(msg)
+AssertionError: 
+Arrays are not equal
+
+x and y nan location mismatch:
+ x: array([0., 0., 0., 0., 0., 0.])
+ y: array([nan, nan, nan, nan, nan, nan])
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.AllNonestimableReportTests.test_baseline_figures_bind_all_cells) (outcome='Score', field='beta', task='SmallTrack', metric='low_speed_fraction')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\none_effect_plotted_as_zero\tests\test_motion_time_association_report.py", line 449, in test_baseline_figures_bind_all_cells
+    np.testing.assert_array_equal(series[letter]['y'], nan_list(sets[kind], field))
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 920, in assert_array_equal
+    assert_array_compare(operator.__eq__, x, y, err_msg=err_msg,
+  File "C:\Users\Hsin.YH.Yang\AppData\Local\Programs\Python\Python312\Lib\contextlib.py", line 81, in inner
+    return func(*args, **kwds)
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 718, in assert_array_compare
+    flagged = func_assert_same_pos(x, y, func=isnan, hasval='nan')
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 688, in func_assert_same_pos
+    raise AssertionError(msg)
+AssertionError: 
+Arrays are not equal
+
+x and y nan location mismatch:
+ x: array([0., 0., 0., 0., 0., 0.])
+ y: array([nan, nan, nan, nan, nan, nan])
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.AllNonestimableReportTests.test_baseline_figures_bind_all_cells) (outcome='Score', field='beta', task='SmallTrack', metric='moving_speed_median')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\none_effect_plotted_as_zero\tests\test_motion_time_association_report.py", line 449, in test_baseline_figures_bind_all_cells
+    np.testing.assert_array_equal(series[letter]['y'], nan_list(sets[kind], field))
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 920, in assert_array_equal
+    assert_array_compare(operator.__eq__, x, y, err_msg=err_msg,
+  File "C:\Users\Hsin.YH.Yang\AppData\Local\Programs\Python\Python312\Lib\contextlib.py", line 81, in inner
+    return func(*args, **kwds)
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 718, in assert_array_compare
+    flagged = func_assert_same_pos(x, y, func=isnan, hasval='nan')
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 688, in func_assert_same_pos
+    raise AssertionError(msg)
+AssertionError: 
+Arrays are not equal
+
+x and y nan location mismatch:
+ x: array([0., 0., 0., 0., 0., 0.])
+ y: array([nan, nan, nan, nan, nan, nan])
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.AllNonestimableReportTests.test_baseline_figures_bind_all_cells) (outcome='Score', field='beta', task='GridShot', metric='low_speed_fraction')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\none_effect_plotted_as_zero\tests\test_motion_time_association_report.py", line 449, in test_baseline_figures_bind_all_cells
+    np.testing.assert_array_equal(series[letter]['y'], nan_list(sets[kind], field))
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 920, in assert_array_equal
+    assert_array_compare(operator.__eq__, x, y, err_msg=err_msg,
+  File "C:\Users\Hsin.YH.Yang\AppData\Local\Programs\Python\Python312\Lib\contextlib.py", line 81, in inner
+    return func(*args, **kwds)
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 718, in assert_array_compare
+    flagged = func_assert_same_pos(x, y, func=isnan, hasval='nan')
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 688, in func_assert_same_pos
+    raise AssertionError(msg)
+AssertionError: 
+Arrays are not equal
+
+x and y nan location mismatch:
+ x: array([0., 0., 0., 0., 0., 0.])
+ y: array([nan, nan, nan, nan, nan, nan])
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.AllNonestimableReportTests.test_baseline_figures_bind_all_cells) (outcome='Score', field='beta', task='GridShot', metric='moving_speed_median')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\none_effect_plotted_as_zero\tests\test_motion_time_association_report.py", line 449, in test_baseline_figures_bind_all_cells
+    np.testing.assert_array_equal(series[letter]['y'], nan_list(sets[kind], field))
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 920, in assert_array_equal
+    assert_array_compare(operator.__eq__, x, y, err_msg=err_msg,
+  File "C:\Users\Hsin.YH.Yang\AppData\Local\Programs\Python\Python312\Lib\contextlib.py", line 81, in inner
+    return func(*args, **kwds)
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 718, in assert_array_compare
+    flagged = func_assert_same_pos(x, y, func=isnan, hasval='nan')
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 688, in func_assert_same_pos
+    raise AssertionError(msg)
+AssertionError: 
+Arrays are not equal
+
+x and y nan location mismatch:
+ x: array([0., 0., 0., 0., 0., 0.])
+ y: array([nan, nan, nan, nan, nan, nan])
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.AllNonestimableReportTests.test_baseline_figures_bind_all_cells) (outcome='Score', field='partial_r', task='LargeFlick', metric='low_speed_fraction')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\none_effect_plotted_as_zero\tests\test_motion_time_association_report.py", line 449, in test_baseline_figures_bind_all_cells
+    np.testing.assert_array_equal(series[letter]['y'], nan_list(sets[kind], field))
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 920, in assert_array_equal
+    assert_array_compare(operator.__eq__, x, y, err_msg=err_msg,
+  File "C:\Users\Hsin.YH.Yang\AppData\Local\Programs\Python\Python312\Lib\contextlib.py", line 81, in inner
+    return func(*args, **kwds)
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 718, in assert_array_compare
+    flagged = func_assert_same_pos(x, y, func=isnan, hasval='nan')
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 688, in func_assert_same_pos
+    raise AssertionError(msg)
+AssertionError: 
+Arrays are not equal
+
+x and y nan location mismatch:
+ x: array([0., 0., 0., 0., 0., 0.])
+ y: array([nan, nan, nan, nan, nan, nan])
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.AllNonestimableReportTests.test_baseline_figures_bind_all_cells) (outcome='Score', field='partial_r', task='LargeFlick', metric='moving_speed_median')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\none_effect_plotted_as_zero\tests\test_motion_time_association_report.py", line 449, in test_baseline_figures_bind_all_cells
+    np.testing.assert_array_equal(series[letter]['y'], nan_list(sets[kind], field))
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 920, in assert_array_equal
+    assert_array_compare(operator.__eq__, x, y, err_msg=err_msg,
+  File "C:\Users\Hsin.YH.Yang\AppData\Local\Programs\Python\Python312\Lib\contextlib.py", line 81, in inner
+    return func(*args, **kwds)
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 718, in assert_array_compare
+    flagged = func_assert_same_pos(x, y, func=isnan, hasval='nan')
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 688, in func_assert_same_pos
+    raise AssertionError(msg)
+AssertionError: 
+Arrays are not equal
+
+x and y nan location mismatch:
+ x: array([0., 0., 0., 0., 0., 0.])
+ y: array([nan, nan, nan, nan, nan, nan])
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.AllNonestimableReportTests.test_baseline_figures_bind_all_cells) (outcome='Score', field='partial_r', task='SmallFlick', metric='low_speed_fraction')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\none_effect_plotted_as_zero\tests\test_motion_time_association_report.py", line 449, in test_baseline_figures_bind_all_cells
+    np.testing.assert_array_equal(series[letter]['y'], nan_list(sets[kind], field))
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 920, in assert_array_equal
+    assert_array_compare(operator.__eq__, x, y, err_msg=err_msg,
+  File "C:\Users\Hsin.YH.Yang\AppData\Local\Programs\Python\Python312\Lib\contextlib.py", line 81, in inner
+    return func(*args, **kwds)
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 718, in assert_array_compare
+    flagged = func_assert_same_pos(x, y, func=isnan, hasval='nan')
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 688, in func_assert_same_pos
+    raise AssertionError(msg)
+AssertionError: 
+Arrays are not equal
+
+x and y nan location mismatch:
+ x: array([0., 0., 0., 0., 0., 0.])
+ y: array([nan, nan, nan, nan, nan, nan])
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.AllNonestimableReportTests.test_baseline_figures_bind_all_cells) (outcome='Score', field='partial_r', task='SmallFlick', metric='moving_speed_median')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\none_effect_plotted_as_zero\tests\test_motion_time_association_report.py", line 449, in test_baseline_figures_bind_all_cells
+    np.testing.assert_array_equal(series[letter]['y'], nan_list(sets[kind], field))
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 920, in assert_array_equal
+    assert_array_compare(operator.__eq__, x, y, err_msg=err_msg,
+  File "C:\Users\Hsin.YH.Yang\AppData\Local\Programs\Python\Python312\Lib\contextlib.py", line 81, in inner
+    return func(*args, **kwds)
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 718, in assert_array_compare
+    flagged = func_assert_same_pos(x, y, func=isnan, hasval='nan')
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 688, in func_assert_same_pos
+    raise AssertionError(msg)
+AssertionError: 
+Arrays are not equal
+
+x and y nan location mismatch:
+ x: array([0., 0., 0., 0., 0., 0.])
+ y: array([nan, nan, nan, nan, nan, nan])
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.AllNonestimableReportTests.test_baseline_figures_bind_all_cells) (outcome='Score', field='partial_r', task='SmallTrack', metric='low_speed_fraction')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\none_effect_plotted_as_zero\tests\test_motion_time_association_report.py", line 449, in test_baseline_figures_bind_all_cells
+    np.testing.assert_array_equal(series[letter]['y'], nan_list(sets[kind], field))
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 920, in assert_array_equal
+    assert_array_compare(operator.__eq__, x, y, err_msg=err_msg,
+  File "C:\Users\Hsin.YH.Yang\AppData\Local\Programs\Python\Python312\Lib\contextlib.py", line 81, in inner
+    return func(*args, **kwds)
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 718, in assert_array_compare
+    flagged = func_assert_same_pos(x, y, func=isnan, hasval='nan')
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 688, in func_assert_same_pos
+    raise AssertionError(msg)
+AssertionError: 
+Arrays are not equal
+
+x and y nan location mismatch:
+ x: array([0., 0., 0., 0., 0., 0.])
+ y: array([nan, nan, nan, nan, nan, nan])
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.AllNonestimableReportTests.test_baseline_figures_bind_all_cells) (outcome='Score', field='partial_r', task='SmallTrack', metric='moving_speed_median')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\none_effect_plotted_as_zero\tests\test_motion_time_association_report.py", line 449, in test_baseline_figures_bind_all_cells
+    np.testing.assert_array_equal(series[letter]['y'], nan_list(sets[kind], field))
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 920, in assert_array_equal
+    assert_array_compare(operator.__eq__, x, y, err_msg=err_msg,
+  File "C:\Users\Hsin.YH.Yang\AppData\Local\Programs\Python\Python312\Lib\contextlib.py", line 81, in inner
+    return func(*args, **kwds)
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 718, in assert_array_compare
+    flagged = func_assert_same_pos(x, y, func=isnan, hasval='nan')
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 688, in func_assert_same_pos
+    raise AssertionError(msg)
+AssertionError: 
+Arrays are not equal
+
+x and y nan location mismatch:
+ x: array([0., 0., 0., 0., 0., 0.])
+ y: array([nan, nan, nan, nan, nan, nan])
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.AllNonestimableReportTests.test_baseline_figures_bind_all_cells) (outcome='Score', field='partial_r', task='GridShot', metric='low_speed_fraction')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\none_effect_plotted_as_zero\tests\test_motion_time_association_report.py", line 449, in test_baseline_figures_bind_all_cells
+    np.testing.assert_array_equal(series[letter]['y'], nan_list(sets[kind], field))
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 920, in assert_array_equal
+    assert_array_compare(operator.__eq__, x, y, err_msg=err_msg,
+  File "C:\Users\Hsin.YH.Yang\AppData\Local\Programs\Python\Python312\Lib\contextlib.py", line 81, in inner
+    return func(*args, **kwds)
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 718, in assert_array_compare
+    flagged = func_assert_same_pos(x, y, func=isnan, hasval='nan')
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 688, in func_assert_same_pos
+    raise AssertionError(msg)
+AssertionError: 
+Arrays are not equal
+
+x and y nan location mismatch:
+ x: array([0., 0., 0., 0., 0., 0.])
+ y: array([nan, nan, nan, nan, nan, nan])
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.AllNonestimableReportTests.test_baseline_figures_bind_all_cells) (outcome='Score', field='partial_r', task='GridShot', metric='moving_speed_median')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\none_effect_plotted_as_zero\tests\test_motion_time_association_report.py", line 449, in test_baseline_figures_bind_all_cells
+    np.testing.assert_array_equal(series[letter]['y'], nan_list(sets[kind], field))
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 920, in assert_array_equal
+    assert_array_compare(operator.__eq__, x, y, err_msg=err_msg,
+  File "C:\Users\Hsin.YH.Yang\AppData\Local\Programs\Python\Python312\Lib\contextlib.py", line 81, in inner
+    return func(*args, **kwds)
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 718, in assert_array_compare
+    flagged = func_assert_same_pos(x, y, func=isnan, hasval='nan')
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 688, in func_assert_same_pos
+    raise AssertionError(msg)
+AssertionError: 
+Arrays are not equal
+
+x and y nan location mismatch:
+ x: array([0., 0., 0., 0., 0., 0.])
+ y: array([nan, nan, nan, nan, nan, nan])
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.AllNonestimableReportTests.test_baseline_figures_bind_all_cells) (outcome='accuracy', field='beta', task='LargeFlick', metric='low_speed_fraction')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\none_effect_plotted_as_zero\tests\test_motion_time_association_report.py", line 449, in test_baseline_figures_bind_all_cells
+    np.testing.assert_array_equal(series[letter]['y'], nan_list(sets[kind], field))
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 920, in assert_array_equal
+    assert_array_compare(operator.__eq__, x, y, err_msg=err_msg,
+  File "C:\Users\Hsin.YH.Yang\AppData\Local\Programs\Python\Python312\Lib\contextlib.py", line 81, in inner
+    return func(*args, **kwds)
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 718, in assert_array_compare
+    flagged = func_assert_same_pos(x, y, func=isnan, hasval='nan')
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 688, in func_assert_same_pos
+    raise AssertionError(msg)
+AssertionError: 
+Arrays are not equal
+
+x and y nan location mismatch:
+ x: array([0., 0., 0., 0., 0., 0.])
+ y: array([nan, nan, nan, nan, nan, nan])
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.AllNonestimableReportTests.test_baseline_figures_bind_all_cells) (outcome='accuracy', field='beta', task='LargeFlick', metric='moving_speed_median')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\none_effect_plotted_as_zero\tests\test_motion_time_association_report.py", line 449, in test_baseline_figures_bind_all_cells
+    np.testing.assert_array_equal(series[letter]['y'], nan_list(sets[kind], field))
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 920, in assert_array_equal
+    assert_array_compare(operator.__eq__, x, y, err_msg=err_msg,
+  File "C:\Users\Hsin.YH.Yang\AppData\Local\Programs\Python\Python312\Lib\contextlib.py", line 81, in inner
+    return func(*args, **kwds)
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 718, in assert_array_compare
+    flagged = func_assert_same_pos(x, y, func=isnan, hasval='nan')
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 688, in func_assert_same_pos
+    raise AssertionError(msg)
+AssertionError: 
+Arrays are not equal
+
+x and y nan location mismatch:
+ x: array([0., 0., 0., 0., 0., 0.])
+ y: array([nan, nan, nan, nan, nan, nan])
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.AllNonestimableReportTests.test_baseline_figures_bind_all_cells) (outcome='accuracy', field='beta', task='SmallFlick', metric='low_speed_fraction')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\none_effect_plotted_as_zero\tests\test_motion_time_association_report.py", line 449, in test_baseline_figures_bind_all_cells
+    np.testing.assert_array_equal(series[letter]['y'], nan_list(sets[kind], field))
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 920, in assert_array_equal
+    assert_array_compare(operator.__eq__, x, y, err_msg=err_msg,
+  File "C:\Users\Hsin.YH.Yang\AppData\Local\Programs\Python\Python312\Lib\contextlib.py", line 81, in inner
+    return func(*args, **kwds)
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 718, in assert_array_compare
+    flagged = func_assert_same_pos(x, y, func=isnan, hasval='nan')
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 688, in func_assert_same_pos
+    raise AssertionError(msg)
+AssertionError: 
+Arrays are not equal
+
+x and y nan location mismatch:
+ x: array([0., 0., 0., 0., 0., 0.])
+ y: array([nan, nan, nan, nan, nan, nan])
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.AllNonestimableReportTests.test_baseline_figures_bind_all_cells) (outcome='accuracy', field='beta', task='SmallFlick', metric='moving_speed_median')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\none_effect_plotted_as_zero\tests\test_motion_time_association_report.py", line 449, in test_baseline_figures_bind_all_cells
+    np.testing.assert_array_equal(series[letter]['y'], nan_list(sets[kind], field))
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 920, in assert_array_equal
+    assert_array_compare(operator.__eq__, x, y, err_msg=err_msg,
+  File "C:\Users\Hsin.YH.Yang\AppData\Local\Programs\Python\Python312\Lib\contextlib.py", line 81, in inner
+    return func(*args, **kwds)
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 718, in assert_array_compare
+    flagged = func_assert_same_pos(x, y, func=isnan, hasval='nan')
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 688, in func_assert_same_pos
+    raise AssertionError(msg)
+AssertionError: 
+Arrays are not equal
+
+x and y nan location mismatch:
+ x: array([0., 0., 0., 0., 0., 0.])
+ y: array([nan, nan, nan, nan, nan, nan])
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.AllNonestimableReportTests.test_baseline_figures_bind_all_cells) (outcome='accuracy', field='beta', task='SmallTrack', metric='low_speed_fraction')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\none_effect_plotted_as_zero\tests\test_motion_time_association_report.py", line 449, in test_baseline_figures_bind_all_cells
+    np.testing.assert_array_equal(series[letter]['y'], nan_list(sets[kind], field))
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 920, in assert_array_equal
+    assert_array_compare(operator.__eq__, x, y, err_msg=err_msg,
+  File "C:\Users\Hsin.YH.Yang\AppData\Local\Programs\Python\Python312\Lib\contextlib.py", line 81, in inner
+    return func(*args, **kwds)
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 718, in assert_array_compare
+    flagged = func_assert_same_pos(x, y, func=isnan, hasval='nan')
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 688, in func_assert_same_pos
+    raise AssertionError(msg)
+AssertionError: 
+Arrays are not equal
+
+x and y nan location mismatch:
+ x: array([0., 0., 0., 0., 0., 0.])
+ y: array([nan, nan, nan, nan, nan, nan])
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.AllNonestimableReportTests.test_baseline_figures_bind_all_cells) (outcome='accuracy', field='beta', task='SmallTrack', metric='moving_speed_median')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\none_effect_plotted_as_zero\tests\test_motion_time_association_report.py", line 449, in test_baseline_figures_bind_all_cells
+    np.testing.assert_array_equal(series[letter]['y'], nan_list(sets[kind], field))
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 920, in assert_array_equal
+    assert_array_compare(operator.__eq__, x, y, err_msg=err_msg,
+  File "C:\Users\Hsin.YH.Yang\AppData\Local\Programs\Python\Python312\Lib\contextlib.py", line 81, in inner
+    return func(*args, **kwds)
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 718, in assert_array_compare
+    flagged = func_assert_same_pos(x, y, func=isnan, hasval='nan')
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 688, in func_assert_same_pos
+    raise AssertionError(msg)
+AssertionError: 
+Arrays are not equal
+
+x and y nan location mismatch:
+ x: array([0., 0., 0., 0., 0., 0.])
+ y: array([nan, nan, nan, nan, nan, nan])
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.AllNonestimableReportTests.test_baseline_figures_bind_all_cells) (outcome='accuracy', field='beta', task='GridShot', metric='low_speed_fraction')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\none_effect_plotted_as_zero\tests\test_motion_time_association_report.py", line 449, in test_baseline_figures_bind_all_cells
+    np.testing.assert_array_equal(series[letter]['y'], nan_list(sets[kind], field))
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 920, in assert_array_equal
+    assert_array_compare(operator.__eq__, x, y, err_msg=err_msg,
+  File "C:\Users\Hsin.YH.Yang\AppData\Local\Programs\Python\Python312\Lib\contextlib.py", line 81, in inner
+    return func(*args, **kwds)
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 718, in assert_array_compare
+    flagged = func_assert_same_pos(x, y, func=isnan, hasval='nan')
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 688, in func_assert_same_pos
+    raise AssertionError(msg)
+AssertionError: 
+Arrays are not equal
+
+x and y nan location mismatch:
+ x: array([0., 0., 0., 0., 0., 0.])
+ y: array([nan, nan, nan, nan, nan, nan])
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.AllNonestimableReportTests.test_baseline_figures_bind_all_cells) (outcome='accuracy', field='beta', task='GridShot', metric='moving_speed_median')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\none_effect_plotted_as_zero\tests\test_motion_time_association_report.py", line 449, in test_baseline_figures_bind_all_cells
+    np.testing.assert_array_equal(series[letter]['y'], nan_list(sets[kind], field))
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 920, in assert_array_equal
+    assert_array_compare(operator.__eq__, x, y, err_msg=err_msg,
+  File "C:\Users\Hsin.YH.Yang\AppData\Local\Programs\Python\Python312\Lib\contextlib.py", line 81, in inner
+    return func(*args, **kwds)
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 718, in assert_array_compare
+    flagged = func_assert_same_pos(x, y, func=isnan, hasval='nan')
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 688, in func_assert_same_pos
+    raise AssertionError(msg)
+AssertionError: 
+Arrays are not equal
+
+x and y nan location mismatch:
+ x: array([0., 0., 0., 0., 0., 0.])
+ y: array([nan, nan, nan, nan, nan, nan])
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.AllNonestimableReportTests.test_baseline_figures_bind_all_cells) (outcome='accuracy', field='partial_r', task='LargeFlick', metric='low_speed_fraction')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\none_effect_plotted_as_zero\tests\test_motion_time_association_report.py", line 449, in test_baseline_figures_bind_all_cells
+    np.testing.assert_array_equal(series[letter]['y'], nan_list(sets[kind], field))
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 920, in assert_array_equal
+    assert_array_compare(operator.__eq__, x, y, err_msg=err_msg,
+  File "C:\Users\Hsin.YH.Yang\AppData\Local\Programs\Python\Python312\Lib\contextlib.py", line 81, in inner
+    return func(*args, **kwds)
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 718, in assert_array_compare
+    flagged = func_assert_same_pos(x, y, func=isnan, hasval='nan')
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 688, in func_assert_same_pos
+    raise AssertionError(msg)
+AssertionError: 
+Arrays are not equal
+
+x and y nan location mismatch:
+ x: array([0., 0., 0., 0., 0., 0.])
+ y: array([nan, nan, nan, nan, nan, nan])
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.AllNonestimableReportTests.test_baseline_figures_bind_all_cells) (outcome='accuracy', field='partial_r', task='LargeFlick', metric='moving_speed_median')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\none_effect_plotted_as_zero\tests\test_motion_time_association_report.py", line 449, in test_baseline_figures_bind_all_cells
+    np.testing.assert_array_equal(series[letter]['y'], nan_list(sets[kind], field))
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 920, in assert_array_equal
+    assert_array_compare(operator.__eq__, x, y, err_msg=err_msg,
+  File "C:\Users\Hsin.YH.Yang\AppData\Local\Programs\Python\Python312\Lib\contextlib.py", line 81, in inner
+    return func(*args, **kwds)
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 718, in assert_array_compare
+    flagged = func_assert_same_pos(x, y, func=isnan, hasval='nan')
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 688, in func_assert_same_pos
+    raise AssertionError(msg)
+AssertionError: 
+Arrays are not equal
+
+x and y nan location mismatch:
+ x: array([0., 0., 0., 0., 0., 0.])
+ y: array([nan, nan, nan, nan, nan, nan])
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.AllNonestimableReportTests.test_baseline_figures_bind_all_cells) (outcome='accuracy', field='partial_r', task='SmallFlick', metric='low_speed_fraction')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\none_effect_plotted_as_zero\tests\test_motion_time_association_report.py", line 449, in test_baseline_figures_bind_all_cells
+    np.testing.assert_array_equal(series[letter]['y'], nan_list(sets[kind], field))
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 920, in assert_array_equal
+    assert_array_compare(operator.__eq__, x, y, err_msg=err_msg,
+  File "C:\Users\Hsin.YH.Yang\AppData\Local\Programs\Python\Python312\Lib\contextlib.py", line 81, in inner
+    return func(*args, **kwds)
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 718, in assert_array_compare
+    flagged = func_assert_same_pos(x, y, func=isnan, hasval='nan')
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 688, in func_assert_same_pos
+    raise AssertionError(msg)
+AssertionError: 
+Arrays are not equal
+
+x and y nan location mismatch:
+ x: array([0., 0., 0., 0., 0., 0.])
+ y: array([nan, nan, nan, nan, nan, nan])
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.AllNonestimableReportTests.test_baseline_figures_bind_all_cells) (outcome='accuracy', field='partial_r', task='SmallFlick', metric='moving_speed_median')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\none_effect_plotted_as_zero\tests\test_motion_time_association_report.py", line 449, in test_baseline_figures_bind_all_cells
+    np.testing.assert_array_equal(series[letter]['y'], nan_list(sets[kind], field))
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 920, in assert_array_equal
+    assert_array_compare(operator.__eq__, x, y, err_msg=err_msg,
+  File "C:\Users\Hsin.YH.Yang\AppData\Local\Programs\Python\Python312\Lib\contextlib.py", line 81, in inner
+    return func(*args, **kwds)
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 718, in assert_array_compare
+    flagged = func_assert_same_pos(x, y, func=isnan, hasval='nan')
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 688, in func_assert_same_pos
+    raise AssertionError(msg)
+AssertionError: 
+Arrays are not equal
+
+x and y nan location mismatch:
+ x: array([0., 0., 0., 0., 0., 0.])
+ y: array([nan, nan, nan, nan, nan, nan])
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.AllNonestimableReportTests.test_baseline_figures_bind_all_cells) (outcome='accuracy', field='partial_r', task='SmallTrack', metric='low_speed_fraction')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\none_effect_plotted_as_zero\tests\test_motion_time_association_report.py", line 449, in test_baseline_figures_bind_all_cells
+    np.testing.assert_array_equal(series[letter]['y'], nan_list(sets[kind], field))
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 920, in assert_array_equal
+    assert_array_compare(operator.__eq__, x, y, err_msg=err_msg,
+  File "C:\Users\Hsin.YH.Yang\AppData\Local\Programs\Python\Python312\Lib\contextlib.py", line 81, in inner
+    return func(*args, **kwds)
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 718, in assert_array_compare
+    flagged = func_assert_same_pos(x, y, func=isnan, hasval='nan')
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 688, in func_assert_same_pos
+    raise AssertionError(msg)
+AssertionError: 
+Arrays are not equal
+
+x and y nan location mismatch:
+ x: array([0., 0., 0., 0., 0., 0.])
+ y: array([nan, nan, nan, nan, nan, nan])
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.AllNonestimableReportTests.test_baseline_figures_bind_all_cells) (outcome='accuracy', field='partial_r', task='SmallTrack', metric='moving_speed_median')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\none_effect_plotted_as_zero\tests\test_motion_time_association_report.py", line 449, in test_baseline_figures_bind_all_cells
+    np.testing.assert_array_equal(series[letter]['y'], nan_list(sets[kind], field))
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 920, in assert_array_equal
+    assert_array_compare(operator.__eq__, x, y, err_msg=err_msg,
+  File "C:\Users\Hsin.YH.Yang\AppData\Local\Programs\Python\Python312\Lib\contextlib.py", line 81, in inner
+    return func(*args, **kwds)
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 718, in assert_array_compare
+    flagged = func_assert_same_pos(x, y, func=isnan, hasval='nan')
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 688, in func_assert_same_pos
+    raise AssertionError(msg)
+AssertionError: 
+Arrays are not equal
+
+x and y nan location mismatch:
+ x: array([0., 0., 0., 0., 0., 0.])
+ y: array([nan, nan, nan, nan, nan, nan])
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.AllNonestimableReportTests.test_baseline_figures_bind_all_cells) (outcome='accuracy', field='partial_r', task='GridShot', metric='low_speed_fraction')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\none_effect_plotted_as_zero\tests\test_motion_time_association_report.py", line 449, in test_baseline_figures_bind_all_cells
+    np.testing.assert_array_equal(series[letter]['y'], nan_list(sets[kind], field))
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 920, in assert_array_equal
+    assert_array_compare(operator.__eq__, x, y, err_msg=err_msg,
+  File "C:\Users\Hsin.YH.Yang\AppData\Local\Programs\Python\Python312\Lib\contextlib.py", line 81, in inner
+    return func(*args, **kwds)
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 718, in assert_array_compare
+    flagged = func_assert_same_pos(x, y, func=isnan, hasval='nan')
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 688, in func_assert_same_pos
+    raise AssertionError(msg)
+AssertionError: 
+Arrays are not equal
+
+x and y nan location mismatch:
+ x: array([0., 0., 0., 0., 0., 0.])
+ y: array([nan, nan, nan, nan, nan, nan])
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.AllNonestimableReportTests.test_baseline_figures_bind_all_cells) (outcome='accuracy', field='partial_r', task='GridShot', metric='moving_speed_median')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\none_effect_plotted_as_zero\tests\test_motion_time_association_report.py", line 449, in test_baseline_figures_bind_all_cells
+    np.testing.assert_array_equal(series[letter]['y'], nan_list(sets[kind], field))
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 920, in assert_array_equal
+    assert_array_compare(operator.__eq__, x, y, err_msg=err_msg,
+  File "C:\Users\Hsin.YH.Yang\AppData\Local\Programs\Python\Python312\Lib\contextlib.py", line 81, in inner
+    return func(*args, **kwds)
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 718, in assert_array_compare
+    flagged = func_assert_same_pos(x, y, func=isnan, hasval='nan')
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 688, in func_assert_same_pos
+    raise AssertionError(msg)
+AssertionError: 
+Arrays are not equal
+
+x and y nan location mismatch:
+ x: array([0., 0., 0., 0., 0., 0.])
+ y: array([nan, nan, nan, nan, nan, nan])
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.AllNonestimableReportTests.test_baseline_figures_bind_all_cells) (outcome='hittcount', field='beta', task='LargeFlick', metric='low_speed_fraction')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\none_effect_plotted_as_zero\tests\test_motion_time_association_report.py", line 449, in test_baseline_figures_bind_all_cells
+    np.testing.assert_array_equal(series[letter]['y'], nan_list(sets[kind], field))
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 920, in assert_array_equal
+    assert_array_compare(operator.__eq__, x, y, err_msg=err_msg,
+  File "C:\Users\Hsin.YH.Yang\AppData\Local\Programs\Python\Python312\Lib\contextlib.py", line 81, in inner
+    return func(*args, **kwds)
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 718, in assert_array_compare
+    flagged = func_assert_same_pos(x, y, func=isnan, hasval='nan')
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 688, in func_assert_same_pos
+    raise AssertionError(msg)
+AssertionError: 
+Arrays are not equal
+
+x and y nan location mismatch:
+ x: array([0., 0., 0., 0., 0., 0.])
+ y: array([nan, nan, nan, nan, nan, nan])
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.AllNonestimableReportTests.test_baseline_figures_bind_all_cells) (outcome='hittcount', field='beta', task='LargeFlick', metric='moving_speed_median')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\none_effect_plotted_as_zero\tests\test_motion_time_association_report.py", line 449, in test_baseline_figures_bind_all_cells
+    np.testing.assert_array_equal(series[letter]['y'], nan_list(sets[kind], field))
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 920, in assert_array_equal
+    assert_array_compare(operator.__eq__, x, y, err_msg=err_msg,
+  File "C:\Users\Hsin.YH.Yang\AppData\Local\Programs\Python\Python312\Lib\contextlib.py", line 81, in inner
+    return func(*args, **kwds)
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 718, in assert_array_compare
+    flagged = func_assert_same_pos(x, y, func=isnan, hasval='nan')
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 688, in func_assert_same_pos
+    raise AssertionError(msg)
+AssertionError: 
+Arrays are not equal
+
+x and y nan location mismatch:
+ x: array([0., 0., 0., 0., 0., 0.])
+ y: array([nan, nan, nan, nan, nan, nan])
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.AllNonestimableReportTests.test_baseline_figures_bind_all_cells) (outcome='hittcount', field='beta', task='SmallFlick', metric='low_speed_fraction')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\none_effect_plotted_as_zero\tests\test_motion_time_association_report.py", line 449, in test_baseline_figures_bind_all_cells
+    np.testing.assert_array_equal(series[letter]['y'], nan_list(sets[kind], field))
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 920, in assert_array_equal
+    assert_array_compare(operator.__eq__, x, y, err_msg=err_msg,
+  File "C:\Users\Hsin.YH.Yang\AppData\Local\Programs\Python\Python312\Lib\contextlib.py", line 81, in inner
+    return func(*args, **kwds)
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 718, in assert_array_compare
+    flagged = func_assert_same_pos(x, y, func=isnan, hasval='nan')
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 688, in func_assert_same_pos
+    raise AssertionError(msg)
+AssertionError: 
+Arrays are not equal
+
+x and y nan location mismatch:
+ x: array([0., 0., 0., 0., 0., 0.])
+ y: array([nan, nan, nan, nan, nan, nan])
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.AllNonestimableReportTests.test_baseline_figures_bind_all_cells) (outcome='hittcount', field='beta', task='SmallFlick', metric='moving_speed_median')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\none_effect_plotted_as_zero\tests\test_motion_time_association_report.py", line 449, in test_baseline_figures_bind_all_cells
+    np.testing.assert_array_equal(series[letter]['y'], nan_list(sets[kind], field))
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 920, in assert_array_equal
+    assert_array_compare(operator.__eq__, x, y, err_msg=err_msg,
+  File "C:\Users\Hsin.YH.Yang\AppData\Local\Programs\Python\Python312\Lib\contextlib.py", line 81, in inner
+    return func(*args, **kwds)
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 718, in assert_array_compare
+    flagged = func_assert_same_pos(x, y, func=isnan, hasval='nan')
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 688, in func_assert_same_pos
+    raise AssertionError(msg)
+AssertionError: 
+Arrays are not equal
+
+x and y nan location mismatch:
+ x: array([0., 0., 0., 0., 0., 0.])
+ y: array([nan, nan, nan, nan, nan, nan])
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.AllNonestimableReportTests.test_baseline_figures_bind_all_cells) (outcome='hittcount', field='partial_r', task='LargeFlick', metric='low_speed_fraction')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\none_effect_plotted_as_zero\tests\test_motion_time_association_report.py", line 449, in test_baseline_figures_bind_all_cells
+    np.testing.assert_array_equal(series[letter]['y'], nan_list(sets[kind], field))
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 920, in assert_array_equal
+    assert_array_compare(operator.__eq__, x, y, err_msg=err_msg,
+  File "C:\Users\Hsin.YH.Yang\AppData\Local\Programs\Python\Python312\Lib\contextlib.py", line 81, in inner
+    return func(*args, **kwds)
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 718, in assert_array_compare
+    flagged = func_assert_same_pos(x, y, func=isnan, hasval='nan')
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 688, in func_assert_same_pos
+    raise AssertionError(msg)
+AssertionError: 
+Arrays are not equal
+
+x and y nan location mismatch:
+ x: array([0., 0., 0., 0., 0., 0.])
+ y: array([nan, nan, nan, nan, nan, nan])
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.AllNonestimableReportTests.test_baseline_figures_bind_all_cells) (outcome='hittcount', field='partial_r', task='LargeFlick', metric='moving_speed_median')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\none_effect_plotted_as_zero\tests\test_motion_time_association_report.py", line 449, in test_baseline_figures_bind_all_cells
+    np.testing.assert_array_equal(series[letter]['y'], nan_list(sets[kind], field))
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 920, in assert_array_equal
+    assert_array_compare(operator.__eq__, x, y, err_msg=err_msg,
+  File "C:\Users\Hsin.YH.Yang\AppData\Local\Programs\Python\Python312\Lib\contextlib.py", line 81, in inner
+    return func(*args, **kwds)
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 718, in assert_array_compare
+    flagged = func_assert_same_pos(x, y, func=isnan, hasval='nan')
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 688, in func_assert_same_pos
+    raise AssertionError(msg)
+AssertionError: 
+Arrays are not equal
+
+x and y nan location mismatch:
+ x: array([0., 0., 0., 0., 0., 0.])
+ y: array([nan, nan, nan, nan, nan, nan])
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.AllNonestimableReportTests.test_baseline_figures_bind_all_cells) (outcome='hittcount', field='partial_r', task='SmallFlick', metric='low_speed_fraction')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\none_effect_plotted_as_zero\tests\test_motion_time_association_report.py", line 449, in test_baseline_figures_bind_all_cells
+    np.testing.assert_array_equal(series[letter]['y'], nan_list(sets[kind], field))
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 920, in assert_array_equal
+    assert_array_compare(operator.__eq__, x, y, err_msg=err_msg,
+  File "C:\Users\Hsin.YH.Yang\AppData\Local\Programs\Python\Python312\Lib\contextlib.py", line 81, in inner
+    return func(*args, **kwds)
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 718, in assert_array_compare
+    flagged = func_assert_same_pos(x, y, func=isnan, hasval='nan')
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 688, in func_assert_same_pos
+    raise AssertionError(msg)
+AssertionError: 
+Arrays are not equal
+
+x and y nan location mismatch:
+ x: array([0., 0., 0., 0., 0., 0.])
+ y: array([nan, nan, nan, nan, nan, nan])
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.AllNonestimableReportTests.test_baseline_figures_bind_all_cells) (outcome='hittcount', field='partial_r', task='SmallFlick', metric='moving_speed_median')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\none_effect_plotted_as_zero\tests\test_motion_time_association_report.py", line 449, in test_baseline_figures_bind_all_cells
+    np.testing.assert_array_equal(series[letter]['y'], nan_list(sets[kind], field))
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 920, in assert_array_equal
+    assert_array_compare(operator.__eq__, x, y, err_msg=err_msg,
+  File "C:\Users\Hsin.YH.Yang\AppData\Local\Programs\Python\Python312\Lib\contextlib.py", line 81, in inner
+    return func(*args, **kwds)
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 718, in assert_array_compare
+    flagged = func_assert_same_pos(x, y, func=isnan, hasval='nan')
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 688, in func_assert_same_pos
+    raise AssertionError(msg)
+AssertionError: 
+Arrays are not equal
+
+x and y nan location mismatch:
+ x: array([0., 0., 0., 0., 0., 0.])
+ y: array([nan, nan, nan, nan, nan, nan])
+
+======================================================================
+FAIL: test_every_cell_not_estimable_and_plotted_as_gap (test_motion_time_association_report.AllNonestimableReportTests.test_every_cell_not_estimable_and_plotted_as_gap) (figure='baseline_Score_beta', panel='LargeFlick | Score | low_speed_fraction')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\none_effect_plotted_as_zero\tests\test_motion_time_association_report.py", line 541, in test_every_cell_not_estimable_and_plotted_as_gap
+    self.assertTrue(any('NOT ESTIMABLE' in t for t in ax['texts']))
+AssertionError: False is not true
+
+======================================================================
+FAIL: test_every_cell_not_estimable_and_plotted_as_gap (test_motion_time_association_report.AllNonestimableReportTests.test_every_cell_not_estimable_and_plotted_as_gap) (figure='baseline_Score_beta', panel='LargeFlick | Score | moving_speed_median')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\none_effect_plotted_as_zero\tests\test_motion_time_association_report.py", line 541, in test_every_cell_not_estimable_and_plotted_as_gap
+    self.assertTrue(any('NOT ESTIMABLE' in t for t in ax['texts']))
+AssertionError: False is not true
+
+======================================================================
+FAIL: test_every_cell_not_estimable_and_plotted_as_gap (test_motion_time_association_report.AllNonestimableReportTests.test_every_cell_not_estimable_and_plotted_as_gap) (figure='baseline_Score_beta', panel='SmallFlick | Score | low_speed_fraction')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\none_effect_plotted_as_zero\tests\test_motion_time_association_report.py", line 541, in test_every_cell_not_estimable_and_plotted_as_gap
+    self.assertTrue(any('NOT ESTIMABLE' in t for t in ax['texts']))
+AssertionError: False is not true
+
+======================================================================
+FAIL: test_every_cell_not_estimable_and_plotted_as_gap (test_motion_time_association_report.AllNonestimableReportTests.test_every_cell_not_estimable_and_plotted_as_gap) (figure='baseline_Score_beta', panel='SmallFlick | Score | moving_speed_median')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\none_effect_plotted_as_zero\tests\test_motion_time_association_report.py", line 541, in test_every_cell_not_estimable_and_plotted_as_gap
+    self.assertTrue(any('NOT ESTIMABLE' in t for t in ax['texts']))
+AssertionError: False is not true
+
+======================================================================
+FAIL: test_every_cell_not_estimable_and_plotted_as_gap (test_motion_time_association_report.AllNonestimableReportTests.test_every_cell_not_estimable_and_plotted_as_gap) (figure='baseline_Score_beta', panel='SmallTrack | Score | low_speed_fraction')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\none_effect_plotted_as_zero\tests\test_motion_time_association_report.py", line 541, in test_every_cell_not_estimable_and_plotted_as_gap
+    self.assertTrue(any('NOT ESTIMABLE' in t for t in ax['texts']))
+AssertionError: False is not true
+
+======================================================================
+FAIL: test_every_cell_not_estimable_and_plotted_as_gap (test_motion_time_association_report.AllNonestimableReportTests.test_every_cell_not_estimable_and_plotted_as_gap) (figure='baseline_Score_beta', panel='SmallTrack | Score | moving_speed_median')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\none_effect_plotted_as_zero\tests\test_motion_time_association_report.py", line 541, in test_every_cell_not_estimable_and_plotted_as_gap
+    self.assertTrue(any('NOT ESTIMABLE' in t for t in ax['texts']))
+AssertionError: False is not true
+
+======================================================================
+FAIL: test_every_cell_not_estimable_and_plotted_as_gap (test_motion_time_association_report.AllNonestimableReportTests.test_every_cell_not_estimable_and_plotted_as_gap) (figure='baseline_Score_beta', panel='GridShot | Score | low_speed_fraction')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\none_effect_plotted_as_zero\tests\test_motion_time_association_report.py", line 541, in test_every_cell_not_estimable_and_plotted_as_gap
+    self.assertTrue(any('NOT ESTIMABLE' in t for t in ax['texts']))
+AssertionError: False is not true
+
+======================================================================
+FAIL: test_every_cell_not_estimable_and_plotted_as_gap (test_motion_time_association_report.AllNonestimableReportTests.test_every_cell_not_estimable_and_plotted_as_gap) (figure='baseline_Score_beta', panel='GridShot | Score | moving_speed_median')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\none_effect_plotted_as_zero\tests\test_motion_time_association_report.py", line 541, in test_every_cell_not_estimable_and_plotted_as_gap
+    self.assertTrue(any('NOT ESTIMABLE' in t for t in ax['texts']))
+AssertionError: False is not true
+
+======================================================================
+FAIL: test_every_cell_not_estimable_and_plotted_as_gap (test_motion_time_association_report.AllNonestimableReportTests.test_every_cell_not_estimable_and_plotted_as_gap) (figure='baseline_Score_partial_r', panel='LargeFlick | Score | low_speed_fraction')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\none_effect_plotted_as_zero\tests\test_motion_time_association_report.py", line 541, in test_every_cell_not_estimable_and_plotted_as_gap
+    self.assertTrue(any('NOT ESTIMABLE' in t for t in ax['texts']))
+AssertionError: False is not true
+
+======================================================================
+FAIL: test_every_cell_not_estimable_and_plotted_as_gap (test_motion_time_association_report.AllNonestimableReportTests.test_every_cell_not_estimable_and_plotted_as_gap) (figure='baseline_Score_partial_r', panel='LargeFlick | Score | moving_speed_median')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\none_effect_plotted_as_zero\tests\test_motion_time_association_report.py", line 541, in test_every_cell_not_estimable_and_plotted_as_gap
+    self.assertTrue(any('NOT ESTIMABLE' in t for t in ax['texts']))
+AssertionError: False is not true
+
+======================================================================
+FAIL: test_every_cell_not_estimable_and_plotted_as_gap (test_motion_time_association_report.AllNonestimableReportTests.test_every_cell_not_estimable_and_plotted_as_gap) (figure='baseline_Score_partial_r', panel='SmallFlick | Score | low_speed_fraction')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\none_effect_plotted_as_zero\tests\test_motion_time_association_report.py", line 541, in test_every_cell_not_estimable_and_plotted_as_gap
+    self.assertTrue(any('NOT ESTIMABLE' in t for t in ax['texts']))
+AssertionError: False is not true
+
+======================================================================
+FAIL: test_every_cell_not_estimable_and_plotted_as_gap (test_motion_time_association_report.AllNonestimableReportTests.test_every_cell_not_estimable_and_plotted_as_gap) (figure='baseline_Score_partial_r', panel='SmallFlick | Score | moving_speed_median')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\none_effect_plotted_as_zero\tests\test_motion_time_association_report.py", line 541, in test_every_cell_not_estimable_and_plotted_as_gap
+    self.assertTrue(any('NOT ESTIMABLE' in t for t in ax['texts']))
+AssertionError: False is not true
+
+======================================================================
+FAIL: test_every_cell_not_estimable_and_plotted_as_gap (test_motion_time_association_report.AllNonestimableReportTests.test_every_cell_not_estimable_and_plotted_as_gap) (figure='baseline_Score_partial_r', panel='SmallTrack | Score | low_speed_fraction')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\none_effect_plotted_as_zero\tests\test_motion_time_association_report.py", line 541, in test_every_cell_not_estimable_and_plotted_as_gap
+    self.assertTrue(any('NOT ESTIMABLE' in t for t in ax['texts']))
+AssertionError: False is not true
+
+======================================================================
+FAIL: test_every_cell_not_estimable_and_plotted_as_gap (test_motion_time_association_report.AllNonestimableReportTests.test_every_cell_not_estimable_and_plotted_as_gap) (figure='baseline_Score_partial_r', panel='SmallTrack | Score | moving_speed_median')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\none_effect_plotted_as_zero\tests\test_motion_time_association_report.py", line 541, in test_every_cell_not_estimable_and_plotted_as_gap
+    self.assertTrue(any('NOT ESTIMABLE' in t for t in ax['texts']))
+AssertionError: False is not true
+
+======================================================================
+FAIL: test_every_cell_not_estimable_and_plotted_as_gap (test_motion_time_association_report.AllNonestimableReportTests.test_every_cell_not_estimable_and_plotted_as_gap) (figure='baseline_Score_partial_r', panel='GridShot | Score | low_speed_fraction')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\none_effect_plotted_as_zero\tests\test_motion_time_association_report.py", line 541, in test_every_cell_not_estimable_and_plotted_as_gap
+    self.assertTrue(any('NOT ESTIMABLE' in t for t in ax['texts']))
+AssertionError: False is not true
+
+======================================================================
+FAIL: test_every_cell_not_estimable_and_plotted_as_gap (test_motion_time_association_report.AllNonestimableReportTests.test_every_cell_not_estimable_and_plotted_as_gap) (figure='baseline_Score_partial_r', panel='GridShot | Score | moving_speed_median')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\none_effect_plotted_as_zero\tests\test_motion_time_association_report.py", line 541, in test_every_cell_not_estimable_and_plotted_as_gap
+    self.assertTrue(any('NOT ESTIMABLE' in t for t in ax['texts']))
+AssertionError: False is not true
+
+======================================================================
+FAIL: test_every_cell_not_estimable_and_plotted_as_gap (test_motion_time_association_report.AllNonestimableReportTests.test_every_cell_not_estimable_and_plotted_as_gap) (figure='baseline_accuracy_beta', panel='LargeFlick | accuracy | low_speed_fraction')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\none_effect_plotted_as_zero\tests\test_motion_time_association_report.py", line 541, in test_every_cell_not_estimable_and_plotted_as_gap
+    self.assertTrue(any('NOT ESTIMABLE' in t for t in ax['texts']))
+AssertionError: False is not true
+
+======================================================================
+FAIL: test_every_cell_not_estimable_and_plotted_as_gap (test_motion_time_association_report.AllNonestimableReportTests.test_every_cell_not_estimable_and_plotted_as_gap) (figure='baseline_accuracy_beta', panel='LargeFlick | accuracy | moving_speed_median')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\none_effect_plotted_as_zero\tests\test_motion_time_association_report.py", line 541, in test_every_cell_not_estimable_and_plotted_as_gap
+    self.assertTrue(any('NOT ESTIMABLE' in t for t in ax['texts']))
+AssertionError: False is not true
+
+======================================================================
+FAIL: test_every_cell_not_estimable_and_plotted_as_gap (test_motion_time_association_report.AllNonestimableReportTests.test_every_cell_not_estimable_and_plotted_as_gap) (figure='baseline_accuracy_beta', panel='SmallFlick | accuracy | low_speed_fraction')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\none_effect_plotted_as_zero\tests\test_motion_time_association_report.py", line 541, in test_every_cell_not_estimable_and_plotted_as_gap
+    self.assertTrue(any('NOT ESTIMABLE' in t for t in ax['texts']))
+AssertionError: False is not true
+
+======================================================================
+FAIL: test_every_cell_not_estimable_and_plotted_as_gap (test_motion_time_association_report.AllNonestimableReportTests.test_every_cell_not_estimable_and_plotted_as_gap) (figure='baseline_accuracy_beta', panel='SmallFlick | accuracy | moving_speed_median')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\none_effect_plotted_as_zero\tests\test_motion_time_association_report.py", line 541, in test_every_cell_not_estimable_and_plotted_as_gap
+    self.assertTrue(any('NOT ESTIMABLE' in t for t in ax['texts']))
+AssertionError: False is not true
+
+======================================================================
+FAIL: test_every_cell_not_estimable_and_plotted_as_gap (test_motion_time_association_report.AllNonestimableReportTests.test_every_cell_not_estimable_and_plotted_as_gap) (figure='baseline_accuracy_beta', panel='SmallTrack | accuracy | low_speed_fraction')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\none_effect_plotted_as_zero\tests\test_motion_time_association_report.py", line 541, in test_every_cell_not_estimable_and_plotted_as_gap
+    self.assertTrue(any('NOT ESTIMABLE' in t for t in ax['texts']))
+AssertionError: False is not true
+
+======================================================================
+FAIL: test_every_cell_not_estimable_and_plotted_as_gap (test_motion_time_association_report.AllNonestimableReportTests.test_every_cell_not_estimable_and_plotted_as_gap) (figure='baseline_accuracy_beta', panel='SmallTrack | accuracy | moving_speed_median')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\none_effect_plotted_as_zero\tests\test_motion_time_association_report.py", line 541, in test_every_cell_not_estimable_and_plotted_as_gap
+    self.assertTrue(any('NOT ESTIMABLE' in t for t in ax['texts']))
+AssertionError: False is not true
+
+======================================================================
+FAIL: test_every_cell_not_estimable_and_plotted_as_gap (test_motion_time_association_report.AllNonestimableReportTests.test_every_cell_not_estimable_and_plotted_as_gap) (figure='baseline_accuracy_beta', panel='GridShot | accuracy | low_speed_fraction')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\none_effect_plotted_as_zero\tests\test_motion_time_association_report.py", line 541, in test_every_cell_not_estimable_and_plotted_as_gap
+    self.assertTrue(any('NOT ESTIMABLE' in t for t in ax['texts']))
+AssertionError: False is not true
+
+======================================================================
+FAIL: test_every_cell_not_estimable_and_plotted_as_gap (test_motion_time_association_report.AllNonestimableReportTests.test_every_cell_not_estimable_and_plotted_as_gap) (figure='baseline_accuracy_beta', panel='GridShot | accuracy | moving_speed_median')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\none_effect_plotted_as_zero\tests\test_motion_time_association_report.py", line 541, in test_every_cell_not_estimable_and_plotted_as_gap
+    self.assertTrue(any('NOT ESTIMABLE' in t for t in ax['texts']))
+AssertionError: False is not true
+
+======================================================================
+FAIL: test_every_cell_not_estimable_and_plotted_as_gap (test_motion_time_association_report.AllNonestimableReportTests.test_every_cell_not_estimable_and_plotted_as_gap) (figure='baseline_accuracy_partial_r', panel='LargeFlick | accuracy | low_speed_fraction')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\none_effect_plotted_as_zero\tests\test_motion_time_association_report.py", line 541, in test_every_cell_not_estimable_and_plotted_as_gap
+    self.assertTrue(any('NOT ESTIMABLE' in t for t in ax['texts']))
+AssertionError: False is not true
+
+======================================================================
+FAIL: test_every_cell_not_estimable_and_plotted_as_gap (test_motion_time_association_report.AllNonestimableReportTests.test_every_cell_not_estimable_and_plotted_as_gap) (figure='baseline_accuracy_partial_r', panel='LargeFlick | accuracy | moving_speed_median')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\none_effect_plotted_as_zero\tests\test_motion_time_association_report.py", line 541, in test_every_cell_not_estimable_and_plotted_as_gap
+    self.assertTrue(any('NOT ESTIMABLE' in t for t in ax['texts']))
+AssertionError: False is not true
+
+======================================================================
+FAIL: test_every_cell_not_estimable_and_plotted_as_gap (test_motion_time_association_report.AllNonestimableReportTests.test_every_cell_not_estimable_and_plotted_as_gap) (figure='baseline_accuracy_partial_r', panel='SmallFlick | accuracy | low_speed_fraction')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\none_effect_plotted_as_zero\tests\test_motion_time_association_report.py", line 541, in test_every_cell_not_estimable_and_plotted_as_gap
+    self.assertTrue(any('NOT ESTIMABLE' in t for t in ax['texts']))
+AssertionError: False is not true
+
+======================================================================
+FAIL: test_every_cell_not_estimable_and_plotted_as_gap (test_motion_time_association_report.AllNonestimableReportTests.test_every_cell_not_estimable_and_plotted_as_gap) (figure='baseline_accuracy_partial_r', panel='SmallFlick | accuracy | moving_speed_median')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\none_effect_plotted_as_zero\tests\test_motion_time_association_report.py", line 541, in test_every_cell_not_estimable_and_plotted_as_gap
+    self.assertTrue(any('NOT ESTIMABLE' in t for t in ax['texts']))
+AssertionError: False is not true
+
+======================================================================
+FAIL: test_every_cell_not_estimable_and_plotted_as_gap (test_motion_time_association_report.AllNonestimableReportTests.test_every_cell_not_estimable_and_plotted_as_gap) (figure='baseline_accuracy_partial_r', panel='SmallTrack | accuracy | low_speed_fraction')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\none_effect_plotted_as_zero\tests\test_motion_time_association_report.py", line 541, in test_every_cell_not_estimable_and_plotted_as_gap
+    self.assertTrue(any('NOT ESTIMABLE' in t for t in ax['texts']))
+AssertionError: False is not true
+
+======================================================================
+FAIL: test_every_cell_not_estimable_and_plotted_as_gap (test_motion_time_association_report.AllNonestimableReportTests.test_every_cell_not_estimable_and_plotted_as_gap) (figure='baseline_accuracy_partial_r', panel='SmallTrack | accuracy | moving_speed_median')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\none_effect_plotted_as_zero\tests\test_motion_time_association_report.py", line 541, in test_every_cell_not_estimable_and_plotted_as_gap
+    self.assertTrue(any('NOT ESTIMABLE' in t for t in ax['texts']))
+AssertionError: False is not true
+
+======================================================================
+FAIL: test_every_cell_not_estimable_and_plotted_as_gap (test_motion_time_association_report.AllNonestimableReportTests.test_every_cell_not_estimable_and_plotted_as_gap) (figure='baseline_accuracy_partial_r', panel='GridShot | accuracy | low_speed_fraction')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\none_effect_plotted_as_zero\tests\test_motion_time_association_report.py", line 541, in test_every_cell_not_estimable_and_plotted_as_gap
+    self.assertTrue(any('NOT ESTIMABLE' in t for t in ax['texts']))
+AssertionError: False is not true
+
+======================================================================
+FAIL: test_every_cell_not_estimable_and_plotted_as_gap (test_motion_time_association_report.AllNonestimableReportTests.test_every_cell_not_estimable_and_plotted_as_gap) (figure='baseline_accuracy_partial_r', panel='GridShot | accuracy | moving_speed_median')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\none_effect_plotted_as_zero\tests\test_motion_time_association_report.py", line 541, in test_every_cell_not_estimable_and_plotted_as_gap
+    self.assertTrue(any('NOT ESTIMABLE' in t for t in ax['texts']))
+AssertionError: False is not true
+
+======================================================================
+FAIL: test_every_cell_not_estimable_and_plotted_as_gap (test_motion_time_association_report.AllNonestimableReportTests.test_every_cell_not_estimable_and_plotted_as_gap) (figure='baseline_hittcount_beta', panel='LargeFlick | hittcount | low_speed_fraction')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\none_effect_plotted_as_zero\tests\test_motion_time_association_report.py", line 541, in test_every_cell_not_estimable_and_plotted_as_gap
+    self.assertTrue(any('NOT ESTIMABLE' in t for t in ax['texts']))
+AssertionError: False is not true
+
+======================================================================
+FAIL: test_every_cell_not_estimable_and_plotted_as_gap (test_motion_time_association_report.AllNonestimableReportTests.test_every_cell_not_estimable_and_plotted_as_gap) (figure='baseline_hittcount_beta', panel='LargeFlick | hittcount | moving_speed_median')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\none_effect_plotted_as_zero\tests\test_motion_time_association_report.py", line 541, in test_every_cell_not_estimable_and_plotted_as_gap
+    self.assertTrue(any('NOT ESTIMABLE' in t for t in ax['texts']))
+AssertionError: False is not true
+
+======================================================================
+FAIL: test_every_cell_not_estimable_and_plotted_as_gap (test_motion_time_association_report.AllNonestimableReportTests.test_every_cell_not_estimable_and_plotted_as_gap) (figure='baseline_hittcount_beta', panel='SmallFlick | hittcount | low_speed_fraction')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\none_effect_plotted_as_zero\tests\test_motion_time_association_report.py", line 541, in test_every_cell_not_estimable_and_plotted_as_gap
+    self.assertTrue(any('NOT ESTIMABLE' in t for t in ax['texts']))
+AssertionError: False is not true
+
+======================================================================
+FAIL: test_every_cell_not_estimable_and_plotted_as_gap (test_motion_time_association_report.AllNonestimableReportTests.test_every_cell_not_estimable_and_plotted_as_gap) (figure='baseline_hittcount_beta', panel='SmallFlick | hittcount | moving_speed_median')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\none_effect_plotted_as_zero\tests\test_motion_time_association_report.py", line 541, in test_every_cell_not_estimable_and_plotted_as_gap
+    self.assertTrue(any('NOT ESTIMABLE' in t for t in ax['texts']))
+AssertionError: False is not true
+
+======================================================================
+FAIL: test_every_cell_not_estimable_and_plotted_as_gap (test_motion_time_association_report.AllNonestimableReportTests.test_every_cell_not_estimable_and_plotted_as_gap) (figure='baseline_hittcount_partial_r', panel='LargeFlick | hittcount | low_speed_fraction')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\none_effect_plotted_as_zero\tests\test_motion_time_association_report.py", line 541, in test_every_cell_not_estimable_and_plotted_as_gap
+    self.assertTrue(any('NOT ESTIMABLE' in t for t in ax['texts']))
+AssertionError: False is not true
+
+======================================================================
+FAIL: test_every_cell_not_estimable_and_plotted_as_gap (test_motion_time_association_report.AllNonestimableReportTests.test_every_cell_not_estimable_and_plotted_as_gap) (figure='baseline_hittcount_partial_r', panel='LargeFlick | hittcount | moving_speed_median')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\none_effect_plotted_as_zero\tests\test_motion_time_association_report.py", line 541, in test_every_cell_not_estimable_and_plotted_as_gap
+    self.assertTrue(any('NOT ESTIMABLE' in t for t in ax['texts']))
+AssertionError: False is not true
+
+======================================================================
+FAIL: test_every_cell_not_estimable_and_plotted_as_gap (test_motion_time_association_report.AllNonestimableReportTests.test_every_cell_not_estimable_and_plotted_as_gap) (figure='baseline_hittcount_partial_r', panel='SmallFlick | hittcount | low_speed_fraction')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\none_effect_plotted_as_zero\tests\test_motion_time_association_report.py", line 541, in test_every_cell_not_estimable_and_plotted_as_gap
+    self.assertTrue(any('NOT ESTIMABLE' in t for t in ax['texts']))
+AssertionError: False is not true
+
+======================================================================
+FAIL: test_every_cell_not_estimable_and_plotted_as_gap (test_motion_time_association_report.AllNonestimableReportTests.test_every_cell_not_estimable_and_plotted_as_gap) (figure='baseline_hittcount_partial_r', panel='SmallFlick | hittcount | moving_speed_median')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\none_effect_plotted_as_zero\tests\test_motion_time_association_report.py", line 541, in test_every_cell_not_estimable_and_plotted_as_gap
+    self.assertTrue(any('NOT ESTIMABLE' in t for t in ax['texts']))
+AssertionError: False is not true
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.EstimableReportTests.test_baseline_figures_bind_all_cells) (outcome='Score', field='beta', task='SmallFlick', metric='low_speed_fraction')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\none_effect_plotted_as_zero\tests\test_motion_time_association_report.py", line 449, in test_baseline_figures_bind_all_cells
+    np.testing.assert_array_equal(series[letter]['y'], nan_list(sets[kind], field))
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 920, in assert_array_equal
+    assert_array_compare(operator.__eq__, x, y, err_msg=err_msg,
+  File "C:\Users\Hsin.YH.Yang\AppData\Local\Programs\Python\Python312\Lib\contextlib.py", line 81, in inner
+    return func(*args, **kwds)
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 718, in assert_array_compare
+    flagged = func_assert_same_pos(x, y, func=isnan, hasval='nan')
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 688, in func_assert_same_pos
+    raise AssertionError(msg)
+AssertionError: 
+Arrays are not equal
+
+x and y nan location mismatch:
+ x: array([0., 0., 0., 0., 0., 0.])
+ y: array([nan, nan, nan, nan, nan, nan])
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.EstimableReportTests.test_baseline_figures_bind_all_cells) (outcome='Score', field='beta', task='SmallFlick', metric='moving_speed_median')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\none_effect_plotted_as_zero\tests\test_motion_time_association_report.py", line 449, in test_baseline_figures_bind_all_cells
+    np.testing.assert_array_equal(series[letter]['y'], nan_list(sets[kind], field))
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 920, in assert_array_equal
+    assert_array_compare(operator.__eq__, x, y, err_msg=err_msg,
+  File "C:\Users\Hsin.YH.Yang\AppData\Local\Programs\Python\Python312\Lib\contextlib.py", line 81, in inner
+    return func(*args, **kwds)
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 718, in assert_array_compare
+    flagged = func_assert_same_pos(x, y, func=isnan, hasval='nan')
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 688, in func_assert_same_pos
+    raise AssertionError(msg)
+AssertionError: 
+Arrays are not equal
+
+x and y nan location mismatch:
+ x: array([0., 0., 0., 0., 0., 0.])
+ y: array([nan, nan, nan, nan, nan, nan])
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.EstimableReportTests.test_baseline_figures_bind_all_cells) (outcome='Score', field='beta', task='SmallTrack', metric='low_speed_fraction')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\none_effect_plotted_as_zero\tests\test_motion_time_association_report.py", line 449, in test_baseline_figures_bind_all_cells
+    np.testing.assert_array_equal(series[letter]['y'], nan_list(sets[kind], field))
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 920, in assert_array_equal
+    assert_array_compare(operator.__eq__, x, y, err_msg=err_msg,
+  File "C:\Users\Hsin.YH.Yang\AppData\Local\Programs\Python\Python312\Lib\contextlib.py", line 81, in inner
+    return func(*args, **kwds)
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 718, in assert_array_compare
+    flagged = func_assert_same_pos(x, y, func=isnan, hasval='nan')
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 688, in func_assert_same_pos
+    raise AssertionError(msg)
+AssertionError: 
+Arrays are not equal
+
+x and y nan location mismatch:
+ x: array([0., 0., 0., 0., 0., 0.])
+ y: array([nan, nan, nan, nan, nan, nan])
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.EstimableReportTests.test_baseline_figures_bind_all_cells) (outcome='Score', field='beta', task='SmallTrack', metric='moving_speed_median')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\none_effect_plotted_as_zero\tests\test_motion_time_association_report.py", line 449, in test_baseline_figures_bind_all_cells
+    np.testing.assert_array_equal(series[letter]['y'], nan_list(sets[kind], field))
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 920, in assert_array_equal
+    assert_array_compare(operator.__eq__, x, y, err_msg=err_msg,
+  File "C:\Users\Hsin.YH.Yang\AppData\Local\Programs\Python\Python312\Lib\contextlib.py", line 81, in inner
+    return func(*args, **kwds)
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 718, in assert_array_compare
+    flagged = func_assert_same_pos(x, y, func=isnan, hasval='nan')
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 688, in func_assert_same_pos
+    raise AssertionError(msg)
+AssertionError: 
+Arrays are not equal
+
+x and y nan location mismatch:
+ x: array([0., 0., 0., 0., 0., 0.])
+ y: array([nan, nan, nan, nan, nan, nan])
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.EstimableReportTests.test_baseline_figures_bind_all_cells) (outcome='Score', field='beta', task='GridShot', metric='low_speed_fraction')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\none_effect_plotted_as_zero\tests\test_motion_time_association_report.py", line 449, in test_baseline_figures_bind_all_cells
+    np.testing.assert_array_equal(series[letter]['y'], nan_list(sets[kind], field))
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 920, in assert_array_equal
+    assert_array_compare(operator.__eq__, x, y, err_msg=err_msg,
+  File "C:\Users\Hsin.YH.Yang\AppData\Local\Programs\Python\Python312\Lib\contextlib.py", line 81, in inner
+    return func(*args, **kwds)
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 718, in assert_array_compare
+    flagged = func_assert_same_pos(x, y, func=isnan, hasval='nan')
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 688, in func_assert_same_pos
+    raise AssertionError(msg)
+AssertionError: 
+Arrays are not equal
+
+x and y nan location mismatch:
+ x: array([0., 0., 0., 0., 0., 0.])
+ y: array([nan, nan, nan, nan, nan, nan])
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.EstimableReportTests.test_baseline_figures_bind_all_cells) (outcome='Score', field='beta', task='GridShot', metric='moving_speed_median')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\none_effect_plotted_as_zero\tests\test_motion_time_association_report.py", line 449, in test_baseline_figures_bind_all_cells
+    np.testing.assert_array_equal(series[letter]['y'], nan_list(sets[kind], field))
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 920, in assert_array_equal
+    assert_array_compare(operator.__eq__, x, y, err_msg=err_msg,
+  File "C:\Users\Hsin.YH.Yang\AppData\Local\Programs\Python\Python312\Lib\contextlib.py", line 81, in inner
+    return func(*args, **kwds)
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 718, in assert_array_compare
+    flagged = func_assert_same_pos(x, y, func=isnan, hasval='nan')
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 688, in func_assert_same_pos
+    raise AssertionError(msg)
+AssertionError: 
+Arrays are not equal
+
+x and y nan location mismatch:
+ x: array([0., 0., 0., 0., 0., 0.])
+ y: array([nan, nan, nan, nan, nan, nan])
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.EstimableReportTests.test_baseline_figures_bind_all_cells) (outcome='Score', field='partial_r', task='SmallFlick', metric='low_speed_fraction')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\none_effect_plotted_as_zero\tests\test_motion_time_association_report.py", line 449, in test_baseline_figures_bind_all_cells
+    np.testing.assert_array_equal(series[letter]['y'], nan_list(sets[kind], field))
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 920, in assert_array_equal
+    assert_array_compare(operator.__eq__, x, y, err_msg=err_msg,
+  File "C:\Users\Hsin.YH.Yang\AppData\Local\Programs\Python\Python312\Lib\contextlib.py", line 81, in inner
+    return func(*args, **kwds)
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 718, in assert_array_compare
+    flagged = func_assert_same_pos(x, y, func=isnan, hasval='nan')
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 688, in func_assert_same_pos
+    raise AssertionError(msg)
+AssertionError: 
+Arrays are not equal
+
+x and y nan location mismatch:
+ x: array([0., 0., 0., 0., 0., 0.])
+ y: array([nan, nan, nan, nan, nan, nan])
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.EstimableReportTests.test_baseline_figures_bind_all_cells) (outcome='Score', field='partial_r', task='SmallFlick', metric='moving_speed_median')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\none_effect_plotted_as_zero\tests\test_motion_time_association_report.py", line 449, in test_baseline_figures_bind_all_cells
+    np.testing.assert_array_equal(series[letter]['y'], nan_list(sets[kind], field))
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 920, in assert_array_equal
+    assert_array_compare(operator.__eq__, x, y, err_msg=err_msg,
+  File "C:\Users\Hsin.YH.Yang\AppData\Local\Programs\Python\Python312\Lib\contextlib.py", line 81, in inner
+    return func(*args, **kwds)
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 718, in assert_array_compare
+    flagged = func_assert_same_pos(x, y, func=isnan, hasval='nan')
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 688, in func_assert_same_pos
+    raise AssertionError(msg)
+AssertionError: 
+Arrays are not equal
+
+x and y nan location mismatch:
+ x: array([0., 0., 0., 0., 0., 0.])
+ y: array([nan, nan, nan, nan, nan, nan])
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.EstimableReportTests.test_baseline_figures_bind_all_cells) (outcome='Score', field='partial_r', task='SmallTrack', metric='low_speed_fraction')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\none_effect_plotted_as_zero\tests\test_motion_time_association_report.py", line 449, in test_baseline_figures_bind_all_cells
+    np.testing.assert_array_equal(series[letter]['y'], nan_list(sets[kind], field))
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 920, in assert_array_equal
+    assert_array_compare(operator.__eq__, x, y, err_msg=err_msg,
+  File "C:\Users\Hsin.YH.Yang\AppData\Local\Programs\Python\Python312\Lib\contextlib.py", line 81, in inner
+    return func(*args, **kwds)
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 718, in assert_array_compare
+    flagged = func_assert_same_pos(x, y, func=isnan, hasval='nan')
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 688, in func_assert_same_pos
+    raise AssertionError(msg)
+AssertionError: 
+Arrays are not equal
+
+x and y nan location mismatch:
+ x: array([0., 0., 0., 0., 0., 0.])
+ y: array([nan, nan, nan, nan, nan, nan])
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.EstimableReportTests.test_baseline_figures_bind_all_cells) (outcome='Score', field='partial_r', task='SmallTrack', metric='moving_speed_median')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\none_effect_plotted_as_zero\tests\test_motion_time_association_report.py", line 449, in test_baseline_figures_bind_all_cells
+    np.testing.assert_array_equal(series[letter]['y'], nan_list(sets[kind], field))
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 920, in assert_array_equal
+    assert_array_compare(operator.__eq__, x, y, err_msg=err_msg,
+  File "C:\Users\Hsin.YH.Yang\AppData\Local\Programs\Python\Python312\Lib\contextlib.py", line 81, in inner
+    return func(*args, **kwds)
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 718, in assert_array_compare
+    flagged = func_assert_same_pos(x, y, func=isnan, hasval='nan')
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 688, in func_assert_same_pos
+    raise AssertionError(msg)
+AssertionError: 
+Arrays are not equal
+
+x and y nan location mismatch:
+ x: array([0., 0., 0., 0., 0., 0.])
+ y: array([nan, nan, nan, nan, nan, nan])
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.EstimableReportTests.test_baseline_figures_bind_all_cells) (outcome='Score', field='partial_r', task='GridShot', metric='low_speed_fraction')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\none_effect_plotted_as_zero\tests\test_motion_time_association_report.py", line 449, in test_baseline_figures_bind_all_cells
+    np.testing.assert_array_equal(series[letter]['y'], nan_list(sets[kind], field))
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 920, in assert_array_equal
+    assert_array_compare(operator.__eq__, x, y, err_msg=err_msg,
+  File "C:\Users\Hsin.YH.Yang\AppData\Local\Programs\Python\Python312\Lib\contextlib.py", line 81, in inner
+    return func(*args, **kwds)
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 718, in assert_array_compare
+    flagged = func_assert_same_pos(x, y, func=isnan, hasval='nan')
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 688, in func_assert_same_pos
+    raise AssertionError(msg)
+AssertionError: 
+Arrays are not equal
+
+x and y nan location mismatch:
+ x: array([0., 0., 0., 0., 0., 0.])
+ y: array([nan, nan, nan, nan, nan, nan])
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.EstimableReportTests.test_baseline_figures_bind_all_cells) (outcome='Score', field='partial_r', task='GridShot', metric='moving_speed_median')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\none_effect_plotted_as_zero\tests\test_motion_time_association_report.py", line 449, in test_baseline_figures_bind_all_cells
+    np.testing.assert_array_equal(series[letter]['y'], nan_list(sets[kind], field))
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 920, in assert_array_equal
+    assert_array_compare(operator.__eq__, x, y, err_msg=err_msg,
+  File "C:\Users\Hsin.YH.Yang\AppData\Local\Programs\Python\Python312\Lib\contextlib.py", line 81, in inner
+    return func(*args, **kwds)
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 718, in assert_array_compare
+    flagged = func_assert_same_pos(x, y, func=isnan, hasval='nan')
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 688, in func_assert_same_pos
+    raise AssertionError(msg)
+AssertionError: 
+Arrays are not equal
+
+x and y nan location mismatch:
+ x: array([0., 0., 0., 0., 0., 0.])
+ y: array([nan, nan, nan, nan, nan, nan])
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.EstimableReportTests.test_baseline_figures_bind_all_cells) (outcome='accuracy', field='beta', task='SmallFlick', metric='low_speed_fraction')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\none_effect_plotted_as_zero\tests\test_motion_time_association_report.py", line 449, in test_baseline_figures_bind_all_cells
+    np.testing.assert_array_equal(series[letter]['y'], nan_list(sets[kind], field))
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 920, in assert_array_equal
+    assert_array_compare(operator.__eq__, x, y, err_msg=err_msg,
+  File "C:\Users\Hsin.YH.Yang\AppData\Local\Programs\Python\Python312\Lib\contextlib.py", line 81, in inner
+    return func(*args, **kwds)
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 718, in assert_array_compare
+    flagged = func_assert_same_pos(x, y, func=isnan, hasval='nan')
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 688, in func_assert_same_pos
+    raise AssertionError(msg)
+AssertionError: 
+Arrays are not equal
+
+x and y nan location mismatch:
+ x: array([0., 0., 0., 0., 0., 0.])
+ y: array([nan, nan, nan, nan, nan, nan])
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.EstimableReportTests.test_baseline_figures_bind_all_cells) (outcome='accuracy', field='beta', task='SmallFlick', metric='moving_speed_median')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\none_effect_plotted_as_zero\tests\test_motion_time_association_report.py", line 449, in test_baseline_figures_bind_all_cells
+    np.testing.assert_array_equal(series[letter]['y'], nan_list(sets[kind], field))
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 920, in assert_array_equal
+    assert_array_compare(operator.__eq__, x, y, err_msg=err_msg,
+  File "C:\Users\Hsin.YH.Yang\AppData\Local\Programs\Python\Python312\Lib\contextlib.py", line 81, in inner
+    return func(*args, **kwds)
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 718, in assert_array_compare
+    flagged = func_assert_same_pos(x, y, func=isnan, hasval='nan')
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 688, in func_assert_same_pos
+    raise AssertionError(msg)
+AssertionError: 
+Arrays are not equal
+
+x and y nan location mismatch:
+ x: array([0., 0., 0., 0., 0., 0.])
+ y: array([nan, nan, nan, nan, nan, nan])
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.EstimableReportTests.test_baseline_figures_bind_all_cells) (outcome='accuracy', field='beta', task='SmallTrack', metric='low_speed_fraction')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\none_effect_plotted_as_zero\tests\test_motion_time_association_report.py", line 449, in test_baseline_figures_bind_all_cells
+    np.testing.assert_array_equal(series[letter]['y'], nan_list(sets[kind], field))
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 920, in assert_array_equal
+    assert_array_compare(operator.__eq__, x, y, err_msg=err_msg,
+  File "C:\Users\Hsin.YH.Yang\AppData\Local\Programs\Python\Python312\Lib\contextlib.py", line 81, in inner
+    return func(*args, **kwds)
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 718, in assert_array_compare
+    flagged = func_assert_same_pos(x, y, func=isnan, hasval='nan')
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 688, in func_assert_same_pos
+    raise AssertionError(msg)
+AssertionError: 
+Arrays are not equal
+
+x and y nan location mismatch:
+ x: array([0., 0., 0., 0., 0., 0.])
+ y: array([nan, nan, nan, nan, nan, nan])
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.EstimableReportTests.test_baseline_figures_bind_all_cells) (outcome='accuracy', field='beta', task='SmallTrack', metric='moving_speed_median')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\none_effect_plotted_as_zero\tests\test_motion_time_association_report.py", line 449, in test_baseline_figures_bind_all_cells
+    np.testing.assert_array_equal(series[letter]['y'], nan_list(sets[kind], field))
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 920, in assert_array_equal
+    assert_array_compare(operator.__eq__, x, y, err_msg=err_msg,
+  File "C:\Users\Hsin.YH.Yang\AppData\Local\Programs\Python\Python312\Lib\contextlib.py", line 81, in inner
+    return func(*args, **kwds)
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 718, in assert_array_compare
+    flagged = func_assert_same_pos(x, y, func=isnan, hasval='nan')
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 688, in func_assert_same_pos
+    raise AssertionError(msg)
+AssertionError: 
+Arrays are not equal
+
+x and y nan location mismatch:
+ x: array([0., 0., 0., 0., 0., 0.])
+ y: array([nan, nan, nan, nan, nan, nan])
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.EstimableReportTests.test_baseline_figures_bind_all_cells) (outcome='accuracy', field='beta', task='GridShot', metric='low_speed_fraction')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\none_effect_plotted_as_zero\tests\test_motion_time_association_report.py", line 449, in test_baseline_figures_bind_all_cells
+    np.testing.assert_array_equal(series[letter]['y'], nan_list(sets[kind], field))
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 920, in assert_array_equal
+    assert_array_compare(operator.__eq__, x, y, err_msg=err_msg,
+  File "C:\Users\Hsin.YH.Yang\AppData\Local\Programs\Python\Python312\Lib\contextlib.py", line 81, in inner
+    return func(*args, **kwds)
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 718, in assert_array_compare
+    flagged = func_assert_same_pos(x, y, func=isnan, hasval='nan')
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 688, in func_assert_same_pos
+    raise AssertionError(msg)
+AssertionError: 
+Arrays are not equal
+
+x and y nan location mismatch:
+ x: array([0., 0., 0., 0., 0., 0.])
+ y: array([nan, nan, nan, nan, nan, nan])
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.EstimableReportTests.test_baseline_figures_bind_all_cells) (outcome='accuracy', field='beta', task='GridShot', metric='moving_speed_median')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\none_effect_plotted_as_zero\tests\test_motion_time_association_report.py", line 449, in test_baseline_figures_bind_all_cells
+    np.testing.assert_array_equal(series[letter]['y'], nan_list(sets[kind], field))
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 920, in assert_array_equal
+    assert_array_compare(operator.__eq__, x, y, err_msg=err_msg,
+  File "C:\Users\Hsin.YH.Yang\AppData\Local\Programs\Python\Python312\Lib\contextlib.py", line 81, in inner
+    return func(*args, **kwds)
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 718, in assert_array_compare
+    flagged = func_assert_same_pos(x, y, func=isnan, hasval='nan')
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 688, in func_assert_same_pos
+    raise AssertionError(msg)
+AssertionError: 
+Arrays are not equal
+
+x and y nan location mismatch:
+ x: array([0., 0., 0., 0., 0., 0.])
+ y: array([nan, nan, nan, nan, nan, nan])
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.EstimableReportTests.test_baseline_figures_bind_all_cells) (outcome='accuracy', field='partial_r', task='SmallFlick', metric='low_speed_fraction')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\none_effect_plotted_as_zero\tests\test_motion_time_association_report.py", line 449, in test_baseline_figures_bind_all_cells
+    np.testing.assert_array_equal(series[letter]['y'], nan_list(sets[kind], field))
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 920, in assert_array_equal
+    assert_array_compare(operator.__eq__, x, y, err_msg=err_msg,
+  File "C:\Users\Hsin.YH.Yang\AppData\Local\Programs\Python\Python312\Lib\contextlib.py", line 81, in inner
+    return func(*args, **kwds)
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 718, in assert_array_compare
+    flagged = func_assert_same_pos(x, y, func=isnan, hasval='nan')
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 688, in func_assert_same_pos
+    raise AssertionError(msg)
+AssertionError: 
+Arrays are not equal
+
+x and y nan location mismatch:
+ x: array([0., 0., 0., 0., 0., 0.])
+ y: array([nan, nan, nan, nan, nan, nan])
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.EstimableReportTests.test_baseline_figures_bind_all_cells) (outcome='accuracy', field='partial_r', task='SmallFlick', metric='moving_speed_median')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\none_effect_plotted_as_zero\tests\test_motion_time_association_report.py", line 449, in test_baseline_figures_bind_all_cells
+    np.testing.assert_array_equal(series[letter]['y'], nan_list(sets[kind], field))
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 920, in assert_array_equal
+    assert_array_compare(operator.__eq__, x, y, err_msg=err_msg,
+  File "C:\Users\Hsin.YH.Yang\AppData\Local\Programs\Python\Python312\Lib\contextlib.py", line 81, in inner
+    return func(*args, **kwds)
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 718, in assert_array_compare
+    flagged = func_assert_same_pos(x, y, func=isnan, hasval='nan')
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 688, in func_assert_same_pos
+    raise AssertionError(msg)
+AssertionError: 
+Arrays are not equal
+
+x and y nan location mismatch:
+ x: array([0., 0., 0., 0., 0., 0.])
+ y: array([nan, nan, nan, nan, nan, nan])
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.EstimableReportTests.test_baseline_figures_bind_all_cells) (outcome='accuracy', field='partial_r', task='SmallTrack', metric='low_speed_fraction')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\none_effect_plotted_as_zero\tests\test_motion_time_association_report.py", line 449, in test_baseline_figures_bind_all_cells
+    np.testing.assert_array_equal(series[letter]['y'], nan_list(sets[kind], field))
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 920, in assert_array_equal
+    assert_array_compare(operator.__eq__, x, y, err_msg=err_msg,
+  File "C:\Users\Hsin.YH.Yang\AppData\Local\Programs\Python\Python312\Lib\contextlib.py", line 81, in inner
+    return func(*args, **kwds)
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 718, in assert_array_compare
+    flagged = func_assert_same_pos(x, y, func=isnan, hasval='nan')
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 688, in func_assert_same_pos
+    raise AssertionError(msg)
+AssertionError: 
+Arrays are not equal
+
+x and y nan location mismatch:
+ x: array([0., 0., 0., 0., 0., 0.])
+ y: array([nan, nan, nan, nan, nan, nan])
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.EstimableReportTests.test_baseline_figures_bind_all_cells) (outcome='accuracy', field='partial_r', task='SmallTrack', metric='moving_speed_median')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\none_effect_plotted_as_zero\tests\test_motion_time_association_report.py", line 449, in test_baseline_figures_bind_all_cells
+    np.testing.assert_array_equal(series[letter]['y'], nan_list(sets[kind], field))
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 920, in assert_array_equal
+    assert_array_compare(operator.__eq__, x, y, err_msg=err_msg,
+  File "C:\Users\Hsin.YH.Yang\AppData\Local\Programs\Python\Python312\Lib\contextlib.py", line 81, in inner
+    return func(*args, **kwds)
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 718, in assert_array_compare
+    flagged = func_assert_same_pos(x, y, func=isnan, hasval='nan')
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 688, in func_assert_same_pos
+    raise AssertionError(msg)
+AssertionError: 
+Arrays are not equal
+
+x and y nan location mismatch:
+ x: array([0., 0., 0., 0., 0., 0.])
+ y: array([nan, nan, nan, nan, nan, nan])
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.EstimableReportTests.test_baseline_figures_bind_all_cells) (outcome='accuracy', field='partial_r', task='GridShot', metric='low_speed_fraction')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\none_effect_plotted_as_zero\tests\test_motion_time_association_report.py", line 449, in test_baseline_figures_bind_all_cells
+    np.testing.assert_array_equal(series[letter]['y'], nan_list(sets[kind], field))
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 920, in assert_array_equal
+    assert_array_compare(operator.__eq__, x, y, err_msg=err_msg,
+  File "C:\Users\Hsin.YH.Yang\AppData\Local\Programs\Python\Python312\Lib\contextlib.py", line 81, in inner
+    return func(*args, **kwds)
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 718, in assert_array_compare
+    flagged = func_assert_same_pos(x, y, func=isnan, hasval='nan')
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 688, in func_assert_same_pos
+    raise AssertionError(msg)
+AssertionError: 
+Arrays are not equal
+
+x and y nan location mismatch:
+ x: array([0., 0., 0., 0., 0., 0.])
+ y: array([nan, nan, nan, nan, nan, nan])
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.EstimableReportTests.test_baseline_figures_bind_all_cells) (outcome='accuracy', field='partial_r', task='GridShot', metric='moving_speed_median')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\none_effect_plotted_as_zero\tests\test_motion_time_association_report.py", line 449, in test_baseline_figures_bind_all_cells
+    np.testing.assert_array_equal(series[letter]['y'], nan_list(sets[kind], field))
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 920, in assert_array_equal
+    assert_array_compare(operator.__eq__, x, y, err_msg=err_msg,
+  File "C:\Users\Hsin.YH.Yang\AppData\Local\Programs\Python\Python312\Lib\contextlib.py", line 81, in inner
+    return func(*args, **kwds)
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 718, in assert_array_compare
+    flagged = func_assert_same_pos(x, y, func=isnan, hasval='nan')
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 688, in func_assert_same_pos
+    raise AssertionError(msg)
+AssertionError: 
+Arrays are not equal
+
+x and y nan location mismatch:
+ x: array([0., 0., 0., 0., 0., 0.])
+ y: array([nan, nan, nan, nan, nan, nan])
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.EstimableReportTests.test_baseline_figures_bind_all_cells) (outcome='hittcount', field='beta', task='SmallFlick', metric='low_speed_fraction')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\none_effect_plotted_as_zero\tests\test_motion_time_association_report.py", line 449, in test_baseline_figures_bind_all_cells
+    np.testing.assert_array_equal(series[letter]['y'], nan_list(sets[kind], field))
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 920, in assert_array_equal
+    assert_array_compare(operator.__eq__, x, y, err_msg=err_msg,
+  File "C:\Users\Hsin.YH.Yang\AppData\Local\Programs\Python\Python312\Lib\contextlib.py", line 81, in inner
+    return func(*args, **kwds)
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 718, in assert_array_compare
+    flagged = func_assert_same_pos(x, y, func=isnan, hasval='nan')
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 688, in func_assert_same_pos
+    raise AssertionError(msg)
+AssertionError: 
+Arrays are not equal
+
+x and y nan location mismatch:
+ x: array([0., 0., 0., 0., 0., 0.])
+ y: array([nan, nan, nan, nan, nan, nan])
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.EstimableReportTests.test_baseline_figures_bind_all_cells) (outcome='hittcount', field='beta', task='SmallFlick', metric='moving_speed_median')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\none_effect_plotted_as_zero\tests\test_motion_time_association_report.py", line 449, in test_baseline_figures_bind_all_cells
+    np.testing.assert_array_equal(series[letter]['y'], nan_list(sets[kind], field))
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 920, in assert_array_equal
+    assert_array_compare(operator.__eq__, x, y, err_msg=err_msg,
+  File "C:\Users\Hsin.YH.Yang\AppData\Local\Programs\Python\Python312\Lib\contextlib.py", line 81, in inner
+    return func(*args, **kwds)
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 718, in assert_array_compare
+    flagged = func_assert_same_pos(x, y, func=isnan, hasval='nan')
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 688, in func_assert_same_pos
+    raise AssertionError(msg)
+AssertionError: 
+Arrays are not equal
+
+x and y nan location mismatch:
+ x: array([0., 0., 0., 0., 0., 0.])
+ y: array([nan, nan, nan, nan, nan, nan])
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.EstimableReportTests.test_baseline_figures_bind_all_cells) (outcome='hittcount', field='partial_r', task='SmallFlick', metric='low_speed_fraction')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\none_effect_plotted_as_zero\tests\test_motion_time_association_report.py", line 449, in test_baseline_figures_bind_all_cells
+    np.testing.assert_array_equal(series[letter]['y'], nan_list(sets[kind], field))
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 920, in assert_array_equal
+    assert_array_compare(operator.__eq__, x, y, err_msg=err_msg,
+  File "C:\Users\Hsin.YH.Yang\AppData\Local\Programs\Python\Python312\Lib\contextlib.py", line 81, in inner
+    return func(*args, **kwds)
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 718, in assert_array_compare
+    flagged = func_assert_same_pos(x, y, func=isnan, hasval='nan')
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 688, in func_assert_same_pos
+    raise AssertionError(msg)
+AssertionError: 
+Arrays are not equal
+
+x and y nan location mismatch:
+ x: array([0., 0., 0., 0., 0., 0.])
+ y: array([nan, nan, nan, nan, nan, nan])
+
+======================================================================
+FAIL: test_baseline_figures_bind_all_cells (test_motion_time_association_report.EstimableReportTests.test_baseline_figures_bind_all_cells) (outcome='hittcount', field='partial_r', task='SmallFlick', metric='moving_speed_median')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\none_effect_plotted_as_zero\tests\test_motion_time_association_report.py", line 449, in test_baseline_figures_bind_all_cells
+    np.testing.assert_array_equal(series[letter]['y'], nan_list(sets[kind], field))
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 920, in assert_array_equal
+    assert_array_compare(operator.__eq__, x, y, err_msg=err_msg,
+  File "C:\Users\Hsin.YH.Yang\AppData\Local\Programs\Python\Python312\Lib\contextlib.py", line 81, in inner
+    return func(*args, **kwds)
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 718, in assert_array_compare
+    flagged = func_assert_same_pos(x, y, func=isnan, hasval='nan')
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hsin.YH.Yang\BenQ\03_external\gitgit\Code_testing\LabProject\non2run\.venv-analysis\Lib\site-packages\numpy\testing\_private\utils.py", line 688, in func_assert_same_pos
+    raise AssertionError(msg)
+AssertionError: 
+Arrays are not equal
+
+x and y nan location mismatch:
+ x: array([0., 0., 0., 0., 0., 0.])
+ y: array([nan, nan, nan, nan, nan, nan])
+
+======================================================================
+FAIL: test_partial_r_point_estimate_drawn_without_interval (test_motion_time_association_report.EstimableReportTests.test_partial_r_point_estimate_drawn_without_interval)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\none_effect_plotted_as_zero\tests\test_motion_time_association_report.py", line 594, in test_partial_r_point_estimate_drawn_without_interval
+    self.assertTrue(any('NOT ESTIMABLE' in t for t in snapshot['axes'][2]['texts']))
+AssertionError: False is not true
+
+----------------------------------------------------------------------
+Ran 33 tests in 86.199s
+
+FAILED (failures=109)
+
+== checks.py ==
+{"checks": 10, "passed": 9, "assertion_failures": ["K4 n/G table, reason code and None gap"], "errors": [], "details": [{"check": "K4 n/G table, reason code and None gap", "passed": false, "error": false, "detail": "None must stay a gap, not 0"}]}

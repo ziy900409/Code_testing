@@ -1,0 +1,18 @@
+RESULT_JSON={"tests": 13, "assertion_failures": 1, "errors": 0}
+........F....
+======================================================================
+FAIL: test_independent_normalizer_known_answers (test_motion_time_association_sources.SourceTests.test_independent_normalizer_known_answers)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_sources_mutation_6j990sid\unit\tests\test_motion_time_association_sources.py", line 127, in test_independent_normalizer_known_answers
+    self.assertEqual(len(list(module.check_normalize(sut.normalize_rows))), 4)
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Hsin.YH.Yang\AppData\Local\Temp\association_sources_mutation_6j990sid\unit\verification\motion_time_association\validation\cohort_checks.py", line 82, in check_normalize
+    assert unsupported['low_speed_fraction'] is None and unsupported['moving_speed_median'] is None
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+
+----------------------------------------------------------------------
+Ran 13 tests in 8.899s
+
+FAILED (failures=1)

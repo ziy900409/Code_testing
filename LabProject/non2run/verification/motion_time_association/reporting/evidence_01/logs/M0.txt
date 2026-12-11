@@ -1,0 +1,10 @@
+== unittest ==
+RESULT_JSON={"tests": 33, "assertion_failures": 0, "errors": 0}
+.................................
+----------------------------------------------------------------------
+Ran 33 tests in 323.288s
+
+OK
+
+== checks.py ==
+{"checks": 10, "passed": 10, "assertion_failures": [], "errors": [], "details": []}

@@ -1,0 +1,48 @@
+== unittest ==
+RESULT_JSON={"tests": 33, "assertion_failures": 4, "errors": 0}
+....F...F........F.....F.........
+======================================================================
+FAIL: test_facts_recomputed_from_models_and_identical_files (test_motion_time_association_report.AllNonestimableReportTests.test_facts_recomputed_from_models_and_identical_files)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\report_facts_diverges\tests\test_motion_time_association_report.py", line 306, in test_facts_recomputed_from_models_and_identical_files
+    self.assertEqual((out/'facts.json').read_bytes(), (out/'report_facts.json').read_bytes())
+AssertionError: b'{\r[74 chars]": 6240,\r\n  "counts": [\r\n    {\r\n      "s[19902 chars]r\n}' != b'{\r[74 chars]": 6239,\r\n  "counts": [\r\n    {\r\n      "s[19902 chars]r\n}'
+
+======================================================================
+FAIL: test_presentation_oracle_passes (test_motion_time_association_report.AllNonestimableReportTests.test_presentation_oracle_passes)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\report_facts_diverges\tests\test_motion_time_association_report.py", line 530, in test_presentation_oracle_passes
+    presentation_oracle(self.s['out'], self.s['models'])
+  File "C:\Users\Hsin.YH.Yang\AppData\Local\Temp\association_report_mutation_6r9vqil9\report_facts_diverges\tools\motion_time_association_validate.py", line 360, in presentation_oracle
+    assert facts == load(report/'facts.json')
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+
+======================================================================
+FAIL: test_facts_recomputed_from_models_and_identical_files (test_motion_time_association_report.EstimableReportTests.test_facts_recomputed_from_models_and_identical_files)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\report_facts_diverges\tests\test_motion_time_association_report.py", line 306, in test_facts_recomputed_from_models_and_identical_files
+    self.assertEqual((out/'facts.json').read_bytes(), (out/'report_facts.json').read_bytes())
+AssertionError: b'{\r[74 chars]": 6240,\r\n  "counts": [\r\n    {\r\n      "s[20530 chars]r\n}' != b'{\r[74 chars]": 6239,\r\n  "counts": [\r\n    {\r\n      "s[20530 chars]r\n}'
+
+======================================================================
+FAIL: test_presentation_oracle_passes (test_motion_time_association_report.EstimableReportTests.test_presentation_oracle_passes)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_report_mutation_6r9vqil9\report_facts_diverges\tests\test_motion_time_association_report.py", line 530, in test_presentation_oracle_passes
+    presentation_oracle(self.s['out'], self.s['models'])
+  File "C:\Users\Hsin.YH.Yang\AppData\Local\Temp\association_report_mutation_6r9vqil9\report_facts_diverges\tools\motion_time_association_validate.py", line 360, in presentation_oracle
+    assert facts == load(report/'facts.json')
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
+
+----------------------------------------------------------------------
+Ran 33 tests in 73.378s
+
+FAILED (failures=4)
+
+== checks.py ==
+{"checks": 10, "passed": 8, "assertion_failures": ["K7 facts counts by hand", "K9 independent presentation_oracle"], "errors": [], "details": [{"check": "K7 facts counts by hand", "passed": false, "error": false, "detail": ""}, {"check": "K9 independent presentation_oracle", "passed": false, "error": false, "detail": ""}]}

@@ -1,0 +1,45 @@
+{
+  "status": "FAIL_SYNTHETIC_SMOKE",
+  "scenarios": {
+    "single_task_estimable": {
+      "status": "FAIL_SYNTHETIC_CHAIN",
+      "steps": [
+        {
+          "step": "preflight",
+          "expected_exit": 0,
+          "exit_code": 0,
+          "stdout_tail": "FIXED_REFERENCE_GRAPH_VERIFIED\nFRESH_CELLS_HASHES_AND_CAPTURE_PAIRING_VERIFIED\nCOMPLETE_MOTHER_AND_SCENARIO_COVERAGE_VERIFIED\nPASS_MOTION_TIME_ASSOCIATION_PREFLIGHT d98609764f510602b41617f329f89dc204099bd7e151354606d2188b872dbbee\n",
+          "stderr_tail": "",
+          "passed": false,
+          "archive_error": "ReproductionError: ARCHIVE_MEMBERS_CHANGED"
+        }
+      ],
+      "fixture": {
+        "people": 6,
+        "gridshot": false,
+        "missing_score": false,
+        "recordings": 25
+      }
+    },
+    "mixed_endpoint_missingness": {
+      "status": "FAIL_SYNTHETIC_CHAIN",
+      "steps": [
+        {
+          "step": "preflight",
+          "expected_exit": 0,
+          "exit_code": 0,
+          "stdout_tail": "FIXED_REFERENCE_GRAPH_VERIFIED\nFRESH_CELLS_HASHES_AND_CAPTURE_PAIRING_VERIFIED\nCOMPLETE_MOTHER_AND_SCENARIO_COVERAGE_VERIFIED\nPASS_MOTION_TIME_ASSOCIATION_PREFLIGHT 9f81658c07db02066668492d6dca37717bb253f79afa8da6323d7259eedef1e1\n",
+          "stderr_tail": "",
+          "passed": false,
+          "archive_error": "ReproductionError: ARCHIVE_MEMBERS_CHANGED"
+        }
+      ],
+      "fixture": {
+        "people": 6,
+        "gridshot": true,
+        "missing_score": true,
+        "recordings": 26
+      }
+    }
+  }
+}
