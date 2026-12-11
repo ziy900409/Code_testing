@@ -4,8 +4,10 @@
 
 ## 文件入口
 
-- [HANDOFF.md](HANDOFF.md)：目前完成範圍、未完成項、後續 AI agent 接續順序與工作樹邊界。
+- [HANDOFF.md](HANDOFF.md)：目前完成範圍（工程實作與純合成驗收 `PASS_SYNTHETIC`、真實分析待執行）、接續指令與工作樹邊界。
 - [SPEC.md](SPEC.md)：Vicon + Cortex 十二人一致事前規格（時間契約、缺口與延伸零值遮罩、分段帶通與系統特定陷波、純淨 1 秒 Welch 子段、滑鼠質心速度斜率協變量、固定家族 F1/F2、7 項敏感度與合成驗收條件）。
+- [VERIFY.md](VERIFY.md)、[CHECKS.json](CHECKS.json)、[MUTATION.json](MUTATION.json)：純合成單元測試（26/26）、獨立 Oracle（5/5）與 M0 + 6/6 突變測試驗收證據。
+- 通用工具：`tools/gridshot_jasa_signal.py`、`gridshot_jasa_kinematics.py`、`gridshot_jasa_stats.py`、`gridshot_jasa_report.py`、`gridshot_jasa_run.py`、`gridshot_jasa_validate.py`。
 
 ## 環境與資料治理
 

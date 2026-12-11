@@ -1,15 +1,15 @@
 # Asymmetry 完整重現 readiness
 
-## GridShot 150 秒 EMG 疲勞斜率（JASA）支線狀態（2026-12-10）
+## GridShot 150 秒 EMG 疲勞斜率（JASA）支線狀態（2026-12-11）
 
-接續入口見 [GridShot JASA HANDOFF](verification/gridshot_jasa_fatigue/HANDOFF.md) 與 [事前規格](verification/gridshot_jasa_fatigue/SPEC.md)。本支線為納入 Vicon 與 Cortex 十二人之探索性疲勞分析規劃，尚未進入實作或真實交付。
+接續入口見 [GridShot JASA HANDOFF](verification/gridshot_jasa_fatigue/HANDOFF.md)、[事前規格](verification/gridshot_jasa_fatigue/SPEC.md) 與 [工程驗收 VERIFY](verification/gridshot_jasa_fatigue/VERIFY.md)。本支線工程實作與純合成驗收已完成（`PASS_SYNTHETIC`），尚未執行真實十二人分析。
 
 | 層次 | 目前狀態 | 邊界／後續 |
 |---|---|---|
-| 事前規格與方法契約 | 已起草待研究者確認 | 採原生多速率、不重取樣、空白∪延伸零值∪緩衝遮罩、分段帶通＋系統特定陷波、純淨 1s Welch 子段、滑鼠速度協變量與固定 F1/F2 家族（各 18） |
+| 事前規格與方法契約 | 已固定 | 採原生多速率、不重取樣、空白∪延伸零值∪緩衝遮罩、分段帶通＋系統特定陷波、純淨 1s Welch 子段、滑鼠速度協變量與固定 F1/F2 家族（各 18） |
 | Cortex 150 秒唯讀預檢 | 已於研究區封存 | 詳細逐試次／通道結果與 seal 只存研究區 `6.Reproducibility/`；確認須處理 `float32` 時間欄捨入、相連延伸零值與重錄／短休息敏感度 |
-| 通用實作與合成驗收 | 尚未開始 | 待規格確認後依 SPEC §7 建置已知答案、獨立 Oracle 與 M0／突變驗收 |
-| 真實十二人分析與交付 | 尚未執行 | 嚴禁將規劃／預檢誤判為已完成；方法層維持 `PROVISIONAL`（Vicon 順序未由數位檔證實、Cortex 延遲／漂移無紀錄、單試次設計、HPF 零值未官方重匯） |
+| 通用實作與合成驗收 | **`PASS_SYNTHETIC`** | 單元測試 26/26、獨立 Oracle 5/5（`rtol=1e-9`）、M0 通過且 6/6 暫存副本突變由 assertion 攔截（`errors=0`）；詳見 `VERIFY.md`、`CHECKS.json`、`MUTATION.json` |
+| 真實十二人分析與交付 | 尚未執行 | 嚴禁將 `PASS_SYNTHETIC` 誤判為真實結果或方法核可；方法層維持 `PROVISIONAL`（Vicon 順序未由數位檔證實、Cortex 延遲／漂移無紀錄、單試次設計、HPF 零值未官方重匯） |
 
 ## 三方關聯整合的目前判定（2026-12-03）
 

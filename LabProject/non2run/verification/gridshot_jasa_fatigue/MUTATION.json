@@ -1,0 +1,154 @@
+{
+  "status": "PASS_SYNTHETIC",
+  "scope": "pure_synthetic_mutation_verification_only",
+  "method_status": "PROVISIONAL",
+  "method_approval": false,
+  "python_version": "3.12.10",
+  "test_modules": [
+    "test_gridshot_jasa_signal",
+    "test_gridshot_jasa_kinematics_stats",
+    "test_gridshot_jasa_pipeline"
+  ],
+  "summary": {
+    "m0_passed": true,
+    "m0_tests_run": 26,
+    "mutations_total": 6,
+    "mutations_killed_by_assertion": 6,
+    "mutations_with_errors": 0,
+    "all_patches_applied": true,
+    "overall_passed": true
+  },
+  "baseline_m0": {
+    "name": "M0_baseline_unmutated",
+    "description": "Unmutated baseline across all 3 synthetic Wave 1 unit test suites",
+    "target_files": [],
+    "patch_applied": true,
+    "tests_run": 26,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "exit_code": 0,
+    "baseline_passed": true,
+    "failed_tests": [],
+    "error_tests": []
+  },
+  "mutations": [
+    {
+      "name": "M1_omit_extended_zero_mask",
+      "description": "Disable contiguous exact-zero run masking (zero_min_samples check) in gridshot_jasa_signal.py",
+      "target_files": [
+        "tools/gridshot_jasa_signal.py"
+      ],
+      "patch_applied": true,
+      "tests_run": 26,
+      "failures": 2,
+      "errors": 0,
+      "skipped": 0,
+      "exit_code": 1,
+      "killed_by_assertion": true,
+      "failed_tests": [
+        "test_gridshot_jasa_signal.GridShotJasaSignalTests.test_build_bad_mask_components_and_guard_clamping",
+        "test_gridshot_jasa_signal.GridShotJasaSignalTests.test_rejection_gates_gap_fraction_valid_epochs_and_end_windows"
+      ],
+      "error_tests": []
+    },
+    {
+      "name": "M2_omit_guard_buffer_and_cross_gap_filter",
+      "description": "Disable \u00b10.05s guard buffer expansion and filter whole signal across raw bad gaps in gridshot_jasa_signal.py",
+      "target_files": [
+        "tools/gridshot_jasa_signal.py"
+      ],
+      "patch_applied": true,
+      "tests_run": 26,
+      "failures": 3,
+      "errors": 0,
+      "skipped": 0,
+      "exit_code": 1,
+      "killed_by_assertion": true,
+      "failed_tests": [
+        "test_gridshot_jasa_signal.GridShotJasaSignalTests.test_build_bad_mask_components_and_guard_clamping",
+        "test_gridshot_jasa_signal.GridShotJasaSignalTests.test_implanted_blanks_extended_zeros_and_powerline_interference",
+        "test_gridshot_jasa_signal.GridShotJasaSignalTests.test_segmented_filter_isolation_and_short_span_mask"
+      ],
+      "error_tests": []
+    },
+    {
+      "name": "M3_skip_system_notch",
+      "description": "Skip applying NOTCH[system] when apply_notch=True in gridshot_jasa_signal.py",
+      "target_files": [
+        "tools/gridshot_jasa_signal.py"
+      ],
+      "patch_applied": true,
+      "tests_run": 26,
+      "failures": 2,
+      "errors": 0,
+      "skipped": 0,
+      "exit_code": 1,
+      "killed_by_assertion": true,
+      "failed_tests": [
+        "test_gridshot_jasa_signal.GridShotJasaSignalTests.test_implanted_blanks_extended_zeros_and_powerline_interference",
+        "test_gridshot_jasa_signal.GridShotJasaSignalTests.test_low_snr_flag_thresholds_and_unnotched_consistency"
+      ],
+      "error_tests": []
+    },
+    {
+      "name": "M4_include_masked_samples_in_rms",
+      "description": "Compute RMS_k over all epoch samples instead of ~guarded_bad_mask in gridshot_jasa_signal.py",
+      "target_files": [
+        "tools/gridshot_jasa_signal.py"
+      ],
+      "patch_applied": true,
+      "tests_run": 26,
+      "failures": 1,
+      "errors": 0,
+      "skipped": 0,
+      "exit_code": 1,
+      "killed_by_assertion": true,
+      "failed_tests": [
+        "test_gridshot_jasa_signal.GridShotJasaSignalTests.test_welch_psd_mdf_mnf_exact_oracle_even_and_odd_nseg"
+      ],
+      "error_tests": []
+    },
+    {
+      "name": "M5_invert_contrast_sign",
+      "description": "Invert B - C contrast sign to C - B in gridshot_jasa_stats.py",
+      "target_files": [
+        "tools/gridshot_jasa_stats.py"
+      ],
+      "patch_applied": true,
+      "tests_run": 26,
+      "failures": 4,
+      "errors": 0,
+      "skipped": 0,
+      "exit_code": 1,
+      "killed_by_assertion": true,
+      "failed_tests": [
+        "test_gridshot_jasa_kinematics_stats.TestPairedContrastStats.test_exact_2n_permutation_vs_bruteforce_and_direction_contract",
+        "test_gridshot_jasa_kinematics_stats.TestPairedContrastStats.test_loo_min_max_and_sign_flip",
+        "test_gridshot_jasa_kinematics_stats.TestPairedContrastStats.test_n_lt_3_not_estimable_and_fixed_family_never_shrinks",
+        "test_gridshot_jasa_kinematics_stats.TestRunAllContrastsAndSensitivities.test_end_to_end_pipeline_with_kinematics_and_cortex_meta"
+      ],
+      "error_tests": []
+    },
+    {
+      "name": "M6_shrink_bonferroni_family",
+      "description": "Shrink Bonferroni family multiplier from fixed 18 to 1 in gridshot_jasa_stats.py",
+      "target_files": [
+        "tools/gridshot_jasa_stats.py"
+      ],
+      "patch_applied": true,
+      "tests_run": 26,
+      "failures": 3,
+      "errors": 0,
+      "skipped": 0,
+      "exit_code": 1,
+      "killed_by_assertion": true,
+      "failed_tests": [
+        "test_gridshot_jasa_kinematics_stats.TestPairedContrastStats.test_exact_2n_permutation_vs_bruteforce_and_direction_contract",
+        "test_gridshot_jasa_kinematics_stats.TestPairedContrastStats.test_n_lt_3_not_estimable_and_fixed_family_never_shrinks",
+        "test_gridshot_jasa_kinematics_stats.TestRunAllContrastsAndSensitivities.test_end_to_end_pipeline_with_kinematics_and_cortex_meta"
+      ],
+      "error_tests": []
+    }
+  ]
+}

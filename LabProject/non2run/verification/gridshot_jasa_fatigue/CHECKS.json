@@ -1,0 +1,99 @@
+{
+  "status": "PASS_SYNTHETIC",
+  "scope": "pure_synthetic_engineering_verification_only",
+  "method_status": "PROVISIONAL",
+  "method_approval": false,
+  "python_version": "3.12.10",
+  "platform": "win32",
+  "core_packages": {
+    "numpy": "1.26.4",
+    "scipy": "1.17.1",
+    "pandas": "2.3.3",
+    "matplotlib": "3.10.8",
+    "ezc3d": "1.7.0"
+  },
+  "unit_summary": {
+    "suites": 3,
+    "tests_run": 26,
+    "failures": 0,
+    "errors": 0,
+    "all_passed": true
+  },
+  "unit_test_suites": [
+    {
+      "module": "test_gridshot_jasa_signal",
+      "tests_run": 11,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "passed": true
+    },
+    {
+      "module": "test_gridshot_jasa_kinematics_stats",
+      "tests_run": 11,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "passed": true
+    },
+    {
+      "module": "test_gridshot_jasa_pipeline",
+      "tests_run": 4,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "passed": true
+    }
+  ],
+  "oracle_summary": {
+    "checks_total": 5,
+    "checks_passed": 5,
+    "all_passed": true
+  },
+  "oracle_cross_checks": [
+    {
+      "check": "oracle_welch_psd_mdf_mnf",
+      "epochs_checked": 6,
+      "rtol": 1e-09,
+      "atol": 1e-09,
+      "max_abs_diff_rms": 0.0,
+      "max_abs_diff_mdf_hz": 1.7053025658242404e-13,
+      "max_abs_diff_mnf_hz": 8.526512829121202e-14,
+      "passed": true
+    },
+    {
+      "check": "oracle_ols_and_theilsen",
+      "series_checked": 3,
+      "rtol": 1e-09,
+      "atol": 1e-09,
+      "max_abs_diff_ols": 3.552713678800501e-15,
+      "max_abs_diff_theilsen": 0.0,
+      "passed": true
+    },
+    {
+      "check": "oracle_paired_sign_flip_and_ci",
+      "cases_checked": 5,
+      "rtol": 1e-09,
+      "atol": 1e-09,
+      "max_abs_diff": 4.440892098500626e-16,
+      "passed": true
+    },
+    {
+      "check": "oracle_mouse_speed_ba",
+      "trajectories_checked": 2,
+      "rtol": 1e-09,
+      "atol": 1e-09,
+      "max_abs_diff_speed_or_path": 2.1827872842550278e-11,
+      "max_abs_diff_slope": 2.0961010704922955e-13,
+      "passed": true
+    },
+    {
+      "check": "synthetic_post_seal_validator_e2e",
+      "checks_total": 9,
+      "checks_passed": 9,
+      "validation_sealed": true,
+      "bad_seal_rejected": true,
+      "passed": true
+    }
+  ]
+}

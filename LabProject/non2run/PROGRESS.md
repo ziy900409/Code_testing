@@ -10,12 +10,12 @@
 
 # 專案進度
 
-## 目前規劃：GridShot 150 秒 EMG 疲勞斜率（JASA）事前規格（2026-12-10）
+## 目前進度：GridShot 150 秒 EMG 疲勞斜率（JASA）工程實作與純合成驗收通過（2026-12-11）
 
-新增事後探索性疲勞支線（納入 Vicon 與 Cortex 十二人一致規格）；**目前僅完成事前規格起草與研究區 Cortex 原始檔唯讀預檢封存，尚未實作通用程式、合成驗收或執行真實十二人分析**，不可誤認為已交付。入口見 [HANDOFF](verification/gridshot_jasa_fatigue/HANDOFF.md)、[事前規格](verification/gridshot_jasa_fatigue/SPEC.md) 與 [單元說明](verification/gridshot_jasa_fatigue/README.md)。
+事後探索性疲勞支線（納入 Vicon 與 Cortex 十二人一致規格）已完成通用模組實作與純合成工程驗收（`PASS_SYNTHETIC`）；**尚未執行真實十二人分析與封存後驗證**，不可誤認為真實結果已交付。入口見 [HANDOFF](verification/gridshot_jasa_fatigue/HANDOFF.md)、[事前規格](verification/gridshot_jasa_fatigue/SPEC.md)、[工程驗收](verification/gridshot_jasa_fatigue/VERIFY.md) 與 [單元說明](verification/gridshot_jasa_fatigue/README.md)。
 
-- 唯讀預檢（真實清單、缺口明細、採集時間與 seal 只存研究區 `6.Reproducibility/`）確認 Cortex 150 秒試次可透過原生 `.hpf` 標稱速率與 `float32_division` 時間欄相容性納入，但必須以「內部空白時間欄 ∪ 連續精確零值 ∪ ±0.05 s 濾波緩衝」建立遮罩，並於每 10 秒大窗採純淨 1 秒 Welch 子段計算 MDF／MNF、分段施作帶通與系統特定市電陷波（50/60 Hz），同時並列同 150 秒窗滑鼠質心速度斜率（`slope_speed`）與重錄／短休息間隔之敏感度檢核。
-- 主分析固定 6 條前臂／手部主力肌 × 3 個 B 對比（家族 F1 `Δslope_MDF` = 18、F2 `Δslope_RMS` = 18，精確 sign-flip 與 Bonferroni）；近端 2 肌（Biceps、Triceps）列為次要附錄。方法層維持 `PROVISIONAL`，待研究者審閱規格（及確認是否補入 Vicon 施測順序表）後再進入工程實作與合成驗收。
+- 已建置 `tools/gridshot_jasa_signal.py`、`gridshot_jasa_kinematics.py`、`gridshot_jasa_stats.py`、`gridshot_jasa_report.py`、`gridshot_jasa_run.py` 與獨立驗證器 `gridshot_jasa_validate.py`；純合成單元測試 26/26 通過（0 failures/errors/warnings）、獨立 Oracle 5/5 通過（`rtol=1e-9, atol=1e-9`）、M0 基線通過且 SPEC §7 全部 6/6 暫存副本突變由 assertion 攔截（`errors=0`）。
+- 唯讀預檢（真實清單、缺口明細、採集時間與 seal 只存研究區 `6.Reproducibility/`）與規格契約維持不變：主分析 6 條前臂／手部主力肌 × 3 個 B 對比（固定家族 F1 `Δslope_MDF` = 18、F2 `Δslope_RMS` = 18）、近端 2 肌次要附錄、同步 `slope_speed` 協變量與 7 項敏感度。方法層維持 `PROVISIONAL`；待確認執行指令即可跑全十二人真實分析與封存後獨立驗證。
 
 ## 目前接續：accuracy／hittcount 次要探索已交付（2026-12-03）
 

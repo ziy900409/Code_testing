@@ -1,6 +1,6 @@
 # Asymmetry 分析重現
 
-最新規劃支線（2026-12-10，**僅完成事前規格與研究區唯讀預檢，尚未實作或執行真實分析**）：GridShot 150 秒 EMG 疲勞斜率（JASA，納入 Vicon 與 Cortex 十二人一致規格）。入口：[疲勞支線 HANDOFF](verification/gridshot_jasa_fatigue/HANDOFF.md)、[事前規格](verification/gridshot_jasa_fatigue/SPEC.md)、[單元說明](verification/gridshot_jasa_fatigue/README.md)。詳細唯讀預檢結果與 seal 只存研究資料根目錄 `6.Reproducibility/`；規格待研究者確認後再進入通用實作與合成驗收。
+最新探索支線（2026-12-11，**工程實作與純合成驗收 `PASS_SYNTHETIC` 完成，尚未執行真實十二人分析**）：GridShot 150 秒 EMG 疲勞斜率（JASA，納入 Vicon 與 Cortex 十二人一致規格）。入口：[疲勞支線 HANDOFF](verification/gridshot_jasa_fatigue/HANDOFF.md)、[事前規格](verification/gridshot_jasa_fatigue/SPEC.md)、[工程驗收 VERIFY](verification/gridshot_jasa_fatigue/VERIFY.md)、[單元說明](verification/gridshot_jasa_fatigue/README.md)。詳細唯讀預檢與後續真實分析輸出只存研究資料根目錄 `6.Reproducibility/`。
 
 最新四任務增量已完成來源預檢、實作驗收、真實分析、繁中報告、封存後獨立驗證與最終交付稽核。入口：[SmallFlick納入規格](verification/performance_four_tasks/SPEC.md)、[固定設定](verification/performance_four_tasks/analysis_config.json)、[執行與交付狀態／交接](verification/performance_four_tasks/HANDOFF.md)。此增量加入SmallFlick、擴大家族，主分析不補值，M2重建只作敏感度；原三任務計畫與封存保留。請以各階段PASS及固定seal判定交付，不能把計畫、工程驗收或INCOMPLETE當真實分析完成。
 

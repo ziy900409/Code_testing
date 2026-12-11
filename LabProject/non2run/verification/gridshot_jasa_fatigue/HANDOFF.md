@@ -5,26 +5,28 @@
 
 ## 目前狀態
 
-- **已完成**：
-  1. 已起草事前分析規格 [SPEC.md](SPEC.md)（涵蓋 Vicon 與 Cortex 十二人一致規格、原生多速率讀取、`float32_division` 時間相容性契約、空白時間欄∪延伸零值∪濾波緩衝遮罩、純淨 1 秒 Welch 子段 MDF／MNF、滑鼠質心速度斜率協變量、固定家族 F1/F2 與 7 項敏感度、合成已知答案與突變驗收條件）。
-  2. 已於研究資料根目錄完成 Cortex GridShot 原始 EMG／HPF 唯讀預檢並封存（含 `FINAL_HASHES.json` seal），確認後續納入 Cortex 需採用「原生 HPF＋`float32_division` 驗證＋空白／延伸零值聯合遮罩＋純淨 Welch 子段」設計，且須保留重錄／短休息間隔之敏感度檢核。
-- **尚未開始（不可誤認為已完成交付）**：
-  1. 尚未取得研究者對 [SPEC.md](SPEC.md) 之最終定案確認（含是否補入 Vicon 施測順序紀錄）。
-  2. 尚未實作 `tools/` 通用計算與執行管線、尚未撰寫合成已知答案測試／獨立 Oracle／M0 與突變驗收。
-  3. 尚未執行全十二人真實 GridShot 150 秒 JASA 分析、尚未產出研究區封存報告或通過封存後獨立驗證。
+- **已完成（工程實作與純合成驗收 `PASS_SYNTHETIC`）**：
+  1. 事前分析規格 [SPEC.md](SPEC.md) 已定案並保留於本目錄。
+  2. 研究資料根目錄 Cortex GridShot 原始 EMG／HPF 唯讀預檢已封存（詳細逐試次／通道稽核與 seal 只存研究區 `6.Reproducibility/`）。
+  3. 通用實作與純合成驗收已全部完成並通過（詳見 [VERIFY.md](VERIFY.md)、[CHECKS.json](CHECKS.json)、[MUTATION.json](MUTATION.json)）：
+     - `tools/gridshot_jasa_signal.py`、`tools/gridshot_jasa_kinematics.py`、`tools/gridshot_jasa_stats.py`、`tools/gridshot_jasa_report.py`、`tools/gridshot_jasa_run.py`、`tools/gridshot_jasa_validate.py`；
+     - 純合成單元測試 **26/26 通過**（`test_gridshot_jasa_signal.py` 11、`test_gridshot_jasa_kinematics_stats.py` 11、`test_gridshot_jasa_pipeline.py` 4；`-W error::UserWarning` 零警告）；
+     - 獨立 Oracle 交叉比對 **5/5 通過**（`rtol=1e-9, atol=1e-9`，涵蓋手動週期圖 Welch MDF/MNF、手算 OLS/Theil–Sen、窮舉 `2^n` sign-flip、BA 濾波滑鼠速度與合成封存後驗證 E2E）；
+     - M0 基線通過（26 測試、0 failures、0 errors），且 SPEC §7 全部 **6/6 暫存副本突變皆由 assertion 攔截（errors=0）**。
+- **尚未執行（不可誤認為已完成真實交付）**：
+  1. 尚未執行全十二人真實資料分析（`tools/gridshot_jasa_run.py`）與研究區封存。
+  2. 尚未執行封存後真實資料獨立驗證（`tools/gridshot_jasa_validate.py`）。
 
 ## 後續 AI Agent 接續步驟
 
-1. **先確認規格核可與待補資訊**：
-   - 先讀 [SPEC.md](SPEC.md) 與本檔，確認研究者是否調整參數（主分析 6 肌 vs 近端 2 肌分層、10 秒大窗、濾波／陷波與低訊噪門檻），並確認是否已有 Vicon 施測順序表可併入敏感度模型。
-2. **先做工程實作與合成驗收（嚴守 `.venv-analysis`）**：
+1. **執行真實十二人分析（待研究者指示後執行）**：
    - 僅使用既有 `LabProject/non2run/.venv-analysis`，不額外安裝依賴、不執行歷史 driver。
-   - 依 [SPEC.md](SPEC.md) 第 3–7 節於 `tools/` 與 `tests/` 建立通用實作、合成已知答案測試、獨立 Oracle（手動 FFT／`scipy.signal.welch`／`theilslopes`／`2^n` sign-flip）與 M0／暫存副本突變測試（`failures`／`errors`／`exit` 分欄）。
-   - 將工程驗收證據與 `VERIFY.md` 存於本目錄下新版本（append-only，不覆寫舊證據），不得把任何真實資料寫入程式庫。
-3. **再執行真實十二人分析與封存後獨立驗證**：
-   - 上游來源由已封存 `emg_source_completeness`（核對固定 `FINAL_HASHES.json` seal）取得，不可按目錄日期猜版本。
-   - 全部真實輸出、逐試次／逐通道表、150 秒子窗時序、圖表（PNG/SVG）、繁中報告、`inputs_before/after.json`、`code_provenance.json`、`run.json` 與 `FINAL_HASHES.json` seal 均寫至研究資料根目錄 `6.Reproducibility/` 下尚未存在之新目錄。
-   - 分析完成封存後，另立獨立驗證階段重算來源、遮罩、濾波、MDF／RMS 斜率、速度斜率與統計推論並 seal。
+   - 透過 `tools/gridshot_jasa_run.py --data-root <studyRoot> --output "<studyRoot>/6.Reproducibility/<new-stage>" --confirm-vicon-numbering-variants` 執行（必要時先確認是否補入 Vicon 施測順序表）。
+   - 上游來源由已封存 `emg_source_completeness`（核對固定 `FINAL_HASHES.json` seal）取得，不可按目錄日期猜版本；全部真實輸出、圖表、繁中報告、`inputs_before/after.json`、`run.json`（`GRIDSHOT_JASA_EXPLORATORY_COMPLETE`）與 `FINAL_HASHES.json` seal 均寫至研究區新唯一目錄。
+2. **執行封存後真實資料獨立驗證**：
+   - 以 `tools/gridshot_jasa_validate.py --data-root <studyRoot> --report "6.Reproducibility/<new-stage>" --report-seal <seal> --output "<studyRoot>/6.Reproducibility/<new-validation-stage>"` 另立封存階段驗證（須回報 `PASS` 且核對 `report_seal_sha256`）。
+3. **重跑合成驗收（若日後修改程式）**：
+   - 執行 `LabProject\non2run\.venv-analysis\Scripts\python.exe -B LabProject/non2run/verification/gridshot_jasa_fatigue/checks.py` 與 `mutation_check.py`。
 
 ## 治理與判讀紅線
 
