@@ -1,0 +1,216 @@
+{
+  "status": "PASS_SYNTHETIC",
+  "scope": "pure_synthetic_mutation_verification_only",
+  "method_status": "PROVISIONAL",
+  "method_approval": false,
+  "python_version": "3.12.10",
+  "execution_flags": [
+    "-B",
+    "-W error::UserWarning"
+  ],
+  "working_tree_untouched": true,
+  "test_modules": [
+    "test_largeflick_signal",
+    "test_largeflick_kinematics_stats",
+    "test_largeflick_pipeline"
+  ],
+  "summary": {
+    "m0_passed": true,
+    "m0_tests_run": 39,
+    "mutations_total": 8,
+    "mutations_killed_by_assertion": 8,
+    "mutations_survived": 0,
+    "mutations_with_errors": 0,
+    "all_patches_applied": true,
+    "overall_passed": true
+  },
+  "baseline_m0": {
+    "name": "M0_baseline_unmutated",
+    "description": "Unmutated baseline across all LargeFlick pure-synthetic unit test suites (-B -W error::UserWarning)",
+    "target_files": [],
+    "patch_applied": true,
+    "tests_run": 39,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "exit_code": 0,
+    "verdict": "BASELINE_PASS",
+    "baseline_passed": true,
+    "failed_tests": [],
+    "error_tests": []
+  },
+  "mutations": [
+    {
+      "name": "M1_omit_zero_run_mask",
+      "description": "Disable contiguous exact-zero run (>= zero_min_samples) masking in largeflick_signal.build_bad_mask",
+      "target_files": [
+        "tools/largeflick_signal.py"
+      ],
+      "patch_applied": true,
+      "tests_run": 39,
+      "failures": 2,
+      "errors": 0,
+      "skipped": 0,
+      "exit_code": 1,
+      "verdict": "KILLED",
+      "killed_by_assertion": true,
+      "failed_tests": [
+        "test_largeflick_signal.TestLargeFlickSignalAndKinematics.test_06_bad_mask_zero_run_and_blank_ts_kills_m1",
+        "test_largeflick_signal.TestLargeFlickSignalAndKinematics.test_08_segmented_filter_and_guard_buffer_prevent_cross_gap_ringing_kills_m2"
+      ],
+      "error_tests": []
+    },
+    {
+      "name": "M2_cross_gap_unsegmented_filter",
+      "description": "Omit +/-0.05 s guard buffer and bypass segmented gap splitting to filter unsegmented across raw gaps in largeflick_signal",
+      "target_files": [
+        "tools/largeflick_signal.py"
+      ],
+      "patch_applied": true,
+      "tests_run": 39,
+      "failures": 4,
+      "errors": 0,
+      "skipped": 0,
+      "exit_code": 1,
+      "verdict": "KILLED",
+      "killed_by_assertion": true,
+      "failed_tests": [
+        "test_largeflick_signal.TestLargeFlickSignalAndKinematics.test_06_bad_mask_zero_run_and_blank_ts_kills_m1",
+        "test_largeflick_signal.TestLargeFlickSignalAndKinematics.test_07_bad_mask_constant_flatline_run",
+        "test_largeflick_signal.TestLargeFlickSignalAndKinematics.test_08_segmented_filter_and_guard_buffer_prevent_cross_gap_ringing_kills_m2",
+        "test_largeflick_signal.TestLargeFlickSignalAndKinematics.test_12_rejection_gates_and_low_snr_flags"
+      ],
+      "error_tests": []
+    },
+    {
+      "name": "M3_omit_system_notch",
+      "description": "Skip NOTCH[system] 50/60 Hz bandstop loop when apply_notch=True in largeflick_signal.segmented_filter",
+      "target_files": [
+        "tools/largeflick_signal.py"
+      ],
+      "patch_applied": true,
+      "tests_run": 39,
+      "failures": 2,
+      "errors": 0,
+      "skipped": 0,
+      "exit_code": 1,
+      "verdict": "KILLED",
+      "killed_by_assertion": true,
+      "failed_tests": [
+        "test_largeflick_pipeline.TestLargeFlickPipelineAndValidator.test_03_post_seal_validator_passes_raw_to_table_and_seals_validation_archive",
+        "test_largeflick_signal.TestLargeFlickSignalAndKinematics.test_09_system_specific_notch_vicon_50hz_and_cortex_60hz_kills_m3"
+      ],
+      "error_tests": []
+    },
+    {
+      "name": "M4_invert_contrast_sign",
+      "description": "Invert B - C contrast direction to C - B (log2(vc / vb) and vc - vb) in largeflick_stats._pair_cells_b_minus_c",
+      "target_files": [
+        "tools/largeflick_stats.py"
+      ],
+      "patch_applied": true,
+      "tests_run": 39,
+      "failures": 6,
+      "errors": 0,
+      "skipped": 0,
+      "exit_code": 1,
+      "verdict": "KILLED",
+      "killed_by_assertion": true,
+      "failed_tests": [
+        "test_largeflick_kinematics_stats.TestLargeFlickKinematicsStats.test_03_unbalanced_repeat_trials_equal_weight_condition_mean",
+        "test_largeflick_kinematics_stats.TestLargeFlickKinematicsStats.test_04_b_minus_c_sign_direction_and_exact_2n_permutation_m4_m5_killer",
+        "test_largeflick_kinematics_stats.TestLargeFlickKinematicsStats.test_08_wrist_balance_requires_joint_same_trial_validity",
+        "test_largeflick_kinematics_stats.TestLargeFlickKinematicsStats.test_09_speed_tradeoff_counterexample_ols_intercept_m7a_killer",
+        "test_largeflick_kinematics_stats.TestLargeFlickKinematicsStats.test_18_s6_speed_adjusted_joint_trials_and_unadjusted_fe_same_sample",
+        "test_largeflick_pipeline.TestLargeFlickPipelineAndValidator.test_03_post_seal_validator_passes_raw_to_table_and_seals_validation_archive"
+      ],
+      "error_tests": []
+    },
+    {
+      "name": "M5_shrink_bonferroni_family",
+      "description": "Shrink pre-locked Bonferroni family size (F1/F2 18 -> 6 and divide p_bonferroni multiplier) in largeflick_stats",
+      "target_files": [
+        "tools/largeflick_stats.py"
+      ],
+      "patch_applied": true,
+      "tests_run": 39,
+      "failures": 3,
+      "errors": 0,
+      "skipped": 0,
+      "exit_code": 1,
+      "verdict": "KILLED",
+      "killed_by_assertion": true,
+      "failed_tests": [
+        "test_largeflick_kinematics_stats.TestLargeFlickKinematicsStats.test_04_b_minus_c_sign_direction_and_exact_2n_permutation_m4_m5_killer",
+        "test_largeflick_kinematics_stats.TestLargeFlickKinematicsStats.test_05_fixed_bonferroni_family_never_shrinks_when_sibling_non_estimable_m5_killer",
+        "test_largeflick_pipeline.TestLargeFlickPipelineAndValidator.test_03_post_seal_validator_passes_raw_to_table_and_seals_validation_archive"
+      ],
+      "error_tests": []
+    },
+    {
+      "name": "M6_raw_ratio_without_log_gain_cancel",
+      "description": "Replace log2 wrist stabilization balance formula with raw non-log amplitude difference in largeflick_stats, breaking cross-channel gain cancellation",
+      "target_files": [
+        "tools/largeflick_stats.py"
+      ],
+      "patch_applied": true,
+      "tests_run": 39,
+      "failures": 3,
+      "errors": 0,
+      "skipped": 0,
+      "exit_code": 1,
+      "verdict": "KILLED",
+      "killed_by_assertion": true,
+      "failed_tests": [
+        "test_largeflick_kinematics_stats.TestLargeFlickKinematicsStats.test_07_wrist_balance_cross_channel_gain_cancellation_m6_killer",
+        "test_largeflick_kinematics_stats.TestLargeFlickKinematicsStats.test_08_wrist_balance_requires_joint_same_trial_validity",
+        "test_largeflick_pipeline.TestLargeFlickPipelineAndValidator.test_03_post_seal_validator_passes_raw_to_table_and_seals_validation_archive"
+      ],
+      "error_tests": []
+    },
+    {
+      "name": "M7_pooled_centering_or_drop_speed_cov",
+      "description": "Replace within-subject centering groupby('subject')[...].transform('mean') in fit_fe_cr1_model with pooled grand-mean centering sub[predictor_col].mean()",
+      "target_files": [
+        "tools/largeflick_stats.py"
+      ],
+      "patch_applied": true,
+      "tests_run": 39,
+      "failures": 4,
+      "errors": 0,
+      "skipped": 0,
+      "exit_code": 1,
+      "verdict": "KILLED",
+      "killed_by_assertion": true,
+      "failed_tests": [
+        "test_largeflick_kinematics_stats.TestLargeFlickKinematicsStats.test_11_fe_cr1_simpsons_paradox_speed_confounding_and_gain_invariance_m7b_killer",
+        "test_largeflick_kinematics_stats.TestLargeFlickKinematicsStats.test_12_fe_cr1_small_cluster_gate_cortex_g4_not_estimable",
+        "test_largeflick_kinematics_stats.TestLargeFlickKinematicsStats.test_18_s6_speed_adjusted_joint_trials_and_unadjusted_fe_same_sample",
+        "test_largeflick_pipeline.TestLargeFlickPipelineAndValidator.test_03_post_seal_validator_passes_raw_to_table_and_seals_validation_archive"
+      ],
+      "error_tests": []
+    },
+    {
+      "name": "M8_naive_6digit_recording_date",
+      "description": "Replace normalized 7-digit slash parser in largeflick_signal.parse_hpf_recording_date_info with naive 6-digit-only datetime.strptime('%Y-%m-%d %H:%M:%S.%f')",
+      "target_files": [
+        "tools/largeflick_signal.py"
+      ],
+      "patch_applied": true,
+      "tests_run": 39,
+      "failures": 4,
+      "errors": 0,
+      "skipped": 0,
+      "exit_code": 1,
+      "verdict": "KILLED",
+      "killed_by_assertion": true,
+      "failed_tests": [
+        "test_largeflick_pipeline.TestLargeFlickPipelineAndValidator.test_02_full_pipeline_seals_all_csvs_figures_reports_and_cortex_7digit_audit",
+        "test_largeflick_pipeline.TestLargeFlickPipelineAndValidator.test_03_post_seal_validator_passes_raw_to_table_and_seals_validation_archive",
+        "test_largeflick_signal.TestLargeFlickSignalAndKinematics.test_02_hpf_recording_date_7digit_slash_and_truncation_kills_m8",
+        "test_largeflick_signal.TestLargeFlickSignalAndKinematics.test_03_hpf_recording_date_iso_timezone_ampm_and_invalid"
+      ],
+      "error_tests": []
+    }
+  ]
+}

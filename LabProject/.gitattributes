@@ -9,3 +9,7 @@ non2run/tests/test_motion_time_robustness*.py -text
 # Preserve tested bytes of exploratory motion-time association sources.
 non2run/tools/motion_time_association*.py -text
 non2run/tests/test_motion_time_association*.py -text
+# Preserve tested bytes of the LargeFlick biomechanics branch (VERIFY.md SHA-256 binding).
+non2run/tools/largeflick_*.py -text
+non2run/tests/test_largeflick_*.py -text
+non2run/verification/largeflick_biomechanics/** -text
