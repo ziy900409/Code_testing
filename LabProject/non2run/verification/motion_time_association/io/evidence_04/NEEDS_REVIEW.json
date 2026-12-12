@@ -1,0 +1,19 @@
+{
+  "utc": "2026-12-11T10:09:39.931062+00:00",
+  "status": "NEEDS_REVIEW",
+  "reason": "PRIVACY_POST_HOC_GREP_FAILED",
+  "detail": "Mutation counts PASS (41/41 assertion kills, M0 clean) but two logs kept unittest-truncated 8.3 user-profile path fragments that the full-form scrub could not match and the in-script privacy check missed; RESULTS.json privacy_check=PASS is therefore wrong. Only the user-profile path fragments in the listed files were replaced by <HOME> in place; RESULTS.json and all other files are byte-unchanged. Superseded by evidence_05 (hardened scrub).",
+  "redacted": [
+    {
+      "file": "replay_none_option_written.txt",
+      "sha256_before_redaction": "4b2e39b15e5d1f97e2ed29da17f9e7e6c5c203207e4dbb0c4b5c335141fd61d0",
+      "sha256_after_redaction": "ec11d742a67dcec4792f81c8779c2c5b973fca191eb3bbe1a48e763770b11af4"
+    },
+    {
+      "file": "replay_no_quote_escape.txt",
+      "sha256_before_redaction": "e35e89ef33516c55fcdf444d90b4d6bfe9ade8dd3cda66a765d0fa5dab7bc8e6",
+      "sha256_after_redaction": "0aff19f4f8d2be69b4f538924b1a76b94729111e8b1e94b0eecc971493a097af"
+    }
+  ],
+  "results_json_sha256": "db3e558708dbb702067a3a3928096bc3c022c76a79443de6e925b24fa86f7854"
+}

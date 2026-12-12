@@ -1,0 +1,87 @@
+RESULT_JSON={"tests": 30, "assertion_failures": 3, "errors": 0, "expected_failures": 1, "unexpected_successes": 0, "failed": ["AuditChecks.test_A1_hash_chain_known_answer", "JsonableChecks.test_J1_numpy_path_nested_known_answer", "JsonableChecks.test_J2_nonfinite_raises [np_nan]"], "errored": [], "module_file": "<SCRATCH_UNIT>\\tools\\motion_time_association_io.py"}
+test_A0_independent_fixture_accepted_and_extended (test_motion_time_association_io.AuditChecks.test_A0_independent_fixture_accepted_and_extended) ... ok
+test_A1_hash_chain_known_answer (test_motion_time_association_io.AuditChecks.test_A1_hash_chain_known_answer) ... FAIL
+test_A2_changed_line_without_rehash (test_motion_time_association_io.AuditChecks.test_A2_changed_line_without_rehash) ... ok
+test_A3_changed_line_with_rehash_breaks_previous_link (test_motion_time_association_io.AuditChecks.test_A3_changed_line_with_rehash_breaks_previous_link) ... ok
+test_A4_renumbered_last_line_with_rehash (test_motion_time_association_io.AuditChecks.test_A4_renumbered_last_line_with_rehash) ... ok
+test_A5_nonfinite_detail_not_appended (test_motion_time_association_io.AuditChecks.test_A5_nonfinite_detail_not_appended) ... ok
+test_A6_private_recording_id_blocked_only_inside_public_unit (test_motion_time_association_io.AuditChecks.test_A6_private_recording_id_blocked_only_inside_public_unit) ... ok
+test_A7_real_public_unit_path_rejected_before_any_write (test_motion_time_association_io.AuditChecks.test_A7_real_public_unit_path_rejected_before_any_write) ... ok
+test_S4_exclusion_list_known_answer (test_motion_time_association_io.BaselineExclusionChecks.test_S4_exclusion_list_known_answer) ... ok
+test_S5_navigation_doc_change_accepted_and_reported (test_motion_time_association_io.BaselineExclusionChecks.test_S5_navigation_doc_change_accepted_and_reported) ... ok
+test_S6_every_other_baseline_file_still_rejected (test_motion_time_association_io.BaselineExclusionChecks.test_S6_every_other_baseline_file_still_rejected) ... ok
+test_S7_exclusion_entry_missing_from_baseline_rejected (test_motion_time_association_io.BaselineExclusionChecks.test_S7_exclusion_entry_missing_from_baseline_rejected) ... ok
+test_C1_C2_frozen_config_and_reformatted_copy (test_motion_time_association_io.ConfigurationChecks.test_C1_C2_frozen_config_and_reformatted_copy) ... ok
+test_C3_only_input_entry_may_differ (test_motion_time_association_io.ConfigurationChecks.test_C3_only_input_entry_may_differ) ... ok
+test_C4_any_other_policy_change_rejected (test_motion_time_association_io.ConfigurationChecks.test_C4_any_other_policy_change_rejected) ... ok
+test_C5_promotion_on_real_frozen_policy_rejected_by_equality_first (test_motion_time_association_io.ConfigurationChecks.test_C5_promotion_on_real_frozen_policy_rejected_by_equality_first) ... ok
+test_C6_promotion_guard_is_independent_defence (test_motion_time_association_io.ConfigurationChecks.test_C6_promotion_guard_is_independent_defence) ... ok
+test_C7_frozen_source_bytes_pinned (test_motion_time_association_io.ConfigurationChecks.test_C7_frozen_source_bytes_pinned) ... ok
+test_E1_E2_E3_engineering_run_acceptance (test_motion_time_association_io.EngineeringChecks.test_E1_E2_E3_engineering_run_acceptance) ... ok
+test_E4_archive_integrity (test_motion_time_association_io.EngineeringChecks.test_E4_archive_integrity) ... ok
+test_J1_numpy_path_nested_known_answer (test_motion_time_association_io.JsonableChecks.test_J1_numpy_path_nested_known_answer) ... FAIL
+test_J2_nonfinite_raises (test_motion_time_association_io.JsonableChecks.test_J2_nonfinite_raises) ... 
+  test_J2_nonfinite_raises (test_motion_time_association_io.JsonableChecks.test_J2_nonfinite_raises) [np_nan] ... FAIL
+test_S1_real_manifest_contents (test_motion_time_association_io.ManifestChecks.test_S1_real_manifest_contents) ... ok
+test_S2_synthetic_manifest_python_exclusions (test_motion_time_association_io.ManifestChecks.test_S2_synthetic_manifest_python_exclusions) ... ok
+test_S2b_spec_markdown_under_pipeline_or_scratch_excluded (test_motion_time_association_io.ManifestChecks.test_S2b_spec_markdown_under_pipeline_or_scratch_excluded) ... expected failure
+test_S2c_spec_markdown_under_evidence_excluded (test_motion_time_association_io.ManifestChecks.test_S2c_spec_markdown_under_evidence_excluded) ... ok
+test_S3_check_sources_detects_changes (test_motion_time_association_io.ManifestChecks.test_S3_check_sources_detects_changes) ... ok
+test_R1_run_ps1_quoting_known_answer (test_motion_time_association_io.ReplayChecks.test_R1_run_ps1_quoting_known_answer) ... ok
+test_N1_snapshot_known_sha_and_alias (test_motion_time_association_io.SnapshotChecks.test_N1_snapshot_known_sha_and_alias) ... ok
+test_N2_unchanged_detects_bytes_and_metadata (test_motion_time_association_io.SnapshotChecks.test_N2_unchanged_detects_bytes_and_metadata) ... ok
+
+======================================================================
+FAIL: test_A1_hash_chain_known_answer (test_motion_time_association_io.AuditChecks.test_A1_hash_chain_known_answer)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<SCRATCH_UNIT>\tests\test_motion_time_association_io.py", line 217, in test_A1_hash_chain_known_answer
+    try:first=io.audit(p,'synthetic','START','RUNNING',note='中文',count=np.int64(2))
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<SCRATCH_UNIT>\tools\motion_time_association_io.py", line 66, in audit
+    row['event_sha256']=hashlib.sha256(json.dumps(row,sort_keys=True,ensure_ascii=False).encode()).hexdigest()
+                                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<HOME>\AppData\Local\Programs\Python\Python312\Lib\json\__init__.py", line 238, in dumps
+    **kw).encode(obj)
+          ^^^^^^^^^^^
+  File "<HOME>\AppData\Local\Programs\Python\Python312\Lib\json\encoder.py", line 200, in encode
+    chunks = self.iterencode(o, _one_shot=True)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<HOME>\AppData\Local\Programs\Python\Python312\Lib\json\encoder.py", line 258, in iterencode
+    return _iterencode(o, 0)
+           ^^^^^^^^^^^^^^^^^
+  File "<HOME>\AppData\Local\Programs\Python\Python312\Lib\json\encoder.py", line 180, in default
+    raise TypeError(f'Object of type {o.__class__.__name__} '
+TypeError: Object of type int64 is not JSON serializable
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "<SCRATCH_UNIT>\tests\test_motion_time_association_io.py", line 218, in test_A1_hash_chain_known_answer
+    except TypeError as exc:self.fail('NUMPY_DETAIL_NOT_MADE_JSONABLE '+str(exc))
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: NUMPY_DETAIL_NOT_MADE_JSONABLE Object of type int64 is not JSON serializable
+
+======================================================================
+FAIL: test_J1_numpy_path_nested_known_answer (test_motion_time_association_io.JsonableChecks.test_J1_numpy_path_nested_known_answer)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<SCRATCH_UNIT>\tests\test_motion_time_association_io.py", line 178, in test_J1_numpy_path_nested_known_answer
+    self.assertIs(type(got['a']),int);self.assertIs(type(got['b']),float);self.assertIs(type(got['c'][0][0]),int)
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: <class 'numpy.int64'> is not <class 'int'>
+
+======================================================================
+FAIL: test_J2_nonfinite_raises (test_motion_time_association_io.JsonableChecks.test_J2_nonfinite_raises) [np_nan]
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<SCRATCH_UNIT>\tests\test_motion_time_association_io.py", line 187, in test_J2_nonfinite_raises
+    self.assertRejects('NONFINITE_OUTPUT_NOT_A_NULL_REASON',io.jsonable,value)
+  File "<SCRATCH_UNIT>\tests\test_motion_time_association_io.py", line 79, in assertRejects
+    self.fail('ACCEPTED_BUT_EXPECTED '+code)
+AssertionError: ACCEPTED_BUT_EXPECTED NONFINITE_OUTPUT_NOT_A_NULL_REASON
+
+----------------------------------------------------------------------
+Ran 30 tests in 1.867s
+
+FAILED (failures=3, expected failures=1)

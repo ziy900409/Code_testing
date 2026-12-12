@@ -2,7 +2,7 @@
   "schema_version": 1,
   "status": "FROZEN_BEFORE_REAL_ASSOCIATION_FITS",
   "base_commit": "8e6cace7d86d5efcc8c3f41e5cb92752782775c0",
-  "spec_sha256": "8b2966898ac75b8cd82fa485b4f1628c69463195f91449ee794cf732b349f05d",
+  "spec_sha256": "d0ef59d0e5ddaa5d490ac8a2dbf2632fb460f13fecf86692588fb6b3beabef06",
   "authorization": {
     "scope": "USER_AUTHORIZED_EXPLORATORY_ONLY",
     "source": "User instruction 2026-12-10: implement recommended exploratory associations with sub-agents and complete audit trail",
@@ -300,7 +300,9 @@
     "covariance_atol": 1e-08,
     "partial_r_atol": 1e-09,
     "partial_r_domain_roundoff": 1e-10,
-    "ids_and_counts": "EXACT"
+    "ids_and_counts": "EXACT",
+    "covariance_scale_rtol": 1e-09,
+    "covariance_rule": "elementwise |A-B| <= covariance_rtol*|B_ij| + max(covariance_atol, covariance_scale_rtol*max|B|); B=independent oracle; D018 post-hoc amendment"
   },
   "judgement": {
     "method_status": "PROVISIONAL",

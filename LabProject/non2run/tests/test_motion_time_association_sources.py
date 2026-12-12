@@ -66,6 +66,33 @@ class SourceTests(unittest.TestCase):
                 with self.assertRaisesRegex(ValueError, 'VALIDATOR_REPORT_POINTER|UPSTREAM_CHECKS'):
                     sut.resolve_sources(self.root, self.config)
 
+    def test_passed_check_errors_accepts_only_zero_or_empty_list(self):
+        # A sealed upstream validator may record "no errors" as errors=[] (a
+        # list of error messages) rather than errors=0; both mean no errors.
+        # Any recorded error, and any non-int/non-list or bool value, is not PASS.
+        real = sut.load
+        target = self.fixture['paths']['primary_validation'] / 'checks.json'
+
+        def outcome(errors):
+            def altered(path):
+                value = real(path)
+                if path == target:
+                    value[0]['errors'] = deepcopy(errors)
+                return value
+            with patch.object(sut, 'load', altered):
+                try:
+                    sut.resolve_sources(self.root, self.config)
+                except ValueError as e:
+                    return str(e)
+            return 'ACCEPTED'
+
+        for errors in ([], 0):
+            with self.subTest(accepted=errors):
+                self.assertEqual(outcome(errors), 'ACCEPTED')
+        for errors in (['synthetic error'], [[]], 1, -1, None, True, False, 'x', '', {}, 0.0):
+            with self.subTest(rejected=errors):
+                self.assertEqual(outcome(errors), 'UPSTREAM_CHECKS_NOT_PASS')
+
     def test_legacy_audit_summary_requires_each_true_field_and_figures(self):
         real = sut.load
         for fault in ('false', 'empty_figures', 'figure_false', 'no_synthetic'):

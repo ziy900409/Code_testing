@@ -8,6 +8,8 @@ from pathlib import Path
 import subprocess
 import sys
 
+from engineering import privacy_leaks, scrub  # D018 rerun onward: path scrub + privacy check
+
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[2]
 
@@ -37,10 +39,13 @@ def main():
                      ROOT/'tools/angle_emg_score.py', ROOT/'tests/test_motion_time_association_models.py',
                      HERE.parent/'SPEC.md', HERE.parent/'analysis_config.json']}
     evidence = dict(utc=datetime.now(timezone.utc).isoformat(), status='PASS' if all_pass else 'FAIL',
-        acceptance=acceptance, repo_tests=dict(exit_code=tests.returncode, stdout=tests.stdout, stderr=tests.stderr),
+        acceptance=acceptance, repo_tests=dict(exit_code=tests.returncode, stdout=scrub(tests.stdout), stderr=scrub(tests.stderr)),
         controlled_mutants=passed_mutants, total_mutants=len(mutations)-1, hashes=hashes,
         method_status='PROVISIONAL', researcher_status_judge=None)
-    (HERE/'verification_results.json').write_text(json.dumps(evidence, ensure_ascii=False, indent=2), encoding='utf-8')
+    text = json.dumps(evidence, ensure_ascii=False, indent=2)
+    if privacy_leaks(text):  # never write leaked text
+        raise SystemExit('PRIVACY_CHECK_FAILED:verification_results')
+    (HERE/'verification_results.json').write_text(text, encoding='utf-8')
     rows = '\n'.join('| '+row['name']+' | '+ ' | '.join(str(v) for v in (
         row['repo_tests']['assertion_failures'], row['repo_tests']['errors'], row['repo_tests']['exit_code'],
         row['independent_checks']['assertion_failures'], row['independent_checks']['errors'],
@@ -117,6 +122,8 @@ trace覆蓋primitive四路；完整cohort迴圈以手列集合檢核，未宣稱
 |---|---|---|
 | 方法適切性與最終保留 | | |
 '''
+    if privacy_leaks(document):
+        raise SystemExit('PRIVACY_CHECK_FAILED:VERIFY')
     (HERE/'VERIFY.md').write_text(document, encoding='utf-8')
     print(json.dumps({key: evidence[key] for key in ('status', 'controlled_mutants', 'total_mutants', 'hashes')}, ensure_ascii=False))
     return 0 if all_pass else 1

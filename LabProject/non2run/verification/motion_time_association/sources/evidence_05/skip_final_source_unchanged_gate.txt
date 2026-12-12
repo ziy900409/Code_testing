@@ -1,0 +1,15 @@
+RESULT_JSON={"tests": 16, "assertion_failures": 1, "errors": 0}
+..............F.
+======================================================================
+FAIL: test_source_unchanged_gate_detects_raw_bytes (test_motion_time_association_sources.SourceTests.test_source_unchanged_gate_detects_raw_bytes)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_sources_mutation_j3wnroci\unit\tests\test_motion_time_association_sources.py", line 145, in test_source_unchanged_gate_detects_raw_bytes
+    with self.assertRaisesRegex(ValueError, 'SOURCE_BYTES_OR_METADATA_CHANGED'):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+----------------------------------------------------------------------
+Ran 16 tests in 9.953s
+
+FAILED (failures=1)

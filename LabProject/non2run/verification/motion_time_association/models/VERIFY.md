@@ -95,7 +95,7 @@ test_synthetic_permutation_and_units (test_motion_time_association_models.Associ
 test_types_ranges_duplicates_and_task (test_motion_time_association_models.AssociationModelTests.test_types_ranges_duplicates_and_task) ... ok
 
 ----------------------------------------------------------------------
-Ran 9 tests in 5.393s
+Ran 9 tests in 1.644s
 
 OK
 ```
@@ -147,8 +147,8 @@ trace覆蓋primitive四路；完整cohort迴圈以手列集合檢核，未宣稱
   "tools/performance_motion.py": "939ea4578dcaa19bf55d44c915340092949cff694c890020790496827b07d613",
   "tools/angle_emg_score.py": "e794ae5b7aa5c34b2c1d2cf019af7d3b10454f2f2855d2912ce187a401107d15",
   "tests/test_motion_time_association_models.py": "3574262f1fc54c8c365709836536f034edfd31918f18900b759395263ea55ac5",
-  "verification/motion_time_association/SPEC.md": "8b2966898ac75b8cd82fa485b4f1628c69463195f91449ee794cf732b349f05d",
-  "verification/motion_time_association/analysis_config.json": "2454c1420f6dde12dcd7b7f1c208e2a868549109af774b8d86f5c779f994d011"
+  "verification/motion_time_association/SPEC.md": "d0ef59d0e5ddaa5d490ac8a2dbf2632fb460f13fecf86692588fb6b3beabef06",
+  "verification/motion_time_association/analysis_config.json": "0e0247f0c22c8f4f69efe68c3006c53fd1c72c0681d21796cbb3158a72b36872"
 }
 ```
 

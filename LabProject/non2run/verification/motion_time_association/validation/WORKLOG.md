@@ -57,3 +57,35 @@
 | SHA | 與round_03相比只有io.py不同；round_04.json本身 b378a12085a5120b364edfe4ca04aa7e7b79c8e8b2ab5383f83d7e976016e3cb |
 | 選取 | engineering.validation_evidence()自動取round_04為gate，round_03列入historical_not_gating（已實測；工程試跑evidence.json亦指向round_04） |
 | 限制 | 僅驗validator拒絕11類已知錯誤；方法PROVISIONAL、judge=null不變；round_03保留不改 |
+
+## 2026-12-11 08:30 UTC · validator突變round_05（sources.py `_passed_checks` 接受 `errors: []` 後；root執行）
+
+| 項目 | 內容 |
+|---|---|
+| 原因 | 真實preflight_01以`UPSTREAM_CHECKS_NOT_PASS`失敗（EXECUTION_LOG seq12）；sources.py修正後SHA 75101b10…→1a410f104042afb46e1f04c02257cc032a9ccb941dd8864e7231c5ea8d72ffac，round_04不再覆蓋現檔 |
+| 命令 | cwd=UNIT：`.venv-analysis/Scripts/python.exe -B verification/motion_time_association/validation/engineering.py <scratchpad>/rows_round_05.json --evidence verification/motion_time_association/validation/validator_mutation_round_05.json` → exit0，utc 2026-12-11T08:30:43+00:00 |
+| 結果 | PASS；11 mutants，core與repo皆M0 clean、11/11 assertion kill、0 errors；sources_unchanged_during_run=true |
+| SHA | 與round_04相比只有tools/motion_time_association_sources.py不同；round_05.json本身 0fe7c0548231fb19127f7467d4a4b49307a302d00d37b26324154bbd09b9c8bd |
+| 歷史 | round_01–04保留不改；round_04轉為historical_not_gating |
+| 限制 | 純合成；未讀真實資料 |
+
+## 2026-12-11 10:28 UTC · validator突變round_06（D018 covariance修訂；validation＋entry owner）
+
+| 項目 | 內容 |
+|---|---|
+| 狀態 | PASS（synthetic only） |
+| 原因 | D018（使用者授權之事後修訂）：compare_model的covariance比較由固定`assert_allclose(rtol=1e-9, atol=1e-8)`改為逐元素\|A_ij−B_ij\|≤1e−9·\|B_ij\|＋max(1e−8, 1e−9·max\|B\|)，B＝獨立oracle。另io.py已由他agent改為d56e04b2…，round_05不再覆蓋現檔 |
+| 實作 | validate.py新增`assert_covariance_close`：形狀須完全相同、A/B任一NaN/inf即拒、違反時以AssertionError報最大\|A−B\|/bound比值、位置、超限元素數與max\|B\|。三常數硬編為`COVARIANCE_RTOL, COVARIANCE_ATOL, COVARIANCE_SCALE_RTOL = 1e-9, 1e-8, 1e-9`（註明D018；compare_model無config參數，不改其簽名），repo測試另斷言與analysis_config.json engineering_tolerance三值相等。compare_model其餘比較（beta、partial_r、係數、SE、p、Bonferroni p、CI、同時CI rtol=atol=1e−9；ID／計數精確）及validator其他部分未改 |
+| RED | 新增repo測試：(a)大尺度近0元素雜訊0.3應接受、(a')最大元素差1.5需entry＋scale兩項、(f)小尺度5e−9在1e−8 floor內應接受、(b)單元素+1e−7·max\|B\|拒、(c)max\|B\|＝0.5加2e−8拒、(d)NaN/inf拒、(e)形狀不符拒、常數＝config。修正前：Ran 17、FAILED (failures=2)：(a)與(a')皆為AssertionError，traceback指向validate.py第318行舊`assert_allclose(... rtol=1e-9, atol=1e-8)`（"Mismatched elements: 90 / 100, Max absolute difference: 0.3"），原因正確；其餘新增反例舊規則亦拒、floor案舊規則亦接受 |
+| GREEN | 修正後：Ran 18 tests OK |
+| 核心欄 | validator_checks.check_validator新增3項（經compare_model）：accept_covariance_D018_scale_and_entry_terms、accept_covariance_D018_floor、reject_covariance_D018_excess_floor_nonfinite_shape；check數11→14（repo測試同步改14） |
+| 突變 | engineering.py：skip_covariance_comparison錨點改為新呼叫行；錨點套用由`assert old in code`收緊為`code.count(old)==1`（既有10錨點皆恰1次，已確認）；新增covariance_old_fixed_atol（還原固定atol）、covariance_drop_floor、covariance_drop_entry_term。「max改取A」變體未納入：A≈B時近乎等價，無有意義已知答案能殺，屬等價突變 |
+| 隱私 | engineering.py自round_06起對assertion／error文字做路徑scrub（TMP、UNIT、TEMP、HOME長／短／跳脫形式，同entry/mutation.py），寫檔前自檢使用者名／HOME／TEMP形式；命中則redact並status=NEEDS_REVIEW_PRIVACY，仍命中則中止；evidence新增`privacy_check`欄。位置參數rows list格式不變 |
+| checks.py | 未改（5ca068d2…）。理由：check_numerics驗production fit_model對獨立statsmodels，屬models單元的FRESH checks（models/engineering.py亦複製執行），非validator（validate.py）容差合約；舊規則嚴格強於D018（舊bound≤新bound），合成資料下仍通過，保留不放寬即不影響models證據一致性。交root決定是否另行對齊 |
+| 試跑 | `…engineering.py <scratchpad>/rows_trial_d018.json --evidence <scratchpad>/round_trial_d018.json` → PASS、14/14、privacy PASS；並以暫存副本逐一確認：old_fixed_atol由(a)、(a')與check數測試殺；drop_floor由floor案殺；drop_entry_term由(a')殺，皆0 error |
+| 正式命令 | cwd=UNIT：`.venv-analysis/Scripts/python.exe -B verification/motion_time_association/validation/engineering.py <scratchpad>/rows_round_06.json --evidence verification/motion_time_association/validation/validator_mutation_round_06.json` → exit0，utc 2026-12-11T10:28:17+00:00，約60秒 |
+| 結果 | PASS、privacy_check PASS；core：M0 17 PASS／0／0；14/14 assertion kill、0 error。repo：M0 18 tests／0／0／exit0；14/14以assertion失敗、0 error；empty_assertion_messages＝[]；執行前後SHA相同 |
+| SHA（前→後） | validate.py 7eb8acfd…→e62fe3a47ad0c1f1f32ece08a4d0eb814cc15f358812f436f8eac38255b66e37；validator_checks.py 9948b584…→a6dddfc121641cf6e0157de886a40e19dc467bd5b5b293a89359418e9d6bf7fb；engineering.py 3d50d5ed…→3e9efb1d12ea34c63ebb8e34765f0657a705f164b34a755a5f4d98611ca0ea9d；test_validation e37090c9…→f696f40409f1e4b7c33bb5add2e4aadd718c9bc947ad962476c25602225a6396；io.py（他agent）c671b4e3…→d56e04b28ef6e9bd20c8fffc0e823b7059ba5f5cefc072edf50c6ba2cb9c8c6a；其餘綁定檔不變（checks.py 5ca068d2…、sources.py 1a410f10…、models.py 01e3c57d…）。round_06.json本身8e836e800b038ebadd0ba5bc2c08876822ee153b4ef8342b8bf70bba2fc08e7c |
+| 選取 | 真實樹unit_evidence()：validation PASS_CURRENT_SOURCE_SHA、round_06、bound_files 12、mutants 14；round_01–05＋spec／cohort_spec列historical_not_gating |
+| 其他 | validation/SPEC.md §8追加一列D018已知答案（append only） |
+| 限制 | 僅驗validator以assertion拒絕／接受這些合成covariance案；未讀真實資料；方法PROVISIONAL、judge=null不變；round_01–05保留不改 |

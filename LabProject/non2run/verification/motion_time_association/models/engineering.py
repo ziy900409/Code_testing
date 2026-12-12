@@ -1,6 +1,7 @@
 """Run production M0 and controlled synthetic mutants in disposable copies."""
 from __future__ import annotations
 
+import getpass
 import json
 import os
 from pathlib import Path
@@ -47,6 +48,53 @@ MUTANTS = {
 }
 
 
+# D018 rerun onward: logs are path-scrubbed and privacy-checked (same approach as entry/ and io/mutation.py).
+USER_PREFIX = re.compile(r'[A-Za-z]:(?:\\\\|\\|/)+Users(?:\\\\|\\|/)+[^\\/\[\]\'"\s]*', re.IGNORECASE)
+USER_DIR = re.compile(r'users(?:\\|/)', re.IGNORECASE)
+
+
+def path_forms(value):
+    """Long and 8.3 short forms of a path, each as written, repr-escaped and with forward slashes."""
+    value = str(value)
+    forms = {value, os.path.abspath(value), os.path.realpath(value)}
+    if os.name == 'nt':
+        import ctypes
+        for call in (ctypes.windll.kernel32.GetShortPathNameW, ctypes.windll.kernel32.GetLongPathNameW):
+            for v in list(forms):
+                buf = ctypes.create_unicode_buffer(32768)
+                if call(v, buf, len(buf)):
+                    forms.add(buf.value)
+    out = set()
+    for v in forms:
+        v = v.rstrip('\\/')
+        out |= {v, v.replace('\\', '\\\\'), v.replace('\\', '/')}
+    return {v for v in out if len(v) > 3}
+
+
+def scrub(text, temp=None):
+    pairs = [(str(temp) if temp else '', '<TMP>'), (str(ROOT), '<UNIT>'), (tempfile.gettempdir(), '<TEMP>'),
+             (os.path.expandvars('%TEMP%'), '<TEMP>'), (str(Path.home()), '<HOME>')]
+    found = {}
+    for value, label in pairs:
+        if value and '%' not in value:
+            for form in path_forms(value):
+                found.setdefault(form.casefold(), (form, label))
+    for value, label in sorted(found.values(), key=lambda x: -len(x[0])):
+        text = re.sub(re.escape(value), lambda m, label=label: label, text, flags=re.IGNORECASE)
+    return USER_PREFIX.sub('<HOME>', text)
+
+
+def privacy_leaks(text):
+    """Home/temp path forms, the user name, its 8.3 stem, or any users\\ users/ segment."""
+    tokens = {form for value in (str(Path.home()), tempfile.gettempdir()) for form in path_forms(value)}
+    tokens |= {getpass.getuser(), Path.home().name}
+    for form in path_forms(Path.home()):
+        name = re.split(r'[\\/]', form)[-1]
+        tokens |= {name, name.split('~')[0]}
+    folded = text.casefold()
+    return sorted({t.casefold() for t in tokens if len(t) > 2 and t.casefold() in folded} | set(USER_DIR.findall(folded)))
+
+
 def run_process(command, cwd, environment):
     run = subprocess.run(command, cwd=cwd, env=environment, text=True, capture_output=True)
     failures = re.search(r'failures=(\d+)', run.stderr)
@@ -61,7 +109,7 @@ def run_process(command, cwd, environment):
                 error_count = len(result['errors'])
                 break
     return dict(assertion_failures=assertions, errors=error_count, exit_code=run.returncode,
-                stdout=run.stdout, stderr=run.stderr)
+                stdout=scrub(run.stdout, cwd), stderr=scrub(run.stderr, cwd))
 
 
 def main():
@@ -98,7 +146,10 @@ def main():
             print(name, 'repo_assertions', tests['assertion_failures'], 'repo_errors', tests['errors'],
                   'repo_exit', tests['exit_code'], 'checks_assertions', checks['assertion_failures'],
                   'checks_errors', checks['errors'], 'checks_exit', checks['exit_code'], 'kill', bool(killed), flush=True)
-    (HERE/'mutation_results.json').write_text(json.dumps(results, ensure_ascii=False, indent=2), encoding='utf-8')
+    text = json.dumps(results, ensure_ascii=False, indent=2)
+    if privacy_leaks(text):  # never write leaked text
+        raise SystemExit('PRIVACY_CHECK_FAILED')
+    (HERE/'mutation_results.json').write_text(text, encoding='utf-8')
     return 0 if all(r['killed_by_assertion_without_error'] for r in results[1:]) and all(
         r['exit_code'] == 0 for r in (results[0]['repo_tests'], results[0]['independent_checks'])) else 1
 

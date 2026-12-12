@@ -70,3 +70,9 @@ validator突變與壞report均保留assertions/errors/exit；誤放stress推論�
 round_01/02保留原樣不改不刪。round_03判準：core M0無assertion/error、每個突變只以assertion殺死（error/crash不算kill）、repo unittest M0全過且repo欄0 error、執行前後SHA相同，才為PASS；core與repo欄分開計數。綁定檔：validate.py、reproduction_io.py、validator_checks.py、io_checks.py、inputs.py、checks.py、cohort_checks.py、engineering.py、tests/test_motion_time_association_validation.py，及repo test實際import的models/sources/io。任一SHA變更即需新輪（round_04起），不得沿用round_03。
 engineering.py位置參數輸出仍是逐列list（entry單元fresh_validator_mutations依此解析）；SHA信封只寫到`--evidence`路徑。全為合成資料；PASS只代表validator能拒絕這些已知錯誤，不代表研究方法或物理分段已驗證。
 round_04（2026-12-10T16:04:02Z，association_baseline_guard）取代round_03：D016修改io.py（60a5c20d…→c671b4e3…），其餘11個綁定檔SHA不變；round_03自此為HISTORICAL，不作gate。
+
+## 8. D018 covariance已知答案（2026-12-11增補，append only）
+
+| 輸入 | 預期 | 判準來源 |
+|---|---|---|
+| 合成covariance B＝diag(geomspace(1e5,1e9,10))＋近0非對角1e−3；A＝B加非對角雜訊0.3／最大元素+1.5；小尺度B（max\|B\|＝0.5）加5e−9；反例：單元素+1e−7·max\|B\|、小尺度+2e−8、NaN/inf、形狀不符 | 前三者經compare_model接受（舊固定atol=1e−8規則拒絕）；反例皆以AssertionError拒絕（訊息含最大\|A−B\|/bound比值）；validator常數＝config engineering_tolerance三值 | D018修訂規則手算：\|A_ij−B_ij\|≤1e−9·\|B_ij\|＋max(1e−8, 1e−9·max\|B\|)，B為獨立oracle；round_06起綁定 |

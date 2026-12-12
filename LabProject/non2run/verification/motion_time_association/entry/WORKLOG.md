@@ -94,3 +94,53 @@
 - 全suite（16:35:20Z–16:38:34Z）：129 tests OK（skipped=1 R9；expected failures=1 io S2b）。
 - 工程試跑（只在UNIT外session scratchpad engineering_trial_03，非正式；16:38:34Z–16:45:43Z）：exit0，PASS_MOTION_TIME_ASSOCIATION_ENGINEERING，blockers[]，seal 5e0d07bcc34c64b437478287b78d1007b12e5742a73ce977ba85acd3a4c5df10，io.check_engineering接受。baseline_guard：files 1370、guarded 1365、D016；README/PROGRESS/READINESS/NAVIGATION_HANDOFF unchanged_from_base=false，ARCHIVE_NAVIGATION=true。evidence：models、sources、validation(round_04)、entry(evidence_07)皆PASS_CURRENT_SOURCE_SHA；兩smoke情境PASS_SYNTHETIC_CHAIN。執行期間無TESTED_SOURCE_CHANGED／PRIOR_SOURCE_OR_EVIDENCE_CHANGED。
 - 下一步：root在UNIT外產生正式工程archive，封存後再移入（D015）。方法PROVISIONAL、judge=null不變；未commit。
+
+## 2026-12-11T08:30Z · BLOCKED · sources evidence_05重新釘選（validation證據過期，非本單元可修）
+
+- 輸入：sources.py 1a410f104042afb46e1f04c02257cc032a9ccb941dd8864e7231c5ea8d72ffac（`_passed_checks`接受`errors: []`）及sources evidence_05（PASS、16 mutants）。
+- 變更（只限tests/test_motion_time_association_engineering.py的EvidenceBinding）：setUp複製sources evidence (3, 4, 5)；current-evidence測試改期望evidence_05、mutants 16；survivor/crash測試改竄改evidence_05；「最新current PASS輪」測試以evidence_05造假evidence_06，NEEDS_REVIEW與錯SHA期望evidence_05、PASS+現SHA期望evidence_06。斷言數與強度不變；未改tools/*.py。
+- test_engineering SHA256：80c7183a4a4d0e13844cbf353c867da998fe56007aa151522c71e597ad60b2a7 → ec13e4f47f553c0529ec8a5b04be596c4f2412e4c9a7d1fb916d1393fc59d2b2。
+- 命令：`PYTHONPATH="tools;verification/motion_time_association/validation" .venv-analysis/Scripts/python.exe -B -m unittest tests.test_motion_time_association_engineering -v`（08:29:25Z–08:29:29Z）：22 tests、FAILED (failures=7)，7個全為`UNIT_SOURCE_CHANGED:validation:tools/motion_time_association_sources.py`（current-evidence、stale-history、latest-sources三子案、survivor/crash兩個validation子案）；sources相關斷言本身未再出現UNIT_SOURCE_CHANGED:sources。
+- 原因：validation/validator_mutation_round_04.json的source_sha256含sources.py 75101b10…（舊檔），現檔為1a410f10…；其餘11檔SHA相符。engineering.validation_evidence正確拒絕。真實樹唯讀確認：unit_evidence()→ValueError UNIT_SOURCE_CHANGED:validation:tools/motion_time_association_sources.py；sources_evidence()→PASS_CURRENT_SOURCE_SHA、evidence_05、16 mutants；entry_evidence()→UNIT_SOURCE_CHANGED:entry:tests/test_motion_time_association_engineering.py（evidence_07綁舊test SHA，預期中，待新一輪）。
+- 處置：不放寬gate、不改測試強度；未執行entry突變（M0必失敗，只會白耗evidence_08），evidence_08未建立，下一次嘗試仍用evidence_08；未跑全suite。evidence_01–07未動。
+- 待辦（validation owner）：在sources.py 1a410f10…下產生validator_mutation_round_05.json（PASS、帶SHA）。之後本單元：EvidenceBinding改綁round_05（copy清單加round_05、current期望round_05、survivor/crash竄改round_05、history集合加round_04；bound_files/mutants依round_05實值），重跑engineering測試→entry突變evidence_08→全suite→唯讀確認。
+- 限制：方法PROVISIONAL、judge=null不變；未commit、未改root檔或他單元檔。
+
+## 2026-12-11T08:54Z · UNBLOCKED/continued · PASS（突變第8輪evidence_08）
+
+- 解阻：root產生validation/validator_mutation_round_05.json（utc 2026-12-11T08:30:43Z、PASS、12檔source_sha256全與現檔相符、11 mutants；檔SHA256 0fe7c0548231fb19127f7467d4a4b49307a302d00d37b26324154bbd09b9c8bd）。真實樹validation_evidence：round_05、bound_files 12、mutants 11（實值讀自檔），history＝round_01–04＋spec／cohort_spec。
+- 變更（只限EvidenceBinding）：setUp的validation來源改round_05、複製清單加round_05；current-evidence期望round_05、(bound_files, mutants)=(12, 11)、history集合加round_04；survivor/crash三個validation子案改竄改round_05。連同上節sources evidence_05重新釘選；斷言數與強度不變；未改tools/*.py、未改mutation.py。
+- test_engineering SHA256：80c7183a4a4d0e13844cbf353c867da998fe56007aa151522c71e597ad60b2a7（evidence_07綁定）→ ec13e4f4…（上節中間態）→ 6e53f890e7478b67573be31f9a237a76771dad87a13343c5033bfcbfe106c262（最終）。
+- engineering測試（08:31:45Z–08:31:49Z）：`PYTHONPATH="tools;verification/motion_time_association/validation" .venv-analysis/Scripts/python.exe -B -m unittest tests.test_motion_time_association_engineering -v`：22 tests OK。
+- 突變第8輪（08:31:55Z–08:48:13Z，期間未改任何檔）：`.venv-analysis/Scripts/python.exe -B verification/motion_time_association/entry/mutation.py verification/motion_time_association/entry/evidence_08/RESULTS.json`，exit0。PASS；M0 32 tests、0 assertion／0 errors、exit0（skipped1＝R9）；28/28 assertion kill、mutants errors 0；M0含e2e 32 tests、0/0、exit0、skipped0。RESULTS SHA256：（新檔）→ 82e5d2a1f232cafa01b665169cdba8b63927823c56a3cc9d96cb794808316f7d。
+- 綁定SHA（與現檔相符）：run.py 8c96b819ff0be5bdaf9e7345e9da31f6ddc1fc527aaf5bd4a0fb6a1949fbc27f；engineering.py c666a7883343d4f349cc734885d459b122a695b7bea789ae7ef337bcc9d144cd；test_run 9ba40f4d99d9b552ea907d1d1db0b609e81e06b0d6c7c9728e11ea70cc5ec1b6；test_engineering 6e53f890e7478b67573be31f9a237a76771dad87a13343c5033bfcbfe106c262。
+- 全association suite（08:48:38Z–08:53:30Z）：`PYTHONPATH="tools;verification/motion_time_association/validation" .venv-analysis/Scripts/python.exe -m unittest discover -s tests -p "test_motion_time_association_*.py"`：Ran 130 tests、OK (skipped=1 R9, expected failures=1 io S2b)。log在session scratchpad（不入repo）。
+- 真實樹唯讀確認：unit_evidence() models PASS_CURRENT_SOURCE_SHA（12）、sources PASS_CURRENT_SOURCE_SHA（evidence_05、16）、validation PASS_CURRENT_SOURCE_SHA（round_05、11）；entry_evidence() PASS_CURRENT_SOURCE_SHA、ready True、evidence_08、28。
+- NEEDS_REVIEW（隱私）：evidence_08與evidence_07的mutant baseline_exclusion_dropped之log_tail含未scrub的Windows 8.3短檔名TEMP路徑（`C:\Users\<短使用者名>~1…\AppData\Local\Temp\association_engineering_baseline_…`）；mutation.py的scrub只換長路徑形式。先前「無使用者路徑」之記載對evidence_07不成立。未事後改證據；建議entry owner另行授權修scrub（含短路徑形式）後以evidence_09重產，commit前決定。
+- 限制：方法PROVISIONAL、judge=null不變；未產生正式工程archive、未commit、未改root檔或他單元檔。
+
+## 2026-12-11T09:27Z · PASS（突變第9輪evidence_09）· 隱私scrub修正（root授權）
+
+- 授權：coordinator（root）核准修entry/mutation.py的scrub並重產；只改mutation.py、tests不動、未改tools/*.py或root檔。
+- 缺陷：mutation.py原scrub只以字面字串替換TMP/UNIT/HOME/%TEMP%；本機%TEMP%為8.3短路徑形式，且traceback內的路徑為repr跳脫（反斜線加倍），故未被替換。
+- 修正（mutation.py b17e5516…→d5ace40d4aba2faaf731e5f03bd25561649b36f7788c490378e74d6471cf8f1e）：path_forms()於執行時以GetShortPathNameW／GetLongPathNameW取得每個根（TMP、UNIT、tempfile.gettempdir()、%TEMP%、HOME）的長／短形式，每種再取原樣、repr加倍反斜線、正斜線三寫法；scrub依長度遞減、不分大小寫替換。新增自檢privacy_leaks()：寫檔前對最終RESULTS文字（casefold）檢查HOME／TEMP／本輪TMP各形式及使用者名（getpass、HOME末段長短名）；若有命中→不寫洩漏內容（log_tail改<REDACTED_PRIVACY_CHECK_FAILED>）、status改NEEDS_REVIEW、privacy_check=FAILED；redact後仍命中則中止不寫檔。程式內未硬編任何使用者名。合成驗證：8種長／短／跳脫／大寫路徑樣本皆scrub為<TMP>/<TEMP>/<HOME>/<UNIT>且自檢無命中；未scrub的短路徑與使用者名可被自檢抓到；對evidence_08的log_tail於記憶體中重新scrub後自檢無命中（evidence_08檔未改）。
+- 突變第9輪（08:55:24Z–09:22:47Z，期間未改任何檔）：`.venv-analysis/Scripts/python.exe -B verification/motion_time_association/entry/mutation.py verification/motion_time_association/entry/evidence_09/RESULTS.json`，exit0。PASS、privacy_check PASS；M0 32 tests 0/0 exit0（skipped1＝R9）；28/28 assertion kill、mutants errors 0；M0含e2e 32 tests 0/0 exit0。RESULTS SHA256（新檔）f60edd3b2793e01beed36331bf08b649ee19be53574681c25ccda164c95dde23。綁定SHA與現檔相符：run.py 8c96b819…fbc27f、engineering.py c666a788…9d144cd、test_run 9ba40f4d…2e96f7、test_engineering 6e53f890e7478b67573be31f9a237a76771dad87a13343c5033bfcbfe106c262。baseline_exclusion_dropped的路徑現為<TEMP>。
+- 隱私grep（不分大小寫，使用者名兩種寫法及Users後接反斜線或正斜線）：evidence_09整個目錄0命中。
+- engineering測試（09:22:58Z–09:23:03Z）：22 tests OK。全association suite（09:23:07Z–09:26:41Z）：Ran 130 tests、OK (skipped=1 R9, expected failures=1 io S2b)，log在session scratchpad。
+- 真實樹唯讀：unit_evidence() models（12）、sources（evidence_05、16）、validation（round_05、11）皆PASS_CURRENT_SOURCE_SHA；entry_evidence() PASS_CURRENT_SOURCE_SHA、ready True、綁evidence_09、28。
+- 歷史標記：evidence_08＝NEEDS_REVIEW（privacy），測試結果本身PASS但log_tail含短路徑形式使用者名；保留不改，已由evidence_09取代。evidence_07同缺陷，且已於本機commit 6a8690b，由root向使用者回報。evidence_06亦有同型命中。
+- 更正（新註記，不改舊文）：2026-12-10T13:41Z節「四份RESULTS均無job_ID或使用者路徑」及16:46Z節evidence_07「無job_ID或使用者路徑」之記載不成立——evidence_06／07／08的RESULTS各含使用者名短路徑；本日08:30Z節的路徑描述為佔位字串，不含真實使用者名。
+- 他單元唯讀grep（未改任何檔，數字為含命中之檔數）：sources 63（evidence_01–05多個mutant .txt）、io 118（evidence_01–03 .txt）、reporting 16（evidence_01/logs）、models 2（mutation_results.json、mutation_round_01.json）、validation 0、engineering_01/02/03各2/3/3、entry 4（evidence_06/07/08 RESULTS＋本WORKLOG的佔位字串）。git已追蹤檔中含使用者名者193個。交root處理。
+- 限制：方法PROVISIONAL、judge=null不變；未commit、未改root檔或他單元檔。
+
+## 2026-12-11T11:32Z · PASS（突變第11輪evidence_11；第10輪evidence_10為NEEDS_REVIEW）· D018後重新釘選
+
+- 背景：D018修訂covariance容差；validation單元產生round_06（PASS、12綁定檔、14 mutants、round_06.json SHA256 8e836e800b038ebadd0ba5bc2c08876822ee153b4ef8342b8bf70bba2fc08e7c；詳validation/WORKLOG.md 10:28 UTC節）。
+- 變更（只限EvidenceBinding；tools/*.py與mutation.py未改）：setUp改讀round_06並複製round_06；current-evidence期望round_06、(bound_files, mutants)同時斷言＝常數(12, 14)且＝round_06檔實值；history集合加round_05；survivor/crash三個validation子案改竄改round_06。models期望mutants 12、sources evidence_05/16經真實樹確認仍成立，不變。斷言強度不減（validation計數由單一常數改為常數＋檔案雙重比對）。
+- test_engineering SHA256：6e53f890e7478b67573be31f9a237a76771dad87a13343c5033bfcbfe106c262→8c6ab9ee972530b311caccab8733cd8f7a8158aa25d54367ea33db5938e30573。engineering測試：22 tests OK。
+- 第10輪（10:29:50Z–10:57:07Z）：`.venv-analysis/Scripts/python.exe -B verification/motion_time_association/entry/mutation.py verification/motion_time_association/entry/evidence_10/RESULTS.json`，exit1、status NEEDS_REVIEW（privacy_check PASS、28/28 kill、mutant errors 0、M0含e2e 32/0/0）。原因：M0一項assertion失敗（test_R6_analyze_wiring_with_stub_models_and_report：`TESTED_SOURCE_CHANGED:verification/motion_time_association/validation/SPEC.md`）——本人於M0執行中追加validation/SPEC.md §8，而io.source_manifest雜湊所有SPEC*.md；屬執行中改檔的競態，非程式缺陷。evidence_10保留不改作歷史（RESULTS SHA256 ea31173095fc9890d3244624c0e282fd7f0510c174af6b8aa013c38476094398）。
+- 第11輪（10:57:28Z–11:24:08Z，期間未改任何檔）：同命令輸出evidence_11/RESULTS.json，exit0。PASS、privacy_check PASS；M0 32 tests 0/0 exit0（skipped1＝R9）；28/28 assertion kill、mutants errors 0；M0含e2e 32 tests 0/0 exit0。RESULTS SHA256 319de8ec9678d1a362a155f8fec990a289540653c48ef81f5594faef0017b8e0。綁定SHA與現檔相符：run.py 8c96b819…fbc27f、engineering.py c666a788…9d144cd、test_run 9ba40f4d…c5ec1b6、test_engineering 8c6ab9ee…e30573。
+- 全association suite（11:24:19Z–11:32:02Z）：`PYTHONPATH="tools;verification/motion_time_association/validation" .venv-analysis/Scripts/python.exe -m unittest discover -s tests -p "test_motion_time_association_*.py"`：Ran 138 tests、OK (skipped=1 R9, expected failures=1 io S2b)（130＋validation新增8）。log在session scratchpad，不入repo。
+- 真實樹唯讀：unit_evidence() models PASS_CURRENT_SOURCE_SHA（12）、sources（evidence_05、16）、validation（round_06、bound 12、14）；entry_evidence() PASS_CURRENT_SOURCE_SHA、ready True、evidence_11、28。
+- 隱私grep（不分大小寫，使用者名兩寫法、Users後接反斜線或正斜線）：evidence_10、evidence_11、round_06、本節皆0命中。
+- 限制：方法PROVISIONAL、judge=null不變；未commit、未改root檔或他單元檔；正式engineering_05等後續由root執行。

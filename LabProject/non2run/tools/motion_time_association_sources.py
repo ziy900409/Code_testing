@@ -46,9 +46,15 @@ def _passed_checks(path, audit_summary=False):
                 or any(z.get('passed') is not True for z in checks['figures'])):
             raise ValueError('UPSTREAM_AUDIT_SUMMARY_NOT_PASS')
         return
+
+    def no_errors(row):
+        # "No errors" is absent, int 0 (never bool/float) or an empty error list.
+        e = row.get('errors', 0)
+        return (type(e) is int and e == 0) or (type(e) is list and not e)
+
     if (not isinstance(checks, list) or not checks
             or any(c.get('passed') is not True or c.get('error', False)
-                   or c.get('errors', 0) != 0 or c.get('exit_code', 0) != 0 for c in checks)):
+                   or not no_errors(c) or c.get('exit_code', 0) != 0 for c in checks)):
         raise ValueError('UPSTREAM_CHECKS_NOT_PASS')
 
 

@@ -4,10 +4,12 @@ Usage: python -B mutation.py <new evidence dir>
 Only assertion failures with zero errors and non-zero exit count as a kill.
 """
 from datetime import datetime, timezone
+import getpass
 import hashlib
 import json
 import os
 from pathlib import Path
+import re
 import shutil
 import subprocess
 import sys
@@ -67,6 +69,66 @@ FAULTS = {
     'd016_report_always_unchanged': ("unchanged_from_base=present and sha(p)==b['files'][name]", 'unchanged_from_base=present'),
     'd016_report_absent': ('    return report\n', '    return None\n'),
 }
+
+
+# evidence_04 onward: logs are path-scrubbed (same approach as entry/mutation.py scrub()).
+def path_forms(value):
+    """Long and 8.3 short forms of a path, each as written, repr-escaped and with forward slashes."""
+    value = str(value)
+    forms = {value, os.path.abspath(value), os.path.realpath(value)}
+    if os.name == 'nt':
+        import ctypes
+        for call in (ctypes.windll.kernel32.GetShortPathNameW, ctypes.windll.kernel32.GetLongPathNameW):
+            for v in list(forms):
+                buf = ctypes.create_unicode_buffer(32768)
+                if call(v, buf, len(buf)):
+                    forms.add(buf.value)
+    out = set()
+    for v in forms:
+        v = v.rstrip('\\/')
+        out |= {v, v.replace('\\', '\\\\'), v.replace('\\', '/')}
+    return {v for v in out if len(v) > 3}
+
+
+def roots(temp):
+    """Scrubbed roots, longest first; every short/long/escaped form of each."""
+    pairs = [(str(Path(temp) / 'unit'), '<SCRATCH_UNIT>'), (str(temp), '<TMP>'), (str(UNIT), '<UNIT>'),
+             (tempfile.gettempdir(), '<TEMP>'), (os.path.expandvars('%TEMP%'), '<TEMP>'), (str(Path.home()), '<HOME>')]
+    found = {}
+    for value, label in pairs:
+        if value and '%' not in value:
+            for form in path_forms(value):
+                found.setdefault(form.casefold(), (form, label))
+    return sorted(found.values(), key=lambda x: -len(x[0]))
+
+
+# evidence_05 onward: unittest diff truncation ("C:\\Users\\NAME~1.[89 chars]") defeats full-form matching,
+# so any remaining drive:/Users/<segment> prefix is replaced generically and also counts as a leak.
+USER_PREFIX = re.compile(r'[A-Za-z]:(?:\\\\|\\|/)+Users(?:\\\\|\\|/)+[^\\/\[\]\'"\s]*', re.IGNORECASE)
+USER_DIR = re.compile(r'users(?:\\|/)', re.IGNORECASE)
+
+
+def scrub(text, temp):
+    for value, label in roots(temp):
+        text = re.sub(re.escape(value), lambda m, label=label: label, text, flags=re.IGNORECASE)
+    return USER_PREFIX.sub('<HOME>', text)
+
+
+def private_tokens(temp):
+    """Strings that must never appear in written evidence: HOME/TMP forms and the user name."""
+    tokens = {form for value in (str(Path.home()), tempfile.gettempdir(), str(temp)) for form in path_forms(value)}
+    tokens |= {getpass.getuser(), Path.home().name}
+    for form in path_forms(Path.home()):
+        name = re.split(r'[\\/]', form)[-1]
+        tokens |= {name, name.split('~')[0]}  # 8.3 stem survives diff truncation
+    return {t.casefold() for t in tokens if len(t) > 2}
+
+
+def privacy_leaks(text, temp):
+    folded = text.casefold()
+    return sorted({t for t in private_tokens(temp) if t in folded} | set(USER_DIR.findall(folded)))
+
+
 RUNNER = """import json,sys,unittest
 sys.path.insert(0,'tests')
 import test_motion_time_association_io as t
@@ -86,6 +148,7 @@ def main(output):
     original = original_bytes.decode('utf-8')
     environment = {k: v for k, v in os.environ.items() if k != 'PYTHONPATH'}
     records = []
+    leaked = []
     with tempfile.TemporaryDirectory(prefix='association_io_mutation_') as temp:
         scratch = Path(temp) / 'unit'
         shutil.copytree(UNIT / 'tools', scratch / 'tools', ignore=shutil.ignore_patterns('__pycache__'))
@@ -101,7 +164,11 @@ def main(output):
             (scratch / SOURCE).write_bytes(changed.encode('utf-8'))
             p = subprocess.run([sys.executable, '-B', '-c', RUNNER], cwd=scratch, env=environment,
                                capture_output=True, text=True, encoding='utf-8', errors='replace')
-            (out / (name + '.txt')).write_text(p.stdout + p.stderr, encoding='utf-8')
+            log = scrub(p.stdout + p.stderr, temp)
+            if privacy_leaks(log, temp):  # never write leaked text; the round cannot be PASS
+                leaked.append(name)
+                log = '<REDACTED_PRIVACY_CHECK_FAILED>\n'
+            (out / (name + '.txt')).write_text(log, encoding='utf-8')
             payload = next((json.loads(x.split('=', 1)[1]) for x in p.stdout.splitlines() if x.startswith('RESULT_JSON=')), {})
             loaded = payload.pop('module_file', '')
             if loaded and Path(loaded).resolve() != (scratch / SOURCE).resolve():
@@ -113,11 +180,11 @@ def main(output):
             print(json.dumps({k: v for k, v in row.items() if k not in ('failed', 'errored')}), flush=True)
     m0 = records[0]
     status = ('PASS' if m0.get('exit_code') == 0 and m0.get('errors') == 0 and m0.get('assertion_failures') == 0
-              and all(r['assertion_killed'] for r in records[1:]) else 'NEEDS_REVIEW')
+              and all(r['assertion_killed'] for r in records[1:]) and not leaked else 'NEEDS_REVIEW')
     result = dict(utc=datetime.now(timezone.utc).isoformat(), status=status, scope='PURE_SYNTHETIC_IO_TESTS',
         source=SOURCE, source_sha256=hashlib.sha256(original_bytes).hexdigest(),
         test=TEST, test_sha256=hashlib.sha256((UNIT / TEST).read_bytes()).hexdigest(),
-        python=sys.version, kill_rule='assertion_failures>0 AND errors==0 AND exit_code!=0; errors/crashes never count',
+        python=sys.version, privacy_check='FAILED:' + ','.join(leaked) if leaked else 'PASS', kill_rule='assertion_failures>0 AND errors==0 AND exit_code!=0; errors/crashes never count',
         summary=dict(mutants=len(records) - 1, assertion_killed=sum(r['assertion_killed'] for r in records[1:]),
                      with_errors=sum(1 for r in records[1:] if r.get('errors', 0) > 0),
                      survived=sum(1 for r in records[1:] if r.get('exit_code') == 0)),

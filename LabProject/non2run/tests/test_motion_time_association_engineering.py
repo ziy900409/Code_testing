@@ -69,16 +69,17 @@ class EvidenceBinding(unittest.TestCase):
         self.unit = Path(self.tmp.name)/'repo/LabProject/non2run'
         self.here = self.unit/'verification/motion_time_association'
         models = load(HERE/'models/verification_results.json')
-        # round_04 supersedes round_03 (io.py changed under D016); round_03 is history.
-        validation = load(HERE/'validation/validator_mutation_round_04.json')
+        # round_06 supersedes round_05 (D018 covariance rule; io.py and validator changed); round_01-05 are history.
+        validation = load(HERE/'validation/validator_mutation_round_06.json')
+        self.validation_bound, self.validation_mutants = len(validation['source_sha256']), len(validation['results'])-1
         names = [*models['hashes'], *validation['source_sha256'], 'tools/motion_time_association_sources.py',
                  'tests/test_motion_time_association_sources.py', *eng.ENTRY_BOUND,
                  'verification/motion_time_association/models/verification_results.json',
                  'verification/motion_time_association/models/mutation_results.json',
-                 *('verification/motion_time_association/sources/evidence_%02d/RESULTS.json' % n for n in (3, 4)),
+                 *('verification/motion_time_association/sources/evidence_%02d/RESULTS.json' % n for n in (3, 4, 5)),
                  *('verification/motion_time_association/validation/'+n for n in
                    ('validator_mutation_round_01.json', 'validator_mutation_round_02.json', 'validator_mutation_round_03.json',
-                    'validator_mutation_round_04.json',
+                    'validator_mutation_round_04.json', 'validator_mutation_round_05.json', 'validator_mutation_round_06.json',
                     'spec_mutation_results.json', 'cohort_spec_mutation_results.json'))]
         for name in dict.fromkeys(names):
             (self.unit/name).parent.mkdir(parents=True, exist_ok=True)
@@ -94,19 +95,23 @@ class EvidenceBinding(unittest.TestCase):
         p.write_text(json.dumps(value), encoding='utf-8')
 
     def test_E3_current_evidence_accepted_and_sha_bound(self):
-        try:  # newest SHA-bound round (round_04) must bind; stale round_03 must not be selected
+        try:  # newest SHA-bound round (round_06) must bind; stale round_05 must not be selected
             result = eng.unit_evidence(self.here, self.unit)
         except ValueError as exc:
             self.fail('current evidence rejected: '+str(exc))
         self.assertEqual(result['models']['status'], 'PASS_CURRENT_SOURCE_SHA')
         self.assertEqual(result['sources']['status'], 'PASS_CURRENT_SOURCE_SHA')
-        self.assertTrue(result['sources']['evidence'][0]['path'].endswith('sources/evidence_04/RESULTS.json'))
-        self.assertEqual(result['sources']['mutants'], 13)
+        self.assertTrue(result['sources']['evidence'][0]['path'].endswith('sources/evidence_05/RESULTS.json'))
+        self.assertEqual(result['sources']['mutants'], 16)
         self.assertEqual(result['validation']['status'], 'PASS_CURRENT_SOURCE_SHA')
-        self.assertTrue(result['validation']['evidence'][0]['path'].endswith('validator_mutation_round_04.json'))
-        self.assertEqual((result['validation']['bound_files'], result['validation']['mutants']), (12, 11))
+        self.assertTrue(result['validation']['evidence'][0]['path'].endswith('validator_mutation_round_06.json'))
+        # D018 adds three covariance mutants (11 -> 14); bound files unchanged at 12. Both must match the file.
+        self.assertEqual((self.validation_bound, self.validation_mutants), (12, 14))
+        self.assertEqual((result['validation']['bound_files'], result['validation']['mutants']),
+                         (self.validation_bound, self.validation_mutants))
         history = {Path(r['path']).name for r in result['validation']['historical_not_gating']}
         self.assertEqual(history, {'validator_mutation_round_01.json', 'validator_mutation_round_02.json', 'validator_mutation_round_03.json',
+                                   'validator_mutation_round_04.json', 'validator_mutation_round_05.json',
                                    'spec_mutation_results.json', 'cohort_spec_mutation_results.json'})
         self.assertEqual(result['models']['mutants'], 12)
         with (self.unit/'tools/motion_time_association_sources.py').open('a', encoding='utf-8') as f:
@@ -122,11 +127,11 @@ class EvidenceBinding(unittest.TestCase):
 
     def test_E3_survivor_or_crash_is_not_a_kill(self):
         cases = [('models/mutation_results.json', lambda v: v[1].update(killed_by_assertion_without_error=False)),
-                 ('sources/evidence_04/RESULTS.json', lambda v: v['records'][1].update(errors=1)),
-                 ('sources/evidence_04/RESULTS.json', lambda v: v['records'][0].update(exit_code=1)),
-                 ('validation/validator_mutation_round_04.json', lambda v: v['results'][2].update(errors=1)),
-                 ('validation/validator_mutation_round_04.json', lambda v: v['results'][3]['repo_tests'].update(errors=1)),
-                 ('validation/validator_mutation_round_04.json', lambda v: v.update(status='NEEDS_REVIEW'))]
+                 ('sources/evidence_05/RESULTS.json', lambda v: v['records'][1].update(errors=1)),
+                 ('sources/evidence_05/RESULTS.json', lambda v: v['records'][0].update(exit_code=1)),
+                 ('validation/validator_mutation_round_06.json', lambda v: v['results'][2].update(errors=1)),
+                 ('validation/validator_mutation_round_06.json', lambda v: v['results'][3]['repo_tests'].update(errors=1)),
+                 ('validation/validator_mutation_round_06.json', lambda v: v.update(status='NEEDS_REVIEW'))]
         for name, change in cases:
             with self.subTest(name=name):
                 original = (self.here/name).read_bytes()
@@ -151,12 +156,12 @@ class EvidenceBinding(unittest.TestCase):
             eng.unit_evidence(self.here, self.unit)
 
     def test_E3_sources_latest_current_pass_round_binds(self):
-        current = load(self.here/'sources/evidence_04/RESULTS.json')
-        newer = self.here/'sources/evidence_05/RESULTS.json'
+        current = load(self.here/'sources/evidence_05/RESULTS.json')
+        newer = self.here/'sources/evidence_06/RESULTS.json'
         newer.parent.mkdir()
-        for status, sha_value, expected in (('NEEDS_REVIEW', current['source_sha256'], 'evidence_04'),
-                                            ('PASS', '0'*64, 'evidence_04'),
-                                            ('PASS', current['source_sha256'], 'evidence_05')):
+        for status, sha_value, expected in (('NEEDS_REVIEW', current['source_sha256'], 'evidence_05'),
+                                            ('PASS', '0'*64, 'evidence_05'),
+                                            ('PASS', current['source_sha256'], 'evidence_06')):
             with self.subTest(status=status, sha=sha_value[:4]):
                 newer.write_text(json.dumps(dict(current, status=status, source_sha256=sha_value)), encoding='utf-8')
                 try:

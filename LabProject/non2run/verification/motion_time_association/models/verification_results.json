@@ -1,5 +1,5 @@
 {
-  "utc": "2026-12-10T08:51:26.777886+00:00",
+  "utc": "2026-12-11T10:14:25.433412+00:00",
   "status": "PASS",
   "acceptance": {
     "numerics": [
@@ -28,7 +28,7 @@
   "repo_tests": {
     "exit_code": 0,
     "stdout": "",
-    "stderr": "test_all_coefficients_use_new_family (test_motion_time_association_models.AssociationModelTests.test_all_coefficients_use_new_family) ... ok\ntest_explicit_none_retains_other_recordings_but_nan_rejected (test_motion_time_association_models.AssociationModelTests.test_explicit_none_retains_other_recordings_but_nan_rejected) ... ok\ntest_fixed_slots_endpoint_cohorts_empty_fit_and_audit (test_motion_time_association_models.AssociationModelTests.test_fixed_slots_endpoint_cohorts_empty_fit_and_audit) ... ok\ntest_malformed_long_rows_do_not_silently_change_cohorts (test_motion_time_association_models.AssociationModelTests.test_malformed_long_rows_do_not_silently_change_cohorts) ... ok\ntest_no_inference_anywhere_in_stress (test_motion_time_association_models.AssociationModelTests.test_no_inference_anywhere_in_stress) ... ok\ntest_stress_summary_preserves_cohort_change_and_no_inference (test_motion_time_association_models.AssociationModelTests.test_stress_summary_preserves_cohort_change_and_no_inference) ... ok\ntest_subject_gate_actual_included_ids_and_nulls (test_motion_time_association_models.AssociationModelTests.test_subject_gate_actual_included_ids_and_nulls) ... ok\ntest_synthetic_permutation_and_units (test_motion_time_association_models.AssociationModelTests.test_synthetic_permutation_and_units) ... ok\ntest_types_ranges_duplicates_and_task (test_motion_time_association_models.AssociationModelTests.test_types_ranges_duplicates_and_task) ... ok\n\n----------------------------------------------------------------------\nRan 9 tests in 5.393s\n\nOK\n"
+    "stderr": "test_all_coefficients_use_new_family (test_motion_time_association_models.AssociationModelTests.test_all_coefficients_use_new_family) ... ok\ntest_explicit_none_retains_other_recordings_but_nan_rejected (test_motion_time_association_models.AssociationModelTests.test_explicit_none_retains_other_recordings_but_nan_rejected) ... ok\ntest_fixed_slots_endpoint_cohorts_empty_fit_and_audit (test_motion_time_association_models.AssociationModelTests.test_fixed_slots_endpoint_cohorts_empty_fit_and_audit) ... ok\ntest_malformed_long_rows_do_not_silently_change_cohorts (test_motion_time_association_models.AssociationModelTests.test_malformed_long_rows_do_not_silently_change_cohorts) ... ok\ntest_no_inference_anywhere_in_stress (test_motion_time_association_models.AssociationModelTests.test_no_inference_anywhere_in_stress) ... ok\ntest_stress_summary_preserves_cohort_change_and_no_inference (test_motion_time_association_models.AssociationModelTests.test_stress_summary_preserves_cohort_change_and_no_inference) ... ok\ntest_subject_gate_actual_included_ids_and_nulls (test_motion_time_association_models.AssociationModelTests.test_subject_gate_actual_included_ids_and_nulls) ... ok\ntest_synthetic_permutation_and_units (test_motion_time_association_models.AssociationModelTests.test_synthetic_permutation_and_units) ... ok\ntest_types_ranges_duplicates_and_task (test_motion_time_association_models.AssociationModelTests.test_types_ranges_duplicates_and_task) ... ok\n\n----------------------------------------------------------------------\nRan 9 tests in 1.644s\n\nOK\n"
   },
   "controlled_mutants": 12,
   "total_mutants": 12,
@@ -37,8 +37,8 @@
     "tools/performance_motion.py": "939ea4578dcaa19bf55d44c915340092949cff694c890020790496827b07d613",
     "tools/angle_emg_score.py": "e794ae5b7aa5c34b2c1d2cf019af7d3b10454f2f2855d2912ce187a401107d15",
     "tests/test_motion_time_association_models.py": "3574262f1fc54c8c365709836536f034edfd31918f18900b759395263ea55ac5",
-    "verification/motion_time_association/SPEC.md": "8b2966898ac75b8cd82fa485b4f1628c69463195f91449ee794cf732b349f05d",
-    "verification/motion_time_association/analysis_config.json": "2454c1420f6dde12dcd7b7f1c208e2a868549109af774b8d86f5c779f994d011"
+    "verification/motion_time_association/SPEC.md": "d0ef59d0e5ddaa5d490ac8a2dbf2632fb460f13fecf86692588fb6b3beabef06",
+    "verification/motion_time_association/analysis_config.json": "0e0247f0c22c8f4f69efe68c3006c53fd1c72c0681d21796cbb3158a72b36872"
   },
   "method_status": "PROVISIONAL",
   "researcher_status_judge": null

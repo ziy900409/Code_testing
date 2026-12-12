@@ -8,8 +8,10 @@ Usage: python -B mutation.py <output RESULTS.json>
 from datetime import datetime, timezone
 import hashlib
 import json
+import getpass
 import os
 from pathlib import Path
+import re
 import subprocess
 import sys
 import tempfile
@@ -79,11 +81,55 @@ def sha(path):
     return hashlib.sha256(Path(path).read_bytes()).hexdigest()
 
 
+def path_forms(value):
+    """Long and 8.3 short forms of a path, each as written, repr-escaped and with forward slashes."""
+    value = str(value)
+    forms = {value, os.path.abspath(value), os.path.realpath(value)}
+    if os.name == 'nt':
+        import ctypes
+        for call in (ctypes.windll.kernel32.GetShortPathNameW, ctypes.windll.kernel32.GetLongPathNameW):
+            for v in list(forms):
+                buf = ctypes.create_unicode_buffer(32768)
+                if call(v, buf, len(buf)):
+                    forms.add(buf.value)
+    out = set()
+    for v in forms:
+        v = v.rstrip('\\/')
+        out |= {v, v.replace('\\', '\\\\'), v.replace('\\', '/')}
+    return {v for v in out if len(v) > 3}
+
+
+def roots(temp):
+    """Scrubbed roots, longest first; every short/long/escaped form of each."""
+    pairs = [(str(temp), '<TMP>'), (str(UNIT), '<UNIT>'), (tempfile.gettempdir(), '<TEMP>'),
+             (os.path.expandvars('%TEMP%'), '<TEMP>'), (str(Path.home()), '<HOME>')]
+    found = {}
+    for value, label in pairs:
+        if value and '%' not in value:
+            for form in path_forms(value):
+                found.setdefault(form.casefold(), (form, label))
+    return sorted(found.values(), key=lambda x: -len(x[0]))
+
+
 def scrub(text, temp):
-    for value, label in ((str(temp), '<TMP>'), (str(UNIT), '<UNIT>'), (str(Path.home()), '<HOME>'),
-                         (os.path.expandvars('%TEMP%'), '<TEMP>')):
-        text = text.replace(value, label)
+    for value, label in roots(temp):
+        text = re.sub(re.escape(value), lambda m, label=label: label, text, flags=re.IGNORECASE)
     return text
+
+
+def private_tokens(temp):
+    """Strings that must never appear in written evidence: HOME/TMP forms and the user name."""
+    tokens = {form for value in (str(Path.home()), tempfile.gettempdir(), str(temp)) for form in path_forms(value)}
+    user = getpass.getuser()
+    tokens |= {user, Path.home().name}
+    for form in path_forms(Path.home()):
+        tokens.add(re.split(r'[\\/]', form)[-1])
+    return {t.casefold() for t in tokens if len(t) > 2}
+
+
+def privacy_leaks(text, temp):
+    folded = text.casefold()
+    return sorted(t for t in private_tokens(temp) if t in folded)
 
 
 def execute(name, path, temp, e2e=False):
@@ -140,8 +186,19 @@ def main(output):
         mutants=len(rows)-1, errors_in_mutants=sum(r['tests']['errors'] > 0 for r in rows[1:]),
         criterion='errors==0 and assertion_failures>0 and exit_code==1; crash/import error is never a kill',
         method_status='PROVISIONAL', researcher_status_judge=None)
+    text = json.dumps(result, ensure_ascii=False, indent=2)+'\n'
+    leaks = privacy_leaks(text, temp)
+    result['privacy_check'] = 'FAILED' if leaks else 'PASS'
+    if leaks:  # never write the leaked text; the round is not PASS
+        print('PRIVACY_CHECK_FAILED', len(leaks), 'token(s)', flush=True)
+        for r in [*(row['tests'] for row in rows), e2e]:
+            r['log_tail'] = '<REDACTED_PRIVACY_CHECK_FAILED>'
+        result['status'] = status = 'NEEDS_REVIEW'
+    text = json.dumps(result, ensure_ascii=False, indent=2)+'\n'
+    if privacy_leaks(text, temp):
+        raise SystemExit('PRIVACY_CHECK_FAILED_UNREDACTABLE')
     output.parent.mkdir(parents=True, exist_ok=True)
-    output.write_text(json.dumps(result, ensure_ascii=False, indent=2)+'\n', encoding='utf-8')
+    output.write_text(text, encoding='utf-8')
     return 0 if status == 'PASS' else 1
 
 

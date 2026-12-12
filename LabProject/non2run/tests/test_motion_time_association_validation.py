@@ -69,12 +69,125 @@ def test_io_boundary_chain_and_dependencies():
 
 def test_validator_independent_bad_report_rejection():
     import motion_time_association_validate
-    assert len(list(check_validator(motion_time_association_validate))) == 11
+    assert len(list(check_validator(motion_time_association_validate))) == 14
 
 
 def test_validator_artifacts_known_answers():
     import motion_time_association_validate
     assert len(list(check_artifacts(motion_time_association_validate))) == 3
+
+
+# D018 (post-hoc, user-authorized) covariance rule, written out independently:
+# |A_ij-B_ij| <= 1e-9*|B_ij| + max(1e-8, 1e-9*max|B|), B = independent oracle.
+def _d018_report():
+    """Synthetic report mirroring model_oracle on model_case; only covariance is varied below."""
+    from motion_time_association_validate import model_oracle as oracle_of
+    frame = model_case(varying_slopes=True)
+    frame['job_id'] = ['synthetic_row_'+str(i) for i in range(len(frame))]
+    rows = frame.to_dict('records')
+    oracle = oracle_of(rows, 'Score', 'moving_speed_median', 96)
+    ids = [r['job_id'] for r in rows]
+    coefficients = {}
+    for i, name in enumerate(oracle['design_columns']):
+        coefficients[name] = dict(estimate=float(oracle['coefficients'][i]), se=float(oracle['se'][i]),
+            p=None if np.isnan(oracle['p'][i]) else float(oracle['p'][i]),
+            p_bonferroni=None if np.isnan(oracle['p_bonferroni'][i]) else float(oracle['p_bonferroni'][i]),
+            ci_low=float(oracle['ci'][i][0]), ci_high=float(oracle['ci'][i][1]),
+            simultaneous_ci_low=float(oracle['simultaneous_ci'][i][0]),
+            simultaneous_ci_high=float(oracle['simultaneous_ci'][i][1]))
+    model = dict(pre_model_ids=ids, recording_ids=ids, n_observations=len(rows),
+        n_subjects=len({r['subject'] for r in rows}), family=96, outcome='Score', scenario_axis='baseline',
+        method_status='PROVISIONAL', researcher_status_judge=None, score_gate='USER_AUTHORIZED_EXPLORATORY_ONLY',
+        status='ESTIMATED', beta=float(oracle['beta']), partial_r=float(oracle['partial_r']),
+        rank=oracle['rank'], parameters=oracle['parameters'], residual_df=oracle['residual_df'],
+        clusters_df=oracle['clusters_df'], design_columns=list(oracle['design_columns']),
+        coefficients=coefficients, covariance=np.asarray(oracle['covariance']).tolist())
+    expected = dict(rows=rows, recording_ids=set(ids), pre_model_ids=set(ids))
+    return model, expected, oracle
+
+
+def _compare_covariance(a, b):
+    from motion_time_association_validate import compare_model
+    model, expected, oracle = _d018_report()
+    model['covariance'] = np.asarray(a, float).tolist()
+    compare_model(model, expected, dict(oracle, covariance=np.asarray(b, float)))
+
+
+def _must_reject_covariance(a, b, label):
+    try:
+        _compare_covariance(a, b)
+    except AssertionError as exc:
+        assert str(exc), 'EMPTY_COVARIANCE_MESSAGE_'+label
+        return
+    raise AssertionError('VALIDATOR_ACCEPTED_COVARIANCE_'+label)
+
+
+def _large_scale(k):
+    near_zero = 1e-3*(np.ones((k, k))-np.eye(k))
+    return np.diag(np.geomspace(1e5, 1e9, k))+near_zero  # max|B| = 1e9
+
+
+def test_D018_large_scale_near_zero_noise_accepted():
+    # (a) noise 0.3 on ~0 off-diagonals: far below 1e-9*max|B| = 1, far above the old fixed 1e-8.
+    b = _large_scale(10)
+    noise = 0.3*(np.ones_like(b)-np.eye(len(b)))
+    _compare_covariance(b+noise+np.diag(np.diag(b))*1e-12, b)
+
+
+def test_D018_entry_relative_term_needed_on_largest_entry():
+    # |B_kk| = max|B| = 1e9: bound = 1 (entry term) + 1 (scale term); diff 1.5 needs both terms.
+    b = _large_scale(10)
+    a = b.copy()
+    a[-1, -1] += 1.5
+    _compare_covariance(a, b)
+
+
+def test_D018_small_scale_floor_accepts_5e_9():
+    # max|B| = 0.5 < 10: the 1e-8 floor dominates; 5e-9 is inside it.
+    b = 0.5*np.eye(10)+0.1*(np.ones((10, 10))-np.eye(10))
+    a = b.copy()
+    a[0, 1] += 5e-9
+    a[1, 0] += 5e-9
+    _compare_covariance(a, b)
+
+
+def test_D018_discrepancy_1e_7_of_scale_rejected():
+    # (b) one element off by 1e-7*max|B| = 100, i.e. ~100x the allowed bound.
+    b = _large_scale(10)
+    a = b.copy()
+    a[2, 3] += 1e-7*np.abs(b).max()
+    _must_reject_covariance(a, b, 'SCALE_1E_7')
+
+
+def test_D018_small_scale_floor_preserved():
+    # (c) max|B| < 10: a 2e-8 absolute difference exceeds the 1e-8 floor.
+    b = 0.5*np.eye(10)+0.1*(np.ones((10, 10))-np.eye(10))
+    a = b.copy()
+    a[4, 4] += 2e-8
+    _must_reject_covariance(a, b, 'FLOOR_2E_8')
+
+
+def test_D018_nonfinite_rejected():
+    # (d) NaN or inf anywhere in the reported covariance fails.
+    b = _large_scale(10)
+    for value, label in ((np.nan, 'NAN'), (np.inf, 'INF')):
+        a = b.copy()
+        a[0, 5] = value
+        _must_reject_covariance(a, b, label)
+
+
+def test_D018_shape_mismatch_rejected():
+    # (e) shapes must match exactly.
+    b = _large_scale(10)
+    _must_reject_covariance(b[:-1, :-1], b, 'SHAPE')
+
+
+def test_D018_validator_constants_match_frozen_config():
+    import motion_time_association_validate as v
+    from verification.motion_time_association.validation.inputs import config
+    t = config()['engineering_tolerance']
+    assert (v.COVARIANCE_RTOL, v.COVARIANCE_ATOL, v.COVARIANCE_SCALE_RTOL) == (
+        t['covariance_rtol'], t['covariance_atol'], t['covariance_scale_rtol']), 'VALIDATOR_COVARIANCE_CONSTANTS_NOT_FROZEN'
 
 
 def load_tests(loader, tests, pattern):

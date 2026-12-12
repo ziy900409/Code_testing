@@ -1,0 +1,146 @@
+{
+  "utc": "2026-12-11T08:17:55.412492+00:00",
+  "status": "PASS",
+  "scope": "PURE_SYNTHETIC_SOURCE_TESTS",
+  "source_sha256": "1a410f104042afb46e1f04c02257cc032a9ccb941dd8864e7231c5ea8d72ffac",
+  "test_sha256": "898fffe36fb65176d465fb684307e899f2d0a8f96f3056feb8464b6592846abe",
+  "mutation_script_sha256": "fe2651ac0708b84e1d9b081815fc819710af1d32adc5fc88c702f0a6cb58897c",
+  "records": [
+    {
+      "name": "M0",
+      "exit_code": 0,
+      "tests": 16,
+      "assertion_failures": 0,
+      "errors": 0,
+      "assertion_killed": false
+    },
+    {
+      "name": "skip_seal_and_incomplete_gate",
+      "exit_code": 1,
+      "tests": 16,
+      "assertion_failures": 2,
+      "errors": 0,
+      "assertion_killed": true
+    },
+    {
+      "name": "ignore_validator_report_pointer",
+      "exit_code": 1,
+      "tests": 16,
+      "assertion_failures": 1,
+      "errors": 0,
+      "assertion_killed": true
+    },
+    {
+      "name": "allow_false_checks",
+      "exit_code": 1,
+      "tests": 16,
+      "assertion_failures": 1,
+      "errors": 0,
+      "assertion_killed": true
+    },
+    {
+      "name": "allow_empty_checks",
+      "exit_code": 1,
+      "tests": 16,
+      "assertion_failures": 1,
+      "errors": 0,
+      "assertion_killed": true
+    },
+    {
+      "name": "ignore_legacy_audit_summary_flag",
+      "exit_code": 1,
+      "tests": 16,
+      "assertion_failures": 1,
+      "errors": 0,
+      "assertion_killed": true
+    },
+    {
+      "name": "ignore_cells_value_type_cache_location",
+      "exit_code": 1,
+      "tests": 16,
+      "assertion_failures": 4,
+      "errors": 0,
+      "assertion_killed": true
+    },
+    {
+      "name": "gridshot_score_trial_overwrites_motion_capture",
+      "exit_code": 1,
+      "tests": 16,
+      "assertion_failures": 1,
+      "errors": 0,
+      "assertion_killed": true
+    },
+    {
+      "name": "allow_duplicate_reference_role",
+      "exit_code": 1,
+      "tests": 16,
+      "assertion_failures": 1,
+      "errors": 0,
+      "assertion_killed": true
+    },
+    {
+      "name": "skip_final_source_unchanged_gate",
+      "exit_code": 1,
+      "tests": 16,
+      "assertion_failures": 1,
+      "errors": 0,
+      "assertion_killed": true
+    },
+    {
+      "name": "median_none_becomes_zero",
+      "exit_code": 1,
+      "tests": 16,
+      "assertion_failures": 1,
+      "errors": 0,
+      "assertion_killed": true
+    },
+    {
+      "name": "drop_original_unavailable_mother",
+      "exit_code": 1,
+      "tests": 16,
+      "assertion_failures": 1,
+      "errors": 0,
+      "assertion_killed": true
+    },
+    {
+      "name": "marker_baseline_final_value_contaminated",
+      "exit_code": 1,
+      "tests": 16,
+      "assertion_failures": 1,
+      "errors": 0,
+      "assertion_killed": true
+    },
+    {
+      "name": "score_pandas_roundtrip_none_becomes_nan",
+      "exit_code": 1,
+      "tests": 16,
+      "assertion_failures": 1,
+      "errors": 0,
+      "assertion_killed": true
+    },
+    {
+      "name": "empty_error_list_rejected_again",
+      "exit_code": 1,
+      "tests": 16,
+      "assertion_failures": 3,
+      "errors": 0,
+      "assertion_killed": true
+    },
+    {
+      "name": "nonempty_error_list_accepted",
+      "exit_code": 1,
+      "tests": 16,
+      "assertion_failures": 2,
+      "errors": 0,
+      "assertion_killed": true
+    },
+    {
+      "name": "bool_or_float_zero_errors_accepted",
+      "exit_code": 1,
+      "tests": 16,
+      "assertion_failures": 2,
+      "errors": 0,
+      "assertion_killed": true
+    }
+  ]
+}

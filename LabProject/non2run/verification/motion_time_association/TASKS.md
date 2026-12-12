@@ -22,3 +22,4 @@
 | association_entry | tools/motion_time_association_run.py、_engineering.py、對應tests、entry/ | CLI入口（engineering/preflight/analyze/validate）、工程聚合、合成端到端smoke | RUNNING，純合成 |
 | association_reporting | tools/motion_time_association_report.py（介面凍結）、對應test、reporting/ | 報告合成驗收、突變鑑別 | RUNNING，純合成 |
 | association_io_records | tests/test_motion_time_association_io.py、io/；sources/與validation/ WORKLOG僅追加 | IO已知答案測試與突變；依檔案證據追記落後WORKLOG | RUNNING，不改production |
+| （更新 2026-12-11T11:52Z） | association_validation_d018（sub-agent B）、io/models證據重做（sub-agent A） | D018事後修訂之validator規則與全部綁定證據重做 | 完成；engineering_05 PASS → validation_20261211_02 PASS（seq18–22） |

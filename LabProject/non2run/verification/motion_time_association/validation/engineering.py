@@ -1,9 +1,12 @@
 """Synthetic validator M0/mutations; never changes production or study archives."""
 import datetime
+import getpass
 import hashlib
 import importlib.util
 import json
+import os
 from pathlib import Path
+import re
 import sys
 import tempfile
 import io
@@ -35,6 +38,45 @@ def source_sha256():
     return {name:hashlib.sha256((UNIT/name).read_bytes()).hexdigest() for name in BOUND_FILES}
 
 
+# round_06 onward: assertion/error text is path-scrubbed and the written JSON is
+# privacy-checked (same approach as entry/mutation.py); a leak is never written.
+def path_forms(value):
+    """Long and 8.3 short forms of a path, each as written, repr-escaped and with forward slashes."""
+    value = str(value)
+    forms = {value, os.path.abspath(value), os.path.realpath(value)}
+    if os.name == 'nt':
+        import ctypes
+        for call in (ctypes.windll.kernel32.GetShortPathNameW, ctypes.windll.kernel32.GetLongPathNameW):
+            for v in list(forms):
+                buf = ctypes.create_unicode_buffer(32768)
+                if call(v, buf, len(buf)):
+                    forms.add(buf.value)
+    out = set()
+    for v in forms:
+        v = v.rstrip('\\/')
+        out |= {v, v.replace('\\', '\\\\'), v.replace('\\', '/')}
+    return {v for v in out if len(v) > 3}
+
+
+def scrub(text, temp):
+    pairs = [(str(temp), '<TMP>'), (str(UNIT), '<UNIT>'), (tempfile.gettempdir(), '<TEMP>'), (str(Path.home()), '<HOME>')]
+    found = {}
+    for value, label in pairs:
+        for form in path_forms(value):
+            found.setdefault(form.casefold(), (form, label))
+    for value, label in sorted(found.values(), key=lambda x: -len(x[0])):
+        text = re.sub(re.escape(value), lambda m, label=label: label, text, flags=re.IGNORECASE)
+    return text
+
+
+def privacy_leaks(text, temp):
+    tokens = {form for value in (str(Path.home()), tempfile.gettempdir(), str(temp)) for form in path_forms(value)}
+    tokens |= {getpass.getuser(), Path.home().name}
+    tokens |= {re.split(r'[\\/]', form)[-1] for form in path_forms(Path.home())}
+    folded = text.casefold()
+    return sorted(t for t in {t.casefold() for t in tokens if len(t) > 2} if t in folded)
+
+
 def run(output, evidence=None):
     utc = datetime.datetime.now(datetime.timezone.utc).isoformat(timespec='seconds')
     before = source_sha256()
@@ -42,7 +84,14 @@ def run(output, evidence=None):
     mutants = {
         'M0': None,
         'skip_beta_comparison': ("for name in ('beta','partial_r'):","for name in ('partial_r',):"),
-        'skip_covariance_comparison': ("np.testing.assert_allclose(model['covariance'], oracle['covariance'], rtol=1e-9, atol=1e-8)","pass"),
+        'skip_covariance_comparison': ("assert_covariance_close(model['covariance'], oracle['covariance'])","pass"),
+        # D018 (round_06 onward): the amended covariance bound must keep all three terms.
+        'covariance_old_fixed_atol': ("bound = COVARIANCE_RTOL*np.abs(b)+max(COVARIANCE_ATOL, COVARIANCE_SCALE_RTOL*scale)",
+                                      "bound = COVARIANCE_RTOL*np.abs(b)+COVARIANCE_ATOL"),
+        'covariance_drop_floor': ("bound = COVARIANCE_RTOL*np.abs(b)+max(COVARIANCE_ATOL, COVARIANCE_SCALE_RTOL*scale)",
+                                  "bound = COVARIANCE_RTOL*np.abs(b)+COVARIANCE_SCALE_RTOL*scale"),
+        'covariance_drop_entry_term': ("bound = COVARIANCE_RTOL*np.abs(b)+max(COVARIANCE_ATOL, COVARIANCE_SCALE_RTOL*scale)",
+                                       "bound = max(COVARIANCE_ATOL, COVARIANCE_SCALE_RTOL*scale)"),
         'skip_recording_membership': ("for field in ('pre_model_ids', 'recording_ids'):","for field in ('pre_model_ids',):"),
         'allow_stress_inference': ("assert not FORBIDDEN_INFERENCE.intersection(value), 'INFERENCE_IN_STRESS'","pass"),
         'formula_cache_as_score': ("value = cell['value']\n    if cell['type'] == 'f'", "value = cell['cache'] if cell['type']=='f' else cell['value']\n    if False"),
@@ -59,7 +108,7 @@ def run(output, evidence=None):
             code = source
             if change:
                 old,new = change
-                assert old in code, mutant
+                assert code.count(old) == 1, mutant  # each anchor must apply exactly once
                 code = code.replace(old,new)
             path = Path(name)/(mutant+'.py')
             path.write_text(code,encoding='utf-8')
@@ -71,9 +120,9 @@ def run(output, evidence=None):
                 passed.extend(check_validator(module))
                 passed.extend(check_artifacts(module))
             except AssertionError as exc:
-                failures.append(str(exc))
+                failures.append(scrub(str(exc),name))
             except Exception as exc:
-                errors.append(type(exc).__name__+': '+str(exc))
+                errors.append(scrub(type(exc).__name__+': '+str(exc),name))
             sys.modules['motion_time_association_validate'] = module
             test_path = UNIT/'tests/test_motion_time_association_validation.py'
             test_spec = importlib.util.spec_from_file_location('validator_repo_test_'+mutant,test_path)
@@ -111,8 +160,18 @@ def run(output, evidence=None):
         status = 'PASS'
     else:
         status = 'FAIL'
+    leaks = privacy_leaks(json.dumps(results),name)
+    if leaks:  # never write leaked text; the round is not PASS
+        print('PRIVACY_CHECK_FAILED',len(leaks),'token(s)',flush=True)
+        for row in results:
+            row['detail'] = dict(passed=row['detail']['passed'],assertion_failures=['<REDACTED>']*row['assertion_failures'],
+                                 errors=['<REDACTED>']*row['errors'])
+        status = 'NEEDS_REVIEW_PRIVACY'
     document = dict(utc=utc,status=status,data='SYNTHETIC_ONLY',python=sys.version.split()[0],
-        source_sha256=before,source_sha256_after=after,summary=summary,results=results)
+        source_sha256=before,source_sha256_after=after,summary=summary,results=results,
+        privacy_check='FAILED' if leaks else 'PASS')
+    if privacy_leaks(json.dumps(document),name):
+        raise SystemExit('PRIVACY_CHECK_FAILED_UNREDACTABLE')
     # The positional output stays a bare row list: tools/motion_time_association_engineering.py
     # (fresh_validator_mutations) parses it as such. The bound envelope is opt-in.
     Path(output).write_text(json.dumps(results,indent=2),encoding='utf-8')

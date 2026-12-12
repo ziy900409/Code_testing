@@ -1,0 +1,90 @@
+{
+  "models": {
+    "status": "PASS_CURRENT_SOURCE_SHA",
+    "binding": "verification_results.hashes",
+    "mutants": 12,
+    "evidence": [
+      {
+        "path": "verification/motion_time_association/models/verification_results.json",
+        "sha256": "a59c501f9ff3f3ea5c31d5a41d0bb3a17bceee09135dbb44ddbcf8c1805ae223"
+      },
+      {
+        "path": "verification/motion_time_association/models/mutation_results.json",
+        "sha256": "02bf2a4a2aa4a2562603ba3fe097ecd8cc69963445fa6cd007b43a145c2eba70"
+      }
+    ]
+  },
+  "sources": {
+    "status": "PASS_CURRENT_SOURCE_SHA",
+    "binding": "RESULTS.source_sha256+test_sha256",
+    "mutants": 16,
+    "evidence": [
+      {
+        "path": "verification/motion_time_association/sources/evidence_05/RESULTS.json",
+        "sha256": "a1ea8b8f5f6fd574edb205e8fb44af8502696dd00d9d2e8ffb083c15a6d9765b"
+      }
+    ],
+    "historical": [
+      {
+        "path": "verification/motion_time_association/sources/evidence_04/RESULTS.json",
+        "sha256": "6f3176c118ed660eb527ca5b71d3947ef4990ba1fc00a642fd39016d836d5f08"
+      },
+      {
+        "path": "verification/motion_time_association/sources/evidence_03/RESULTS.json",
+        "sha256": "5221b8e784951727be10c08ab186b378a4557929a42813bfa6f8740419c71cce"
+      },
+      {
+        "path": "verification/motion_time_association/sources/evidence_02/RESULTS.json",
+        "sha256": "8d1ace90a9139f79fefde2c5b1e466586a273df3419595890b9276df8b0a8d50"
+      },
+      {
+        "path": "verification/motion_time_association/sources/evidence_01/RESULTS.json",
+        "sha256": "9d9c7a9f608912455c89187029591d045c6c14e751a5eec96ec63fcfab7b0144"
+      }
+    ]
+  },
+  "validation": {
+    "status": "PASS_CURRENT_SOURCE_SHA",
+    "binding": "round.source_sha256",
+    "mutants": 11,
+    "bound_files": 12,
+    "evidence": [
+      {
+        "path": "verification/motion_time_association/validation/validator_mutation_round_05.json",
+        "sha256": "0fe7c0548231fb19127f7467d4a4b49307a302d00d37b26324154bbd09b9c8bd"
+      }
+    ],
+    "historical_not_gating": [
+      {
+        "path": "verification/motion_time_association/validation/validator_mutation_round_04.json",
+        "sha256": "b378a12085a5120b364edfe4ca04aa7e7b79c8e8b2ab5383f83d7e976016e3cb"
+      },
+      {
+        "path": "verification/motion_time_association/validation/validator_mutation_round_03.json",
+        "sha256": "801f97044e9f9f6bc3f330993f8cf83e4654041a6c16e9dd10409ba9b574e649"
+      },
+      {
+        "path": "verification/motion_time_association/validation/validator_mutation_round_02.json",
+        "sha256": "efe80db0efb60594fd220d5788bced534e812efb8657badf2a416fb67450def8"
+      },
+      {
+        "path": "verification/motion_time_association/validation/validator_mutation_round_01.json",
+        "sha256": "16dc01ce7889c0d279b9cc81db2c6a74b5ec240e7eb0559ee60c778b6f8d85a3"
+      },
+      {
+        "path": "verification/motion_time_association/validation/spec_mutation_results.json",
+        "sha256": "ac91ac7f4792d94a37061f7d82e1ad1d42c9a5de1f5da329370897a62df172ec"
+      },
+      {
+        "path": "verification/motion_time_association/validation/cohort_spec_mutation_results.json",
+        "sha256": "3d996fc0b58e5087a6acf6fa99fd9344b4f7867fc156bffac58c10d8678764e5"
+      }
+    ]
+  },
+  "entry": {
+    "status": "PASS_CURRENT_SOURCE_SHA",
+    "mutants": 28,
+    "path": "verification/motion_time_association/entry/evidence_09/RESULTS.json",
+    "sha256": "f60edd3b2793e01beed36331bf08b649ee19be53574681c25ccda164c95dde23"
+  }
+}

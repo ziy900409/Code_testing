@@ -27,6 +27,12 @@ FAULTS = {
     'marker_baseline_final_value_contaminated': ('return result\n', "return [dict(z, low_speed_fraction=0.) if z['scenario_axis'] == 'marker_subset' and z['scenario_id'] == 'baseline' else z for z in result]\n"),
     # Reintroduces the pandas round-trip that turned legal None endpoints into NaN.
     'score_pandas_roundtrip_none_becomes_nan': ('unique_scores = [deepcopy(scores[i]) for i in positions]', "unique_scores = sf.to_dict('records')"),
+    # Restores the old gate that rejected a sealed PASS check recording errors=[].
+    'empty_error_list_rejected_again': ('or not no_errors(c) or', "or c.get('errors', 0) != 0 or"),
+    # Any error list passes, so recorded upstream errors are silently accepted.
+    'nonempty_error_list_accepted': ('(type(e) is list and not e)', 'type(e) is list'),
+    # Loose equality lets bool False and float 0.0 count as "no errors".
+    'bool_or_float_zero_errors_accepted': ('(type(e) is int and e == 0)', 'e == 0'),
 }
 TEST = 'tests/test_motion_time_association_sources.py'
 

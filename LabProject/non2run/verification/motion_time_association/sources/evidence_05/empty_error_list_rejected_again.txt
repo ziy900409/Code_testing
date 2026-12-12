@@ -1,0 +1,39 @@
+RESULT_JSON={"tests": 16, "assertion_failures": 3, "errors": 0}
+............FFF...
+======================================================================
+FAIL: test_passed_check_errors_accepts_only_zero_or_empty_list (test_motion_time_association_sources.SourceTests.test_passed_check_errors_accepts_only_zero_or_empty_list) (accepted=[])
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_sources_mutation_j3wnroci\unit\tests\test_motion_time_association_sources.py", line 91, in test_passed_check_errors_accepts_only_zero_or_empty_list
+    self.assertEqual(outcome(errors), 'ACCEPTED')
+AssertionError: 'UPSTREAM_CHECKS_NOT_PASS' != 'ACCEPTED'
+- UPSTREAM_CHECKS_NOT_PASS
++ ACCEPTED
+
+
+======================================================================
+FAIL: test_passed_check_errors_accepts_only_zero_or_empty_list (test_motion_time_association_sources.SourceTests.test_passed_check_errors_accepts_only_zero_or_empty_list) (rejected=False)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_sources_mutation_j3wnroci\unit\tests\test_motion_time_association_sources.py", line 94, in test_passed_check_errors_accepts_only_zero_or_empty_list
+    self.assertEqual(outcome(errors), 'UPSTREAM_CHECKS_NOT_PASS')
+AssertionError: 'ACCEPTED' != 'UPSTREAM_CHECKS_NOT_PASS'
+- ACCEPTED
++ UPSTREAM_CHECKS_NOT_PASS
+
+
+======================================================================
+FAIL: test_passed_check_errors_accepts_only_zero_or_empty_list (test_motion_time_association_sources.SourceTests.test_passed_check_errors_accepts_only_zero_or_empty_list) (rejected=0.0)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\HSINYH~1.YAN\AppData\Local\Temp\association_sources_mutation_j3wnroci\unit\tests\test_motion_time_association_sources.py", line 94, in test_passed_check_errors_accepts_only_zero_or_empty_list
+    self.assertEqual(outcome(errors), 'UPSTREAM_CHECKS_NOT_PASS')
+AssertionError: 'ACCEPTED' != 'UPSTREAM_CHECKS_NOT_PASS'
+- ACCEPTED
++ UPSTREAM_CHECKS_NOT_PASS
+
+
+----------------------------------------------------------------------
+Ran 16 tests in 11.017s
+
+FAILED (failures=3)

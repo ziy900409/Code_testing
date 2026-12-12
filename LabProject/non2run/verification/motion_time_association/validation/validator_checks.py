@@ -43,6 +43,28 @@ def check_validator(v):
         elif field=='family':bad['family'] = 8
         must_reject(lambda bad=bad:v.compare_model(bad,expected,oracle),field)
         yield 'reject_report_'+field
+    # D018 covariance rule via compare_model: |A-B| <= 1e-9|B_ij| + max(1e-8, 1e-9 max|B|).
+    k = len(oracle['design_columns'])
+    off = np.ones((k,k))-np.eye(k)
+    large = np.diag(np.geomspace(1e5,1e9,k))+1e-3*off  # max|B| = 1e9
+    small = .5*np.eye(k)+.1*off                          # max|B| < 10: 1e-8 floor governs
+    def covariance_pair(a,b):
+        bad = deepcopy(model);bad['covariance'] = np.asarray(a,float).tolist()
+        v.compare_model(bad,expected,dict(oracle,covariance=np.asarray(b,float)))
+    covariance_pair(large+.3*off,large)  # ~0 entries: noise >> 1e-8, << 1e-9*max|B|
+    edge = large.copy();edge[-1,-1] += 1.5  # needs both entry (1) and scale (1) terms
+    covariance_pair(edge,large)
+    yield 'accept_covariance_D018_scale_and_entry_terms'
+    edge = small.copy();edge[0,1] += 5e-9
+    covariance_pair(edge,small)
+    yield 'accept_covariance_D018_floor'
+    excess = large.copy();excess[2,3] += 1e-7*1e9
+    floor = small.copy();floor[4,4] += 2e-8
+    nan = large.copy();nan[0,5] = np.nan
+    for label,(a,b) in dict(SCALE_1E_7=(excess,large),FLOOR_2E_8=(floor,small),NAN=(nan,large),
+                            SHAPE=(large[:-1,:-1],large)).items():
+        must_reject(lambda a=a,b=b:covariance_pair(a,b),'COVARIANCE_D018_'+label)
+    yield 'reject_covariance_D018_excess_floor_nonfinite_shape'
     stress, _, _ = fit_model(frame,'Score','moving_speed_median',family=96,inferential=False)
     stress.update({key:model[key] for key in ('task','outcome','metric','scenario_id','threshold_mm_s','set_kind','recording_ids','pre_model_ids')})
     stress['scenario_axis'] = 'filter'

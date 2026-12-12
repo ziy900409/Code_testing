@@ -38,7 +38,11 @@ prepare_cohorts(rows,config,axes=None)回dict(cells,audit)；每cell保存key、
 ## 驗收、紀錄與交付
 
 已知模型答案與scratch鑑別見validation/SPEC.md及spec_mutation_results.json；reference不交implementer。新增cohort／source checks須先以手算輸入及scratch fault證明鑑別，再做production；mutants分assertion failures/errors/exit，crash不算kill。
-係數與partial_r rtol/atol=1e−9、covariance atol=1e−8/rtol=1e−9，整數IDs／集合精確；只作工程容差。合理輸出為fraction[0,1]、r在[-1,1]容1e−10 roundoff，n及df符合集合；無研究通過閾值。
+係數與partial_r rtol/atol=1e−9、covariance逐元素|A−B|≤1e−9·|B_ij|+max(1e−8, 1e−9·max|B|)（B為獨立oracle covariance；D018事後修訂，原為atol=1e−8/rtol=1e−9），整數IDs／集合精確；只作工程容差。合理輸出為fraction[0,1]、r在[-1,1]容1e−10 roundoff，n及df符合集合；無研究通過閾值。
 root記append-only EXECUTION_LOG.jsonl與DECISIONS，agent各寫WORKLOG(UTC、目的、命令、輸入版本、輸出、狀態、限制、下一步)，固定前置規格／config SHA再擬合。真實資料、IDs、數字、例外與private logs只寫研究root新6.Reproducibility；repo僅通用程式與純合成證據。
 沿.venv-analysis、不裝依賴、不driver、不覆寫舊封存、不自動commit/push。凍結code、tests、fixtures、config、版本與RUN；避免複製非runtime退役來源快照造成Windows長路徑。交付繁中報告、全部設定／集合表、圖、不可估理由、獨立cells/模型重算、hash/seal及handoff。
 方法限制：小群聚CR1近似、bounded/count端點線性描述、資料可用性選擇、儀器/fs共變、全scenario未獨立驗證。顯著關聯不等於量測有效或因果；不顯著不證明無關聯。研究者judge及保留判定始終留白。
+
+## 修訂紀錄
+
+- D018（使用者2026-12-11授權，事後修訂）：validation_01因covariance逐元素固定atol=1e−8失敗50/6486（全為理論≈0元素的浮點雜訊，整體相對誤差≤2.6e−13；其餘報告量全部在原容差內通過）。僅covariance比較加入矩陣尺度下限1e−9·max|B|；其他容差、設計、集合、家族、gate與judge均不變。舊封存preflight_01/02、analysis_01、validation_01保留為歷史。

@@ -292,6 +292,26 @@ def cell_key(row):
     return tuple(row[name] for name in CELL_FIELDS)
 
 
+# D018 (post-hoc, user-authorized) covariance tolerance. compare_model has no
+# config handle, so these mirror the frozen analysis_config.json
+# engineering_tolerance covariance_rtol / covariance_atol / covariance_scale_rtol.
+COVARIANCE_RTOL, COVARIANCE_ATOL, COVARIANCE_SCALE_RTOL = 1e-9, 1e-8, 1e-9
+
+
+def assert_covariance_close(actual, oracle):
+    """Elementwise |A-B| <= rtol*|B_ij| + max(atol, scale_rtol*max|B|); B is the independent oracle."""
+    a, b = np.asarray(actual, dtype=float), np.asarray(oracle, dtype=float)
+    assert a.shape == b.shape, f'COVARIANCE_SHAPE_MISMATCH {a.shape} != {b.shape}'
+    assert np.isfinite(a).all() and np.isfinite(b).all(), 'COVARIANCE_NONFINITE'
+    scale = float(np.abs(b).max()) if b.size else 0.
+    bound = COVARIANCE_RTOL*np.abs(b)+max(COVARIANCE_ATOL, COVARIANCE_SCALE_RTOL*scale)
+    ratio = np.abs(a-b)/bound
+    if ratio.size and not (ratio <= 1).all():
+        worst = np.unravel_index(int(np.argmax(ratio)), ratio.shape)
+        raise AssertionError(f'COVARIANCE_D018_TOLERANCE max |A-B|/bound={ratio[worst]:.6g} at {tuple(map(int, worst))}; '
+                             f'{int((ratio > 1).sum())}/{ratio.size} elements exceed; max|B|={scale:.6g}')
+
+
 def compare_model(model, expected, oracle):
     for field in ('pre_model_ids', 'recording_ids'):
         assert set(model[field]) == expected[field], 'MODEL_COHORT_'+field
@@ -315,7 +335,7 @@ def compare_model(model, expected, oracle):
     np.testing.assert_allclose([model['coefficients'][name]['estimate'] for name in oracle['design_columns']],
                               oracle['coefficients'], rtol=1e-9, atol=1e-9)
     if inferential:
-        np.testing.assert_allclose(model['covariance'], oracle['covariance'], rtol=1e-9, atol=1e-8)
+        assert_covariance_close(model['covariance'], oracle['covariance'])
         for index, name in enumerate(oracle['design_columns']):
             coefficient = model['coefficients'][name]
             np.testing.assert_allclose(coefficient['se'], oracle['se'][index], rtol=1e-9, atol=1e-9)

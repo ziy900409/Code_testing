@@ -1,0 +1,45 @@
+{
+  "utc": "2026-12-10T08:51:26.777886+00:00",
+  "status": "PASS",
+  "acceptance": {
+    "numerics": [
+      "hand_slope_partial_r_and_condition_confounding",
+      "independent_statsmodels_full_CR1_t_Bonferroni_scale_1",
+      "independent_statsmodels_full_CR1_t_Bonferroni_scale_1000",
+      "independent_statsmodels_full_CR1_t_Bonferroni_scale_100000",
+      "nonestimable_one_group",
+      "nonestimable_five_groups",
+      "nonestimable_no_x",
+      "nonestimable_no_adjusted_y",
+      "nonestimable_rank"
+    ],
+    "cohorts": [
+      "separate_metric_endpoint_None_and_COMMON6T_AVAILABLE",
+      "axis_times_threshold_common_and_no_cross_axis_collapse_fixed_empty_cells",
+      "reject_duplicate",
+      "reject_endpoint_conflict",
+      "reject_identity_conflict",
+      "reject_accuracy_range",
+      "reject_negative_count",
+      "reject_fraction_bool",
+      "reject_numeric_string"
+    ]
+  },
+  "repo_tests": {
+    "exit_code": 0,
+    "stdout": "",
+    "stderr": "test_all_coefficients_use_new_family (test_motion_time_association_models.AssociationModelTests.test_all_coefficients_use_new_family) ... ok\ntest_explicit_none_retains_other_recordings_but_nan_rejected (test_motion_time_association_models.AssociationModelTests.test_explicit_none_retains_other_recordings_but_nan_rejected) ... ok\ntest_fixed_slots_endpoint_cohorts_empty_fit_and_audit (test_motion_time_association_models.AssociationModelTests.test_fixed_slots_endpoint_cohorts_empty_fit_and_audit) ... ok\ntest_malformed_long_rows_do_not_silently_change_cohorts (test_motion_time_association_models.AssociationModelTests.test_malformed_long_rows_do_not_silently_change_cohorts) ... ok\ntest_no_inference_anywhere_in_stress (test_motion_time_association_models.AssociationModelTests.test_no_inference_anywhere_in_stress) ... ok\ntest_stress_summary_preserves_cohort_change_and_no_inference (test_motion_time_association_models.AssociationModelTests.test_stress_summary_preserves_cohort_change_and_no_inference) ... ok\ntest_subject_gate_actual_included_ids_and_nulls (test_motion_time_association_models.AssociationModelTests.test_subject_gate_actual_included_ids_and_nulls) ... ok\ntest_synthetic_permutation_and_units (test_motion_time_association_models.AssociationModelTests.test_synthetic_permutation_and_units) ... ok\ntest_types_ranges_duplicates_and_task (test_motion_time_association_models.AssociationModelTests.test_types_ranges_duplicates_and_task) ... ok\n\n----------------------------------------------------------------------\nRan 9 tests in 5.393s\n\nOK\n"
+  },
+  "controlled_mutants": 12,
+  "total_mutants": 12,
+  "hashes": {
+    "tools/motion_time_association_models.py": "01e3c57d342b555d2d2e09c833e6aa4e1ec4d0da90a9f3e70fdd8665bd83660d",
+    "tools/performance_motion.py": "939ea4578dcaa19bf55d44c915340092949cff694c890020790496827b07d613",
+    "tools/angle_emg_score.py": "e794ae5b7aa5c34b2c1d2cf019af7d3b10454f2f2855d2912ce187a401107d15",
+    "tests/test_motion_time_association_models.py": "3574262f1fc54c8c365709836536f034edfd31918f18900b759395263ea55ac5",
+    "verification/motion_time_association/SPEC.md": "8b2966898ac75b8cd82fa485b4f1628c69463195f91449ee794cf732b349f05d",
+    "verification/motion_time_association/analysis_config.json": "2454c1420f6dde12dcd7b7f1c208e2a868549109af774b8d86f5c779f994d011"
+  },
+  "method_status": "PROVISIONAL",
+  "researcher_status_judge": null
+}

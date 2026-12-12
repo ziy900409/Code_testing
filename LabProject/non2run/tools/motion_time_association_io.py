@@ -14,7 +14,7 @@ from motion_time_robustness_io import archive_dir,freeze,save_table,write
 UNIT=Path(__file__).resolve().parents[1]
 HERE=UNIT/'verification/motion_time_association'
 CONFIG=HERE/'analysis_config.json'
-FROZEN_CONFIG_SHA256='2454c1420f6dde12dcd7b7f1c208e2a868549109af774b8d86f5c779f994d011'
+FROZEN_CONFIG_SHA256='0e0247f0c22c8f4f69efe68c3006c53fd1c72c0681d21796cbb3158a72b36872'  # D018 post-hoc covariance-tolerance amendment (was 2454c142...d011)
 # D016 (user-authorized 2026-12-10): shared navigation docs that other
 # workstreams legitimately edit. Explicit list, no wildcards; each entry must
 # exist in BASELINE.json and its state is reported, never silently ignored.

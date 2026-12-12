@@ -25,3 +25,16 @@
 - PASS：root獨立全測試120 OK後產生engineering_01 → FAIL；以最小合成例重現巢狀INCOMPLETE根因（D015, seq8），失敗封存保留。
 - FAIL→決策：engineering_02被他支線並行修改共用導航文件擋下（seq9）；使用者選縮小保護範圍（D016, seq10），由association_baseline_guard以TDD實作並重做io/entry/validation證據。
 - PASS：engineering_03於UNIT外產生、封存後移入並在新位置check_engineering通過（seq11）。未執行真實資料、未commit。
+
+## 2026-12-11 · 真實資料階段與D017（root）
+
+- FAIL→修正：preflight_01被`_passed_checks`拒收`errors: []`擋下（seq12）；TDD修正（D017），sources/evidence_05、validation round_05、entry/evidence_09重做；engineering_04 PASS（seq13）。
+- PASS：preflight_02（seq14）；COMPLETE：analysis_01（seq15）。
+- FAIL：validation_01 50/6486，全為baseline Score模型covariance逐元素atol；root唯讀診斷為數值雜訊（seq16）。未改SPEC/config，交使用者決定。
+
+## 2026-12-11T10:03Z–11:52Z · D018事後修訂與整條鏈重做（root + sub-agents）
+
+- 使用者選(b)（seq17）。root修訂SPEC第41行、config、DECISIONS D018。
+- sub-agent A：io FROZEN_CONFIG_SHA256、io/evidence_05 41/41、models證據重做。sub-agent B：validate.py D018規則（TDD，RED 2 failures→GREEN）、round_06 14/14、entry/evidence_11 28/28、EvidenceBinding改釘round_06、全測試138 OK。root審查報告後接手。
+- PASS：engineering_05（seq18）→ preflight_03（seq19）→ analysis_02 COMPLETE，結果表與analysis_01逐byte相同（seq20）→ validation_02 PASS 6486/6486（seq21）；鏈完成（seq22）。
+- 限制：engineering_05封存內含本機直譯器路徑（同03/04）；未commit/push。

@@ -19,6 +19,7 @@
 | 無moving median=None 且fraction=1 | fraction仍保留 | 指標各自可估 |
 | 原可算分支未知缺列、重複scenario、metadata不符 | 拒絕 | 來源完整性 |
 | 混合端點缺失：GridShot無hittcount欄、另一LargeFlick錄製Score空格（2026-12-10追加） | 缺失端點在pairs／matched／每列皆為None（非NaN），status各為NOT_AVAILABLE_COLUMN／MISSING_OR_NONNUMERIC；同錄製其他端點與他錄製原值保留 | None是合法缺失；pandas僅作key驗證／重複隔離，配對沿用原始dict |
+| list形checks中passed=True列的`errors`欄（2026-12-11追加）：缺、int 0、空list`[]` vs 非空list、非0 int、bool（True/False）、None、字串、dict、float 0.0 | 前三者接受；其餘一律`UPSTREAM_CHECKS_NOT_PASS`；passed／error／exit_code與audit_summary規則不變 | `errors=[]`是「無錯誤訊息」的合法紀錄；bool與float 0.0不再視為0（刻意收緊） |
 
 ## 合理範圍與方法項
 
