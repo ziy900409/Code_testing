@@ -4,7 +4,7 @@
 - **方法層狀態**：`PROVISIONAL`（事後探索性再分析；`method_approval = false`）
 - **依據規格**：[SPEC.md](SPEC.md) §6（含 §6.3 之 D003 修訂註記）
 - **證據檔**：[CHECKS.json](CHECKS.json)、[MUTATION.json](MUTATION.json)
-- **決策紀錄**：[DECISIONS.md](DECISIONS.md) D001–D013
+- **決策紀錄**：[DECISIONS.md](DECISIONS.md) D001–D015
 - **驗收日期**：2026-12-12（Claude Code 接手後重跑，交接經過見 D002；同日因 D012 規劃列對應輸入與 D013 報告呈現層修正再次重跑全部驗收）
 
 > **明確界線**：`PASS_SYNTHETIC` 只證明程式在純合成已知答案、獨立 Oracle 數值比對與 M0＋8 項突變測試下符合 [SPEC.md](SPEC.md) 的工程契約。它**不代表核可 `PROVISIONAL` 科學方法**，不構成確認性生理或對外行銷實證，也不能取代 Phase 3 真實資料執行後，在研究資料根目錄 `6.Reproducibility/` 另行封存的獨立驗證（`tools/largeflick_validate.py`）。
@@ -162,5 +162,6 @@ D005 是由獨立的「逐條 SPEC 對照稽核」發現的。production、獨�
 ## 7. 後續界線
 
 1. **Phase 3 輸出界線**：真實十二人分析只能輸出到研究資料根目錄 `6.Reproducibility/` 下新建、不可覆寫的唯一目錄。完成後須以 `tools/largeflick_validate.py --data-root … --report … --report-seal … --output …` 做封存後獨立驗證並二次封存，執行時應自本 commit 之乾淨 worktree 啟動（D011）。
-2. **Phase 3 首要檢核（D011 已完成）**：真實通道表中 `envelope_status = INSUFFICIENT_CLEAN_BURST_WINDOWS` 為 0（D005），HPF↔CSV 不相容而被拒絕的通道數為 0（§5 第 2 點）。程式在 D012／D013 只改順序稽核與報告呈現，重跑時應再核對一次。
-3. **方法層維持 `PROVISIONAL`**：任何顯著或方向一致的發現，僅作為機制生成證據與後續確認性實驗設計依據。
+2. **Phase 3 首要檢核（D011、D015 兩次實測皆已核對）**：真實通道表中 `envelope_status = INSUFFICIENT_CLEAN_BURST_WINDOWS` 為 0（D005），HPF↔CSV 不相容而被拒絕的通道數為 0（§5 第 2 點）；兩次實測之統計與資料 CSV 逐 byte 相同。
+3. **再次實測前之程式變更**：`--order-mapping` 之規劃列唯一性須改為「同系統內唯一」，才能接受研究者更正後之對應（D015）；修改後本報告失效，須重跑 §2 與 §3。
+4. **方法層維持 `PROVISIONAL`**：任何顯著或方向一致的發現，僅作為機制生成證據與後續確認性實驗設計依據。
