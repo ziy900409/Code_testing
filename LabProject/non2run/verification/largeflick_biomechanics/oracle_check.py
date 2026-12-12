@@ -1888,6 +1888,9 @@ def _run_main() -> int:
     ]
     if (TESTS_DIR / 'test_largeflick_pipeline.py').is_file():
         candidate_test_modules.append('test_largeflick_pipeline')
+        # Imports the synthetic study-root builder from test_largeflick_pipeline.
+        if (TESTS_DIR / 'test_largeflick_order_mapping.py').is_file():
+            candidate_test_modules.append('test_largeflick_order_mapping')
 
     unit_suites = [_run_unittest_module(mod) for mod in candidate_test_modules]
 

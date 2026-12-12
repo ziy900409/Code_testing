@@ -4,8 +4,8 @@
 - **方法層狀態**：`PROVISIONAL`（事後探索性再分析；`method_approval = false`）
 - **依據規格**：[SPEC.md](SPEC.md) §6（含 §6.3 之 D003 修訂註記）
 - **證據檔**：[CHECKS.json](CHECKS.json)、[MUTATION.json](MUTATION.json)
-- **決策紀錄**：[DECISIONS.md](DECISIONS.md) D001–D010
-- **驗收日期**：2026-12-12（Claude Code 接手後重跑；交接經過見 D002）
+- **決策紀錄**：[DECISIONS.md](DECISIONS.md) D001–D013
+- **驗收日期**：2026-12-12（Claude Code 接手後重跑，交接經過見 D002；同日因 D012 規劃列對應輸入與 D013 報告呈現層修正再次重跑全部驗收）
 
 > **明確界線**：`PASS_SYNTHETIC` 只證明程式在純合成已知答案、獨立 Oracle 數值比對與 M0＋8 項突變測試下符合 [SPEC.md](SPEC.md) 的工程契約。它**不代表核可 `PROVISIONAL` 科學方法**，不構成確認性生理或對外行銷實證，也不能取代 Phase 3 真實資料執行後，在研究資料根目錄 `6.Reproducibility/` 另行封存的獨立驗證（`tools/largeflick_validate.py`）。
 
@@ -24,16 +24,17 @@
 
 執行指令：`LabProject/non2run/.venv-analysis/Scripts/python.exe -B LabProject/non2run/verification/largeflick_biomechanics/oracle_check.py`
 
-### 2.1 合成單元測試（39 / 39 通過）
+### 2.1 合成單元測試（69 / 69 通過）
 
 | 測試套件 | 測試數 | Failures | Errors | Skipped | 狀態 |
 |---|---:|---:|---:|---:|---|
 | `tests/test_largeflick_signal.py` | 16 | 0 | 0 | 0 | PASS |
 | `tests/test_largeflick_kinematics_stats.py` | 18 | 0 | 0 | 0 | PASS |
-| `tests/test_largeflick_pipeline.py` | 5 | 0 | 0 | 0 | PASS |
-| **合計** | **39** | **0** | **0** | **0** | **PASS** |
+| `tests/test_largeflick_pipeline.py` | 9 | 0 | 0 | 0 | PASS |
+| `tests/test_largeflick_order_mapping.py` | 26 | 0 | 0 | 0 | PASS |
+| **合計** | **69** | **0** | **0** | **0** | **PASS** |
 
-交接前的證據只含前兩個套件共 33 項，當時 pipeline 測試尚未納入；pipeline 測試另有 2 項失敗，根因與修正見 D004。`test_18`（S6 共同試次與 FE 同樣本，D007／D008）為本輪新增。
+交接前的證據只含前兩個套件共 33 項，當時 pipeline 測試尚未納入；pipeline 測試另有 2 項失敗，根因與修正見 D004。`test_18`（S6 共同試次與 FE 同樣本，D007／D008）為接手後新增。pipeline 之 `test_06` 與 `TestLargeFlickReportPresentationUnits`（3 項）為 D013 報告呈現層新增；`test_largeflick_order_mapping.py` 為 D012 新增，其中端到端測試核對有、無規劃列對應時全部統計與資料 CSV 逐 byte 相同。
 
 ### 2.2 獨立 Oracle 交叉比對（5 / 5 通過）
 
@@ -62,24 +63,24 @@ Oracle 函式只用 Python 標準庫與 `numpy`／`scipy` 重新實作。AST 稽
 **執行方式**：
 - 每個案例將 `tools/`、`tests/` 與 `requirements-analysis.lock` 依 `<repo>/LabProject/non2run/` 原始層級複製到獨立暫存目錄。
 - 在該暫存目錄建立僅供本次測試的 git repo，並在套用突變 patch 前提交未突變快照（D006），讓 pipeline 入口的 `provenance()` 可以原樣執行。
-- 在隔離子行程中執行全部 39 項測試。
+- 在隔離子行程中執行全部 69 項測試（D012 起含 `test_largeflick_order_mapping`；該模組匯入 pipeline 測試之合成資料建構器，故副本一併複製 pipeline 測試檔）。
 
 **判定規則**：須同時滿足 `patch_applied = true`、`errors = 0` 且 `failures ≥ 1`；執行期 `errors` 不計為擊殺。
 
 | 編號 | 注入缺陷 | 目標模組 | Patch | Tests | Failures | Errors | Exit | 判定 |
 |---|---|---|---:|---:|---:|---:|---:|---|
-| `M0_baseline_unmutated` | 未突變基線 | — | true | 39 | 0 | 0 | 0 | **BASELINE PASS** |
-| `M1_omit_zero_run_mask` | 停用連續精確零值（≥ 10 samples）遮罩 | `largeflick_signal.py` | true | 39 | 2 | 0 | 1 | **KILLED** |
-| `M2_cross_gap_unsegmented_filter` | 移除 `±0.05 s` 緩衝並跨缺口全段濾波 | `largeflick_signal.py` | true | 39 | 4 | 0 | 1 | **KILLED** |
-| `M3_omit_system_notch` | 主分析跳過系統特定 50／60 Hz 陷波 | `largeflick_signal.py` | true | 39 | 2 | 0 | 1 | **KILLED** |
-| `M4_invert_contrast_sign` | 反轉 `B − C` 為 `C − B` | `largeflick_stats.py` | true | 39 | 6 | 0 | 1 | **KILLED** |
-| `M5_shrink_bonferroni_family` | 縮減 F1／F2 家族數 `18 → 6` | `largeflick_stats.py` | true | 39 | 3 | 0 | 1 | **KILLED** |
-| `M6_raw_ratio_without_log_gain_cancel` | 腕部平衡比改用未取對數的原始振幅差 | `largeflick_stats.py` | true | 39 | 3 | 0 | 1 | **KILLED** |
-| `M7_pooled_centering_or_drop_speed_cov` | FE 人內置中改為全體平均置中 | `largeflick_stats.py` | true | 39 | 4 | 0 | 1 | **KILLED** |
-| `M8_naive_6digit_recording_date` | 退回只支援 6 位微秒的 `strptime('%f')` | `largeflick_signal.py` | true | 39 | 4 | 0 | 1 | **KILLED** |
+| `M0_baseline_unmutated` | 未突變基線 | — | true | 69 | 0 | 0 | 0 | **BASELINE PASS** |
+| `M1_omit_zero_run_mask` | 停用連續精確零值（≥ 10 samples）遮罩 | `largeflick_signal.py` | true | 69 | 2 | 0 | 1 | **KILLED** |
+| `M2_cross_gap_unsegmented_filter` | 移除 `±0.05 s` 緩衝並跨缺口全段濾波 | `largeflick_signal.py` | true | 69 | 4 | 0 | 1 | **KILLED** |
+| `M3_omit_system_notch` | 主分析跳過系統特定 50／60 Hz 陷波 | `largeflick_signal.py` | true | 69 | 3 | 0 | 1 | **KILLED** |
+| `M4_invert_contrast_sign` | 反轉 `B − C` 為 `C − B` | `largeflick_stats.py` | true | 69 | 7 | 0 | 1 | **KILLED** |
+| `M5_shrink_bonferroni_family` | 縮減 F1／F2 家族數 `18 → 6` | `largeflick_stats.py` | true | 69 | 4 | 0 | 1 | **KILLED** |
+| `M6_raw_ratio_without_log_gain_cancel` | 腕部平衡比改用未取對數的原始振幅差 | `largeflick_stats.py` | true | 69 | 4 | 0 | 1 | **KILLED** |
+| `M7_pooled_centering_or_drop_speed_cov` | FE 人內置中改為全體平均置中 | `largeflick_stats.py` | true | 69 | 5 | 0 | 1 | **KILLED** |
+| `M8_naive_6digit_recording_date` | 退回只支援 6 位微秒的 `strptime('%f')` | `largeflick_signal.py` | true | 69 | 10 | 0 | 1 | **KILLED** |
 
 **摘要**：
-- M0 通過（39/39，`failures = 0, errors = 0, exit = 0`）。
+- M0 通過（69/69，`failures = 0, errors = 0, exit = 0`）。
 - 8/8 項突變均由斷言失敗擊殺（`ERRORS = 0`），所有 patch 均成功套用。
 - 執行前後工作樹的程式檔雜湊不變（`TREE_UNTOUCHED = True`）。
 
@@ -96,6 +97,9 @@ Oracle 函式只用 Python 標準庫與 `numpy`／`scipy` 重新實作。AST 稽
 | D007 | 方法統一（使用者同意） | S6 速度校正截距改用與 §4.2(3) 相同的共同有效試次 |
 | D008 | 方法統一（使用者同意） | FE「未校正速度」敏感度改用主模型同一估計樣本 |
 | D010 | 小修正 | 報告不可估面板 `nan` 標籤；測試檔 `typing` import |
+| D011 | Phase 3 第一次實測 | 自乾淨 worktree 封存、獨立驗證 `PASS`；報告階段因 D012／D013 保留為「已被取代」紀錄 |
+| D012 | 輸入新增（使用者決定） | 選用 `--order-mapping`：受試者↔`Order` 規劃列由研究者提供；僅影響描述性順序稽核，統計逐 byte 不變 |
+| D013 | 報告呈現層（使用者決定） | 表格不截斷、決策規則與欄位說明、非事前結果標示、順序／限制／QC 揭露、MD 與 HTML 同源、圖形去價值色；統計與 CSV 不變 |
 
 D005 是由獨立的「逐條 SPEC 對照稽核」發現的。production、獨立驗證器與 Oracle 都是由同一來源撰寫，數值交叉比對無法偵測三者共同的規格誤讀。
 
@@ -125,6 +129,13 @@ D005 是由獨立的「逐條 SPEC 對照稽核」發現的。production、獨�
     - Vicon 個別試次缺原始數位時間戳，無法驗證實際施測順序（`ORDER_UNVERIFIED`）。
     - 缺逐發擊發事件與實際計分起迄時間。
 
+**Phase 3 補充（D011–D013，程式不改，僅揭露）**：
+
+13. **S2 欄位語意**：`sensitivities_consolidated.csv` 中 S2（LOO）列的 `ci95_low`／`ci95_high` 存放的是 LOO 估計之最小／最大值，不是信賴區間；S6 列的 `p_val` 為 OLS t 檢定 p，其餘列為置換 p。CSV 未改，報告以分表與 `p_type` 欄說明（D013）。
+14. **驗證器連結規則**：`largeflick_validate.py` 不接受指向 ≤ 1024 bytes 本地檔案之 HTML 連結；報告對此類小檔改以頁內錨點全文內嵌，Markdown 則直接連結。
+15. **獨立驗證器涵蓋範圍**：原始訊號重算為每人 1 試次 × 6 主力肌之抽樣，近端 2 肌未自原始訊號重算；HPF 解碼器與封存工具與 pipeline 共用，非獨立實作；F4 重算之最大絕對差接近 `atol`，依相對容差通過（D011）。
+16. **同時 Bonferroni CI 與置換檢定**：同時 CI 以 t 分布建構，理論上可能與精確 sign-flip 之 Bonferroni 判定不一致；報告規定兩者衝突時以 `p_bonferroni` 為準（D013）。
+
 ---
 
 ## 6. 程式版本綁定（SHA-256，驗收時）
@@ -134,14 +145,15 @@ D005 是由獨立的「逐條 SPEC 對照稽核」發現的。production、獨�
 | `tools/largeflick_signal.py` | `d4cb2a720c064d4f33f3696f09847b56aa31900da162cef6e0b4616aef39d7ee` |
 | `tools/largeflick_kinematics.py` | `7baf9f4f7051ff21d08369b72218fc2a26ebd292676d69657ffcb5e620bdee8b` |
 | `tools/largeflick_stats.py` | `6f8201e89cc5b578405d3033de133621e72cf23cdc6cc7a57a5497b25a3d3433` |
-| `tools/largeflick_report.py` | `540c139a0eff7c847e5c552f9bef9b7c7e578681113ea6da389929086b4c1e64` |
-| `tools/largeflick_run.py` | `c7389a5613c9017002663faabdbd661c88ef3294f5409b327b6b152e0db6f63c` |
+| `tools/largeflick_report.py` | `cf3bfe4e764a1a25b57af933029ae7d01472eb2eaf3cf0effe557aaf4b7f02d0` |
+| `tools/largeflick_run.py` | `f93cc2330c057800477de83906538f8d3cfa496bce3656ac4883488fd018c9d0` |
 | `tools/largeflick_validate.py` | `3fe55e1d8cffce3882cb4ee885a1dc2e175226bb4fa05c77d54257b042f71e80` |
 | `tests/test_largeflick_signal.py` | `605ef6e42038c05341ddbb0d594395dd99c4547132ed6daeffdeb4648dbbc107` |
 | `tests/test_largeflick_kinematics_stats.py` | `a3c7d15c9d76be11c5db87e9bbdd793b0962c48b6dcaadb35addb1fd68e279e4` |
-| `tests/test_largeflick_pipeline.py` | `f69e9cdfa533b134729ec2ce998c13c1e96163a6755b3ca139ef4eecaa29bc6e` |
-| `verification/largeflick_biomechanics/oracle_check.py` | `58658d772ac27693c9f3de7b8a4b4ad094f9b5c5d2d94d04c4596e11b06097df` |
-| `verification/largeflick_biomechanics/mutation_check.py` | `8f015077f631ab8a8522029eac5f53a3659b25d905aab8c4eee63d369e61eec2` |
+| `tests/test_largeflick_pipeline.py` | `fb64d0a146e45349fe3b2f486daa875c4ca8be73fec3ed6fbd086b5a1bcb1995` |
+| `tests/test_largeflick_order_mapping.py` | `0899ca90eda50ce8c8d53772a0efbb974819dc47971845408802e70dab4a3477` |
+| `verification/largeflick_biomechanics/oracle_check.py` | `93315558dd8a10421ed7c6ea2148a0f63809dd2c488e25b54a4e80451888addd` |
+| `verification/largeflick_biomechanics/mutation_check.py` | `4ff00fa309bc116870466f249e6c76412bd89eeb2a12f43aa2c2a0212e8b7ddb` |
 
 上列任一檔案再修改，本報告即失效，須重跑 §2 與 §3。
 
@@ -149,6 +161,6 @@ D005 是由獨立的「逐條 SPEC 對照稽核」發現的。production、獨�
 
 ## 7. 後續界線
 
-1. **Phase 3 需研究者另行授權**：真實十二人分析只能輸出到研究資料根目錄 `6.Reproducibility/` 下新建、不可覆寫的唯一目錄。完成後須以 `tools/largeflick_validate.py --data-root … --report … --report-seal … --output …` 做封存後獨立驗證並二次封存。
-2. **Phase 3 首要檢核**：統計真實通道表中 `envelope_status = INSUFFICIENT_CLEAN_BURST_WINDOWS` 的筆數（D005），以及 HPF↔CSV 不相容而被拒絕的通道數（§5 第 2 點）。
+1. **Phase 3 輸出界線**：真實十二人分析只能輸出到研究資料根目錄 `6.Reproducibility/` 下新建、不可覆寫的唯一目錄。完成後須以 `tools/largeflick_validate.py --data-root … --report … --report-seal … --output …` 做封存後獨立驗證並二次封存，執行時應自本 commit 之乾淨 worktree 啟動（D011）。
+2. **Phase 3 首要檢核（D011 已完成）**：真實通道表中 `envelope_status = INSUFFICIENT_CLEAN_BURST_WINDOWS` 為 0（D005），HPF↔CSV 不相容而被拒絕的通道數為 0（§5 第 2 點）。程式在 D012／D013 只改順序稽核與報告呈現，重跑時應再核對一次。
 3. **方法層維持 `PROVISIONAL`**：任何顯著或方向一致的發現，僅作為機制生成證據與後續確認性實驗設計依據。

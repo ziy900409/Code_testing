@@ -29,8 +29,8 @@
     "independent": true
   },
   "unit_summary": {
-    "suites": 3,
-    "tests_run": 39,
+    "suites": 4,
+    "tests_run": 69,
     "failures": 0,
     "errors": 0,
     "all_passed": true
@@ -54,7 +54,15 @@
     },
     {
       "module": "test_largeflick_pipeline",
-      "tests_run": 5,
+      "tests_run": 9,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "passed": true
+    },
+    {
+      "module": "test_largeflick_order_mapping",
+      "tests_run": 26,
       "failures": 0,
       "errors": 0,
       "skipped": 0,

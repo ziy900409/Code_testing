@@ -12,11 +12,12 @@
   "test_modules": [
     "test_largeflick_signal",
     "test_largeflick_kinematics_stats",
-    "test_largeflick_pipeline"
+    "test_largeflick_pipeline",
+    "test_largeflick_order_mapping"
   ],
   "summary": {
     "m0_passed": true,
-    "m0_tests_run": 39,
+    "m0_tests_run": 69,
     "mutations_total": 8,
     "mutations_killed_by_assertion": 8,
     "mutations_survived": 0,
@@ -29,7 +30,7 @@
     "description": "Unmutated baseline across all LargeFlick pure-synthetic unit test suites (-B -W error::UserWarning)",
     "target_files": [],
     "patch_applied": true,
-    "tests_run": 39,
+    "tests_run": 69,
     "failures": 0,
     "errors": 0,
     "skipped": 0,
@@ -47,7 +48,7 @@
         "tools/largeflick_signal.py"
       ],
       "patch_applied": true,
-      "tests_run": 39,
+      "tests_run": 69,
       "failures": 2,
       "errors": 0,
       "skipped": 0,
@@ -67,7 +68,7 @@
         "tools/largeflick_signal.py"
       ],
       "patch_applied": true,
-      "tests_run": 39,
+      "tests_run": 69,
       "failures": 4,
       "errors": 0,
       "skipped": 0,
@@ -89,14 +90,15 @@
         "tools/largeflick_signal.py"
       ],
       "patch_applied": true,
-      "tests_run": 39,
-      "failures": 2,
+      "tests_run": 69,
+      "failures": 3,
       "errors": 0,
       "skipped": 0,
       "exit_code": 1,
       "verdict": "KILLED",
       "killed_by_assertion": true,
       "failed_tests": [
+        "test_largeflick_order_mapping.TestOrderMappingEndToEnd.test_03_validator_passes_on_mapped_run",
         "test_largeflick_pipeline.TestLargeFlickPipelineAndValidator.test_03_post_seal_validator_passes_raw_to_table_and_seals_validation_archive",
         "test_largeflick_signal.TestLargeFlickSignalAndKinematics.test_09_system_specific_notch_vicon_50hz_and_cortex_60hz_kills_m3"
       ],
@@ -109,8 +111,8 @@
         "tools/largeflick_stats.py"
       ],
       "patch_applied": true,
-      "tests_run": 39,
-      "failures": 6,
+      "tests_run": 69,
+      "failures": 7,
       "errors": 0,
       "skipped": 0,
       "exit_code": 1,
@@ -122,6 +124,7 @@
         "test_largeflick_kinematics_stats.TestLargeFlickKinematicsStats.test_08_wrist_balance_requires_joint_same_trial_validity",
         "test_largeflick_kinematics_stats.TestLargeFlickKinematicsStats.test_09_speed_tradeoff_counterexample_ols_intercept_m7a_killer",
         "test_largeflick_kinematics_stats.TestLargeFlickKinematicsStats.test_18_s6_speed_adjusted_joint_trials_and_unadjusted_fe_same_sample",
+        "test_largeflick_order_mapping.TestOrderMappingEndToEnd.test_03_validator_passes_on_mapped_run",
         "test_largeflick_pipeline.TestLargeFlickPipelineAndValidator.test_03_post_seal_validator_passes_raw_to_table_and_seals_validation_archive"
       ],
       "error_tests": []
@@ -133,8 +136,8 @@
         "tools/largeflick_stats.py"
       ],
       "patch_applied": true,
-      "tests_run": 39,
-      "failures": 3,
+      "tests_run": 69,
+      "failures": 4,
       "errors": 0,
       "skipped": 0,
       "exit_code": 1,
@@ -143,6 +146,7 @@
       "failed_tests": [
         "test_largeflick_kinematics_stats.TestLargeFlickKinematicsStats.test_04_b_minus_c_sign_direction_and_exact_2n_permutation_m4_m5_killer",
         "test_largeflick_kinematics_stats.TestLargeFlickKinematicsStats.test_05_fixed_bonferroni_family_never_shrinks_when_sibling_non_estimable_m5_killer",
+        "test_largeflick_order_mapping.TestOrderMappingEndToEnd.test_03_validator_passes_on_mapped_run",
         "test_largeflick_pipeline.TestLargeFlickPipelineAndValidator.test_03_post_seal_validator_passes_raw_to_table_and_seals_validation_archive"
       ],
       "error_tests": []
@@ -154,8 +158,8 @@
         "tools/largeflick_stats.py"
       ],
       "patch_applied": true,
-      "tests_run": 39,
-      "failures": 3,
+      "tests_run": 69,
+      "failures": 4,
       "errors": 0,
       "skipped": 0,
       "exit_code": 1,
@@ -164,6 +168,7 @@
       "failed_tests": [
         "test_largeflick_kinematics_stats.TestLargeFlickKinematicsStats.test_07_wrist_balance_cross_channel_gain_cancellation_m6_killer",
         "test_largeflick_kinematics_stats.TestLargeFlickKinematicsStats.test_08_wrist_balance_requires_joint_same_trial_validity",
+        "test_largeflick_order_mapping.TestOrderMappingEndToEnd.test_03_validator_passes_on_mapped_run",
         "test_largeflick_pipeline.TestLargeFlickPipelineAndValidator.test_03_post_seal_validator_passes_raw_to_table_and_seals_validation_archive"
       ],
       "error_tests": []
@@ -175,8 +180,8 @@
         "tools/largeflick_stats.py"
       ],
       "patch_applied": true,
-      "tests_run": 39,
-      "failures": 4,
+      "tests_run": 69,
+      "failures": 5,
       "errors": 0,
       "skipped": 0,
       "exit_code": 1,
@@ -186,6 +191,7 @@
         "test_largeflick_kinematics_stats.TestLargeFlickKinematicsStats.test_11_fe_cr1_simpsons_paradox_speed_confounding_and_gain_invariance_m7b_killer",
         "test_largeflick_kinematics_stats.TestLargeFlickKinematicsStats.test_12_fe_cr1_small_cluster_gate_cortex_g4_not_estimable",
         "test_largeflick_kinematics_stats.TestLargeFlickKinematicsStats.test_18_s6_speed_adjusted_joint_trials_and_unadjusted_fe_same_sample",
+        "test_largeflick_order_mapping.TestOrderMappingEndToEnd.test_03_validator_passes_on_mapped_run",
         "test_largeflick_pipeline.TestLargeFlickPipelineAndValidator.test_03_post_seal_validator_passes_raw_to_table_and_seals_validation_archive"
       ],
       "error_tests": []
@@ -197,14 +203,20 @@
         "tools/largeflick_signal.py"
       ],
       "patch_applied": true,
-      "tests_run": 39,
-      "failures": 4,
+      "tests_run": 69,
+      "failures": 10,
       "errors": 0,
       "skipped": 0,
       "exit_code": 1,
       "verdict": "KILLED",
       "killed_by_assertion": true,
       "failed_tests": [
+        "test_largeflick_order_mapping.TestOrderAuditWithMapping.test_blank_slot_gives_unknown_source_and_none_match",
+        "test_largeflick_order_mapping.TestOrderAuditWithMapping.test_mapping_uses_mapped_slot_and_sets_source",
+        "test_largeflick_order_mapping.TestOrderAuditWithMapping.test_s7_order_exclusion_filter_ignores_planned_order_columns",
+        "test_largeflick_order_mapping.TestOrderAuditWithMapping.test_without_mapping_assumed_source_and_legacy_values",
+        "test_largeflick_order_mapping.TestOrderMappingEndToEnd.test_02_statistics_byte_identical_with_and_without_mapping",
+        "test_largeflick_order_mapping.TestOrderMappingEndToEnd.test_03_validator_passes_on_mapped_run",
         "test_largeflick_pipeline.TestLargeFlickPipelineAndValidator.test_02_full_pipeline_seals_all_csvs_figures_reports_and_cortex_7digit_audit",
         "test_largeflick_pipeline.TestLargeFlickPipelineAndValidator.test_03_post_seal_validator_passes_raw_to_table_and_seals_validation_archive",
         "test_largeflick_signal.TestLargeFlickSignalAndKinematics.test_02_hpf_recording_date_7digit_slash_and_truncation_kills_m8",

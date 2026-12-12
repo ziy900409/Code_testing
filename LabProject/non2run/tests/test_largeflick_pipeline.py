@@ -21,9 +21,11 @@ from __future__ import annotations
 import contextlib
 from datetime import datetime, timedelta
 import gc
+import html as html_lib
 import io
 import math
 from pathlib import Path
+import re
 import shutil
 import struct
 import sys
@@ -1017,6 +1019,219 @@ class TestLargeFlickPipelineAndValidator(unittest.TestCase):
             )
         self.assertNotEqual(rc_out, 0)
         self.assertFalse(outside_path.exists())
+
+    def test_06_sealed_report_is_untruncated_links_every_csv_and_md_html_are_in_parity(self) -> None:
+        """REPORT.md / REPORT.html: no truncation, every CSV linked, identical headings and bullets."""
+        report_dir, _ = self._ensure_sealed_report()
+        md_text = (report_dir / 'REPORT.md').read_text(encoding='utf-8')
+        html_text = (report_dir / 'REPORT.html').read_text(encoding='utf-8')
+        _assert_report_presentation_contract(self, md_text, html_text)
+
+        # Every CSV in the sealed stage (including all expected outputs) is linked from both documents.
+        stage_csvs = sorted(p for p in report_dir.rglob('*.csv') if 'figures' not in p.relative_to(report_dir).parts)
+        self.assertTrue(set(EXPECTED_CSV_OUTPUTS).issubset({p.name for p in stage_csvs}))
+        for csv_path in stage_csvs:
+            rel = csv_path.relative_to(report_dir).as_posix()
+            self.assertIn(f']({rel})', md_text, f'REPORT.md does not link {rel}')
+            if csv_path.stat().st_size > 1024:
+                self.assertIn(f'href="{rel}"', html_text, f'REPORT.html does not link {rel}')
+            else:
+                anchor = 'datafile-' + re.sub(r'[^A-Za-z0-9_-]', '-', rel)
+                self.assertIn(f'href="#{anchor}"', html_text, f'REPORT.html lacks in-page link for {rel}')
+                self.assertIn(f'id="{anchor}"', html_text, f'REPORT.html lacks inline copy of {rel}')
+
+        # Planned-order mapping source disclosure follows the sealed governance record.
+        gov = load(report_dir / 'order_governance.json')
+        if isinstance(gov, dict) and gov.get('order_mapping_source'):
+            src = str(gov['order_mapping_source'])
+            self.assertIn(src, md_text)
+            self.assertIn(src, html_text)
+            self.assertNotIn(lf_report.ORDER_MAPPING_FALLBACK_TEXT, md_text)
+        else:
+            self.assertIn(lf_report.ORDER_MAPPING_FALLBACK_TEXT, md_text)
+            self.assertIn(lf_report.ORDER_MAPPING_FALLBACK_TEXT, html_text)
+
+
+_MD_FENCE_RE = re.compile(r'```.*?```', flags=re.S)
+_HTML_TAG_RE = re.compile(r'<[^>]+>')
+
+
+def _md_inline_to_text(text: str) -> str:
+    text = re.sub(r'!?\[([^\]]*)\]\([^)]*\)', r'\1', text)
+    return re.sub(r'\s+', ' ', text.replace('**', '').replace('`', '')).strip()
+
+
+def _html_inline_to_text(fragment: str) -> str:
+    return re.sub(r'\s+', ' ', html_lib.unescape(_HTML_TAG_RE.sub('', fragment))).strip()
+
+
+def _md_headings(md_text: str) -> list[tuple[int, str]]:
+    body = _MD_FENCE_RE.sub('', md_text)
+    return [
+        (len(m.group(1)), _md_inline_to_text(m.group(2)))
+        for m in re.finditer(r'^(#{1,3}) (.+)$', body, flags=re.M)
+    ]
+
+
+def _html_headings(html_text: str) -> list[tuple[int, str]]:
+    return [
+        (int(m.group(1)), _html_inline_to_text(m.group(2)))
+        for m in re.finditer(r'<h([1-3])\b[^>]*>(.*?)</h\1>', html_text, flags=re.S)
+    ]
+
+
+def _md_list_items(md_text: str) -> list[str]:
+    body = _MD_FENCE_RE.sub('', md_text)
+    return [
+        _md_inline_to_text(m.group(1))
+        for m in re.finditer(r'^(?:> )?(?:- |\d+\. )(.+)$', body, flags=re.M)
+    ]
+
+
+def _html_list_items(html_text: str) -> list[str]:
+    return [_html_inline_to_text(m.group(1)) for m in re.finditer(r'<li>(.*?)</li>', html_text, flags=re.S)]
+
+
+def _md_section(md_text: str, heading_fragment: str) -> str:
+    lines = md_text.splitlines()
+    start = next(i for i, ln in enumerate(lines) if ln.startswith('#') and heading_fragment in ln)
+    end = next((j for j in range(start + 1, len(lines)) if lines[j].startswith('#')), len(lines))
+    return '\n'.join(lines[start:end])
+
+
+def _html_section(html_text: str, heading_fragment: str) -> str:
+    head = re.search(r'<h[1-3]\b[^>]*>[^<]*' + re.escape(heading_fragment), html_text)
+    if head is None:
+        raise AssertionError(f'HTML heading not found: {heading_fragment}')
+    start = head.end()
+    nxt = re.search(r'<h[1-3]\b', html_text[start:])
+    return html_text[start : start + nxt.start()] if nxt else html_text[start:]
+
+
+_REQUIRED_REPORT_HEADINGS: tuple[str, ...] = (
+    '推論層級與決策規則',
+    '各分析範圍之最小可達精確 p（由資料計算）',
+    '欄位說明',
+    '樣本覆蓋與系統異質性',
+    'LOW_SNR_FLAG 規則、保留政策與分層計數',
+    'S1 系統分層相對 All 之方向翻轉計數',
+    'Q2（速度—準確性取捨）解讀注意事項',
+    'S2 逐人留一（LOO）範圍',
+    '施測順序、洗滌與觸發稽核',
+    'Vicon 規劃順序（ORDER_UNVERIFIED）',
+    '方法限制與已知解讀',
+    '品質控管計數',
+    '資料檔',
+)
+
+
+def _assert_report_presentation_contract(tc: unittest.TestCase, md_text: str, html_text: str) -> None:
+    for doc_text in (md_text, html_text):
+        tc.assertNotIn('僅列示前', doc_text)
+        tc.assertNotIn('嚴格限定', doc_text)
+        for token in (
+            'PROVISIONAL',
+            'ORDER_UNVERIFIED',
+            'DESCRIPTIVE_NON_CAUSAL',
+            '絕不宣稱統計中介或因果路徑',
+            lf_report.LABEL_POST_HOC,
+        ):
+            tc.assertIn(token, doc_text)
+
+    md_heads = _md_headings(md_text)
+    html_heads = _html_headings(html_text)
+    tc.assertEqual(md_heads, html_heads, 'REPORT.md and REPORT.html heading lists differ')
+    head_texts = [t for _, t in md_heads]
+    for required in _REQUIRED_REPORT_HEADINGS:
+        tc.assertTrue(any(required in t for t in head_texts), f'Missing report heading: {required}')
+    numbered_h2 = [t for lvl, t in md_heads if lvl == 2]
+    tc.assertEqual(
+        [int(t.split('.', 1)[0]) for t in numbered_h2],
+        list(range(1, len(numbered_h2) + 1)),
+        'Top-level sections must be numbered consecutively',
+    )
+    tc.assertEqual(_md_list_items(md_text), _html_list_items(html_text), 'Prose bullets differ between MD and HTML')
+
+    # S2 rows store LOO min/max in ci95_low/ci95_high: the report must render them under LOO headers.
+    md_s2 = _md_section(md_text, 'S2 逐人留一（LOO）範圍')
+    html_s2 = _html_section(html_text, 'S2 逐人留一（LOO）範圍')
+    if 'S2_loo_stability' in md_s2:
+        header_row = next(ln for ln in md_s2.splitlines() if ln.startswith('| sensitivity_id'))
+        tc.assertIn('| loo_min |', header_row)
+        tc.assertIn('| loo_max |', header_row)
+        tc.assertNotIn('ci95_low', header_row)
+        tc.assertIn('<th>loo_min</th>', html_s2)
+        tc.assertIn('<th>loo_max</th>', html_s2)
+        tc.assertNotIn('<th>ci95_low</th>', html_s2)
+
+
+class TestLargeFlickReportPresentationUnits(unittest.TestCase):
+    """Report-layer units that need no pipeline run (order-mapping disclosure and section contract)."""
+
+    def test_01_order_mapping_source_text_variants(self) -> None:
+        fallback = lf_report.ORDER_MAPPING_FALLBACK_TEXT
+        self.assertEqual(fallback, '未記錄（假設 Order 表 S 編號＝成績表受試者編號，未經證實）')
+        self.assertEqual(lf_report._order_mapping_source_text({}), fallback)
+        self.assertEqual(lf_report._order_mapping_source_text(None), fallback)
+        assumed = lf_report._order_mapping_source_text({'order_mapping_source': 'ASSUMED_SCORE_SUBJECT_NUMBER'})
+        self.assertIn('ASSUMED_SCORE_SUBJECT_NUMBER', assumed)
+        self.assertIn('未經證實', assumed)
+        researcher = lf_report._order_mapping_source_text({'order_mapping_source': 'RESEARCHER_MAPPING'})
+        self.assertIn('RESEARCHER_MAPPING', researcher)
+        self.assertIn('order_governance.json', researcher)
+
+    def test_02_minimal_report_renders_fallback_order_section_and_parity(self) -> None:
+        with tempfile.TemporaryDirectory(prefix='lf_report_units_') as tmp_dir:
+            manifest = lf_report.generate_largeflick_report_and_figures(
+                out_dir=tmp_dir, suite_results={}, run_metadata={'analysis_date': 'SYNTH'}
+            )
+            md_text = Path(manifest['report_md']).read_text(encoding='utf-8')
+            html_text = Path(manifest['report_html']).read_text(encoding='utf-8')
+        _assert_report_presentation_contract(self, md_text, html_text)
+        fallback = lf_report.ORDER_MAPPING_FALLBACK_TEXT
+        self.assertIn(fallback, _md_section(md_text, '規劃順序對應來源'))
+        self.assertIn(fallback, _html_section(html_text, '規劃順序對應來源'))
+        self.assertIn('品質控管計數：未提供', md_text)
+        self.assertIn('品質控管計數：未提供', html_text)
+        self.assertEqual(len(manifest['verified_html_links']), 12)
+
+    def test_03_researcher_mapping_and_qc_counts_are_disclosed(self) -> None:
+        gov = {
+            'order_mapping_source': 'RESEARCHER_MAPPING',
+            'order_mapping_sha256': 'ab' * 32,
+            'vicon_planned_order': [
+                {
+                    'subject': 'SYN_V01',
+                    'score_subject': 'S1',
+                    'planned_slot': 'S01',
+                    'planned_condition_sequence': ['B', 'I', 'DA', 'HS'],
+                    'planned_slot_source': 'RESEARCHER_MAPPING',
+                    'order_status': 'ORDER_UNVERIFIED',
+                }
+            ],
+        }
+        qc_counts = {'n_trials': 4, 'n_channel_rows': 32, 'n_valid_channel_rows': 30, 'n_rejected_channel_rows': 2}
+        with tempfile.TemporaryDirectory(prefix='lf_report_units_') as tmp_dir:
+            manifest = lf_report.generate_largeflick_report_and_figures(
+                out_dir=tmp_dir,
+                suite_results={},
+                run_metadata={'analysis_date': 'SYNTH', 'order_governance': gov, 'qc_counts': qc_counts},
+            )
+            md_text = Path(manifest['report_md']).read_text(encoding='utf-8')
+            html_text = Path(manifest['report_html']).read_text(encoding='utf-8')
+        _assert_report_presentation_contract(self, md_text, html_text)
+        for doc_text in (md_text, html_text):
+            self.assertNotIn(lf_report.ORDER_MAPPING_FALLBACK_TEXT, doc_text)
+            self.assertIn('RESEARCHER_MAPPING', doc_text)
+        vicon_md = _md_section(md_text, 'Vicon 規劃順序（ORDER_UNVERIFIED）')
+        self.assertIn('| SYN_V01 | S1 | S01 | B->I->DA->HS | RESEARCHER_MAPPING | ORDER_UNVERIFIED |', vicon_md)
+        vicon_html = _html_section(html_text, 'Vicon 規劃順序（ORDER_UNVERIFIED）')
+        self.assertIn('<td>SYN_V01</td>', vicon_html)
+        self.assertIn('<td>B-&gt;I-&gt;DA-&gt;HS</td>', vicon_html)
+        self.assertIn('<td>ORDER_UNVERIFIED</td>', vicon_html)
+        qc_md = _md_section(md_text, '品質控管計數')
+        self.assertIn('| n_rejected_channel_rows |', qc_md)
+        self.assertNotIn('品質控管計數：未提供', md_text)
 
 
 if __name__ == '__main__':

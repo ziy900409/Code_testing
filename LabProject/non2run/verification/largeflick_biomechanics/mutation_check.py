@@ -4,8 +4,8 @@ Implements verification/largeflick_biomechanics/SPEC.md §6.3:
 - Copies `tools/` and `tests/` into an isolated `tempfile.TemporaryDirectory()` per case and
   applies mutations ONLY inside that temporary workspace (NEVER mutating working tree files).
 - Runs `unittest` in a clean subprocess with `-B -W error::UserWarning` across
-  `test_largeflick_signal`, `test_largeflick_kinematics_stats`, and `test_largeflick_pipeline`
-  (if present at runtime).
+  `test_largeflick_signal`, `test_largeflick_kinematics_stats`, `test_largeflick_pipeline`, and
+  `test_largeflick_order_mapping` (the last two if present at runtime).
 - Enforces strict kill criterion:
   * M0 baseline must pass with `failures == 0 and errors == 0 and exit_code == 0`.
   * Each of the 8 SPEC §6.3 mutants (`M1`..`M8`) is `KILLED` ONLY IF
@@ -361,6 +361,9 @@ def _discover_test_modules() -> tuple[str, ...]:
     ]
     if (TESTS_SRC / 'test_largeflick_pipeline.py').is_file():
         mods.append('test_largeflick_pipeline')
+        # Imports the synthetic study-root builder from test_largeflick_pipeline.
+        if (TESTS_SRC / 'test_largeflick_order_mapping.py').is_file():
+            mods.append('test_largeflick_order_mapping')
     return tuple(mods)
 
 
@@ -392,7 +395,11 @@ def _copy_isolated_workspace(dst_root: Path, test_modules: tuple[str, ...]) -> N
 
     for py_file in TOOLS_SRC.glob('*.py'):
         shutil.copy2(py_file, dst_tools / py_file.name)
-    for mod in test_modules:
+    copy_modules = list(test_modules)
+    if 'test_largeflick_order_mapping' in copy_modules and 'test_largeflick_pipeline' not in copy_modules:
+        # Fixture dependency: test_largeflick_order_mapping imports the synthetic builder.
+        copy_modules.append('test_largeflick_pipeline')
+    for mod in copy_modules:
         src_test = TESTS_SRC / f'{mod}.py'
         if src_test.is_file():
             shutil.copy2(src_test, dst_tests / src_test.name)

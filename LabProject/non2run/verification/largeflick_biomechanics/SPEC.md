@@ -50,7 +50,7 @@ LargeFlick 為短時（正式任務窗 `20.0 s`、每條件預期 `3` 次重複�
 | 正式任務窗（`20.0 s`） | 動作與 EMG 皆自 `start = 0.0 s` 起算 `[0.0, 20.0)` | 動作窗 `[S, S + 20.0)`（`S = (start_1based − 1) / fm`）；EMG 窗 `[S − T, S − T + 20.0)`（`T = selected_trigger_index / fa`）；保留 `trigger_diagnostics` 敏感度旗標 |
 | 時鐘驗證 | C3D 均勻時鐘與通道數一致性核對 | 所有有限 CSV 時間戳須通過 `float32_division` 驗證：`\|t_csv − float32(row)/float32(fs)\| ≤ 1e-4 s` |
 | 通道解析 | 具名肌群 prefix 唯一解析，並須顯式傳入 `--confirm-vicon-numbering-variants` 核對 `Sensor Name` 分頁 | 完整具名 EMG 欄位與左鄰 `X[s]` 時間欄唯一解析，並核對 `Sensor Name` 分頁 |
-| `.hpf` 時間戳防呆與施測順序 | 研究者說明規劃順序對應 `Order` 分頁 `S01–S08`；惟 C3D 檔案 `mtime` 僅為匯出時間，數位檔頭無法獨立驗證現場是否偏離規劃表，故並列規劃順位與 `VICON_DIGITAL_TIMESTAMP_UNVERIFIED`（`ORDER_UNVERIFIED`）標記 | `.hpf` XML `RecordingDate` 實測含斜線日期與 **7 位小數秒（`YYYY/MM/DD HH:MM:SS.fffffff`）**；解析器必須先正規化 `/` 與 `-` 並將小數秒截斷／補齊至 6 位微秒再解析。同時比對研究者規劃順位（`S09–S12`）與 `.hpf` 物理時間戳真實施測順序、跨條件洗滌休息秒數（`< 60 s` 旗標）及同資料夾未選入 LargeFlick 重錄檔 |
+| `.hpf` 時間戳防呆與施測順序 | 研究者說明規劃順序對應 `Order` 分頁 `S01–S08`；惟 C3D 檔案 `mtime` 僅為匯出時間，數位檔頭無法獨立驗證現場是否偏離規劃表，故並列規劃順位與 `VICON_DIGITAL_TIMESTAMP_UNVERIFIED`（`ORDER_UNVERIFIED`）標記 | `.hpf` XML `RecordingDate` 實測含斜線日期與 **7 位小數秒（`YYYY/MM/DD HH:MM:SS.fffffff`）**；解析器必須先正規化 `/` 與 `-` 並將小數秒截斷／補齊至 6 位微秒再解析。同時比對研究者規劃順位（`S09–S12`）與 `.hpf` 物理時間戳真實施測順序、跨條件洗滌休息秒數（`< 60 s` 旗標）及同資料夾未選入 LargeFlick 重錄檔（2026-12-12 註：「Vicon `S01–S08`／Cortex `S09–S12`」對應假設未獲實測稽核支持，受試者↔規劃列改由研究者提供之 `--order-mapping` 決定，見 [DECISIONS.md](DECISIONS.md) D012；順序稽核僅供描述，不進入任何統計） |
 
 ---
 
@@ -158,7 +158,7 @@ $$\Delta \log_2 \left(\frac{\text{EMG}_1}{\text{EMG}_2}\right)_{i, B - C} = \lef
 4. **低訊噪通道排除（Exclude `LOW_SNR_FLAG`）**：移除 `low_snr_flag = True` 之試次通道後重算條件配對與人內模型；
 5. **完整 3 次重複試次與試次間變異（Repeatability SD）**：核驗僅保留滿 3 次有效重複試次之配對結果，並描述各條件內跨 3 次試次之標準差（`ddof=1`）；
 6. **動態速度協變量調整（Kinematics Covariate Adjustment）**：條件配對層級報告回歸調整 `Δmean_speed_mm_s = 0` 與 `Δpeak_speed_p95_mm_s = 0` 後之殘餘 EMG 條件差截距；試次 FE 模型並列調整 `peak_speed_p95_W` 與未調整速度之係數穩定度；
-7. **施測順序、Cortex 短洗滌間隔與觸發敏感度（Order / Washout / Trigger Audit）**：並列研究者規劃順序表（Vicon `S01–S08`、Cortex `S09–S12`）與 Cortex `.hpf` `RecordingDate` 真實物理順序之對照、檢核跨條件洗滌休息 `< 60 s`、同資料夾未選入重錄檔受試者，以及 `trigger1` 敏感度差異試次之影響。
+7. **施測順序、Cortex 短洗滌間隔與觸發敏感度（Order / Washout / Trigger Audit）**：並列研究者規劃順序表（Vicon `S01–S08`、Cortex `S09–S12`）與 Cortex `.hpf` `RecordingDate` 真實物理順序之對照、檢核跨條件洗滌休息 `< 60 s`、同資料夾未選入重錄檔受試者，以及 `trigger1` 敏感度差異試次之影響。（2026-12-12 修訂：規劃列對應改依研究者 `--order-mapping`，理由見 [DECISIONS.md](DECISIONS.md) D012；S7 之排除條件僅為洗滌、觸發與重錄，不依規劃順序是否相符。）
 
 ---
 

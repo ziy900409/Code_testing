@@ -14,7 +14,11 @@ Implements verification/largeflick_biomechanics/SPEC.md §§2-7:
    `p95_env_uv`, `low_snr_flag`), and single-clock Vicon ballistic-flick vs settle phase-split EMG.
 5. Audits planned sequences `S1..S12` (`Order` sheet; Vicon `ORDER_UNVERIFIED`) and Cortex `.hpf`
    7-decimal slash `RecordingDate` chronology, between-condition washout (`< 60 s` on condition
-   switch), unselected extra LargeFlick retake files, and `trigger1` onset sensitivity.
+   switch), unselected extra LargeFlick retake files, and `trigger1` onset sensitivity. The
+   subject -> planned-slot assignment comes from the optional researcher-supplied
+   `--order-mapping` CSV (`score_subject,planned_slot`); without it the slot is ASSUMED to equal
+   the score-sheet subject code number. The planned-order audit is descriptive only and never
+   feeds any statistic.
 6. Runs `run_largeflick_statistical_suite`, writes all 20 CSV tables, 6 PNG+SVG figures,
    Traditional Chinese `REPORT.md` / `REPORT.html`, provenance snapshots, `run.json`, and seals
    the output stage via `reproduction_io.seal`.
@@ -27,8 +31,10 @@ from __future__ import annotations
 import argparse
 from collections import Counter
 from copy import deepcopy
+import csv
 from datetime import datetime
 import gc
+import hashlib
 import io
 import json
 import math
@@ -113,6 +119,16 @@ EMG_VARIANTS: tuple[tuple[str, bool], ...] = (
 )
 
 _SLOT_RE = re.compile(r'^S0*(1[0-2]|[1-9])$', re.IGNORECASE)
+
+# Researcher-supplied subject -> planned Order-sheet slot mapping (`--order-mapping`).
+ORDER_MAPPING_HEADER: tuple[str, str] = ('score_subject', 'planned_slot')
+SLOT_SOURCE_RESEARCHER: str = 'RESEARCHER_MAPPING'
+SLOT_SOURCE_RESEARCHER_UNKNOWN: str = 'RESEARCHER_MAPPING_UNKNOWN'
+SLOT_SOURCE_ASSUMED: str = 'ASSUMED_SCORE_SUBJECT_NUMBER'
+ASSUMED_DESIGNATION_NOT_USED: str = 'ASSUMED_DESIGNATION_NOT_USED'
+HARD_CODED_COHORT_DESIGNATION: dict[str, str] = dict(Vicon='S1..S8', Cortex='S9..S12')
+
+_FAILURE_CODE_RE = re.compile(r'^[A-Z][A-Z0-9_]*$')
 
 
 def _json_convert(obj: Any) -> Any:
@@ -481,6 +497,146 @@ def parse_planned_order_sheet(workbook_path: Path) -> dict[str, Any]:
         wb.close()
 
 
+def largeflick_score_subjects(score_cells: list[dict[str, Any]]) -> list[str]:
+    """Sorted distinct `subject` codes of the LargeFlick rows of `All_Score.xlsx` (`sheet_rows`)."""
+    found: set[str] = set()
+    for row in score_cells:
+        try:
+            sheet_task = canonical_task(row['sheet'])
+        except Exception:
+            continue
+        if sheet_task != TASK_NAME:
+            continue
+        found.add(str(fields(row)['subject']))
+    return sorted(found)
+
+
+def parse_order_mapping_bytes(raw: bytes) -> list[tuple[str, str | None]]:
+    """Parse and format-check a researcher order-mapping CSV (`score_subject,planned_slot`).
+
+    UTF-8 (optional BOM). The first row must be exactly the header `score_subject,planned_slot`;
+    each further row holds one score-sheet subject code and an Order-sheet slot code (`S3`, `S03`,
+    case-insensitive) or a blank slot (= planned slot unknown). Trailing empty cells and fully
+    blank lines are ignored. Returns `(score_subject, canonical 'Snn' slot or None)` in file order.
+    Raises `ValueError` with a fixed uppercase code only (never IDs or cell values).
+    """
+    try:
+        text = bytes(raw).decode('utf-8-sig')
+    except UnicodeDecodeError:
+        raise ValueError('ORDER_MAPPING_NOT_UTF8') from None
+    try:
+        raw_rows = list(csv.reader(io.StringIO(text, newline=''), strict=True))
+    except csv.Error:
+        raise ValueError('ORDER_MAPPING_CSV_MALFORMED') from None
+
+    def _trimmed(cells: list[str]) -> list[str]:
+        out = [str(c).strip() for c in cells]
+        while out and out[-1] == '':
+            out.pop()
+        return out
+
+    if not raw_rows or tuple(_trimmed(raw_rows[0])) != ORDER_MAPPING_HEADER:
+        raise ValueError('ORDER_MAPPING_HEADER_INVALID')
+
+    entries: list[tuple[str, str | None]] = []
+    seen: set[str] = set()
+    for cells_raw in raw_rows[1:]:
+        cells = _trimmed(cells_raw)
+        if not cells:
+            continue
+        if len(cells) > len(ORDER_MAPPING_HEADER) or cells[0] == '':
+            raise ValueError('ORDER_MAPPING_ROW_INVALID')
+        subj = cells[0]
+        slot_txt = cells[1] if len(cells) > 1 else ''
+        slot: str | None = None
+        if slot_txt != '':
+            norm = _normalize_slot_code(slot_txt)
+            if norm is None:
+                raise ValueError('ORDER_MAPPING_SLOT_INVALID')
+            slot = norm[1]
+        if subj in seen:
+            raise ValueError('ORDER_MAPPING_DUPLICATE_SUBJECT')
+        seen.add(subj)
+        entries.append((subj, slot))
+    return entries
+
+
+def validate_order_mapping(
+    entries: list[tuple[str, str | None]],
+    score_subjects: list[str] | set[str] | tuple[str, ...],
+    planned_order_info: dict[str, Any],
+) -> dict[str, str | None]:
+    """Check subject coverage and slot validity of parsed order-mapping entries.
+
+    Every LargeFlick score subject must appear exactly once and no other subject may appear;
+    every non-blank slot must exist in the parsed `Order` sheet and non-blank slots must be
+    distinct. Returns `{score_subject: canonical slot or None}` sorted by subject.
+    """
+    expected = {str(s) for s in score_subjects}
+    if not expected:
+        raise ValueError('ORDER_MAPPING_NO_SCORE_SUBJECTS')
+    mapped: dict[str, str | None] = {}
+    for subj, slot in entries:
+        key = str(subj)
+        if key in mapped:
+            raise ValueError('ORDER_MAPPING_DUPLICATE_SUBJECT')
+        mapped[key] = slot
+    if set(mapped) - expected:
+        raise ValueError('ORDER_MAPPING_UNKNOWN_SUBJECT')
+    if expected - set(mapped):
+        raise ValueError('ORDER_MAPPING_MISSING_SUBJECT')
+    available_slots = set((planned_order_info or {}).get('slots', {}) or {})
+    non_blank = [s for s in mapped.values() if s is not None]
+    if any(s not in available_slots for s in non_blank):
+        raise ValueError('ORDER_MAPPING_SLOT_NOT_IN_ORDER_SHEET')
+    if len(set(non_blank)) != len(non_blank):
+        raise ValueError('ORDER_MAPPING_SLOT_NOT_UNIQUE')
+    return {k: mapped[k] for k in sorted(mapped)}
+
+
+def load_and_validate_order_mapping(
+    path: str | Path,
+    score_subjects: list[str] | set[str] | tuple[str, ...],
+    planned_order_info: dict[str, Any],
+) -> dict[str, str | None]:
+    """Pure dry-run entry point: read, parse, and fully validate an order-mapping CSV file.
+
+    Creates no output stage and writes nothing. `score_subjects` is the LargeFlick score-sheet
+    subject list (`largeflick_score_subjects(sheet_rows(All_Score.xlsx))`) and
+    `planned_order_info` the result of `parse_planned_order_sheet(order_workbook)`.
+    """
+    p = Path(path)
+    if not p.is_file():
+        raise ValueError('ORDER_MAPPING_FILE_NOT_FOUND')
+    entries = parse_order_mapping_bytes(p.read_bytes())
+    return validate_order_mapping(entries, score_subjects, planned_order_info)
+
+
+def _resolve_planned_slot(
+    score_subject: str,
+    order_mapping: dict[str, str | None] | None,
+) -> tuple[str, str]:
+    """Return `(canonical planned slot or '', planned_slot_source)` for one score subject."""
+    if order_mapping is None:
+        slot_norm = _normalize_slot_code(score_subject)
+        return (slot_norm[1] if slot_norm is not None else ''), SLOT_SOURCE_ASSUMED
+    if score_subject not in order_mapping:
+        raise ValueError('ORDER_MAPPING_MISSING_SUBJECT')
+    slot_val = order_mapping[score_subject]
+    if slot_val is None or str(slot_val).strip() == '':
+        return '', SLOT_SOURCE_RESEARCHER_UNKNOWN
+    slot_norm = _normalize_slot_code(slot_val)
+    if slot_norm is None:
+        raise ValueError('ORDER_MAPPING_SLOT_INVALID')
+    return slot_norm[1], SLOT_SOURCE_RESEARCHER
+
+
+def failure_code_from_exception(exc: BaseException | None) -> str:
+    """Fixed uppercase failure code carried by a pipeline exception, else `UNCLASSIFIED_FAILURE`."""
+    msg = str(exc) if exc is not None else ''
+    return msg if _FAILURE_CODE_RE.match(msg) else 'UNCLASSIFIED_FAILURE'
+
+
 def _hpf_duration_seconds(info: dict[str, Any], arrays: dict[str, np.ndarray]) -> float:
     durations: list[float] = []
     for ch in info.get('channels', []):
@@ -645,12 +801,23 @@ def build_cortex_order_audit_and_governance(
     all_subjects_meta: list[dict[str, Any]],
     order_workbook_rel: str,
     order_workbook_sha256: str,
+    order_mapping: dict[str, str | None] | None = None,
+    order_mapping_rel: str | None = None,
+    order_mapping_sha256: str | None = None,
 ) -> tuple[pd.DataFrame, dict[str, Any]]:
-    """Build Cortex trial-level order/washout/retake/trigger audit DataFrame and governance JSON."""
+    """Build Cortex trial-level order/washout/retake/trigger audit DataFrame and governance JSON.
+
+    `order_mapping` (validated researcher `--order-mapping`, `{score_subject: 'Snn' | None}`)
+    supplies each subject's planned Order-sheet slot (`None` = unknown -> empty planned sequence
+    -> `matches_planned_condition_order` None). Without it the slot is ASSUMED to equal the
+    score-sheet subject code number (legacy behaviour). The planned-order columns are
+    descriptive only; no statistic consumes them.
+    """
     audit_cols = (
         'subject',
         'score_subject',
         'planned_slot',
+        'planned_slot_source',
         'system',
         'task',
         'condition',
@@ -682,6 +849,14 @@ def build_cortex_order_audit_and_governance(
     )
 
     slots_map: dict[str, dict[str, Any]] = planned_order_info.get('slots', {})
+    using_mapping = order_mapping is not None
+
+    def _slot_for(score_subject: str) -> tuple[str, str]:
+        slot, source_tag = _resolve_planned_slot(score_subject, order_mapping)
+        if using_mapping and slot and slot not in slots_map:
+            raise ValueError('ORDER_MAPPING_SLOT_NOT_IN_ORDER_SHEET')
+        return slot, source_tag
+
     by_subj: dict[str, list[dict[str, Any]]] = {}
     for rec in selected_cortex_trials:
         by_subj.setdefault(str(rec['subject']), []).append(dict(rec))
@@ -697,9 +872,8 @@ def build_cortex_order_audit_and_governance(
         n_total_files = len(sel_items) + len(extra_items)
 
         score_subj = str(sel_items[0].get('score_subject') or '')
-        slot_norm = _normalize_slot_code(score_subj)
-        slot_key = slot_norm[1] if slot_norm is not None else ''
-        planned_entry = slots_map.get(slot_key, {})
+        slot_key, slot_source = _slot_for(score_subj)
+        planned_entry = slots_map.get(slot_key, {}) if slot_key else {}
         planned_conds: list[str] = list(planned_entry.get('planned_conditions', []))
         planned_seq_str = '->'.join(planned_conds)
 
@@ -793,6 +967,7 @@ def build_cortex_order_audit_and_governance(
                 subject=subj,
                 score_subject=score_subj,
                 planned_slot=slot_key,
+                planned_slot_source=slot_source,
                 system='Cortex',
                 task=TASK_NAME,
                 condition=cond,
@@ -854,6 +1029,7 @@ def build_cortex_order_audit_and_governance(
                 subject=subj,
                 score_subject=score_subj,
                 planned_slot=slot_key,
+                planned_slot_source=slot_source,
                 system='Cortex',
                 task=TASK_NAME,
                 condition=cond,
@@ -907,6 +1083,7 @@ def build_cortex_order_audit_and_governance(
             subject=subj,
             score_subject=score_subj,
             planned_slot=slot_key,
+            planned_slot_source=slot_source,
             system='Cortex',
             planned_sequence=planned_seq_str,
             observed_block_sequence=observed_seq_str,
@@ -923,13 +1100,13 @@ def build_cortex_order_audit_and_governance(
         )
 
     subject_governance_rows: list[dict[str, Any]] = []
+    vicon_planned_order: list[dict[str, Any]] = []
     for sm in sorted(all_subjects_meta, key=lambda r: (str(r['system']), str(r['subject']))):
         subj = str(sm['subject'])
         sys_name = str(sm['system'])
         sc_subj = str(sm.get('score_subject') or '')
-        slot_norm = _normalize_slot_code(sc_subj)
-        slot_key = slot_norm[1] if slot_norm is not None else ''
-        planned_entry = slots_map.get(slot_key, {})
+        slot_key, slot_source = _slot_for(sc_subj)
+        planned_entry = slots_map.get(slot_key, {}) if slot_key else {}
         planned_seq = str(planned_entry.get('planned_sequence') or '')
         if sys_name == 'Vicon':
             subject_governance_rows.append(
@@ -937,13 +1114,28 @@ def build_cortex_order_audit_and_governance(
                     subject=subj,
                     score_subject=sc_subj,
                     planned_slot=slot_key,
+                    planned_slot_source=slot_source,
                     system='Vicon',
-                    planned_cohort_group='S1..S8',
+                    planned_cohort_group=(
+                        ASSUMED_DESIGNATION_NOT_USED
+                        if using_mapping
+                        else HARD_CODED_COHORT_DESIGNATION['Vicon']
+                    ),
                     planned_sequence=planned_seq,
                     observed_block_sequence=None,
                     matches_planned_condition_order=None,
                     order_verification_status='ORDER_UNVERIFIED',
                     digital_timestamp_note='C3D filesystem mtime reflects export time only; acquisition order unverified in digital headers',
+                )
+            )
+            vicon_planned_order.append(
+                dict(
+                    subject=subj,
+                    score_subject=sc_subj,
+                    planned_slot=slot_key,
+                    planned_condition_sequence=planned_seq,
+                    planned_slot_source=slot_source,
+                    order_status='ORDER_UNVERIFIED',
                 )
             )
         else:
@@ -953,15 +1145,34 @@ def build_cortex_order_audit_and_governance(
                     subject=subj,
                     score_subject=sc_subj,
                     planned_slot=slot_key,
+                    planned_slot_source=slot_source,
                     system='Cortex',
-                    planned_cohort_group='S9..S12',
+                    planned_cohort_group=(
+                        ASSUMED_DESIGNATION_NOT_USED
+                        if using_mapping
+                        else HARD_CODED_COHORT_DESIGNATION['Cortex']
+                    ),
                     **{
                         k: v
                         for k, v in csum.items()
-                        if k not in ('subject', 'score_subject', 'planned_slot', 'system')
+                        if k not in ('subject', 'score_subject', 'planned_slot', 'planned_slot_source', 'system')
                     },
                 )
             )
+
+    if using_mapping:
+        # The researcher mapping replaces the hard-coded Vicon=S1..S8 / Cortex=S9..S12 designation,
+        # so neither it nor the per-slot `planned_system` derived from it is presented as fact.
+        planned_by_slot_out: dict[str, dict[str, Any]] = {}
+        for slot_name, slot_info in slots_map.items():
+            slot_copy = deepcopy(slot_info)
+            if 'planned_system' in slot_copy:
+                slot_copy['planned_system'] = ASSUMED_DESIGNATION_NOT_USED
+            planned_by_slot_out[slot_name] = slot_copy
+        cohort_designation_out: Any = ASSUMED_DESIGNATION_NOT_USED
+    else:
+        planned_by_slot_out = slots_map
+        cohort_designation_out = dict(HARD_CODED_COHORT_DESIGNATION)
 
     order_df = pd.DataFrame(audit_rows, columns=list(audit_cols))
     governance = dict(
@@ -971,12 +1182,17 @@ def build_cortex_order_audit_and_governance(
         order_workbook_sha256=order_workbook_sha256,
         order_sheet_found=bool(planned_order_info.get('sheet_found', False)),
         order_sheet_name=planned_order_info.get('sheet_name'),
-        planned_cohort_designation=dict(Vicon='S1..S8', Cortex='S9..S12'),
+        order_mapping_source=SLOT_SOURCE_RESEARCHER if using_mapping else SLOT_SOURCE_ASSUMED,
+        order_mapping_path=order_mapping_rel if using_mapping else None,
+        order_mapping_sha256=order_mapping_sha256 if using_mapping else None,
+        planned_cohort_designation=cohort_designation_out,
         vicon_order_verification_status='ORDER_UNVERIFIED',
         cortex_order_verification_status='HPF_7DIGIT_RECORDING_DATE',
+        planned_order_audit_role='DESCRIPTIVE_ONLY_NOT_USED_BY_ANY_STATISTIC',
         short_washout_threshold_s=SHORT_WASHOUT_THRESHOLD_S,
-        planned_sequences_by_slot=slots_map,
+        planned_sequences_by_slot=planned_by_slot_out,
         subjects=subject_governance_rows,
+        vicon_planned_order=vicon_planned_order,
         cortex_hpf_inventory=inventory_all,
     )
     return order_df, governance
@@ -1061,8 +1277,14 @@ def run_pipeline(
     order_workbook_arg: str,
     preflight_arg: str | None,
     confirm_vicon_numbering_variants: bool,
+    order_mapping_arg: str | None = None,
 ) -> dict[str, Any]:
-    """Execute the complete LargeFlick 20 s biomechanics pipeline inside `out`."""
+    """Execute the complete LargeFlick 20 s biomechanics pipeline inside `out`.
+
+    `order_mapping_arg` (optional, relative to `root`) is the researcher subject -> planned
+    Order-sheet slot CSV; it is registered in the input ledger and fully validated (format,
+    subject coverage, slots) before any raw file is hashed or any signal is processed.
+    """
     started_at = datetime.now().astimezone().isoformat()
     inp = Inputs(root)
 
@@ -1134,6 +1356,22 @@ def run_pipeline(
     order_wb_path, order_wb_rel = _resolve_rel_inside_root(root, order_workbook_arg)
     inp.add(order_wb_rel)
     order_wb_sha256 = inp.rows[order_wb_rel]['sha256']
+    planned_order_info = parse_planned_order_sheet(order_wb_path)
+
+    # Researcher subject -> planned-slot mapping: register + format-check immediately (fail fast).
+    order_mapping_entries: list[tuple[str, str | None]] | None = None
+    order_mapping_rel: str | None = None
+    order_mapping_sha256: str | None = None
+    if order_mapping_arg:
+        om_path, order_mapping_rel = _resolve_rel_inside_root(root, order_mapping_arg)
+        if not om_path.is_file():
+            raise ValueError('ORDER_MAPPING_FILE_NOT_FOUND')
+        inp.add(order_mapping_rel)
+        order_mapping_sha256 = str(inp.rows[order_mapping_rel]['sha256'])
+        om_raw = om_path.read_bytes()
+        if hashlib.sha256(om_raw).hexdigest() != order_mapping_sha256:
+            raise ValueError('SOURCE_CHANGED_WITHIN_RUN')
+        order_mapping_entries = parse_order_mapping_bytes(om_raw)
 
     print('UPSTREAM_SEALS_AND_EXACT_CELLS_VERIFIED', flush=True)
 
@@ -1235,6 +1473,26 @@ def run_pipeline(
     raw_by_id = {r['trial']: r for r in raw_lf if r.get('trial') in kept_job_ids}
     if set(raw_by_id.keys()) != set(jobs_by_id.keys()):
         raise ValueError('AUDIT_RAW_SOURCES_MISMATCH_UNIQUE_JOBS')
+
+    # Subject-coverage + Order-sheet slot validation of the researcher mapping, before any raw
+    # motion/EMG file is hashed or processed (fail fast on a bad mapping file).
+    order_mapping: dict[str, str | None] | None = None
+    if order_mapping_entries is not None:
+        order_mapping = validate_order_mapping(
+            order_mapping_entries,
+            largeflick_score_subjects(fresh_score_cells),
+            planned_order_info,
+        )
+        for jid in jobs_by_id:
+            s_pair = matched_scores_by_job.get(jid)
+            job_score_subj = str(
+                raw_by_id[jid].get('score_subject')
+                or (s_pair.get('score_subject') if s_pair else '')
+            )
+            if job_score_subj not in order_mapping:
+                raise ValueError('ORDER_MAPPING_MISSING_SUBJECT')
+        n_mapped_slots = sum(1 for v in order_mapping.values() if v is not None)
+        print(f'ORDER_MAPPING_VALIDATED {n_mapped_slots}/{len(order_mapping)}', flush=True)
 
     # Pre-register all raw motion, EMG, sibling .hpf, and extra Cortex .hpf/.csv files
     # so inputs_before.json captures the complete immutable input universe upfront.
@@ -1677,7 +1935,7 @@ def run_pipeline(
     # ------------------------------------------------------------------
     # 4. Order Governance & Cortex .hpf 7-Decimal RecordingDate Audit
     # ------------------------------------------------------------------
-    planned_order_info = parse_planned_order_sheet(order_wb_path)
+    # `planned_order_info` was parsed from the same ledger-registered workbook bytes in step 1.
     cortex_order_df, order_governance = build_cortex_order_audit_and_governance(
         selected_cortex_trials=selected_cortex_order_entries,
         extra_by_subject=extra_cortex_by_subj,
@@ -1685,6 +1943,9 @@ def run_pipeline(
         all_subjects_meta=list(subjects_meta_seen.values()),
         order_workbook_rel=order_wb_rel,
         order_workbook_sha256=order_wb_sha256,
+        order_mapping=order_mapping,
+        order_mapping_rel=order_mapping_rel,
+        order_mapping_sha256=order_mapping_sha256,
     )
     save_csv(out / 'cortex_order_audit.csv', cortex_order_df)
     save_json(out / 'order_governance.json', order_governance)
@@ -1767,11 +2028,50 @@ def run_pipeline(
         confirm_vicon_numbering_variants=bool(confirm_vicon_numbering_variants),
         upstream_archives=archive_inputs,
         order_workbook=order_wb_rel,
+        order_mapping=order_mapping_rel,
+        order_mapping_source=order_governance['order_mapping_source'],
         staging_workbook=staging_workbook_rel,
         method_status='PROVISIONAL',
     )
     save_json(out / 'parameters.json', run_params)
     save_json(out / 'code_provenance.json', provenance())
+
+    # Aggregate QC counts for the report (primary_notched variant rows of the channel table).
+    qc_prim = (
+        channel_df[channel_df['variant'] == 'primary_notched']
+        if (not channel_df.empty and 'variant' in channel_df.columns)
+        else pd.DataFrame()
+    )
+
+    def _qc_count(mask: Any) -> int:
+        return int(np.count_nonzero(np.asarray(mask, dtype=bool)))
+
+    def _qc_col(col: str) -> pd.Series:
+        if qc_prim.empty or col not in qc_prim.columns:
+            return pd.Series([], dtype=object)
+        return qc_prim[col].astype(str)
+
+    def _qc_subjects(sys_name: str) -> int:
+        if qc_prim.empty or not {'system', 'subject'}.issubset(qc_prim.columns):
+            return 0
+        return int(qc_prim.loc[qc_prim['system'] == sys_name, 'subject'].nunique())
+
+    qc_status = _qc_col('status')
+    qc_counts = dict(
+        n_trials=int(qc_prim['trial'].nunique()) if (not qc_prim.empty and 'trial' in qc_prim.columns) else 0,
+        n_channel_rows=int(len(qc_prim)),
+        n_valid_channel_rows=_qc_count(qc_status == 'VALID'),
+        n_rejected_channel_rows=_qc_count(qc_status == 'REJECTED'),
+        n_insufficient_clean_support_channel_rows=_qc_count(qc_status == 'INSUFFICIENT_CLEAN_SUPPORT'),
+        n_envelope_insufficient=_qc_count(_qc_col('envelope_status') == 'INSUFFICIENT_CLEAN_BURST_WINDOWS'),
+        n_hpf_csv_precision_mismatch=(
+            _qc_count((qc_status == 'REJECTED') & (_qc_col('reason') == 'NATIVE_HPF_CSV_PRECISION_MISMATCH'))
+            if ('reason' in qc_prim.columns and 'status' in qc_prim.columns)
+            else 0
+        ),
+        n_vicon_subjects=_qc_subjects('Vicon'),
+        n_cortex_subjects=_qc_subjects('Cortex'),
+    )
 
     print('GENERATING_LARGEFLICK_FIGURES_AND_REPORTS', flush=True)
     completed_at = datetime.now().astimezone().isoformat()
@@ -1783,6 +2083,8 @@ def run_pipeline(
             completed_at=completed_at,
             analysis_date=completed_at[:10],
             method_status='PROVISIONAL',
+            order_governance=order_governance,
+            qc_counts=qc_counts,
         ),
     )
 
@@ -1834,6 +2136,9 @@ def run_pipeline(
         score_exact_cell_equivalence=True,
         staging_exact_cell_equivalence=True,
         confirm_vicon_numbering_variants=bool(confirm_vicon_numbering_variants),
+        order_mapping_source=order_governance['order_mapping_source'],
+        order_mapping_path=order_governance['order_mapping_path'],
+        order_mapping_sha256=order_governance['order_mapping_sha256'],
         n_subjects=int(trial_df['subject'].nunique()) if not trial_df.empty else 0,
         n_trials=int(len(trial_df)),
         n_paired_scores=int(len(pairs_lf)),
@@ -1909,6 +2214,16 @@ def main(argv: list[str] | None = None) -> int:
         action='store_true',
         help='Explicit researcher confirmation for off-by-1 Vicon channel numbering variants',
     )
+    parser.add_argument(
+        '--order-mapping',
+        default=None,
+        help=(
+            'Optional relative path (under --data-root) to the researcher UTF-8 CSV '
+            '`score_subject,planned_slot` assigning each LargeFlick score-sheet subject its '
+            'Order-sheet slot (blank slot = unknown). Without it the planned slot is ASSUMED to '
+            'equal the score-sheet subject code number. Descriptive order audit only.'
+        ),
+    )
     args = parser.parse_args(argv)
 
     root = Path(args.data_root).resolve()
@@ -1929,11 +2244,12 @@ def main(argv: list[str] | None = None) -> int:
             order_workbook_arg=args.order_workbook,
             preflight_arg=args.preflight,
             confirm_vicon_numbering_variants=bool(args.confirm_vicon_numbering_variants),
+            order_mapping_arg=args.order_mapping,
         )
         seal(out)
         print('SEALED_LARGEFLICK_BIOMECHANICS_STAGE', flush=True)
         return 0
-    except Exception:
+    except Exception as exc:
         (out / 'failure.txt').write_text(traceback.format_exc(), encoding='utf-8')
         save_json(
             out / 'run.json',
@@ -1941,6 +2257,7 @@ def main(argv: list[str] | None = None) -> int:
                 status='INCOMPLETE',
                 method_status='PROVISIONAL',
                 failure='See failure.txt; never append or reuse stage',
+                failure_code=failure_code_from_exception(exc),
             ),
         )
         print('INCOMPLETE_LARGEFLICK_BIOMECHANICS_STAGE_SEE_FAILURE', flush=True)
