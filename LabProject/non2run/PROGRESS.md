@@ -10,6 +10,14 @@
 
 # 專案進度
 
+## 目前接續：SmallFlick 角度僅條件比較與小指 MCP 角（2026-12-17）
+
+探索性、只看角度（不需 Score 配對）的 I／B／HS／DA 比較；真實數值、seal 與圖只在研究區新階段，皆未改既有階段。
+- `tools/finger_mr_angle_conditions_run.py`：沿封存 M–R 逐試次角度，納入 Score 缺失但角度有效的 Vicon:S05（12 人），不重算角度；同 `secondary_conditions`。11 人子集逐值重現原封存、numpy 獨立 RM-ANOVA／paired t 一致。研究區 `finger_mr_angle_conditions_20261217_01`。
+- `tools/finger_p_mcp_angle.py`、`tools/finger_p_mcp_run.py`、`tests/test_finger_p_mcp_angle.py`：研究者定義小指 MCP 角＝angle(P1−W, P2−P1)，P1／P2＝R.P.Finger1／2（Vicon RLT1／RLT2），W＝R.Wrist.Uln／Rad（RUS／RRS）中點代表掌骨方向；0°＝成直線，無號 3D、屈伸與側偏混合。窗／濾波／拒絕規則同 M–R；144 試次全有效、逐試次獨立 C3D oracle 全過；13 項合成測試通過。研究區 `finger_p_mcp_angle_20261217_01`。
+- `tools/finger_angle_conditions_figure.py`：兩面板個人配對線＋條件平均／Cousineau–Morey 人內 95% CI（PNG 300dpi／PDF），研究區 `finger_angle_conditions_figure_20261217_01`。
+- `All_Score.xlsx` bytes 已非 preflight snapshot（研究者說明：人工檢視時重新排序，未改其他內容）。2026-12-17 唯讀比對：四工作表表頭、列數、逐 cell 值與 cache 及位置皆與 `finger_angle_score_preflight_20261202_01/workbook_cells.json` 相同，無公式；僅檔案 bytes 不同。既有封存的 cell 參照仍有效，但凍結 snapshot 檢查的 Score 相關重跑會以 `IMMUTABLE_SOURCE_CHANGED` 拒絕，需研究者決定是否建立新 snapshot 階段。
+
 ## 目前進度：GridShot 150 秒 EMG 疲勞斜率（JASA）工程實作與純合成驗收通過（2026-12-11）
 
 事後探索性疲勞支線（納入 Vicon 與 Cortex 十二人一致規格）已完成通用模組實作與純合成工程驗收（`PASS_SYNTHETIC`）；**尚未執行真實十二人分析與封存後驗證**，不可誤認為真實結果已交付。入口見 [HANDOFF](verification/gridshot_jasa_fatigue/HANDOFF.md)、[事前規格](verification/gridshot_jasa_fatigue/SPEC.md)、[工程驗收](verification/gridshot_jasa_fatigue/VERIFY.md) 與 [單元說明](verification/gridshot_jasa_fatigue/README.md)。
